@@ -2640,6 +2640,30 @@
       "path": "lean/Catalog/Semantics.lean",
       "sourceRole": "formalization",
       "accessedOn": "2026-11-27"
+    },
+    {
+      "id": "urn:csabs:source/lamport2001-paxos-made-simple",
+      "type": "Source",
+      "label": "Lamport, Paxos Made Simple (2001)",
+      "accessedOn": "2026-11-27",
+      "sourceRole": "primary-paper",
+      "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf"
+    },
+    {
+      "id": "urn:csabs:source/yin2019-hotstuff",
+      "type": "Source",
+      "label": "Yin et al., HotStuff: BFT Consensus in the Lens of Blockchain (2019)",
+      "accessedOn": "2026-11-27",
+      "sourceRole": "primary-paper",
+      "url": "https://arxiv.org/abs/1803.05069"
+    },
+    {
+      "id": "urn:csabs:source/lean-quorum-system",
+      "type": "Source",
+      "label": "Lean finite quorum system interpretation",
+      "accessedOn": "2026-11-27",
+      "sourceRole": "formalization",
+      "path": "lean/Catalog/Semantics.lean"
     }
   ]
 }

@@ -212,6 +212,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | QRDecomposition | 2 | 2 | 1 | 1 | defined-structure |
 | QaryLattice | 2 | 1 | 0 | 2 | defined-structure |
 | Queue | 4 | 2 | 1 | 1 | defined-structure |
+| QuorumSystem | 1 | 1 | 0 | 2 | defined-structure |
 | QuotientType | 2 | 3 | 1 | 1 | extensional-structural-definition |
 | RDFDataset | 3 | 3 | 1 | 1 | extensional-structural-definition |
 | RDFGraph | 4 | 4 | 1 | 1 | extensional-structural-definition |
@@ -295,6 +296,6 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
 
-290 of 290 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+291 of 291 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

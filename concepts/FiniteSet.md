@@ -37,6 +37,7 @@ An unordered finite subset of a fixed carrier, with extensional equality and no 
 - [Finite set-valued multimap](Multimap.md) — `requiresConcept`
 - [Multiset](Multiset.md) — `relatedConcept`
 - [Ordered collection without duplicates](OrderedSet.md) — `requiresConcept`
+- [Finite intersecting quorum system](QuorumSystem.md) — `requiresConcept`
 - [Finite RDF 1.1 graph](RDFGraph.md) — `requiresConcept`
 - [Finite score-ranked retrieval](RankedRetrieval.md) — `requiresConcept`
 - [Set](Set.md) — `relatedConcept`

@@ -62,6 +62,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Consistent cut](concepts/ConsistentCut.md)
     - [Happens Before](concepts/HappensBefore.md)
     - [Linearizability](concepts/Linearizability.md)
+    - [Finite intersecting quorum system](concepts/QuorumSystem.md)
     - [Sequential Consistency](concepts/SequentialConsistency.md)
   - **Replication**
     - [State-based CRDT replication algebra](concepts/StateBasedCRDT.md)
@@ -625,6 +626,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Full QR decomposition (real or complex, rectangular)](concepts/QRDecomposition.md) | Algebra → Linear and multilinear algebra → Matrix decompositions |
 | [q-ary kernel lattice](concepts/QaryLattice.md) | Cryptography → Public-key cryptography → Lattice-based cryptography |
 | [Queue abstract data type](concepts/Queue.md) | Data structures → Sequential collections |
+| [Finite intersecting quorum system](concepts/QuorumSystem.md) | Concurrency and distributed systems → Ordering and consistency |
 | [Quotient by an equivalence relation](concepts/QuotientType.md) | Types and semantics |
 | [Finite RDF 1.1 dataset](concepts/RDFDataset.md) | Relational data modelling |
 | [Finite RDF 1.1 graph](concepts/RDFGraph.md) | Relational data modelling |

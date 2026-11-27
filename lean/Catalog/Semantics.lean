@@ -1,6 +1,7 @@
 module
 
 public import Catalog.Graphs
+public import Mathlib.Data.Finset.Card
 
 @[expose] public section
 
@@ -68,6 +69,44 @@ theorem principalCut_consistent {E : Type u} (h : HappensBefore E) (e : E) :
   rcases hb with rfl | hbe
   · exact Or.inr hab
   · exact Or.inr (hab.trans hbe)
+
+/-- A nonempty family of subsets of U with pairwise nonempty intersections. -/
+def QuorumSystem {A : Type u} [DecidableEq A] (U : Finset A)
+    (Q : Finset A → Prop) : Prop :=
+  (∃ q, Q q) ∧ (∀ q, Q q → q ⊆ U) ∧
+    ∀ q r, Q q → Q r → (q ∩ r).Nonempty
+
+/-- Fixed membership, unit weights, and strict majority. -/
+def majorityQuorum {A : Type u} (U q : Finset A) : Prop :=
+  q ⊆ U ∧ U.card < 2 * q.card
+
+theorem majorityQuorum_system {A : Type u} [DecidableEq A] (U : Finset A)
+    (hU : U.Nonempty) : QuorumSystem U (majorityQuorum U) := by
+  refine ⟨⟨U, Finset.Subset.rfl, ?_⟩, fun _ h => h.1, ?_⟩
+  · have := Finset.card_pos.mpr hU
+    omega
+  · intro q r hq hr
+    have bound := Finset.card_le_card (Finset.union_subset hq.1 hr.1)
+    have count := Finset.card_union_add_card_inter q r
+    have hqcard := hq.2
+    have hrcard := hr.2
+    apply Finset.card_pos.mp
+    omega
+
+theorem byzantineQuorum_honest_intersection {A : Type u} [DecidableEq A]
+    (U q r F : Finset A) (f : Nat) (hU : U.card = 3 * f + 1)
+    (hq : q ⊆ U) (hr : r ⊆ U) (hqcard : 2 * f + 1 ≤ q.card)
+    (hrcard : 2 * f + 1 ≤ r.card) (hF : F.card ≤ f) :
+    ((q ∩ r) \ F).Nonempty := by
+  have bound := Finset.card_le_card (Finset.union_subset hq hr)
+  have count := Finset.card_union_add_card_inter q r
+  by_contra h
+  have incl : q ∩ r ⊆ F := by
+    intro x hx
+    by_contra hxF
+    exact h ⟨x, Finset.mem_sdiff.mpr ⟨hx, hxF⟩⟩
+  have := Finset.card_le_card incl
+  omega
 
 /-- Abstract history interface: clients supply well-formedness, projections,
 completion, legality and real-time order. No scheduler policy is implicit. -/

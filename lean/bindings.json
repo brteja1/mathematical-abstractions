@@ -6192,6 +6192,50 @@
       "module": "Catalog.Semantics",
       "limitations": "Event-set model only. Channel contents, snapshot algorithms, and executable enumeration are outside this scope.",
       "catalogHash": "baff26589a27d63ae0ed0a153568d878ab4b2dec9de430b1c7d37ca3ae73cbff"
+    },
+    "urn:csabs:concept/QuorumSystem": {
+      "kind": "model",
+      "scope": "model",
+      "symbol": "Catalog.QuorumSystem",
+      "mapping": "U is a Finset of participant identities. Q is a predicate on Finset A. Finset operations use decidable identity equality.",
+      "module": "Catalog.Semantics",
+      "limitations": "Fixed finite membership and unit weights for the threshold results. Voting, availability, protocol safety and termination are outside the model.",
+      "catalogHash": "3f0cd75e84194b30981b91cb7611335de8fc8f5f24fe37928feb166d8b573c60"
+    },
+    "urn:csabs:theorem/QuorumSystem-majority-model": {
+      "kind": "witness",
+      "symbol": "Catalog.majorityQuorum_system",
+      "expectedType": "∀ {A : Type u} [DecidableEq A] (U : Finset A), U.Nonempty → Catalog.QuorumSystem U (Catalog.majorityQuorum U)",
+      "mapping": "The family contains precisely the subsets with twice their cardinality greater than the participant count.",
+      "premiseMapping": {
+        "urn:csabs:axiom/QuorumSystem-basis": "Construct the three defining obligations of QuorumSystem.",
+        "urn:csabs:axiom/FiniteSet-utility-profile": "Finset union, intersection, subset and cardinality model the corresponding finite-set operations."
+      },
+      "module": "Catalog.Semantics",
+      "limitations": "Fixed finite membership and unit weights for the threshold results. Voting, availability, protocol safety and termination are outside the model.",
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogHash": "b2c9edccea6f194e305c5354484d09f1dfcb8bba9ed74696935e952a5ceae2ff"
+    },
+    "urn:csabs:theorem/QuorumSystem-honest-intersection": {
+      "kind": "witness",
+      "symbol": "Catalog.byzantineQuorum_honest_intersection",
+      "expectedType": "∀ {A : Type u} [DecidableEq A] (U q r F : Finset A) (f : Nat), U.card = 3 * f + 1 → q ⊆ U → r ⊆ U → 2 * f + 1 ≤ q.card → 2 * f + 1 ≤ r.card → F.card ≤ f → ((q ∩ r) \\ F).Nonempty",
+      "mapping": "F lists faulty identities. A member of the set difference is a common participant outside F.",
+      "premiseMapping": {
+        "urn:csabs:axiom/FiniteSet-utility-profile": "Finset union, intersection, subset and cardinality model the corresponding finite-set operations. Finset difference removes faulty identities."
+      },
+      "module": "Catalog.Semantics",
+      "limitations": "Fixed finite membership and unit weights for the threshold results. Voting, availability, protocol safety and termination are outside the model.",
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "catalogHash": "ec06eb2549d565f497218d04f5b9a7788d3405c9e89679497987b9f50526cd7f"
     }
   }
 }
