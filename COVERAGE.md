@@ -56,6 +56,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | ComplexNumber | 5 | 3 | 1 | 1 | extensional-structural-definition |
 | ConditionalEntropy | 1 | 1 | 1 | 2 | extensional-structural-definition |
 | ConditionalProbability | 1 | 1 | 0 | 2 | defined-structure |
+| ConsistentCut | 1 | 1 | 0 | 1 | defined-structure |
 | ContextFreeGrammar | 2 | 2 | 1 | 3 | defined-structure |
 | ContextFreeLanguage | 3 | 1 | 0 | 5 | defined-structure |
 | ControlFlowGraph | 3 | 2 | 1 | 0 | extensional-structural-definition |
@@ -294,6 +295,6 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
 
-289 of 289 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+290 of 290 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

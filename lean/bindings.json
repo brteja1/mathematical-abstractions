@@ -6169,6 +6169,29 @@
         "Quot.sound"
       ],
       "catalogHash": "1b89945577921ec5325ffb7f87379012b20fc365b9392f241efb99df133a4a98"
+    },
+    "urn:csabs:concept/ConsistentCut": {
+      "kind": "model",
+      "scope": "model",
+      "mapping": "E is the event-occurrence type, h.rel is strict happens-before, and Set E gives extensional event subsets.",
+      "symbol": "Catalog.ConsistentCut",
+      "module": "Catalog.Semantics",
+      "limitations": "Event-set model only. Channel contents, snapshot algorithms, and executable enumeration are outside this scope.",
+      "catalogHash": "50c558f7cf82f9fbfbb5e69037ac071bb35fa64aa17e98a5472ca1cf747a95e2"
+    },
+    "urn:csabs:theorem/ConsistentCut-principal-satisfaction": {
+      "kind": "witness",
+      "expectedType": "∀ {E : Type u} (h : Catalog.HappensBefore E) (e : E), Catalog.ConsistentCut h (Catalog.principalCut h e)",
+      "premiseMapping": {
+        "urn:csabs:axiom/ConsistentCut-downward-closure": "Unfold ConsistentCut to obtain the closure goal.",
+        "urn:csabs:axiom/HappensBefore-generators": "Use transitivity of Relation.TransGen in the predecessor case."
+      },
+      "allowedAxioms": [],
+      "mapping": "Instantiate the candidate event subset as the endpoint and its strict causal predecessors.",
+      "symbol": "Catalog.principalCut_consistent",
+      "module": "Catalog.Semantics",
+      "limitations": "Event-set model only. Channel contents, snapshot algorithms, and executable enumeration are outside this scope.",
+      "catalogHash": "baff26589a27d63ae0ed0a153568d878ab4b2dec9de430b1c7d37ca3ae73cbff"
     }
   }
 }

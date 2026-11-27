@@ -54,6 +54,21 @@ structure HappensBefore (E : Type u) where
 def HappensBefore.rel {E : Type u} (h : HappensBefore E) :=
   Relation.TransGen (fun a b => h.processOrder a b ∨ h.sendReceive a b)
 
+def ConsistentCut {E : Type u} (h : HappensBefore E) (cut : Set E) : Prop :=
+  ∀ ⦃a b⦄, h.rel a b → b ∈ cut → a ∈ cut
+
+def principalCut {E : Type u} (h : HappensBefore E) (e : E) : Set E :=
+  { a | a = e ∨ h.rel a e }
+
+theorem principalCut_consistent {E : Type u} (h : HappensBefore E) (e : E) :
+    ConsistentCut h (principalCut h e) := by
+  intro a b hab hb
+  change b = e ∨ h.rel b e at hb
+  change a = e ∨ h.rel a e
+  rcases hb with rfl | hbe
+  · exact Or.inr hab
+  · exact Or.inr (hab.trans hbe)
+
 /-- Abstract history interface: clients supply well-formedness, projections,
 completion, legality and real-time order. No scheduler policy is implicit. -/
 structure HistoryModel (H S : Type u) where

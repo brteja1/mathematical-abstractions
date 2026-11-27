@@ -59,6 +59,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Liveness Property](concepts/LivenessProperty.md)
     - [Safety Property](concepts/SafetyProperty.md)
   - **Ordering and consistency**
+    - [Consistent cut](concepts/ConsistentCut.md)
     - [Happens Before](concepts/HappensBefore.md)
     - [Linearizability](concepts/Linearizability.md)
     - [Sequential Consistency](concepts/SequentialConsistency.md)
@@ -468,6 +469,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Exact complex number](concepts/ComplexNumber.md) | Numeric computation |
 | [Conditional entropy (finite discrete profile)](concepts/ConditionalEntropy.md) | Information theory |
 | [Conditional probability given a positive-probability event](concepts/ConditionalProbability.md) | Probability and stochastic models |
+| [Consistent cut](concepts/ConsistentCut.md) | Concurrency and distributed systems → Ordering and consistency |
 | [Context-free grammar of finite words](concepts/ContextFreeGrammar.md) | Languages and computation |
 | [Context-free language over a finite alphabet](concepts/ContextFreeLanguage.md) | Languages and computation |
 | [Control-flow graph (single entry, single exit)](concepts/ControlFlowGraph.md) | Graph theory, Programming-language semantics → Compiler transformations |

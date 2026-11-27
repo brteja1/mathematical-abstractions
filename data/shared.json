@@ -2624,6 +2624,22 @@
       "path": "lean/Catalog/RelationalAlgebra.lean",
       "accessedOn": "2026-11-27",
       "sourceRole": "local Lean formulation; not independent mathematical provenance"
+    },
+    {
+      "id": "urn:csabs:source/chandy-lamport1985-snapshots",
+      "type": "Source",
+      "label": "Chandy and Lamport: Distributed Snapshots (1985)",
+      "url": "https://lamport.azurewebsites.net/pubs/chandy.pdf",
+      "sourceRole": "primary-paper",
+      "accessedOn": "2026-11-27"
+    },
+    {
+      "id": "urn:csabs:source/lean-consistent-cut",
+      "type": "Source",
+      "label": "Lean consistent cut interpretation",
+      "path": "lean/Catalog/Semantics.lean",
+      "sourceRole": "formalization",
+      "accessedOn": "2026-11-27"
     }
   ]
 }
