@@ -76,3 +76,7 @@ Regression tests inject contradictory policies, missing permitted outcomes, weak
 ## Requirement change review (2026-11-29)
 
 The lifecycle and maintenance routes both require an early [requirement change check](../ai/skills/spec-driven-development/references/requirement-change.md). The check uses the existing specification-consistency handoff for clause and catalog mappings, feasibility, coverage and nonvacuity, then compares affected guarantees and reports regressions before dependent implementation. Standalone assessments retain an impact record. The implementing agent reviewed the affected handoff and source anchors. The finite policy encoding continues to cover its declared authorization and admission decisions. The early reporting step is an instruction.
+
+## Conflict tradeoff review (2026-11-29)
+
+The [specification consistency skill](../ai/skills/specification-consistency/SKILL.md#deliver-evidence-and-preserve-scope) now reports a demonstrated conflict and offers tradeoff analysis. That analysis requires explicit opt-in. The revised requirement route uses the same gate. The reviewed handoff carries the user's decision when known. The source anchor protects the instruction against unreviewed drift. The finite policy encoding does not model this conversation sequence.

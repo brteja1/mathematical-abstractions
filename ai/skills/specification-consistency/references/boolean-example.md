@@ -59,16 +59,34 @@ for authenticated in (False, True):
           'allowed outputs:', outputs)
     assert bool(outputs) == authenticated
 
-# Candidate repair: require unauthenticated requests to be denied.
-# This replaces R2 rather than silently excluding the required input.
-rules['R2'] = lambda v: v['authenticated'] or not v['allowed']
-assert models(ids)
-assert all(any(v['authenticated'] == a for v in models(('R1', 'R2')))
-           for a in (False, True))
-print('Proposed repair: SAT; both Boolean inputs have permitted outputs')
 PY
 ```
 
-Expected findings: every pair has a model, but R1/R2/S1 together have none. With `authenticated=false`, R2 requires `allowed=true`, and R1 requires `authenticated=true`, contradicting S1. R1/R2 alone have models only for authenticated inputs; a plain existential satisfiability check would miss the input-coverage failure. The proposed repair permits denial for unauthenticated requests and restores output existence for both inputs, while changing the behavior requested by R2. It is a proposal, not authorization to alter a real specification.
+Expected findings: every pair has a model, but R1/R2/S1 together have none. With `authenticated=false`, R2 requires `allowed=true`, and R1 requires `authenticated=true`, contradicting S1. R1/R2 alone have models only for authenticated inputs; a plain existential satisfiability check would miss the input-coverage failure.
 
 This enumeration is complete for the declared two-variable Boolean model. It says nothing about authentication protocols, stateful sessions, concurrency, or whether these clauses capture a real product's intent.
+
+## After the user opts in
+
+Assume the user wants to retain S1 and compare changes to R1 and R2. These two proposed revisions each give both inputs at least one permitted output.
+
+| Proposed edit | What the user gives up | What the revision keeps |
+| --- | --- | --- |
+| Replace R2 with “Unauthenticated requests must be denied.” | Guaranteed access for unauthenticated requesters | R1 and coverage for both inputs. The unauthenticated output is denial. |
+| Drop R1 for this operation. | The guarantee that every allowed request is authenticated | R2 and coverage for both inputs. The unauthenticated output is allowance. |
+
+To replay these options, append this block to the example's Python body before the closing delimiter.
+
+```python
+original = rules.copy()
+for option, edits, expected in (
+    ('replace R2', {'R2': lambda v: v['authenticated'] or not v['allowed']}, False),
+    ('drop R1', {'R1': lambda v: True}, True),
+):
+    # An always-true predicate imposes no constraint.
+    rules = original | edits
+    permitted = models(('R1', 'R2'))
+    assert {v['authenticated'] for v in permitted} == {False, True}
+    assert {v['allowed'] for v in models(ids)} == {expected}
+    print(option, 'covers both inputs; unauthenticated allowance =', expected)
+```

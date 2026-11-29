@@ -23,6 +23,16 @@ For SMT, track original clause IDs independently of solver-generated symbols. Do
 
 For temporal specifications, check initial-state existence before universal path properties. State which executions count: finite versus infinite, deadlock handling, fairness and nondeterminism. A counterexample to a property on a proposed system disproves that system's conformance; it does not show that every possible implementation violates the specification. An unrealizability claim needs the appropriate environment/system quantifiers or strategy argument.
 
+## Optional conflict tradeoff analysis
+
+After the user opts in, identify which requirements, environment assumptions and required scenarios they consider fixed. Treat the remaining requirements as candidates for change without inventing priorities. If the fixed constraints alone conflict, explain that resolving the conflict requires revisiting at least one of them and ask the user which can be reconsidered.
+
+Search for small sets of clauses to remove or relax. For a small conjunction, enumerate removal sets. For supported SMT encodings, track candidate clauses with assumption literals and use a core-guided search for minimal correction sets. A conflict core identifies a subset that cannot hold together. A correction set must restore satisfiability of the full remaining conjunction under the fixed background. Removing a clause from one core can leave another conflict. A removal set is inclusion-minimal if the remainder is satisfiable and restoring any one removed clause makes it unsatisfiable. Claim minimum size or lowest cost only if established using an explicit objective. Label incomplete searches and any inconclusive checks. [Programming Z3, §5.4](https://z3prover.github.io/papers/programmingz3.html)
+
+Translate each promising result into a concrete change to the contract, such as weakening a bound, adding a narrow exception or dropping a promise. Recheck the exact revised text under the full modeled context, including required input/output coverage, nonvacuity and retained guarantees. Check every affected scenario and preserve shared decisions that must work across scenarios. Use a suitable strategy or temporal check when the original obligation requires one.
+
+For each checked option, give the clause IDs and proposed wording, the concrete behavior or coverage the user would give up, what remains guaranteed, and the scope and results of the rechecks. Use a witness to show newly allowed behavior or a scenario that loses support when available. Present the option as viable only within the demonstrated scope. Keep the choice of concession with the user.
+
 ## Report shape
 
 Scale the report to the review, but retain the following information:
@@ -43,8 +53,8 @@ Finding:
   Reason: derivation, no-output input, witness or trace
   Evidence: exact executed result and reproducible artifact
   Scope and translation limitations:
-  Possible repair and its behavioral effect:
-  Repair recheck: actual result, or explicitly not executed
+  Optional tradeoff analysis: offer after reporting the conflict
+  If requested: proposed clause edits, lost and retained behavior, recheck evidence
 
 Remaining coverage: unchecked clauses/scenarios and why
 ```

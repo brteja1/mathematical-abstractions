@@ -42,11 +42,11 @@
     "ai/skills/requirements-formalization/SKILL.md": "64265e48277f953b36105dc710324df8c121cef6e7254014d55027dd0f859f10",
     "ai/skills/spec-driven-development/SKILL.md": "6be4f8b59203bdd7c4b65e298797238f863d8dd2ca9ad15c565c2fd63109817d",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
-    "ai/skills/spec-driven-development/references/requirement-change.md": "6f72cd32d6066853ca1b4bd304ad2eb97ccccfdede37ad6abf54b6e236ad8e6f",
+    "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
     "ai/skills/spec-driven-development/references/verification-maintenance.md": "e95910a06ee2833b0ba92746d3c17f9cabb2844bfd5be7ed79c75bc3323f4b42",
-    "ai/skills/specification-consistency/SKILL.md": "e774515dcbf6e3d2e3e628b2584ddd545b0f5062352aebea92bd4b025ddecb88",
-    "ai/skills/specification-consistency/references/boolean-example.md": "561e8d0f1c9de230ccb751698a9b034eab862fb3efa5b4309962b76186949f96",
-    "ai/skills/specification-consistency/references/checking-and-reporting.md": "c18ce5fb5f5d182018955e67061d4a5d44e9110b8db3dfb82ab9015b6a06bb11"
+    "ai/skills/specification-consistency/SKILL.md": "ca3e6de526fbaed92495e386db008cfab1db998436c78e56aa06bea18c847fae",
+    "ai/skills/specification-consistency/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
+    "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23"
   },
   "clauses": {
     "GAP": {
@@ -324,13 +324,17 @@
     "REQUIREMENT-CHANGE": {
       "source": "ai/skills/spec-driven-development/references/requirement-change.md",
       "quote": "Surface material findings as soon as established."
+    },
+    "CONFLICT-TRADEOFF-OPT-IN": {
+      "source": "ai/skills/specification-consistency/SKILL.md",
+      "quote": "Run tradeoff analysis only after the user explicitly requests or accepts it."
     }
   },
   "handoffs": [
     {
       "from": "requirements-formalization",
       "to": "specification-consistency",
-      "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; user opt-in for conflict tradeoff analysis, when known",
       "clause": "H-requirements-formalization"
     },
     {
@@ -342,7 +346,7 @@
     {
       "from": "spec-driven-development",
       "to": "specification-consistency",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts; user opt-in for conflict tradeoff analysis, when known",
       "clause": "H-spec-driven-development"
     },
     {
