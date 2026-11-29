@@ -16,7 +16,7 @@
     "specification-consistency"
   ],
   "sourceHashes": {
-    "AGENTS.md": "5c3d8b2f9aae59f635695b8e810f85674999dce8c234d6cc162f2752faef1f34",
+    "AGENTS.md": "c6df01f743f2b2b478d5b2aad806bb5db1c8f5b3429b124f0825d0be580a2575",
     "ai/skills/abstraction-acquisition/SKILL.md": "a23578b77c3d64b316ada8dd7e47f9b4ba4ac4f1804c879d9cffb3b00fbb8d54",
     "ai/skills/abstraction-acquisition/references/acquisition.md": "38436d39f21e7812927d21663d5b5bc130760b70b7e5175729c82db76d7843c0",
     "ai/skills/abstraction-acquisition/references/watermark-example.md": "b85a125783c308ff0d9f0612e720845dffcb21038932604bc11c6ccb527a881e",
@@ -40,9 +40,10 @@
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
     "ai/skills/requirements-formalization/SKILL.md": "64265e48277f953b36105dc710324df8c121cef6e7254014d55027dd0f859f10",
-    "ai/skills/spec-driven-development/SKILL.md": "e92d315e6c4689eacbf19a412d62390eff8d49f1f25134562be0c5efa8c2bee6",
+    "ai/skills/spec-driven-development/SKILL.md": "6be4f8b59203bdd7c4b65e298797238f863d8dd2ca9ad15c565c2fd63109817d",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
-    "ai/skills/spec-driven-development/references/verification-maintenance.md": "04a1b0d30843e152c8d92558ee5a0d82bf3bbd19b52698626acb5e83a2605e05",
+    "ai/skills/spec-driven-development/references/requirement-change.md": "6f72cd32d6066853ca1b4bd304ad2eb97ccccfdede37ad6abf54b6e236ad8e6f",
+    "ai/skills/spec-driven-development/references/verification-maintenance.md": "e95910a06ee2833b0ba92746d3c17f9cabb2844bfd5be7ed79c75bc3323f4b42",
     "ai/skills/specification-consistency/SKILL.md": "e774515dcbf6e3d2e3e628b2584ddd545b0f5062352aebea92bd4b025ddecb88",
     "ai/skills/specification-consistency/references/boolean-example.md": "561e8d0f1c9de230ccb751698a9b034eab862fb3efa5b4309962b76186949f96",
     "ai/skills/specification-consistency/references/checking-and-reporting.md": "c18ce5fb5f5d182018955e67061d4a5d44e9110b8db3dfb82ab9015b6a06bb11"
@@ -319,6 +320,10 @@
     "COMPLETE-FETCH": {
       "source": "ai/skills/mathematical-tests/references/catalog-use.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
+    },
+    "REQUIREMENT-CHANGE": {
+      "source": "ai/skills/spec-driven-development/references/requirement-change.md",
+      "quote": "Surface material findings as soon as established."
     }
   },
   "handoffs": [
@@ -337,7 +342,7 @@
     {
       "from": "spec-driven-development",
       "to": "specification-consistency",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts",
       "clause": "H-spec-driven-development"
     },
     {

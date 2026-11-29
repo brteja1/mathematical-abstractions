@@ -1,6 +1,6 @@
 ---
 name: spec-driven-development
-description: Coordinate requirements, consistency, implementation, composition, proofs, tests and assurance maintenance using a task-local evidence ledger. Use its maintenance workflow to update evidence after changes.
+description: Coordinate requirements, consistency, implementation, composition, proofs, tests and assurance maintenance using a task-local evidence ledger. Use its maintenance workflow to check revised requirements and refresh affected evidence.
 ---
 
 # Spec Driven Development
@@ -8,6 +8,8 @@ description: Coordinate requirements, consistency, implementation, composition, 
 Determine requested scope and inspect the target instructions and existing contracts. Do not turn a small edit into an unsolicited formalization project. For an authorized lifecycle task, create or extend one versioned task-local ledger, with artifacts beside the target software and outside authoritative catalog records.
 
 Route intent to requirements-formalization, conflicts to specification-consistency, representation/API decisions to implementation-mapping, and required mathematical gaps to abstraction-acquisition after reporting them. Resolve blocking decisions without repeatedly requesting approval already granted. Implementation is authorized only within the user's requested scope and resolved contract.
+
+Whenever the user changes a requirement, run the [requirement change check](references/requirement-change.md) before implementing the affected behavior. Report broken guarantees, conflicts and inconclusive checks as soon as they are identified. Continue independently resolved work.
 
 For multi-step lifecycle changes, review the implementation plan after mapping and before coding. Reuse the target project's plan or task list when available. Map each task to its requirement or obligation IDs, or to the tasks that need it for shared setup. Record task dependencies, applicable project constraints and compatibility guarantees. Group work into independently verifiable increments where feasible and identify the check for each increment. Verify that every in-scope implementation and evidence obligation has planned work, and that every task is justified by the contract or an explicit prerequisite. Resolve blocking gaps in the plan or route contract questions through the existing validation workflow. Continue independently resolved work within scope.
 

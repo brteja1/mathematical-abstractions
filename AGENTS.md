@@ -113,6 +113,9 @@ its companion skills cover requirements-formalization, compositional-verificatio
 implementation-refinement and implementation-conformance (including assurance review).
 Change impact and evidence invalidation use the orchestrator's
 `references/verification-maintenance.md` workflow, also for maintenance-only requests.
+When the user revises a requirement, compare affected guarantees before
+implementing the change and report regressions or unresolved checks early.
+Use the orchestrator's `references/requirement-change.md` for the comparison.
 Reuse existing mapping, consistency, acquisition, model-checking and test workflows.
 Keep task-local ledgers and implementation evidence outside authoritative graph records.
 See `ai/skills/spec-driven-development/references/assurance.md` for the schema,
