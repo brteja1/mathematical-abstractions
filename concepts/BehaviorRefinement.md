@@ -19,8 +19,10 @@ A relation in which every target whole-program behavior is permitted by the sour
 ## Backlinks
 
 - [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md) — `relatedConcept`
+- [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
 - [CFG refinement with path correspondence and progress](ControlFlowRefinement.md) — `requiresConcept`
 - [Typed IR legalization with representation relation](DialectConversion.md) — `requiresConcept`
+- [Forward simulation (strong finite-final-outcome profile)](ForwardSimulation.md) — `relatedConcept`
 - [Guarded contextual program rewrite](GuardedRewrite.md) — `requiresConcept`
 - [LLVM scalar deferred undefinedness and freeze](LLVMPoisonSemantics.md) — `requiresConcept`
 - [Memory dependence and legal loop rescheduling](LoopDependence.md) — `relatedConcept`
@@ -28,6 +30,7 @@ A relation in which every target whole-program behavior is permitted by the sour
 - [Defined terminating silent speculation](SpeculationSafety.md) — `requiresConcept`
 - [Observable state representation relation](StateRepresentation.md) — `requiresConcept`
 - [Environment-indexed symbol resolution and reachability](SymbolLinkage.md) — `relatedConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `relatedConcept`
 - [Per-instance transformation validation](TranslationValidation.md) — `requiresConcept`
 
 ## Mathematical formulation

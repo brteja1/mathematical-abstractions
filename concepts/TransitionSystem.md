@@ -16,7 +16,9 @@ States, initial states, and a transition relation describe allowed executions.
 
 ## Backlinks
 
+- [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `requiresConcept`
 - [Context-free grammar of finite words](ContextFreeGrammar.md) — `requiresConcept`
+- [Forward simulation (strong finite-final-outcome profile)](ForwardSimulation.md) — `requiresConcept`
 - [Finite serial Kripke structure for model checking](KripkeStructure.md) — `requiresConcept`
 - [Finite serial Kripke structure for model checking](KripkeStructure.md) — `specializationOf`
 - [Action-labelled transition system with initial states](LabelledTransitionSystem.md) — `requiresConcept`

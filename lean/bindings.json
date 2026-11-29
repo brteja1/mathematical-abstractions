@@ -6236,6 +6236,113 @@
         "Quot.sound"
       ],
       "catalogHash": "ec06eb2549d565f497218d04f5b9a7788d3405c9e89679497987b9f50526cd7f"
+    },
+    "urn:csabs:concept/TranslationRefinement": {
+      "kind": "model",
+      "symbol": "Catalog.Translation.TranslationRefinement",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "Source-first Q and explicit direction over I-indexed supplied behavior sets.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "ff07170a999f2079b43843d2fb08202f8b2b7a8789a3e18519c54c086d6b3fe2",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/TranslationRefinement-model-satisfaction": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.translation_model",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "I=OS=OT=Unit, behavior sets are singleton (), Q=Eq; proves both coverage directions and a behavior witness.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "7cffa58dd1c35840ca4cf35abdf6478b20cff6dc0e254ef2b4491b4c257729e2",
+      "expectedType": "(∀ d, Catalog.Translation.TranslationRefinement d (fun (_ : Unit) => {o : Unit | o = ()}) (fun (_ : Unit) => {o : Unit | o = ()}) Eq) ∧ (∃ o : Unit, o = ())",
+      "premiseMapping": {
+        "urn:csabs:axiom/TranslationRefinement-coverage": "Unfold directional coverage with Q source first."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:theorem/TranslationRefinement-direction-separation": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.forward_not_backward",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "I=Unit, OS=OT=Bool, literal behavior sets; a compiled direction counterexample, not a target language semantics.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "ef349531c919f5693ea97d0f7e5b0d866431e89e3be964cc60374bfce0ab4789",
+      "expectedType": "Catalog.Translation.TranslationRefinement .forward (fun (_ : Unit) => {b : Bool | b = false}) (fun (_ : Unit) => Set.univ) Eq ∧ ¬ Catalog.Translation.TranslationRefinement .backward (fun (_ : Unit) => {b : Bool | b = false}) (fun (_ : Unit) => Set.univ) Eq",
+      "premiseMapping": {
+        "urn:csabs:axiom/TranslationRefinement-coverage": "Unfold directional coverage with Q source first."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:concept/ForwardSimulation": {
+      "kind": "model",
+      "symbol": "Catalog.Translation.ForwardSimulation",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "Supplied source/target transition semantics, state relation R:S×T→Prop and observation relation Q:OS×OT→Prop; initial, strong step, final clauses exactly as the selected basis.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "9425ea1e66365c52c3a228ede2e8a0e2408706650303e9ab385262ccbf9511f0",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ForwardSimulation-model-satisfaction": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.forward_model",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "All carriers Unit, initial/step/final=True, R=Q=Eq; concrete simultaneous basis satisfaction and nonempty final behaviors, without assumed law fields.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "9e22a44bd17b2c873c079b663bae1e8b66f530be98d039169e5c607a94aa9aaa",
+      "expectedType": "Catalog.Translation.ForwardSimulation Catalog.Translation.unitSemantics Catalog.Translation.unitSemantics Eq Eq ∧ Catalog.Translation.finalBehaviors Catalog.Translation.unitSemantics () ()",
+      "premiseMapping": {
+        "urn:csabs:axiom/ForwardSimulation-diagram": "Instantiate or eliminate initial/step/final clauses exactly as declared."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:theorem/ForwardSimulation-adequacy": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.forward_adequacy",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "Finite designated final outcomes of supplied semantics. Expected proposition quantifies different state carriers and a common universe for potentially different OS/OT; implementation is independently universe-polymorphic. No step labels, divergence or stuck-run preservation asserted.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "c6458e24d1728943ae35c3724e778291ff823e77154e7f79b27935917c292564",
+      "expectedType": "∀ {I : Type u} {S : Type v} {T : Type w} {OS OT : Type x} {s : Catalog.Translation.Semantics I S OS} {t : Catalog.Translation.Semantics I T OT} {Q : OS → OT → Prop} {R : S → T → Prop}, Catalog.Translation.ForwardSimulation s t Q R → Catalog.Translation.TranslationRefinement .forward (Catalog.Translation.finalBehaviors s) (Catalog.Translation.finalBehaviors t) Q",
+      "premiseMapping": {
+        "urn:csabs:axiom/ForwardSimulation-diagram": "Instantiate or eliminate initial/step/final clauses exactly as declared.",
+        "urn:csabs:axiom/TranslationRefinement-coverage": "Unfold directional coverage with Q source first."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:concept/BackwardSimulation": {
+      "kind": "model",
+      "symbol": "Catalog.Translation.BackwardSimulation",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "Supplied source/target transition semantics, state relation R:S×T→Prop and observation relation Q:OS×OT→Prop; initial, strong step, final clauses exactly as the selected basis.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "47d0b717f5129ae8ff9359a591e58a9ae8cd2bacb77149834497d432dbf3c93b",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/BackwardSimulation-model-satisfaction": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.backward_model",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "All carriers Unit, initial/step/final=True, R=Q=Eq; concrete simultaneous basis satisfaction and nonempty final behaviors, without assumed law fields.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "b5d17f8bc86b69e8d0daa0b2f6ef30f7228201265eadc447a86681176ecf716d",
+      "expectedType": "Catalog.Translation.BackwardSimulation Catalog.Translation.unitSemantics Catalog.Translation.unitSemantics Eq Eq ∧ Catalog.Translation.finalBehaviors Catalog.Translation.unitSemantics () ()",
+      "premiseMapping": {
+        "urn:csabs:axiom/BackwardSimulation-diagram": "Instantiate or eliminate initial/step/final clauses exactly as declared."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:theorem/BackwardSimulation-adequacy": {
+      "kind": "witness",
+      "symbol": "Catalog.Translation.backward_adequacy",
+      "module": "Catalog.TranslationRefinement",
+      "mapping": "Finite designated final outcomes of supplied semantics. Expected proposition quantifies different state carriers and a common universe for potentially different OS/OT; implementation is independently universe-polymorphic. No step labels, divergence or stuck-run preservation asserted.",
+      "limitations": "Supplied mathematical semantics only; no concrete transpiler correctness. Simulations cover strong one-step matching and finite designated final outcomes only, not divergence, weak/stuttering steps, fairness, UB, exceptions or runtime adequacy unless separately encoded and proved. Equality of states is Lean equality; observation comparison is the explicit relation Q.",
+      "catalogHash": "129f7faac5c3313e61d4cd6b775cda2ed3a17de6cf117ff81e234d5d11babc01",
+      "expectedType": "∀ {I : Type u} {S : Type v} {T : Type w} {OS OT : Type x} {s : Catalog.Translation.Semantics I S OS} {t : Catalog.Translation.Semantics I T OT} {Q : OS → OT → Prop} {R : S → T → Prop}, Catalog.Translation.BackwardSimulation s t Q R → Catalog.Translation.TranslationRefinement .backward (Catalog.Translation.finalBehaviors s) (Catalog.Translation.finalBehaviors t) Q",
+      "premiseMapping": {
+        "urn:csabs:axiom/BackwardSimulation-diagram": "Instantiate or eliminate initial/step/final clauses exactly as declared.",
+        "urn:csabs:axiom/TranslationRefinement-coverage": "Unfold directional coverage with Q source first."
+      },
+      "allowedAxioms": []
     }
   }
 }

@@ -18,9 +18,12 @@ A relation between different state carriers that retains relevant observations a
 
 ## Backlinks
 
+- [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
 - [Typed IR legalization with representation relation](DialectConversion.md) — `relatedConcept`
+- [Forward simulation (strong finite-final-outcome profile)](ForwardSimulation.md) — `relatedConcept`
 - [Instrumented trace projection and runtime contract](RuntimeInstrumentation.md) — `requiresConcept`
 - [Environment-indexed symbol resolution and reachability](SymbolLinkage.md) — `relatedConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `relatedConcept`
 
 ## Mathematical formulation
 

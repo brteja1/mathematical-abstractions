@@ -16,13 +16,16 @@ A relation between transition systems matching each step of the first with a ste
 
 ## Backlinks
 
+- [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
 - [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md) — `relatedConcept`
 - [Bisimulation](Bisimulation.md) — `requiresConcept`
 - [Bisimulation](Bisimulation.md) — `specializationOf`
 - [CFG refinement with path correspondence and progress](ControlFlowRefinement.md) — `requiresConcept`
+- [Forward simulation (strong finite-final-outcome profile)](ForwardSimulation.md) — `relatedConcept`
 - [Action-labelled transition system with initial states](LabelledTransitionSystem.md) — `relatedConcept`
 - [Observable state representation relation](StateRepresentation.md) — `relatedConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `relatedConcept`
 
 ## Mathematical formulation
 

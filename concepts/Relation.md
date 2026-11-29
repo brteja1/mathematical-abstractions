@@ -52,6 +52,7 @@ A relation from A to B is a set of ordered pairs with first component in A and s
 - [Observable state representation relation](StateRepresentation.md) — `specializationOf`
 - [Environment-indexed symbol resolution and reachability](SymbolLinkage.md) — `requiresConcept`
 - [Transition System](TransitionSystem.md) — `requiresConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `requiresConcept`
 - [Well Founded Relation](WellFoundedRelation.md) — `requiresConcept`
 - [Well Founded Relation](WellFoundedRelation.md) — `specializationOf`
 

@@ -20,6 +20,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | BM25 | 5 | 2 | 2 | 1 | defined-structure |
 | BM25FTS5 | 6 | 1 | 0 | 7 | defined-structure |
 | BTree | 6 | 6 | 2 | 1 | extensional-structural-definition |
+| BackwardSimulation | 1 | 1 | 0 | 2 | relational-structural-definition |
 | BagRelation | 4 | 5 | 1 | 1 | extensional-structural-definition |
 | BayesianNetwork | 3 | 2 | 0 | 1 | defined-structure |
 | BehaviorRefinement | 2 | 2 | 2 | 0 | relational-structural-definition |
@@ -109,6 +110,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | FixedWidthUnsignedInteger | 5 | 3 | 1 | 1 | defined-structure |
 | FloatingPointType | 11 | 12 | 7 | 7 | defined-structure |
 | FormalLanguage | 4 | 3 | 2 | 3 | defined-structure |
+| ForwardSimulation | 1 | 1 | 0 | 2 | relational-structural-definition |
 | Function | 2 | 5 | 2 | 2 | defined-structure |
 | FunctionType | 2 | 3 | 0 | 1 | extensional-type-theory |
 | FunctionalDependency | 3 | 3 | 1 | 3 | defined-structure |
@@ -281,6 +283,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | TotalOrder | 1 | 4 | 1 | 1 | defined-structure |
 | TraceEquivalence | 1 | 1 | 1 | 3 | defined-structure |
 | TransitionSystem | 6 | 3 | 1 | 3 | defined-structure |
+| TranslationRefinement | 1 | 1 | 0 | 2 | relational-structural-definition |
 | TranslationValidation | 1 | 2 | 1 | 0 | relational-structural-definition |
 | Tree | 1 | 3 | 0 | 2 | defined-structure |
 | Trie | 3 | 4 | 1 | 1 | extensional-structural-definition |
@@ -296,6 +299,6 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
 
-291 of 291 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+294 of 294 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

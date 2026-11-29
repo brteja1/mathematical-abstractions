@@ -301,6 +301,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Conservative alias and Mod/Ref query contract](concepts/AliasAnalysis.md)
     - [Analysis validity across IR mutation](concepts/AnalysisPreservation.md)
     - [Scoped atomic execution graph and memory ordering](concepts/AtomicMemoryModel.md)
+    - [Backward simulation (strong finite-final-outcome profile)](concepts/BackwardSimulation.md)
     - [Observable behavior refinement (ObservationalRefinement)](concepts/BehaviorRefinement.md)
     - [Byte-addressed memory with typed access obligations](concepts/ByteMemory.md)
     - [Call-boundary behavior and effect contract](concepts/CallEffectContract.md)
@@ -312,6 +313,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Reachability-qualified control-flow dominance](concepts/Dominance.md)
     - [Conservative resource effect summary](concepts/EffectSummary.md)
     - [Normal, exceptional and nonlocal control outcomes](concepts/ExceptionalControlFlow.md)
+    - [Forward simulation (strong finite-final-outcome profile)](concepts/ForwardSimulation.md)
     - [Guarded contextual program rewrite](concepts/GuardedRewrite.md)
     - [Integer quasi-affine index map](concepts/IntegerAffineMap.md)
     - [Integer interval abstract domain (empty and unbounded intervals)](concepts/IntervalDomain.md)
@@ -331,6 +333,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Defined terminating silent speculation](concepts/SpeculationSafety.md)
     - [Observable state representation relation](concepts/StateRepresentation.md)
     - [Environment-indexed symbol resolution and reachability](concepts/SymbolLinkage.md)
+    - [Observation-parametric translation refinement](concepts/TranslationRefinement.md)
     - [Per-instance transformation validation](concepts/TranslationValidation.md)
   - **Coroutines and cooperative execution**
     - [Asymmetric coroutine with explicit resume/yield lifecycle](concepts/AsymmetricCoroutine.md)
@@ -434,6 +437,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [BM25 score model (positive-IDF, normalized single-field profile)](concepts/BM25.md) | Information theory |
 | [SQLite FTS5-style BM25 phrase and weighted-column profile](concepts/BM25FTS5.md) | Information theory |
 | [B-tree (balanced multiway search tree)](concepts/BTree.md) | Data structures → Tree structures |
+| [Backward simulation (strong finite-final-outcome profile)](concepts/BackwardSimulation.md) | Programming-language semantics → Compiler transformations |
 | [Finite database relation under bag semantics](concepts/BagRelation.md) | Relational data modelling |
 | [Bayesian network (finite discrete variables)](concepts/BayesianNetwork.md) | Probability and stochastic models, Graph theory |
 | [Observable behavior refinement (ObservationalRefinement)](concepts/BehaviorRefinement.md) | Programming-language semantics → Compiler transformations |
@@ -523,6 +527,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Fixed-width unsigned integer](concepts/FixedWidthUnsignedInteger.md) | Numeric computation, Programming-language semantics |
 | [Floating-point type](concepts/FloatingPointType.md) | Numeric computation, Programming-language semantics |
 | [Formal language of finite words](concepts/FormalLanguage.md) | Languages and computation |
+| [Forward simulation (strong finite-final-outcome profile)](concepts/ForwardSimulation.md) | Programming-language semantics → Compiler transformations |
 | [Total function](concepts/Function.md) | Set theory and foundations |
 | [Function type](concepts/FunctionType.md) | Types and semantics |
 | [Functional dependency on a relational schema](concepts/FunctionalDependency.md) | Relational data modelling, Logic and proof |
@@ -695,6 +700,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Total Order](concepts/TotalOrder.md) | Order and fixed points |
 | [Strong finite partial-trace equivalence](concepts/TraceEquivalence.md) | Behavior and transition systems, Concurrency and distributed systems → Behavioral models |
 | [Transition System](concepts/TransitionSystem.md) | Programming-language semantics, Behavior and transition systems |
+| [Observation-parametric translation refinement](concepts/TranslationRefinement.md) | Programming-language semantics → Compiler transformations |
 | [Per-instance transformation validation](concepts/TranslationValidation.md) | Programming-language semantics → Compiler transformations |
 | [Tree](concepts/Tree.md) | Graph theory |
 | [Finite prefix dictionary](concepts/Trie.md) | Data structures → Tree structures, Data structures → Sets and mappings |

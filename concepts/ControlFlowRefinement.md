@@ -16,11 +16,14 @@ A proof interface for CFG rewrites allowing finite source paths to match target 
 
 ## Backlinks
 
+- [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
 - [Control-flow graph (single entry, single exit)](ControlFlowGraph.md) — `relatedConcept`
 - [Control-sensitive communicating thread instances](ConvergentExecution.md) — `requiresConcept`
 - [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md) — `requiresConcept`
+- [Forward simulation (strong finite-final-outcome profile)](ForwardSimulation.md) — `relatedConcept`
 - [Guarded contextual program rewrite](GuardedRewrite.md) — `relatedConcept`
 - [Guarded loop event-domain correspondence](LoopIterationMapping.md) — `requiresConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `relatedConcept`
 
 ## Mathematical formulation
 

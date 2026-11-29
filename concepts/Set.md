@@ -34,6 +34,7 @@ A collection of distinct elements, characterized by which elements belong to it.
 - [Predicate-restricted subtype](Subtype.md) — `requiresConcept`
 - [Sum Type](SumType.md) — `requiresConcept`
 - [Topological space (topology on a carrier)](TopologicalSpace.md) — `requiresConcept`
+- [Observation-parametric translation refinement](TranslationRefinement.md) — `requiresConcept`
 
 ## Mathematical formulation
 
