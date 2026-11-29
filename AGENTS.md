@@ -136,3 +136,12 @@ Maintain each concept's readable `mathematicalFormulation` and selected `leanFor
 ONTFS is cloned and registered as a Git submodule at `deps/ONTFS`, pinned by `dependencies.lock.json` to `05f166cd3ba37f13984b2746ddbbe56de24d8113`. Default `make` initializes/verifies the dependency, installs it in `.venv`, and builds the catalog and ontology; repeat builds reuse the installed environment. See INSTALL.md for setup and docs/ONTOLOGY.md for the model. Setup must not stage Git changes or overwrite local dependency edits. `make markdown` remains a dependency-free catalog/viewer build. Full builds validate through ONTFS SHACL and derive coverage with SPARQL; retain Python preflight checks before RDF conversion. Do not advance the pin without an explicit dependency update request.
 
 `ontology/model.ttl` and `ontology/shapes.ttl` define the ontology and SHACL layer. With the dependency installed, run `make PYTHON=.venv/bin/python ontology test-ontology`. The `.ontfs.ttl` runtime is a generated projection; Markdown remains authoritative. Never transfer axioms through OWL inference on concept links. Keep experiments/proposals in a scratch graph, promote reviewed facts into Markdown, and run all catalog checks before rebuilding. Do not overwrite modified runtime graphs or edit the upstream submodule as part of ordinary concept maintenance.
+
+## Catalog review during branch merges
+
+For every branch or fork merge, including clean Git merges, run
+`python3 scripts/merge_preview.py TARGET INCOMING` on the committed tips before
+resolving catalog changes. Follow [the branch merge procedure](docs/BRANCH_MERGES.md).
+Record the reviewed revisions, decisions, ID mappings, Lean obligations and
+remaining gaps in the merge task index. Reopen affected decisions when either
+tip changes. Apply this route to local merges as well as pull requests.

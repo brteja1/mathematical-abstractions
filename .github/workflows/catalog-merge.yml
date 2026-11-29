@@ -1,0 +1,36 @@
+name: Catalog merge preview
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check merge classification fixtures
+        run: python3 -m unittest discover -s tests -p test_merge_preview.py
+      - name: Compare committed catalog records
+        env:
+          TARGET: ${{ github.event.pull_request.base.sha }}
+          INCOMING: ${{ github.event.pull_request.head.sha }}
+        run: python3 scripts/merge_preview.py "$TARGET" "$INCOMING" > preview.json
+      - name: Summarize review scope
+        run: |
+          python3 - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          report = json.loads(Path("preview.json").read_text())
+          print("## Catalog merge review")
+          for status in ("incoming-only", "target-only", "same-change", "diverged"):
+              print(f"- {status}: {report['counts'].get(status, 0)}")
+          print(f"- Cross-branch candidate pairs: {report['candidateCount']}")
+          print("\nReview the catalog-merge-preview artifact and follow docs/BRANCH_MERGES.md.")
+          PYTHON
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-merge-preview
+          path: preview.json
