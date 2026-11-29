@@ -72,3 +72,7 @@ These human-written formulas do not establish complete correspondence with natur
 When a check reports source drift, inspect the changed clauses and affected handoffs. Revise the encoding/scenarios if behavior changed, recheck original scope and evidence distinctions, then deliberately update only the reviewed SHA-256 entries in `sourceHashes`. For new skill Markdown add its reviewed baseline; for a new skill also update the inventory and applicable handoffs. There is no automatic “bless current sources” command. The contract and checker are ordinary version-controlled review artifacts, not tamper-proof attestations.
 
 Regression tests inject contradictory policies, missing permitted outcomes, weakened proof guards, changed sources, missing skills/handoffs and broken links. These demonstrate detection within this encoding; they do not establish real model skill efficacy.
+
+## Requirement change review (2026-11-29)
+
+The lifecycle and maintenance routes both require an early [requirement change check](../ai/skills/spec-driven-development/references/requirement-change.md). The check uses the existing specification-consistency handoff for clause and catalog mappings, feasibility, coverage and nonvacuity, then compares affected guarantees and reports regressions before dependent implementation. Standalone assessments retain an impact record. The implementing agent reviewed the affected handoff and source anchors. The finite policy encoding continues to cover its declared authorization and admission decisions. The early reporting step is an instruction.
