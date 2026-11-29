@@ -27,12 +27,14 @@ A finite ordered collection allowing repeated values, equivalently the inductive
 - [Finite set collection](FiniteSet.md) — `relatedConcept`
 - [Ordered first-hit decision table](FirstHitDecisionTable.md) — `requiresConcept`
 - [Formal language of finite words](FormalLanguage.md) — `requiresConcept`
+- [Covariant functor](Functor.md) — `relatedConcept`
 - [GHASH polynomial accumulator](GHASH.md) — `requiresConcept`
 - [Finite kinded generic parameter signature](GenericSignature.md) — `requiresConcept`
 - [Hamming space (finite fixed-length words)](HammingSpace.md) — `requiresConcept`
 - [Action-labelled transition system with initial states](LabelledTransitionSystem.md) — `requiresConcept`
 - [Mealy deterministic finite sequential transducer](MealyTransducer.md) — `requiresConcept`
 - [Moore deterministic finite sequential transducer](MooreTransducer.md) — `requiresConcept`
+- [Natural transformation](NaturalTransformation.md) — `relatedConcept`
 - [Ordered collection without duplicates](OrderedSet.md) — `requiresConcept`
 - [Finite labelled property graph (single-valued profile)](PropertyGraph.md) — `requiresConcept`
 - [Finite score-ranked retrieval](RankedRetrieval.md) — `requiresConcept`

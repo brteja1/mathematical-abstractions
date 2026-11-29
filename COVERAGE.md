@@ -45,6 +45,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | CallEffectContract | 2 | 2 | 1 | 0 | relational-structural-definition |
 | CandidateKey | 2 | 1 | 2 | 2 | defined-structure |
 | CartesianProduct | 2 | 3 | 1 | 2 | defined-structure |
+| Category | 2 | 3 | 0 | 1 | defined-structure |
 | ChannelCapacity | 1 | 1 | 0 | 1 | extensional-structural-definition |
 | CheckedInteger | 3 | 2 | 1 | 1 | defined-structure |
 | CholeskyDecomposition | 2 | 2 | 1 | 1 | defined-structure |
@@ -114,6 +115,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | Function | 2 | 5 | 2 | 2 | defined-structure |
 | FunctionType | 2 | 3 | 0 | 1 | extensional-type-theory |
 | FunctionalDependency | 3 | 3 | 1 | 3 | defined-structure |
+| Functor | 2 | 2 | 0 | 1 | defined-structure |
 | FuzzySet | 7 | 3 | 2 | 1 | defined-structure |
 | GCM | 4 | 4 | 0 | 2 | defined-structure |
 | GHASH | 2 | 2 | 0 | 1 | defined-structure |
@@ -186,6 +188,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | MutualInformation | 2 | 1 | 0 | 2 | extensional-structural-definition |
 | NFA | 2 | 2 | 2 | 2 | defined-structure |
 | NaturalNumber | 4 | 3 | 1 | 1 | defined-structure |
+| NaturalTransformation | 1 | 1 | 0 | 1 | defined-structure |
 | NonlinearBlockCode | 1 | 1 | 0 | 4 | extensional-structural-definition |
 | ObjectHeap | 5 | 3 | 2 | 0 | extensional-structural-definition |
 | ObjectInvariant | 3 | 3 | 0 | 1 | extensional-structural-definition |
@@ -299,6 +302,6 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
 
-294 of 294 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+297 of 297 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

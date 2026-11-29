@@ -2688,6 +2688,51 @@
       "path": "lean/.lake/packages/mathlib/Mathlib/Logic/Relation.lean",
       "accessedOn": "2026-11-29",
       "sourceRole": "consulted-primary-formal-library"
+    },
+    {
+      "id": "urn:csabs:category/category-theory",
+      "type": "Category",
+      "label": "Category theory"
+    },
+    {
+      "id": "urn:csabs:source/mathlib-categorical-Category",
+      "type": "Source",
+      "label": "Mathlib category theory — Category/Basic",
+      "accessedOn": "2026-11-29",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Category/Basic.lean",
+      "sourceRole": "consulted-primary-formal-library"
+    },
+    {
+      "id": "urn:csabs:source/mathlib-categorical-Functor",
+      "type": "Source",
+      "label": "Mathlib category theory — Functor/Basic",
+      "accessedOn": "2026-11-29",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Functor/Basic.lean",
+      "sourceRole": "consulted-primary-formal-library"
+    },
+    {
+      "id": "urn:csabs:source/mathlib-categorical-NaturalTransformation",
+      "type": "Source",
+      "label": "Mathlib category theory — NatTrans",
+      "accessedOn": "2026-11-29",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/NatTrans.lean",
+      "sourceRole": "consulted-primary-formal-library"
+    },
+    {
+      "id": "urn:csabs:source/lean-core-list-mapping",
+      "type": "Source",
+      "label": "Lean core finite list lemmas",
+      "accessedOn": "2026-11-29",
+      "url": "https://github.com/leanprover/lean4/blob/v4.35.0/src/lean/Init/Data/List/Lemmas.lean",
+      "sourceRole": "consulted-primary-formal-library"
+    },
+    {
+      "id": "urn:csabs:source/lean-categorical-models",
+      "type": "Source",
+      "label": "Catalog category theory interpretations and concrete witnesses",
+      "accessedOn": "2026-11-29",
+      "path": "lean/Catalog/CategoryTheory.lean",
+      "sourceRole": "local-lean-formulation"
     }
   ]
 }

@@ -19,6 +19,7 @@ A mapping assigning each element of a domain exactly one element of a codomain.
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `requiresConcept`
 - [Finite ordered binary tree with node labels](BinaryTree.md) — `requiresConcept`
 - [Finite block code (Hamming profile)](BlockCode.md) — `requiresConcept`
+- [Category (objects and morphisms)](Category.md) — `relatedConcept`
 - [Digest with explicit collision freedom on a specified set](CollisionFreeDigest.md) — `requiresConcept`
 - [Deterministic finite automaton with total transition](DFA.md) — `requiresConcept`
 - [Deterministic finite digest function](DigestFunction.md) — `requiresConcept`

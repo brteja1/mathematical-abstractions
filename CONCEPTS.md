@@ -49,6 +49,10 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Simulation](concepts/Simulation.md)
   - [Strong finite partial-trace equivalence](concepts/TraceEquivalence.md)
   - [Transition System](concepts/TransitionSystem.md)
+- **Category theory**
+  - [Category (objects and morphisms)](concepts/Category.md)
+  - [Covariant functor](concepts/Functor.md)
+  - [Natural transformation](concepts/NaturalTransformation.md)
 - **Concurrency and distributed systems**
   - **Behavioral models**
     - [Asymmetric coroutine with explicit resume/yield lifecycle](concepts/AsymmetricCoroutine.md)
@@ -462,6 +466,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Call-boundary behavior and effect contract](concepts/CallEffectContract.md) | Programming-language semantics → Compiler transformations |
 | [Candidate key relative to functional dependencies](concepts/CandidateKey.md) | Relational data modelling |
 | [Cartesian product](concepts/CartesianProduct.md) | Set theory and foundations |
+| [Category (objects and morphisms)](concepts/Category.md) | Category theory |
 | [Channel capacity (finite DMC, vanishing error)](concepts/ChannelCapacity.md) | Information theory |
 | [Checked Integer](concepts/CheckedInteger.md) | Numeric computation |
 | [Cholesky decomposition (Hermitian positive definite, lower profile)](concepts/CholeskyDecomposition.md) | Algebra → Linear and multilinear algebra → Matrix decompositions |
@@ -531,6 +536,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Total function](concepts/Function.md) | Set theory and foundations |
 | [Function type](concepts/FunctionType.md) | Types and semantics |
 | [Functional dependency on a relational schema](concepts/FunctionalDependency.md) | Relational data modelling, Logic and proof |
+| [Covariant functor](concepts/Functor.md) | Category theory |
 | [Fuzzy set (unit-interval membership, min/max profile)](concepts/FuzzySet.md) | Logic and proof → Fuzzy logic |
 | [Galois/Counter Mode (96-bit IV, 128-bit tag profile)](concepts/GCM.md) | Cryptography → Symmetric cryptography |
 | [GHASH polynomial accumulator](concepts/GHASH.md) | Cryptography → Symmetric cryptography |
@@ -603,6 +609,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Mutual information (finite discrete profile)](concepts/MutualInformation.md) | Information theory |
 | [Nondeterministic finite automaton without epsilon moves](concepts/NFA.md) | Languages and computation, Behavior and transition systems |
 | [Natural Number](concepts/NaturalNumber.md) | Numeric computation |
+| [Natural transformation](concepts/NaturalTransformation.md) | Category theory |
 | [Nonlinear finite-field block code](concepts/NonlinearBlockCode.md) | Information theory → Coding theory → Channel coding |
 | [Sequential object heap with reference identity](concepts/ObjectHeap.md) | Programming-language semantics → Object-oriented semantics |
 | [Visible-state object invariant protocol](concepts/ObjectInvariant.md) | Programming-language semantics → Object-oriented semantics |

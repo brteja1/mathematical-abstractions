@@ -66,3 +66,4 @@ public import Catalog.LanguageClasses
 public import Catalog.ExtensionProfiles
 
 public import Catalog.TranslationRefinement
+public import Catalog.CategoryTheory

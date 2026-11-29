@@ -16,6 +16,7 @@ A semigroup with a two-sided identity element.
 
 ## Backlinks
 
+- [Category (objects and morphisms)](Category.md) — `relatedConcept`
 - [Program side-effect algebra (total sequential effect-quantale profile)](EffectAlgebra.md) — `requiresConcept`
 - [Program side-effect algebra (total sequential effect-quantale profile)](EffectAlgebra.md) — `specializationOf`
 - [Formal language of finite words](FormalLanguage.md) — `relatedConcept`

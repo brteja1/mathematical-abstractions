@@ -6343,6 +6343,81 @@
         "urn:csabs:axiom/TranslationRefinement-coverage": "Unfold directional coverage with Q source first."
       },
       "allowedAxioms": []
+    },
+    "urn:csabs:concept/Category": {
+      "kind": "model",
+      "symbol": "Catalog.Categorical.CategoryModel",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "Objects have a hom-set for each ordered pair, an identity at each object, and associative composition of composable arrows with two-sided identities.",
+      "limitations": "Objects and hom-types may inhabit different universes. Equality compares parallel arrows in their hom-type. Empty object or off-diagonal hom-types are permitted.",
+      "catalogHash": "be1daa38e6c398036a4216505cb55d59d9d2d7a66265db2db1eb71f3803895f0",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/Category-functionCategoryLaws": {
+      "kind": "witness",
+      "symbol": "Catalog.Categorical.functionCategoryLaws",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "Types and total functions satisfy both identity equations and associativity.",
+      "limitations": "Concrete model only. Types lie in a fixed universe and arrows are total pure functions with extensional equality.",
+      "catalogHash": "6ad57935ea524600fdfdf27a6e3d56e01ddc57d438c89b1ddca71b0a67bbe1f4",
+      "expectedType": "∀ {A B C D : Type u} (f : A → B) (g : B → C) (h : C → D), f ∘ id = f ∧ id ∘ f = f ∧ h ∘ (g ∘ f) = (h ∘ g) ∘ f",
+      "premiseMapping": {
+        "urn:csabs:axiom/Category-left-unit": "Instantiate Left identity in the concrete model described by the theorem.",
+        "urn:csabs:axiom/Category-right-unit": "Instantiate Right identity in the concrete model described by the theorem.",
+        "urn:csabs:axiom/Category-associativity": "Instantiate Associativity in the concrete model described by the theorem."
+      },
+      "allowedAxioms": []
+    },
+    "urn:csabs:concept/Functor": {
+      "kind": "model",
+      "symbol": "Catalog.Categorical.FunctorModel",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "A functor sends objects and arrows of C to objects and arrows of D, preserving their endpoints, identities and composition.",
+      "limitations": "C and D are ordinary categories. Arrows keep their direction. Equations use equality of parallel arrows in D.",
+      "catalogHash": "f236fe2afcc785fe184899a655980814ce7257530120f667e3cec4e7ebad9210",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/Functor-sequenceMapLaws": {
+      "kind": "witness",
+      "symbol": "Catalog.Categorical.sequenceMapLaws",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "Finite list mapping preserves identities and composition.",
+      "limitations": "Concrete model only. Types lie in a fixed universe. Functions are total and pure; list equality observes element order and multiplicity.",
+      "catalogHash": "e236d9e40f7c0eca75ce4aa6fd1c0685f9b47e3cf626ca80fe7302a35703df44",
+      "expectedType": "∀ {A B C : Type u} (f : A → B) (g : B → C) (xs : List A), xs.map id = xs ∧ xs.map (g ∘ f) = (xs.map f).map g",
+      "premiseMapping": {
+        "urn:csabs:axiom/Functor-identity": "Instantiate Preservation of identities in the concrete model described by the theorem.",
+        "urn:csabs:axiom/Functor-composition": "Instantiate Preservation of composition in the concrete model described by the theorem."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "urn:csabs:concept/NaturalTransformation": {
+      "kind": "model",
+      "symbol": "Catalog.Categorical.TransformationModel",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "Between parallel functors F and G, a natural transformation assigns a component FX → GX to each object X so that every source arrow gives a commuting square.",
+      "limitations": "F,G:C→D are covariant functors with the same source and target. Naturality uses equality of parallel arrows in D.",
+      "catalogHash": "1d80b3021ae78e30d674c31e9d52b5bae9517b93873253025de9787d7b76dbf9",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/NaturalTransformation-reverseNaturality": {
+      "kind": "witness",
+      "symbol": "Catalog.Categorical.reverseNaturality",
+      "module": "Catalog.CategoryTheory",
+      "mapping": "List reversal is natural from the finite list functor to itself.",
+      "limitations": "Concrete model only. Types lie in a fixed universe. Functions are total and pure; list equality observes element order and multiplicity.",
+      "catalogHash": "f125e72fe3a06398f9b7e48d3527b7a5be73b37a628dadbd492d3fca502cefe1",
+      "expectedType": "∀ {A B : Type u} (f : A → B) (xs : List A), (xs.map f).reverse = xs.reverse.map f",
+      "premiseMapping": {
+        "urn:csabs:axiom/NaturalTransformation-naturality": "Instantiate Naturality square in the concrete model described by the theorem."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   }
 }
