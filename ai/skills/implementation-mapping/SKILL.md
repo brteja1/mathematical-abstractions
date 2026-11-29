@@ -64,6 +64,8 @@ An operation refinement obligation is: related valid initial states and a permit
 
 Write traceable obligations with local IDs and acceptance evidence. Include constructor establishment, invariant preservation, operation simulation, definedness and required input coverage as applicable. Mark each choice as required, justified design choice, or unresolved; do not describe proposed semantics as approved requirements. Read [references/stack-example.md](references/stack-example.md) for a total-operation/capacity mismatch and a worked mapping.
 
+When a verification claim relies on an abstraction of requirements or code, deliver a [reviewable abstraction mapping](references/abstraction-review.md) with source coverage, reasons for choices and separate preservation obligations.
+
 ## Handle mismatches and generate within scope
 
 Do not silently narrow a required input domain, change equality, add failure outcomes, strengthen preconditions or import extra catalog laws. Explain a mismatch and its behavioral alternatives. Ask only when a consequential unresolved choice blocks dependent work; continue independent mapping and implementation. Ordinary representation choices consistent with the contract do not require an approval round.

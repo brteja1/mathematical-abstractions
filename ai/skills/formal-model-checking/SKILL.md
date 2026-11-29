@@ -86,6 +86,8 @@ Structure the model with explicit state, transitions, and properties:
    - Starvation freedom: $\forall p \in \text{Processes} : (\text{state}[p] = \text{"Waiting"}) \rightsquigarrow (\text{state}[p] = \text{"Critical"})$.
    - Deadlock freedom: At least one non-stuttering action remains enabled while active processes remain.
 
+For a model abstracted from requirements or code, use the [abstraction review procedure](../implementation-mapping/references/abstraction-review.md) to justify the translation and the transfer of each claimed result.
+
 Read [references/mutex-tla-example.md](references/mutex-tla-example.md) for a worked example modeling a mutual-exclusion protocol with TLA+ and a runnable Python state-space explorer.
 
 ## Execute checks and diagnose counterexamples

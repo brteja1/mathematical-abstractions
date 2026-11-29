@@ -6,6 +6,8 @@ Review normative sources and the evidence ledger, not only the implementation au
 
 Check both directions: every requirement and normative clause has implementation/evidence obligations, and every claimed guarantee has a source and applicable evidence. Challenge hidden domain restrictions, impossible preconditions, absent permitted outcomes, incomplete initial states, aliases, numeric semantics, nondeterminism, fairness and environment promises. Distinguish legitimate implementation choices from violations and unspecified behavior.
 
+For an abstraction-based claim, independently challenge the [abstraction mapping](../../implementation-mapping/references/abstraction-review.md) in both directions. Review concrete initialization, step and observation coverage, property transfer, precision limits and the scope of recorded human feedback.
+
 Inspect expected proof propositions, direct premise mappings and actual checked artifacts. Look for assumed target laws, weakened postconditions, a separate model substituted for source code, unsupported axioms, stale fingerprints, mutable dependencies, ignored failures and evidence-kind inflation. Read check output and rerun appropriate checks; a passed ledger only reports declared local evidence.
 
 Use independent scenarios, small counterexamples and a realistic mutant where appropriate. Separate demonstrated defects, ambiguities, bounded results, unchecked obligations and trusted assumptions. Reviewer identity and receipt authenticity are outside the local gate's threat model. If review is performed by the implementation author or same agent, disclose that limitation; do not claim independent human review or spawn reviewers without authorization.

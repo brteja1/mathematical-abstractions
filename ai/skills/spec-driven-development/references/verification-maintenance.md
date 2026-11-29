@@ -8,6 +8,8 @@ Read the existing ledger, when present, and change set before editing. Preserve 
 
 When a requirement changes, use the [requirement change check](requirement-change.md) to compare what holds before and after the revision, even for maintenance-only assessments. Evidence impact identifies what needs rechecking. The semantic check determines what still holds.
 
+When clauses, source behavior, abstraction semantics or its assumptions change, reopen affected [abstraction mapping](../../implementation-mapping/references/abstraction-review.md) rows and refresh the corresponding technical evidence and any required human review.
+
 Run the impact command before and after changes. Follow reverse dependency edges to affected guarantees, tests, proofs, reviews and release artifacts. With a demonstrably complete dependency graph, unchanged independent obligations may keep evidence. Otherwise set dependencyGraphComplete false and invalidate conservatively. Freshness includes declared source artifacts, selected catalog records and explicit premises, helpers, file inventory, expected propositions, checker configuration and toolchain inputs.
 
 Inspect renames, new files, dependency updates, altered assumptions, interface drift and removed outcomes. Mark unmodeled external dependencies explicitly; the runner cannot discover arbitrary command/network/environment reads. List these as environment/toolchain artifacts or reject evidence whose relevant inputs cannot be frozen. Never change dependency pins as incidental proof repair.

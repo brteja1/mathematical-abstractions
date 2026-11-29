@@ -80,3 +80,7 @@ The lifecycle and maintenance routes both require an early [requirement change c
 ## Conflict tradeoff review (2026-11-29)
 
 The [specification consistency skill](../ai/skills/specification-consistency/SKILL.md#deliver-evidence-and-preserve-scope) now reports a demonstrated conflict and offers tradeoff analysis. That analysis requires explicit opt-in. The revised requirement route uses the same gate. The reviewed handoff carries the user's decision when known. The source anchor protects the instruction against unreviewed drift. The finite policy encoding does not model this conversation sequence.
+
+## Abstraction review
+
+The [abstraction review procedure](../ai/skills/implementation-mapping/references/abstraction-review.md) is shared by mapping, model checking, conformance and lifecycle maintenance. Review the routing and handoffs when the mapping inventory, preservation evidence or review status changes. Human participation requires explicit acceptance. A decline routes to autonomous review. The source anchor and handoff checks cover the declared policy. They do not validate a downstream abstraction or record a human decision.

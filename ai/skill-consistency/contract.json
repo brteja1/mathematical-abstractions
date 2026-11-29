@@ -24,13 +24,14 @@
     "ai/skills/abstraction-discovery/references/discovery-guide.md": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
     "ai/skills/abstraction-discovery/references/metrics-example.md": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
     "ai/skills/compositional-verification/SKILL.md": "895fb1c3ce7131c3aab72020741a35fcf60bd88932f5e7ecc7a01a9dd7ad6022",
-    "ai/skills/formal-model-checking/SKILL.md": "de44285cafa1f5491da1a842c3c3005fe561d049fe00413fc7b2f47d59ca492c",
+    "ai/skills/formal-model-checking/SKILL.md": "48b151203c133ed53b369477fea9240ec54f6bbd8a6c7ddf7448861fc6de7530",
     "ai/skills/formal-model-checking/references/backend-selection.md": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
     "ai/skills/formal-model-checking/references/mutex-tla-example.md": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
     "ai/skills/implementation-conformance/SKILL.md": "062065467ffc7369eae212735025463e74fdddf6cc4ed3e03e09c726a1da61ef",
-    "ai/skills/implementation-conformance/references/assurance-review.md": "cd5a4f814d4920292c8f6692c70b25b37820535ef6a61d01ca06dd9a9f03e3c4",
-    "ai/skills/implementation-mapping/SKILL.md": "16cd06ed98e9cc62e4ad9f2f4e7dd5ec7e1b3838edb5a4541b91a1149911b098",
+    "ai/skills/implementation-conformance/references/assurance-review.md": "aab81296abbced156880aa5a7297324b7961b469b51e12b9c37dfc7592521525",
+    "ai/skills/implementation-mapping/SKILL.md": "a4866dfe160c3b01d0559d0cfe66d0633b9ddb3d9c367efdc39182a26fac9fb3",
     "ai/skills/implementation-mapping/assets/implementation-map.md": "7c2f5f99797d05fe117f54a50b8dbdc2f6b4c8298eb00512e102799f3a4007ab",
+    "ai/skills/implementation-mapping/references/abstraction-review.md": "9b91e5057d9d32e736a3dccb37e9b4cb2b6c8f882d573bf23e72c2234d87c409",
     "ai/skills/implementation-mapping/references/stack-example.md": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
     "ai/skills/implementation-refinement/SKILL.md": "3430e57558a884db752c8b7fb2885bded2861b8d32ac4a4f8c35c9a9dccebb01",
     "ai/skills/mathematical-tests/SKILL.md": "7b1f030961282f135c2f090b860e312641a853c628ee5a3a6f4fe0107b4d8394",
@@ -39,11 +40,11 @@
     "ai/skills/mathematical-tests/references/formulations.md": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
-    "ai/skills/requirements-formalization/SKILL.md": "64265e48277f953b36105dc710324df8c121cef6e7254014d55027dd0f859f10",
-    "ai/skills/spec-driven-development/SKILL.md": "6be4f8b59203bdd7c4b65e298797238f863d8dd2ca9ad15c565c2fd63109817d",
+    "ai/skills/requirements-formalization/SKILL.md": "f865477a66b1600089796433191133e7cf3f002cc6a376ada3d26516e9198655",
+    "ai/skills/spec-driven-development/SKILL.md": "0fe2e913cfb443197ed8401f1d00f9bbac25b2dcca4e8581656f0bbebd23518b",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
     "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
-    "ai/skills/spec-driven-development/references/verification-maintenance.md": "e95910a06ee2833b0ba92746d3c17f9cabb2844bfd5be7ed79c75bc3323f4b42",
+    "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
     "ai/skills/specification-consistency/SKILL.md": "ca3e6de526fbaed92495e386db008cfab1db998436c78e56aa06bea18c847fae",
     "ai/skills/specification-consistency/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
     "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23"
@@ -328,13 +329,17 @@
     "CONFLICT-TRADEOFF-OPT-IN": {
       "source": "ai/skills/specification-consistency/SKILL.md",
       "quote": "Run tradeoff analysis only after the user explicitly requests or accepts it."
+    },
+    "ABSTRACTION-REVIEW": {
+      "source": "ai/skills/implementation-mapping/references/abstraction-review.md",
+      "quote": "Conduct the human walkthrough only after explicit acceptance."
     }
   },
   "handoffs": [
     {
       "from": "requirements-formalization",
       "to": "specification-consistency",
-      "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; user opt-in for conflict tradeoff analysis, when known",
+      "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; user opt-in for conflict tradeoff analysis, when known; applicable clause-to-model mapping and review status",
       "clause": "H-requirements-formalization"
     },
     {
@@ -382,13 +387,13 @@
     {
       "from": "spec-driven-development",
       "to": "formal-model-checking",
-      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "LIFECYCLE"
     },
     {
       "from": "spec-driven-development",
       "to": "implementation-conformance",
-      "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "REVIEW"
     },
     {
@@ -400,7 +405,7 @@
     {
       "from": "implementation-mapping",
       "to": "implementation-conformance",
-      "artifact": "Normative clauses, versioned mapping and code; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Normative clauses, versioned mapping and code; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "H-implementation-mapping"
     },
     {
@@ -430,7 +435,7 @@
     {
       "from": "formal-model-checking",
       "to": "implementation-mapping",
-      "artifact": "Checked model actions, bounds and justified code correspondence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Checked model actions, bounds and justified code correspondence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "H-formal-model-checking"
     },
     {
@@ -442,13 +447,13 @@
     {
       "from": "spec-driven-development",
       "to": "implementation-conformance",
-      "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "H-verification-maintenance"
     },
     {
       "from": "implementation-conformance",
       "to": "spec-driven-development",
-      "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "H-assurance-review"
     }
   ],
