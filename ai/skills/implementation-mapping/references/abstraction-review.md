@@ -23,7 +23,9 @@ Use finite enumeration for a declared finite scope, solver obligations with witn
 
 ## Put the mapping in front of a human
 
-Ask explicitly whether the user wants to participate in reviewing the abstraction, unless they already requested that participation. Conduct the human walkthrough only after explicit acceptance. If the user declines, review the mapping autonomously and continue with tool checks and source evidence. A missing reply leaves the invitation pending. Continue independent mapping and technical checks while waiting.
+Use one invitation record per mapping version across all callers of this procedure. Before asking, check the record and the conversation for a pending invitation or an explicit request, acceptance or decline that covers this version. Reuse that status on handoff or re-entry. If none exists, ask explicitly whether the user wants to participate in reviewing the abstraction and record the invitation as pending. Update the same record when the user replies.
+
+Conduct the human walkthrough only after explicit acceptance. An explicit request to participate counts as acceptance. If the user declines, review the mapping autonomously and continue with tool checks and source evidence. Continue independent mapping and technical checks while an invitation is pending.
 
 For an accepted human review, show a concise review packet before relying on the abstraction for a source-level claim. Lead with the claim and scope, then show the mapping rows for important or disputed choices, remaining gaps, and links to the full inventory and evidence. Walk through one representative concrete execution and one boundary or failure case using source values, abstract states and observations side by side. Include a precision loss example if the model merges behaviors. Ask the reviewer to challenge a specific boundary, omitted path, assumption or alternative interpretation.
 

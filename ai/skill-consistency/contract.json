@@ -31,7 +31,7 @@
     "ai/skills/implementation-conformance/references/assurance-review.md": "aab81296abbced156880aa5a7297324b7961b469b51e12b9c37dfc7592521525",
     "ai/skills/implementation-mapping/SKILL.md": "a4866dfe160c3b01d0559d0cfe66d0633b9ddb3d9c367efdc39182a26fac9fb3",
     "ai/skills/implementation-mapping/assets/implementation-map.md": "7c2f5f99797d05fe117f54a50b8dbdc2f6b4c8298eb00512e102799f3a4007ab",
-    "ai/skills/implementation-mapping/references/abstraction-review.md": "9b91e5057d9d32e736a3dccb37e9b4cb2b6c8f882d573bf23e72c2234d87c409",
+    "ai/skills/implementation-mapping/references/abstraction-review.md": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
     "ai/skills/implementation-mapping/references/stack-example.md": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
     "ai/skills/implementation-refinement/SKILL.md": "3430e57558a884db752c8b7fb2885bded2861b8d32ac4a4f8c35c9a9dccebb01",
     "ai/skills/mathematical-tests/SKILL.md": "7b1f030961282f135c2f090b860e312641a853c628ee5a3a6f4fe0107b4d8394",
@@ -41,7 +41,7 @@
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
     "ai/skills/requirements-formalization/SKILL.md": "f865477a66b1600089796433191133e7cf3f002cc6a376ada3d26516e9198655",
-    "ai/skills/spec-driven-development/SKILL.md": "0fe2e913cfb443197ed8401f1d00f9bbac25b2dcca4e8581656f0bbebd23518b",
+    "ai/skills/spec-driven-development/SKILL.md": "3d32ee6cf240fd13ee47bbb219c94822a07fea64414fad5b6b1426113fafbbf4",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
     "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
     "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
@@ -329,6 +329,10 @@
     "CONFLICT-TRADEOFF-OPT-IN": {
       "source": "ai/skills/specification-consistency/SKILL.md",
       "quote": "Run tradeoff analysis only after the user explicitly requests or accepts it."
+    },
+    "ABSTRACTION-REVIEW-INVITATION": {
+      "source": "ai/skills/implementation-mapping/references/abstraction-review.md",
+      "quote": "Use one invitation record per mapping version across all callers of this procedure."
     },
     "ABSTRACTION-REVIEW": {
       "source": "ai/skills/implementation-mapping/references/abstraction-review.md",

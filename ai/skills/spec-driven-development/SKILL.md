@@ -11,7 +11,7 @@ Route intent to requirements-formalization, conflicts to specification-consisten
 
 Whenever the user changes a requirement, run the [requirement change check](references/requirement-change.md) before implementing the affected behavior. Report broken guarantees, conflicts and inconclusive checks as soon as they are identified. Continue independently resolved work.
 
-When verification depends on an abstraction, prepare the [abstraction review](../implementation-mapping/references/abstraction-review.md) with the mapping and carry it through conformance and evidence maintenance. Ask whether the user wants to participate in the review. Follow the autonomous route if they decline, and record which route was taken.
+When verification depends on an abstraction, follow the shared [abstraction review procedure](../implementation-mapping/references/abstraction-review.md) with the mapping. Carry the versioned review record through conformance and evidence maintenance.
 
 For multi-step lifecycle changes, review the implementation plan after mapping and before coding. Reuse the target project's plan or task list when available. Map each task to its requirement or obligation IDs, or to the tasks that need it for shared setup. Record task dependencies, applicable project constraints and compatibility guarantees. Group work into independently verifiable increments where feasible and identify the check for each increment. Verify that every in-scope implementation and evidence obligation has planned work, and that every task is justified by the contract or an explicit prerequisite. Resolve blocking gaps in the plan or route contract questions through the existing validation workflow. Continue independently resolved work within scope.
 
