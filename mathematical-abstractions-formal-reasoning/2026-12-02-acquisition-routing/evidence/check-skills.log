@@ -1,0 +1,28 @@
+.venv/bin/python -B scripts/check_skill_consistency.py
+{
+  "ok": true,
+  "errors": [],
+  "skills": 11,
+  "sourceFiles": 32,
+  "handoffs": 20,
+  "inputContexts": 1024,
+  "valuations": 32768,
+  "satisfyingValuations": 1400,
+  "scenarios": 12
+}
+.venv/bin/python -B -m unittest discover -s tests -p 'test_skill_consistency.py' -v
+test_bounded_mutex_example_checks_safety_and_finds_mutant (test_skill_consistency.SkillConsistencyTests.test_bounded_mutex_example_checks_safety_and_finds_mutant) ... ok
+test_broken_link_and_missing_skill_are_rejected (test_skill_consistency.SkillConsistencyTests.test_broken_link_and_missing_skill_are_rejected) ... ok
+test_disconnected_handoff_is_rejected (test_skill_consistency.SkillConsistencyTests.test_disconnected_handoff_is_rejected) ... ok
+test_no_proofs_ever_is_not_accepted_vacuously (test_skill_consistency.SkillConsistencyTests.test_no_proofs_ever_is_not_accepted_vacuously) ... ok
+test_removed_proof_guard_fails_negative_scenarios (test_skill_consistency.SkillConsistencyTests.test_removed_proof_guard_fails_negative_scenarios) ... ok
+test_reviewed_repository (test_skill_consistency.SkillConsistencyTests.test_reviewed_repository) ... ok
+test_source_changes_need_review (test_skill_consistency.SkillConsistencyTests.test_source_changes_need_review) ... ok
+test_unconditional_ledger_conflicts_with_standalone_scope (test_skill_consistency.SkillConsistencyTests.test_unconditional_ledger_conflicts_with_standalone_scope) ... ok
+test_unconditional_writes_conflict_with_authorization (test_skill_consistency.SkillConsistencyTests.test_unconditional_writes_conflict_with_authorization) ... ok
+test_unknown_atoms_and_malformed_formulas_are_rejected (test_skill_consistency.SkillConsistencyTests.test_unknown_atoms_and_malformed_formulas_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.112s
+
+OK

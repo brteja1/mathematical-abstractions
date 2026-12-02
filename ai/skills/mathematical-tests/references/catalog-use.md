@@ -36,6 +36,16 @@ After the report, follow [abstraction-acquisition](../../abstraction-acquisition
 
 Independent work may continue after the gap report if it does not rely on the missing mathematics. Preserve the pending obligations and resume them with an explicit semantic mapping once resolved.
 
+## Preserve obligations through acquisition
+
+A catalog miss does not remove an in-scope obligation. Retain its ID, intended conclusion or property, task/API mapping, missing mathematical support and required evidence in the lookup log and originating task index. Mark it pending and unsupported; an intended conclusion is not an established finding.
+
+After reporting a confirmed gap, read and invoke abstraction-acquisition as the next dependent workflow step. A link to the skill, a gap note, or a list of deferred conclusions alone does not complete this handoff. No separate request to use acquisition is needed within authorized scope. Carry the pending obligations into acquisition and return their individual resolution or exact blocker, then resume the originating analysis, test design or implementation with the verified mapping and required retention choice.
+
+Distinguish a genuinely inapplicable law (the target contract does not satisfy its premises) from missing catalog support for an applicable obligation. Only the former justifies rejecting that law on semantic grounds. A catalog miss alone never justifies deleting an obligation, reducing required input coverage, labeling it out of scope, or claiming completion after dropping its dependent conclusions. If acquisition cannot finish, deliver partial results with the unresolved obligations and blocker visible. A scope change or conditional continuation requires the user's explicit choice; preserve the existing verification and retention gates.
+
+For example, if a required mapping-composition test lacks an applicable catalog law, retain that test obligation and invoke acquisition. Do not silently replace it with container tests or assert composition from memory. After acquiring and verifying the law under the mapped semantics and completing retention, return to design and run the requested test; the mathematical proof alone does not test the software.
+
 ## Authorized maintenance
 
 For an authorized catalog edit or promotion, first locate and inspect existing records through the query tools, then open only the authoritative files needed to make that edit. This editing exception does not permit directory exploration as a retrieval shortcut. Rebuild and validate as required by `AGENTS.md`; ordinary consumers never edit generated graphs to make a query succeed.

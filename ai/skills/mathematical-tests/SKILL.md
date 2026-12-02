@@ -17,6 +17,8 @@ Retrieve catalog content only through `scripts/catalog.py`, `scripts/agent_query
 
 If the required abstraction or applicable operation, law or proof cannot be found, **report the gap to the user before acquisition or any further dependent step**: name the need, list queries and closest matches, explain what is missing or incompatible, and identify blocked work. Resolve synonyms, relevant candidates and all truncated fetches first; distinguish unavailable tooling from absent mathematics. Do not silently fall back to general knowledge or continue on unsupported assumptions. Follow the [shared catalog-use policy](../mathematical-tests/references/catalog-use.md) for gap handling and the acquisition exceptions; read it when a gap or retrieval blocker occurs.
 
+A catalog miss is an acquisition trigger, not a reason to drop an in-scope obligation or its intended conclusion. Preserve it as pending and unsupported, report the gap, then read and invoke [abstraction-acquisition](../abstraction-acquisition/SKILL.md) without waiting for a separate request to use that skill. Carry its obligation ID and required evidence through acquisition and resume the original workflow after resolution. If acquisition is blocked, retain the obligation and report partial or blocked delivery; do not call the task complete by omitting it. This does not establish the intended conclusion or bypass verification, retention choices or task authorization.
+
 ## Read the software before selecting mathematics
 
 Read the target repository's instructions, relevant code, public contract and nearby tests. Establish the input/output carriers, state changes, observation/equality function, error behavior and applicable numeric or concurrency conventions. Select concepts by behavior rather than matching class names. A method called `add` does not by itself imply a group or exact arithmetic.
@@ -54,7 +56,7 @@ After reporting a required catalog gap under the mandatory policy above, use [ab
 
 For each selected axiom/law/theorem, record the stable ID, its assumptions and definedness, the code operations implementing it, the observation/equality used, and any representation or semantic differences. Map **every operation used in the property**, including constructors, observers and partial results. If multiple methods mutate the same object, model before/after states explicitly.
 
-Use a small table or comments alongside the tests. Do not invent a software guarantee because the graph records a stronger mathematical abstraction. If the target contract does not satisfy a premise, choose a better abstraction, restrict the test's domain with justification, or defer that property and explain the mismatch. Contradictory catalog wording or unclear code contracts require resolution before treating the disputed statement as an oracle.
+Use a small table or comments alongside the tests. Do not invent a software guarantee because the graph records a stronger mathematical abstraction. If the target contract does not satisfy a premise, choose a better abstraction, restrict the test's domain with justification, or defer that property and explain the mismatch. This deferral applies to a genuine target-contract/premise mismatch; missing catalog support instead triggers acquisition while the test obligation remains pending. Do not narrow the required test domain to avoid a catalog gap. Contradictory catalog wording or unclear code contracts require resolution before treating the disputed statement as an oracle.
 
 Read the relevant parts of [references/test-design.md](references/test-design.md) for stateful, numeric, nondeterministic or concurrent APIs. Use only the branches that apply.
 
@@ -70,7 +72,7 @@ Run the relevant tests and required target checks. Report the actual commands/re
 
 Preserve source locators and `provenanceStatus` for claims used in a test rationale. Legacy citation gaps are not repaired by a passing test. A Lean witness, when relevant, can support the mapped mathematical proposition: inspect it with `<skill_dir>/../../../scripts/lean.py get ID` and require fresh verification evidence before calling it compiled. It does not prove that the target implementation refines that model.
 
-Deliver the test files, chosen concept/claim IDs and API mapping, tested preconditions/edge cases, execution evidence and any deferred properties. Tests provide finite evidence; do not report universal mathematical or implementation proofs. Keep test artifacts outside authoritative graph records. For a required mathematical gap, the acquisition workflow handles optional catalog promotion before test design resumes.
+Deliver the test files, chosen concept/claim IDs and API mapping, tested preconditions/edge cases, execution evidence and any deferred properties. Tests provide finite evidence; do not report universal mathematical or implementation proofs. Keep test artifacts outside authoritative graph records. For a required mathematical gap, invoke acquisition before dependent test design resumes. Catalog promotion remains a retention choice. List unresolved required test obligations as blocked and the delivery as partial; a catalog miss alone never justifies removing a test obligation.
 
 ## Lifecycle evidence integration
 

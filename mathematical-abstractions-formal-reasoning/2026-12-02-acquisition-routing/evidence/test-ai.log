@@ -1,0 +1,94 @@
+.venv/bin/python -B scripts/check_skill_consistency.py
+{
+  "ok": true,
+  "errors": [],
+  "skills": 11,
+  "sourceFiles": 32,
+  "handoffs": 20,
+  "inputContexts": 1024,
+  "valuations": 32768,
+  "satisfyingValuations": 1400,
+  "scenarios": 12
+}
+.venv/bin/python -B -m unittest discover -s tests -p 'test_skill_consistency.py' -v
+test_bounded_mutex_example_checks_safety_and_finds_mutant (test_skill_consistency.SkillConsistencyTests.test_bounded_mutex_example_checks_safety_and_finds_mutant) ... ok
+test_broken_link_and_missing_skill_are_rejected (test_skill_consistency.SkillConsistencyTests.test_broken_link_and_missing_skill_are_rejected) ... ok
+test_disconnected_handoff_is_rejected (test_skill_consistency.SkillConsistencyTests.test_disconnected_handoff_is_rejected) ... ok
+test_no_proofs_ever_is_not_accepted_vacuously (test_skill_consistency.SkillConsistencyTests.test_no_proofs_ever_is_not_accepted_vacuously) ... ok
+test_removed_proof_guard_fails_negative_scenarios (test_skill_consistency.SkillConsistencyTests.test_removed_proof_guard_fails_negative_scenarios) ... ok
+test_reviewed_repository (test_skill_consistency.SkillConsistencyTests.test_reviewed_repository) ... ok
+test_source_changes_need_review (test_skill_consistency.SkillConsistencyTests.test_source_changes_need_review) ... ok
+test_unconditional_ledger_conflicts_with_standalone_scope (test_skill_consistency.SkillConsistencyTests.test_unconditional_ledger_conflicts_with_standalone_scope) ... ok
+test_unconditional_writes_conflict_with_authorization (test_skill_consistency.SkillConsistencyTests.test_unconditional_writes_conflict_with_authorization) ... ok
+test_unknown_atoms_and_malformed_formulas_are_rejected (test_skill_consistency.SkillConsistencyTests.test_unknown_atoms_and_malformed_formulas_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.089s
+
+OK
+.venv/bin/python -B -c "import sys; sys.path.insert(0, 'scripts'); from ontology import backend; backend()"
+.venv/bin/python -B -m unittest discover -s tests -p 'test_test_context.py' -v
+/linuxdev/github/mathematical-abstractions/.venv/lib/python3.13/site-packages/rdflib/plugins/parsers/jsonld.py:159: DeprecationWarning: ConjunctiveGraph is deprecated, use Dataset instead.
+  conj_sink = ConjunctiveGraph(store=sink.store, identifier=sink.identifier)
+test_category_filter (test_test_context.OntfsTestContextTests.test_category_filter) ... ok
+test_citations_are_direct_not_inherited (test_test_context.OntfsTestContextTests.test_citations_are_direct_not_inherited) ... ok
+test_cli_retrieves_formulation_sources_from_another_directory (test_test_context.OntfsTestContextTests.test_cli_retrieves_formulation_sources_from_another_directory) ... ok
+test_cli_signals_atomic_record_budget_failure (test_test_context.OntfsTestContextTests.test_cli_signals_atomic_record_budget_failure) ... ok
+test_default_interface_loads_only_operations_without_proof_payload (test_test_context.OntfsTestContextTests.test_default_interface_loads_only_operations_without_proof_payload) ... ok
+test_focused_claim_keeps_conditions_and_omits_lean_and_proof_text (test_test_context.OntfsTestContextTests.test_focused_claim_keeps_conditions_and_omits_lean_and_proof_text) ... ok
+test_interface_keeps_root_first_and_does_not_inherit_axioms (test_test_context.OntfsTestContextTests.test_interface_keeps_root_first_and_does_not_inherit_axioms) ... ok
+test_local_formulation_source_does_not_close_a_citation_gap (test_test_context.OntfsTestContextTests.test_local_formulation_source_does_not_close_a_citation_gap) ... ok
+test_multistep_depth_boundary_matches_explicit_dependencies (test_test_context.OntfsTestContextTests.test_multistep_depth_boundary_matches_explicit_dependencies) ... ok
+test_nested_category_search_includes_descendants (test_test_context.OntfsTestContextTests.test_nested_category_search_includes_descendants) ... ok
+test_node_preserves_all_authoritative_conditions_and_provenance (test_test_context.OntfsTestContextTests.test_node_preserves_all_authoritative_conditions_and_provenance) ... ok
+test_partial_scope_and_witness_premises_survive_atomic_retrieval (test_test_context.OntfsTestContextTests.test_partial_scope_and_witness_premises_survive_atomic_retrieval) ... ok
+test_queries_leave_projection_unchanged (test_test_context.OntfsTestContextTests.test_queries_leave_projection_unchanged) ... ok
+test_rejects_an_unpinned_preloaded_backend (test_test_context.OntfsTestContextTests.test_rejects_an_unpinned_preloaded_backend) ... ok
+test_rejects_changed_source_inputs (test_test_context.OntfsTestContextTests.test_rejects_changed_source_inputs) ... ok
+test_rejects_locally_edited_projection_without_overwriting (test_test_context.OntfsTestContextTests.test_rejects_locally_edited_projection_without_overwriting) ... ok
+test_search_finds_readable_formulation_semantics (test_test_context.OntfsTestContextTests.test_search_finds_readable_formulation_semantics) ... ok
+test_search_includes_operation_behavior (test_test_context.OntfsTestContextTests.test_search_includes_operation_behavior) ... ok
+test_search_paginates_real_ontfs_results (test_test_context.OntfsTestContextTests.test_search_paginates_real_ontfs_results) ... ok
+test_skill_entrypoint_works_from_another_repository (test_test_context.OntfsTestContextTests.test_skill_entrypoint_works_from_another_repository) ... ok
+test_sparql_text_is_literal_not_query_injection (test_test_context.OntfsTestContextTests.test_sparql_text_is_literal_not_query_injection) ... ok
+test_synonyms_are_searchable_resolvable_and_visible (test_test_context.OntfsTestContextTests.test_synonyms_are_searchable_resolvable_and_visible) ... ok
+test_theorems_are_retrieved_only_when_selected (test_test_context.OntfsTestContextTests.test_theorems_are_retrieved_only_when_selected) ... ok
+test_unsafe_bounds_and_unknown_ids_fail (test_test_context.OntfsTestContextTests.test_unsafe_bounds_and_unknown_ids_fail) ... ok
+test_zero_depth_discloses_unexpanded_premises (test_test_context.OntfsTestContextTests.test_zero_depth_discloses_unexpanded_premises) ... ok
+test_depth_truncation_survives_end_of_page (test_test_context.OutputBudgetTests.test_depth_truncation_survives_end_of_page) ... ok
+test_oversized_record_is_explicit_without_partial_statement (test_test_context.OutputBudgetTests.test_oversized_record_is_explicit_without_partial_statement) ... ok
+test_unicode_records_page_without_clipping_assumptions (test_test_context.OutputBudgetTests.test_unicode_records_page_without_clipping_assumptions) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 122.353s
+
+OK
+.venv/bin/python -B -m unittest discover -s tests -p 'test_assurance.py' -v
+test_actual_source_proof_mutants_and_full_pilot (test_assurance.ActualSourceProofTests.test_actual_source_proof_mutants_and_full_pilot) ... skipped 'requires pinned Lean runtime'
+test_changed_inputs_during_run_are_failure (test_assurance.LedgerTests.test_changed_inputs_during_run_are_failure) ... ok
+test_changed_ledger_during_run_is_failure (test_assurance.LedgerTests.test_changed_ledger_during_run_is_failure) ... ok
+test_contract_catalog_helpers_environment_and_new_files_invalidate (test_assurance.LedgerTests.test_contract_catalog_helpers_environment_and_new_files_invalidate) ... ok
+test_contradiction_and_missing_outcomes_need_semantic_checks (test_assurance.LedgerTests.test_contradiction_and_missing_outcomes_need_semantic_checks) ... ok
+test_dependency_closure_and_conservative_fallback (test_assurance.LedgerTests.test_dependency_closure_and_conservative_fallback) ... ok
+test_malformed_evidence_fails_closed (test_assurance.LedgerTests.test_malformed_evidence_fails_closed) ... ok
+test_missing_pass_failure_overwrites_and_source_staleness (test_assurance.LedgerTests.test_missing_pass_failure_overwrites_and_source_staleness) ... ok
+test_paths_symlinks_and_timeout (test_assurance.LedgerTests.test_paths_symlinks_and_timeout) ... ok
+test_pending_decisions_and_orphan_requirements_block (test_assurance.LedgerTests.test_pending_decisions_and_orphan_requirements_block) ... ok
+test_schema_rejects_cycles_unmapped_artifacts_and_fake_proof (test_assurance.LedgerTests.test_schema_rejects_cycles_unmapped_artifacts_and_fake_proof) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.769s
+
+OK (skipped=1)
+.venv/bin/python -B -m unittest discover -s tests -p 'test_skill_evaluations.py' -v
+test_cases_cover_all_skills_with_real_prompts (test_skill_evaluations.SkillEvaluationTests.test_cases_cover_all_skills_with_real_prompts) ... ok
+test_generic_runner_and_collector_without_vendor_transcripts (test_skill_evaluations.SkillEvaluationTests.test_generic_runner_and_collector_without_vendor_transcripts) ... ok
+test_prepared_pair_has_identical_common_inputs_and_no_answer_keys (test_skill_evaluations.SkillEvaluationTests.test_prepared_pair_has_identical_common_inputs_and_no_answer_keys) ... ok
+test_runner_requires_explicit_execution_and_valid_configuration (test_skill_evaluations.SkillEvaluationTests.test_runner_requires_explicit_execution_and_valid_configuration) ... ok
+test_snapshot_preserves_projection_metadata_and_shapes (test_skill_evaluations.SkillEvaluationTests.test_snapshot_preserves_projection_metadata_and_shapes) ... ok
+test_unknown_case_and_source_tree_destination_are_rejected (test_skill_evaluations.SkillEvaluationTests.test_unknown_case_and_source_tree_destination_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.811s
+
+OK

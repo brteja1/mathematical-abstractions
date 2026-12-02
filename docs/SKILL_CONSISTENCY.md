@@ -84,3 +84,9 @@ The [specification consistency skill](../ai/skills/specification-consistency/SKI
 ## Abstraction review
 
 The [abstraction review procedure](../ai/skills/implementation-mapping/references/abstraction-review.md) is shared by mapping, model checking, conformance and lifecycle maintenance. Review the routing and handoffs when the mapping inventory, preservation evidence or review status changes. The shared procedure owns the invitation and reuses its recorded status across handoffs for the same mapping version. Human participation requires explicit acceptance. A decline routes to autonomous review. The source anchor and handoff checks cover the declared policy. They do not validate a downstream abstraction or record a human decision.
+
+## Acquisition obligation preservation review (2026-12-02)
+
+All ten consuming entrypoints now explicitly invoke acquisition after reporting a required catalog gap and preserve pending obligations through the handoff. Acquisition returns a resolution or exact blocker for each obligation. Mathematical-tests distinguishes an inapplicable premise from absent catalog support; only the former justifies rejecting that law. Unresolved required obligations mean partial or blocked delivery, never completion through omission. Verification, explicit retention choices, conditional-continuation authorization and tooling-failure distinctions are unchanged.
+
+The implementing agent reviewed these clauses and handoffs; this is not independent review. The contract anchors obligation preservation and acquisition invocation, with source hashes for the reviewed edits. The existing finite encoding still checks continuation and admission decisions; it does not model the temporal invocation sequence, obligation coverage, or actual agent compliance. The worked missing-composition-test scenario is documentary guidance, not a measured skill-efficacy result.

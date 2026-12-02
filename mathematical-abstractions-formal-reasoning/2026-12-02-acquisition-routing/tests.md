@@ -1,0 +1,5 @@
+# Validation rationale and receipts
+
+Baseline: make check-skills passed (11 skills, 32 sources, 20 handoffs; 10 regression tests). Required post-change: make check-skills and make test-ai, retained under evidence/. These check reviewed anchors/hashes, links, finite decisions and existing retrieval/tooling regressions; they do not demonstrate actual future skill invocation by an agent. No new implementation-mirroring tests added for prose. Graph build/test-rdf/test-lean/test-assurance compiler pilot: N/A; no graph, Lean, checker or runner implementation changed.
+
+Post-change results on 2026-12-02: `make check-skills` passed (exit 0), and `make test-ai` passed (exit 0), including the ONTFS backend preflight and skill consistency, retrieval, assurance and evaluation-harness regressions. The optional actual-source Lean pilot was skipped because `CATALOG_TEST_ASSURANCE=1` was not selected. `git diff --check` passed. Receipts: [skill checks](evidence/check-skills.log) and [AI checks](evidence/test-ai.log). Reviewed four documentary gap-routing scenarios in consistency.md; no empirical agent-efficacy claim is made.

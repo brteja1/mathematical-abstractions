@@ -17,35 +17,35 @@
   ],
   "sourceHashes": {
     "AGENTS.md": "bc8ddc70ac2614454c3d78712f6a9762de81a7929ee4e343982fbcef3b756be4",
-    "ai/skills/abstraction-acquisition/SKILL.md": "a23578b77c3d64b316ada8dd7e47f9b4ba4ac4f1804c879d9cffb3b00fbb8d54",
+    "ai/skills/abstraction-acquisition/SKILL.md": "6ebd5782cdc1afdc775d40e0f3f5b15ad207cd34b824f55a3696c02b41182892",
     "ai/skills/abstraction-acquisition/references/acquisition.md": "38436d39f21e7812927d21663d5b5bc130760b70b7e5175729c82db76d7843c0",
     "ai/skills/abstraction-acquisition/references/watermark-example.md": "b85a125783c308ff0d9f0612e720845dffcb21038932604bc11c6ccb527a881e",
-    "ai/skills/abstraction-discovery/SKILL.md": "2fa4b6103e00e230dd1991b68a5b53d7eaa18f07c113e02fa2b7cc28e13a959c",
+    "ai/skills/abstraction-discovery/SKILL.md": "fd3927e69cc06bafcf8b4c33efa5a98dbb1902ddb5357ad5090eeacdda3816fe",
     "ai/skills/abstraction-discovery/references/discovery-guide.md": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
     "ai/skills/abstraction-discovery/references/metrics-example.md": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
-    "ai/skills/compositional-verification/SKILL.md": "895fb1c3ce7131c3aab72020741a35fcf60bd88932f5e7ecc7a01a9dd7ad6022",
-    "ai/skills/formal-model-checking/SKILL.md": "48b151203c133ed53b369477fea9240ec54f6bbd8a6c7ddf7448861fc6de7530",
+    "ai/skills/compositional-verification/SKILL.md": "81244cc0bac883830b40f5163fbf862b9a44437b9b666400e003503431ec18c7",
+    "ai/skills/formal-model-checking/SKILL.md": "3a21b29f45bf79a513314aa53aab28ab0464a3491544c55aa773a2d4312c0cc9",
     "ai/skills/formal-model-checking/references/backend-selection.md": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
     "ai/skills/formal-model-checking/references/mutex-tla-example.md": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
-    "ai/skills/implementation-conformance/SKILL.md": "062065467ffc7369eae212735025463e74fdddf6cc4ed3e03e09c726a1da61ef",
+    "ai/skills/implementation-conformance/SKILL.md": "326d2e0ec8982fef764bcf0a340f4236c636469f490378a4e2b0e6254ede09f7",
     "ai/skills/implementation-conformance/references/assurance-review.md": "aab81296abbced156880aa5a7297324b7961b469b51e12b9c37dfc7592521525",
-    "ai/skills/implementation-mapping/SKILL.md": "a4866dfe160c3b01d0559d0cfe66d0633b9ddb3d9c367efdc39182a26fac9fb3",
+    "ai/skills/implementation-mapping/SKILL.md": "62577d3a48c02a2a0f1626ab4aa4520ca5901e73370b7183a6828378aff04ab9",
     "ai/skills/implementation-mapping/assets/implementation-map.md": "7c2f5f99797d05fe117f54a50b8dbdc2f6b4c8298eb00512e102799f3a4007ab",
     "ai/skills/implementation-mapping/references/abstraction-review.md": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
     "ai/skills/implementation-mapping/references/stack-example.md": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
-    "ai/skills/implementation-refinement/SKILL.md": "3430e57558a884db752c8b7fb2885bded2861b8d32ac4a4f8c35c9a9dccebb01",
-    "ai/skills/mathematical-tests/SKILL.md": "7b1f030961282f135c2f090b860e312641a853c628ee5a3a6f4fe0107b4d8394",
+    "ai/skills/implementation-refinement/SKILL.md": "ad7fac9e130fb59bc4c4e209630677c6ef4771033a9f4ab3bb20717b16a99b79",
+    "ai/skills/mathematical-tests/SKILL.md": "66bf0ec217e464526ebe40ce39f7e5eb6914b9ffced14a396c3f086e3198f1aa",
     "ai/skills/mathematical-tests/references/catalog-lookup-log.md": "3cb61db38799fabb9bb8ecf3ea3bf731482d9c9dd9f9085c3bcf9e787a99c591",
-    "ai/skills/mathematical-tests/references/catalog-use.md": "48cf84c9883d2a9e4634874d2b3edf1c0a165eb5492a080f440ca754d3cafff5",
+    "ai/skills/mathematical-tests/references/catalog-use.md": "86995226fb9464cef706b7d96fdc995ae5563da350e67bad1996b3665ca0a413",
     "ai/skills/mathematical-tests/references/formulations.md": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
-    "ai/skills/requirements-formalization/SKILL.md": "f865477a66b1600089796433191133e7cf3f002cc6a376ada3d26516e9198655",
-    "ai/skills/spec-driven-development/SKILL.md": "3d32ee6cf240fd13ee47bbb219c94822a07fea64414fad5b6b1426113fafbbf4",
+    "ai/skills/requirements-formalization/SKILL.md": "454c59fd5372b77ddb852de2a1f9f22a38a0c17ca448e3199aebc9532eee6e5c",
+    "ai/skills/spec-driven-development/SKILL.md": "09472a98181cb0f52b6f46fc6f87cdf073b8d1432814a4effc61d63d406e6d5f",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
     "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
     "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
-    "ai/skills/specification-consistency/SKILL.md": "ca3e6de526fbaed92495e386db008cfab1db998436c78e56aa06bea18c847fae",
+    "ai/skills/specification-consistency/SKILL.md": "87115682922a17c8c6457c2a077929e28939f98446fb4cf3b135e1af4bbbe13f",
     "ai/skills/specification-consistency/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
     "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23"
   },
@@ -337,6 +337,14 @@
     "ABSTRACTION-REVIEW": {
       "source": "ai/skills/implementation-mapping/references/abstraction-review.md",
       "quote": "Conduct the human walkthrough only after explicit acceptance."
+    },
+    "GAP-PRESERVE": {
+      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "quote": "A catalog miss does not remove an in-scope obligation."
+    },
+    "GAP-INVOKE": {
+      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "quote": "After reporting a confirmed gap, read and invoke abstraction-acquisition as the next dependent workflow step."
     }
   },
   "handoffs": [

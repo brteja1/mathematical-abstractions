@@ -21,6 +21,8 @@ If the required abstraction or applicable operation, law or proof cannot be foun
 
 ## Establish the gap and acquire evidence
 
+Preserve the originating obligation IDs, intended conclusions and required evidence in the acquisition record. Missing catalog support leaves those conclusions pending and unsupported; it does not remove them from the original task. Return a resolution or an explicit blocker for each obligation to the originating skill. Do not treat acquisition failure as successful completion of a reduced task.
+
 Search the catalog by meaning, synonyms, notation and operation signatures; inspect likely matches and selected claims with the bounded tools. Follow necessary premises and resolve all fetch truncation. Reuse stable IDs and extend existing entries when appropriate. Neither prerequisites nor specialization links transfer axioms.
 
 Read [references/acquisition.md](references/acquisition.md) for source selection, construction, proof checks and persistence. Prefer the pinned Lean/Mathlib declarations, then consulted primary papers, standards, textbooks or official formal libraries. Download only relevant material, retain its locator/revision and license, and review it before reuse. Keep dependency pins unchanged. A trusted publisher or repository is a starting point, not proof that a source entails the selected statement.
