@@ -2733,6 +2733,103 @@
       "accessedOn": "2026-11-29",
       "path": "lean/Catalog/CategoryTheory.lean",
       "sourceRole": "local-lean-formulation"
+    },
+    {
+      "id": "urn:csabs:category/user-interface",
+      "type": "Category",
+      "label": "User interface design",
+      "parentCategory": "urn:csabs:category/behavior"
+    },
+    {
+      "id": "urn:csabs:source/css-box-ui-2024-rec",
+      "type": "Source",
+      "label": "W3C CSS Box Model Module Level 3, Recommendation 11 April 2024",
+      "url": "https://www.w3.org/TR/2024/REC-css-box-3-20240411/",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-box-layer-reference"
+    },
+    {
+      "id": "urn:csabs:source/dom-trees-ui-2026-12-02",
+      "type": "Source",
+      "label": "WHATWG DOM Standard, Trees",
+      "url": "https://dom.spec.whatwg.org/#trees",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-tree-primitives-for-adaptation"
+    },
+    {
+      "id": "urn:csabs:source/elm-sandbox-ui-2026-12-02",
+      "type": "Source",
+      "label": "Elm Guide: Buttons and the Elm Architecture",
+      "url": "https://guide.elm-lang.org/architecture/buttons.html",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-pure-ui-kernel-reference"
+    },
+    {
+      "id": "urn:csabs:source/fowler-gui-architectures-ui",
+      "type": "Source",
+      "label": "Martin Fowler: GUI Architectures (draft, 18 July 2006)",
+      "url": "https://martinfowler.com/eaaDev/uiArchs.html",
+      "sourceRole": "consulted-author-ui-pattern-analysis",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "id": "urn:csabs:source/fowler-passive-view-ui",
+      "type": "Source",
+      "label": "Martin Fowler: Passive View (18 July 2006)",
+      "url": "https://martinfowler.com/eaaDev/PassiveScreen.html",
+      "sourceRole": "consulted-author-pattern-definition",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "id": "urn:csabs:source/microsoft-mvvm-ui",
+      "type": "Source",
+      "label": "Microsoft .NET MAUI architecture: Model-View-ViewModel",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm",
+      "sourceRole": "consulted-official-pattern-reference",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "id": "urn:csabs:source/polynomial-mathlib-pinned",
+      "type": "Source",
+      "label": "Mathlib formal univariate polynomial implementation (pinned sources)",
+      "path": "lean/.lake/packages/mathlib/Mathlib/Algebra/Polynomial/Basic.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Algebra/Polynomial",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-mathematical-definition-and-proof-source",
+      "citation": "Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679; Basic.lean (Polynomial, ext_iff, coeff_zero/C/X/neg), Coeff.lean (coeff_add, coeff_mul), Eval/Defs.lean (eval, eval_eq_sum, eval_add, eval_mul); Apache-2.0."
+    },
+    {
+      "id": "urn:csabs:source/polynomial-ui-lean-formulations",
+      "type": "Source",
+      "label": "Local polynomial and UI mathematical models and proof witnesses",
+      "path": "lean/Catalog/PolynomialUI.lean",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "local-formulation-and-proof-source"
+    },
+    {
+      "id": "urn:csabs:source/ui-design-patterns-lean",
+      "type": "Source",
+      "label": "Local UI design-pattern models and proof witnesses",
+      "path": "lean/Catalog/UIDesignPatterns.lean",
+      "sourceRole": "constructed-formulation-and-proof-source",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "id": "urn:csabs:source/ui-nonnegative-real-mathlib",
+      "type": "Source",
+      "label": "Mathlib nonnegative real numbers, pinned definitions",
+      "path": "lean/.lake/packages/mathlib/Mathlib/Basic/NNReal/Defs.lean",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-exact-size-carrier-reference",
+      "citation": "Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679; NNReal subtype and ordered additive structure; Apache-2.0."
+    },
+    {
+      "id": "urn:csabs:source/ui-widget-inductive-model",
+      "type": "Source",
+      "label": "Local finite rose-tree datatype used for widget occurrences",
+      "path": "lean/Catalog/StructuredData.lean",
+      "accessedOn": "2026-12-02",
+      "sourceRole": "consulted-inductive-model-source"
     }
   ]
 }

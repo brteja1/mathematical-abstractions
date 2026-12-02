@@ -25,6 +25,7 @@ States evolve through an arbitrary relation labelled by actions; a chosen initia
 - [Lamport bakery lock protocol](LamportBakery.md) — `requiresConcept`
 - [Lock with compatible access modes](Lock.md) — `requiresConcept`
 - [Mealy deterministic finite sequential transducer](MealyTransducer.md) — `relatedConcept`
+- [Pure model–view–update UI kernel](ModelViewUpdate.md) — `specializationOf`
 - [Moore deterministic finite sequential transducer](MooreTransducer.md) — `relatedConcept`
 - [Nondeterministic finite automaton without epsilon moves](NFA.md) — `requiresConcept`
 - [Nondeterministic finite automaton without epsilon moves](NFA.md) — `specializationOf`

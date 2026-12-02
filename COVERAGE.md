@@ -177,6 +177,10 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | MinPlusSemiring | 5 | 6 | 0 | 1 | extensional-structural-definition |
 | ModalLogic | 1 | 2 | 2 | 3 | defined-structure |
 | Mode | 2 | 1 | 2 | 1 | defined-function |
+| ModelViewController | 6 | 1 | 0 | 2 | functional-role-composition |
+| ModelViewPresenter | 5 | 1 | 0 | 2 | functional-role-composition |
+| ModelViewUpdate | 5 | 1 | 0 | 2 | extensional-structural-definition |
+| ModelViewViewModel | 5 | 1 | 0 | 2 | functional-role-composition |
 | ModularInteger | 2 | 1 | 0 | 2 | defined-structure |
 | Monoid | 1 | 4 | 1 | 1 | axiomatic-structure |
 | MonotoneDataflow | 3 | 3 | 1 | 0 | extensional-structural-definition |
@@ -202,6 +206,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | Partition | 1 | 3 | 0 | 2 | defined-structure |
 | PigeonholePrinciple | 0 | 1 | 0 | 2 | defined-structure |
 | PointerProvenance | 2 | 2 | 1 | 0 | relational-structural-definition |
+| Polynomial | 8 | 1 | 0 | 2 | extensional-structural-definition |
 | PowerSet | 1 | 1 | 1 | 2 | defined-structure |
 | PredicateLogic | 3 | 5 | 2 | 3 | defined-structure |
 | PredicatedVectorSemantics | 3 | 2 | 1 | 0 | relational-structural-definition |
@@ -292,6 +297,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | Trie | 3 | 4 | 1 | 1 | extensional-structural-definition |
 | TuringMachine | 3 | 4 | 1 | 3 | defined-structure |
 | TypedEdgeSchema | 3 | 2 | 1 | 6 | defined-structure |
+| UILayoutBox | 5 | 1 | 0 | 2 | extensional-structural-definition |
 | UniquelyDecodableCode | 2 | 1 | 0 | 2 | extensional-structural-definition |
 | UnitType | 1 | 1 | 0 | 2 | extensional-type-theory |
 | VHDLGenericElaboration | 4 | 3 | 2 | 0 | extensional-structural-definition |
@@ -301,7 +307,8 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | WeakestPrecondition | 1 | 1 | 1 | 1 | defined-structure |
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
+| WidgetTree | 3 | 1 | 0 | 1 | extensional-structural-definition |
 
-297 of 297 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+304 of 304 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

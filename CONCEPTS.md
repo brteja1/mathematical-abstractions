@@ -16,6 +16,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Mathematical integers](concepts/Integer.md)
   - [Min-plus semiring (tropical semiring, min convention)](concepts/MinPlusSemiring.md)
   - [Monoid](concepts/Monoid.md)
+  - [Formal univariate polynomial over a commutative ring](concepts/Polynomial.md)
   - [Unital ring (convention stated)](concepts/Ring.md)
   - [Semigroup](concepts/Semigroup.md)
   - [Semiring](concepts/Semiring.md)
@@ -44,11 +45,19 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Linear temporal logic on infinite discrete traces](concepts/LinearTemporalLogic.md)
   - [Mealy deterministic finite sequential transducer](concepts/MealyTransducer.md)
   - [Classical propositional modal logic K](concepts/ModalLogic.md)
+  - [Pure model–view–update UI kernel](concepts/ModelViewUpdate.md)
   - [Moore deterministic finite sequential transducer](concepts/MooreTransducer.md)
   - [Nondeterministic finite automaton without epsilon moves](concepts/NFA.md)
   - [Simulation](concepts/Simulation.md)
   - [Strong finite partial-trace equivalence](concepts/TraceEquivalence.md)
   - [Transition System](concepts/TransitionSystem.md)
+  - **User interface design**
+    - [Model–view–controller (synchronous observation profile)](concepts/ModelViewController.md)
+    - [Model–view–presenter (passive-view profile)](concepts/ModelViewPresenter.md)
+    - [Pure model–view–update UI kernel](concepts/ModelViewUpdate.md)
+    - [Model–view–viewmodel (one-way binding profile)](concepts/ModelViewViewModel.md)
+    - [UI layout box with nonnegative spacing](concepts/UILayoutBox.md)
+    - [Finite ordered widget composition tree](concepts/WidgetTree.md)
 - **Category theory**
   - [Category (objects and morphisms)](concepts/Category.md)
   - [Covariant functor](concepts/Functor.md)
@@ -134,11 +143,13 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
     - [Finite ordered rose tree](concepts/RoseTree.md)
     - [Finite single-parent rooted forest](concepts/SingleParentForest.md)
     - [Finite prefix dictionary](concepts/Trie.md)
+    - [Finite ordered widget composition tree](concepts/WidgetTree.md)
 - **Geometry and manifolds**
   - [Euclidean lattice (discrete integer-span lattice)](concepts/EuclideanLattice.md)
   - [Topological manifold (fixed dimension, without boundary)](concepts/Manifold.md)
   - [Smooth manifold (C∞, without boundary)](concepts/SmoothManifold.md)
   - [Tensor of specified valence on a finite-dimensional vector space](concepts/Tensor.md)
+  - [UI layout box with nonnegative spacing](concepts/UILayoutBox.md)
 - **Graph theory**
   - [Finite acyclic undirected graph (forest)](concepts/AcyclicGraph.md)
   - [Bayesian network (finite discrete variables)](concepts/BayesianNetwork.md)
@@ -292,6 +303,10 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Hoare Triple](concepts/HoareTriple.md)
   - [Action-labelled transition system with initial states](concepts/LabelledTransitionSystem.md)
   - [Loop Invariant](concepts/LoopInvariant.md)
+  - [Model–view–controller (synchronous observation profile)](concepts/ModelViewController.md)
+  - [Model–view–presenter (passive-view profile)](concepts/ModelViewPresenter.md)
+  - [Pure model–view–update UI kernel](concepts/ModelViewUpdate.md)
+  - [Model–view–viewmodel (one-way binding profile)](concepts/ModelViewViewModel.md)
   - [Partial function](concepts/PartialFunction.md)
   - [Abstract rewrite system](concepts/RewriteSystem.md)
   - [Simulation](concepts/Simulation.md)
@@ -598,6 +613,10 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Min-plus semiring (tropical semiring, min convention)](concepts/MinPlusSemiring.md) | Algebra, Order and fixed points |
 | [Classical propositional modal logic K](concepts/ModalLogic.md) | Logic and proof, Behavior and transition systems |
 | [Empirical mode set (all observed frequency maximizers)](concepts/Mode.md) | Statistics → Descriptive statistics |
+| [Model–view–controller (synchronous observation profile)](concepts/ModelViewController.md) | Behavior and transition systems → User interface design, Programming-language semantics |
+| [Model–view–presenter (passive-view profile)](concepts/ModelViewPresenter.md) | Behavior and transition systems → User interface design, Programming-language semantics |
+| [Pure model–view–update UI kernel](concepts/ModelViewUpdate.md) | Behavior and transition systems → User interface design, Behavior and transition systems, Programming-language semantics |
+| [Model–view–viewmodel (one-way binding profile)](concepts/ModelViewViewModel.md) | Behavior and transition systems → User interface design, Programming-language semantics |
 | [Modular Integer](concepts/ModularInteger.md) | Numeric computation |
 | [Monoid](concepts/Monoid.md) | Algebra |
 | [Monotone dataflow framework (forward join profile)](concepts/MonotoneDataflow.md) | Programming-language semantics → Compiler transformations, Order and fixed points |
@@ -623,6 +642,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Partition of a set](concepts/Partition.md) | Set theory and foundations |
 | [Pigeonhole Principle](concepts/PigeonholePrinciple.md) | Counting and induction |
 | [Allocation-associated pointer provenance and lifetime](concepts/PointerProvenance.md) | Programming-language semantics → Compiler transformations |
+| [Formal univariate polynomial over a commutative ring](concepts/Polynomial.md) | Algebra |
 | [Power set](concepts/PowerSet.md) | Set theory and foundations |
 | [Predicate Logic](concepts/PredicateLogic.md) | Logic and proof |
 | [Lane-indexed vector execution and inactive-lane policy](concepts/PredicatedVectorSemantics.md) | Programming-language semantics → Compiler transformations |
@@ -713,6 +733,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Finite prefix dictionary](concepts/Trie.md) | Data structures → Tree structures, Data structures → Sets and mappings |
 | [Deterministic one-tape Turing machine](concepts/TuringMachine.md) | Languages and computation, Programming-language semantics |
 | [Typed-edge schema with incidence cardinalities](concepts/TypedEdgeSchema.md) | Relational data modelling |
+| [UI layout box with nonnegative spacing](concepts/UILayoutBox.md) | Behavior and transition systems → User interface design, Geometry and manifolds |
 | [Uniquely decodable binary source code](concepts/UniquelyDecodableCode.md) | Information theory → Coding theory → Source coding |
 | [Unit type](concepts/UnitType.md) | Types and semantics |
 | [VHDL generic elaboration and static structural generation](concepts/VHDLGenericElaboration.md) | Programming-language semantics → Generic programming → VHDL generics |
@@ -722,3 +743,4 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Weakest Precondition](concepts/WeakestPrecondition.md) | Programming-language semantics |
 | [Finite real-weighted directed multigraph](concepts/WeightedDirectedGraph.md) | Graph theory |
 | [Well Founded Relation](concepts/WellFoundedRelation.md) | Order and fixed points |
+| [Finite ordered widget composition tree](concepts/WidgetTree.md) | Behavior and transition systems → User interface design, Data structures → Tree structures |

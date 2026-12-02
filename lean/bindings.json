@@ -6418,6 +6418,290 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    "urn:csabs:concept/ModelViewUpdate": {
+      "kind": "model",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.ModelViewUpdate",
+      "mapping": "S is state, Msg message, V view observation; initial, update and view are actual total functions with Lean equality.",
+      "limitations": "Pure deterministic kernel only; no framework runtime, view-to-DOM correspondence, effects, scheduling or event-delivery proof.",
+      "catalogHash": "68dc586a76b3aca8fa49a0ac16a07f80fedef17d222d6bdcb8dec2bf148dc92f",
+      "scope": "model"
+    },
+    "urn:csabs:concept/Polynomial": {
+      "kind": "model",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.PolynomialModel",
+      "mapping": "R ↦ Polynomial R under CommRing R; coefficients indexed by ℕ, equality is Lean equality, arithmetic and evaluation are Mathlib operations.",
+      "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
+      "catalogHash": "f5c78dff2822c6de3ebc4a56c2bfbc6f51268f7c5d37c1ff5397b98bbeb2ce8f",
+      "scope": "model"
+    },
+    "urn:csabs:concept/UILayoutBox": {
+      "kind": "model",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.UILayoutBox",
+      "mapping": "A box has horizontal and vertical UIBoxAxis; each of seven fields is NNReal. Derived size functions are exact successive sums.",
+      "limitations": "Exact nonnegative used-size profile only; no negative margins, positioning, margin collapse, browser algorithm or rounding guarantees.",
+      "catalogHash": "d7036b64e382584d61c3acae159de9fea5f056451443877f6c2daf7003435651",
+      "scope": "model"
+    },
+    "urn:csabs:concept/WidgetTree": {
+      "kind": "model",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.WidgetTree",
+      "mapping": "WidgetTree W abbreviates the existing inductive RoseTree W. Constructor, root and children retain their parent definitions; equality is structural.",
+      "limitations": "Structural descriptor occurrences only. No DOM identity, layout, traversal API, events, rendering or mutable graph proof.",
+      "catalogHash": "b929a64ca2e299d43dcf342a8740cde6e088a4efda536466ef6d1d012715987b",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ModelViewUpdate-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.mvu_basis",
+      "mapping": "run recursively consumes List Msg; step s m t is equality to update m s, proving totality and determinism.",
+      "limitations": "Pure deterministic kernel only; no framework runtime, view-to-DOM correspondence, effects, scheduling or event-delivery proof.",
+      "catalogHash": "a1d7c49afc2adedff9c48b16b2abe441675299ff5c72bef79cb7bbb453571038",
+      "expectedType": "∀ {S : Type u} {Msg : Type v} {V : Type w} (ui : Catalog.ModelViewUpdate S Msg V), (∀ s, ui.run s [] = s) ∧\n    (∀ s m ms, ui.run s (m :: ms) = ui.run (ui.update m s) ms) ∧\n    (∀ s m, ∃! t, ui.step s m t)",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewUpdate-basis": "Run equations and unique successor are proved for function-based fields without assuming any target law."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/ModelViewUpdate-run-append": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.mvu_run_append",
+      "mapping": "Finite list concatenation corresponds to executing the first list then the second; structural induction on xs.",
+      "limitations": "Pure deterministic kernel only; no framework runtime, view-to-DOM correspondence, effects, scheduling or event-delivery proof.",
+      "catalogHash": "92c2c7436c170595f7b3b66604fa5e3091ee18f6b6272405a0ee51abe0f5c159",
+      "expectedType": "∀ {S : Type u} {Msg : Type v} {V : Type w} (ui : Catalog.ModelViewUpdate S Msg V) (s : S) (xs ys : List Msg), ui.run s (xs ++ ys) = ui.run (ui.run s xs) ys",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewUpdate-basis": "Use the nil/cons recursive definitions; generalize the intermediate state in list induction."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/Polynomial-evaluation-homomorphism": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.polynomial_eval_hom",
+      "mapping": "Evaluation is Polynomial.eval; CommRing R supplies the hypotheses for the library evaluation homomorphism.",
+      "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
+      "catalogHash": "624cd7ffca72eeeac2596ce0b0af025edaed523b9c14cf22dfad2cc3b0f8c6f7",
+      "expectedType": "∀ {R : Type u} [CommRing R] (p q : Polynomial R) (x : R), (p + q).eval x = p.eval x + q.eval x ∧\n    (p * q).eval x = p.eval x * q.eval x",
+      "premiseMapping": {
+        "urn:csabs:axiom/Polynomial-basis": "Finite sum evaluation and coefficient operations fixed by the basis; implemented by Polynomial.eval_add and Polynomial.eval_mul."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/Polynomial-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.polynomial_basis",
+      "mapping": "All equations in Polynomial-basis are proved obligations of the finite-support Mathlib carrier, not assumed law fields.",
+      "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
+      "catalogHash": "77c407c21fc812ae4ff25d64b87a0500d13a86f033d63a149e1985c2403dfdf4",
+      "expectedType": "∀ {R : Type u} [CommRing R], (∀ p q : Polynomial R, p = q ↔ ∀ n, p.coeff n = q.coeff n) ∧\n    (∀ n, (0 : Polynomial R).coeff n = 0) ∧\n    (∀ (a : R) n, (Polynomial.C a).coeff n = if n = 0 then a else 0) ∧\n    (∀ n, (Polynomial.X : Polynomial R).coeff n = if 1 = n then 1 else 0) ∧\n    (∀ (p q : Polynomial R) n, (p + q).coeff n = p.coeff n + q.coeff n) ∧\n    (∀ (p : Polynomial R) n, (-p).coeff n = -p.coeff n) ∧\n    (∀ (p q : Polynomial R) n, (p * q).coeff n =\n      ∑ ij ∈ Finset.antidiagonal n, p.coeff ij.1 * q.coeff ij.2) ∧\n    (∀ (p : Polynomial R) x, p.eval x = p.sum fun n a => a * x ^ n)",
+      "premiseMapping": {
+        "urn:csabs:axiom/Polynomial-basis": "Obligation discharged by Polynomial.ext_iff, coeff_zero/C/X/add/neg/mul and eval_eq_sum, as a single conjunction; carrier finite support is structural."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/UILayoutBox-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.ui_box_basis",
+      "mapping": "Each primitive field is an actual NNReal; each of the three functions is the selected sum, hence equations hold by reduction.",
+      "limitations": "Exact nonnegative used-size profile only; no negative margins, positioning, margin collapse, browser algorithm or rounding guarantees.",
+      "catalogHash": "e57387ecce6bc74f9808bab51408961f7e9ef18ee2e35c253c4a7eef4a29b16f",
+      "expectedType": "∀ (a : Catalog.UIBoxAxis), a.paddingSize = a.content + a.padBefore + a.padAfter ∧\n    a.borderSize = a.paddingSize + a.borderBefore + a.borderAfter ∧\n    a.outerSize = a.borderSize + a.marginBefore + a.marginAfter",
+      "premiseMapping": {
+        "urn:csabs:axiom/UILayoutBox-basis": "The three layer equations are proved, not assumed; the carrier is a pair of actual seven-field NNReal records."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/UILayoutBox-nested-sizes": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.ui_box_nested",
+      "mapping": "Order is NNReal order; each stage adds two nonnegative values, so transitivity gives all three inequalities.",
+      "limitations": "Exact nonnegative used-size profile only; no negative margins, positioning, margin collapse, browser algorithm or rounding guarantees.",
+      "catalogHash": "1ad1e64870a8689995ccf30a3bc06e06b302d30af0af9276f5fcdee75968a592",
+      "expectedType": "∀ (a : Catalog.UIBoxAxis), a.content ≤ a.paddingSize ∧ a.paddingSize ≤ a.borderSize ∧\n    a.borderSize ≤ a.outerSize",
+      "premiseMapping": {
+        "urn:csabs:axiom/UILayoutBox-basis": "Use the three defining sums and NNReal nonnegativity; no positioning or rectangle-containment claim."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/WidgetTree-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.PolynomialUI",
+      "symbol": "Catalog.widget_basis",
+      "mapping": "Widget descriptors become RoseTree labels; constructor equations by reduction/cases and datatype injectivity.",
+      "limitations": "Structural descriptor occurrences only. No DOM identity, layout, traversal API, events, rendering or mutable graph proof.",
+      "catalogHash": "573f559e29a271d9df2be074858ef2dc1460593a8a5964ba73cff868de6e7dc5",
+      "expectedType": "∀ {W : Type u}, (∀ (w : W) cs, (Catalog.RoseTree.node w cs).root = w) ∧\n    (∀ (w : W) cs, (Catalog.RoseTree.node w cs).children = cs) ∧\n    (∀ t : Catalog.WidgetTree W, Catalog.RoseTree.node t.root t.children = t) ∧\n    (∀ (w z : W) cs ds, Catalog.RoseTree.node w cs = Catalog.RoseTree.node z ds ↔ w = z ∧ cs = ds)",
+      "premiseMapping": {
+        "urn:csabs:axiom/WidgetTree-basis": "All four displayed constructor/observation equations are proved; finite least-datatype carrier supplied by RoseTree."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/ModelViewController": {
+      "kind": "model",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.ModelViewController",
+      "mapping": "control:E×M→A; change:A×M→M; observe:M→V; Lean equality on carriers and total function application; initial supplies inhabited state.",
+      "limitations": "Identity equality and pure total functions. M and V inhabited via initial and observe; E or A can be empty only when function types admit it. Arbitrary sequential events; no observer delivery, threads, widget mutation, HTTP MVC routing or framework refinement. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "1281e9b261ce6d3246795bd9c6caeb8b5d60eade39bbd8ecc7945000b06f6982",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ModelViewController-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvc_basis",
+      "mapping": "control:E×M→A; change:A×M→M; observe:M→V; Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields.",
+      "limitations": "Identity equality and pure total functions. M and V inhabited via initial and observe; E or A can be empty only when function types admit it. Arbitrary sequential events; no observer delivery, threads, widget mutation, HTTP MVC routing or framework refinement. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "cddf2ac39f7043bc44ecdb74989d0c866b866594f584858e2d96e595ef28a2e7",
+      "expectedType": "∀ {M : Type u} {E : Type v} {A : Type w} {V : Type z} (ui : Catalog.ModelViewController M E A V), (∀ e m, ui.next e m = ui.change (ui.control e m) m) ∧ (∀ e m, ui.step e m = (ui.next e m, ui.observe (ui.next e m)))",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewController-basis": "Selected defining composition is discharged by actual function/product definitions; Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/ModelViewController-observational-law": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvc_action_equivalence",
+      "mapping": "control:E×M→A; change:A×M→M; observe:M→V; Substitute equal actions into change, then into observe and the output pair.",
+      "limitations": "Identity equality and pure total functions. M and V inhabited via initial and observe; E or A can be empty only when function types admit it. Arbitrary sequential events; no observer delivery, threads, widget mutation, HTTP MVC routing or framework refinement. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "7408dd11c195a3a39eea67f0e074f5c300db5c27438bcfb5a07a6e77dc016057",
+      "expectedType": "∀ {M : Type u} {E : Type v} {A : Type w} {V : Type z} (ui : Catalog.ModelViewController M E A V) (e f : E) (m : M), ui.control e m = ui.control f m → ui.step e m = ui.step f m",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewController-basis": "Selected defining composition is discharged by actual function/product definitions; Substitute equal actions into change, then into observe and the output pair."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/ModelViewPresenter": {
+      "kind": "model",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.ModelViewPresenter",
+      "mapping": "present:E×I×M→M×D; view=(i,d); Lean equality on carriers and total function application; initial supplies inhabited state.",
+      "limitations": "Identity equality, pure total sequential calls; complete-refresh passive view only. M inhabited by initial; I or D may be empty, giving no view states. Input and display are disjoint components by construction. No automatic model-view observation, callbacks, async requests, supervising-controller variant or widget implementation. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "758058ab7bcdde75c750d76a54c4c8956c687093466619a15c2e7c34f8adc5fe",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ModelViewPresenter-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvp_basis",
+      "mapping": "present:E×I×M→M×D; view=(i,d); Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields.",
+      "limitations": "Identity equality, pure total sequential calls; complete-refresh passive view only. M inhabited by initial; I or D may be empty, giving no view states. Input and display are disjoint components by construction. No automatic model-view observation, callbacks, async requests, supervising-controller variant or widget implementation. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "c1d6e0d4453f3366b40882a321afa5b8264cb38d7c5315c0462c96170e4658b0",
+      "expectedType": "∀ {M : Type u} {E : Type v} {I : Type w} {D : Type z} (ui : Catalog.ModelViewPresenter M E I D), ∀ e m i d, ui.step e m (i, d) = ((ui.present e i m).1, (i, (ui.present e i m).2))",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewPresenter-basis": "Selected defining composition is discharged by actual function/product definitions; Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/ModelViewPresenter-observational-law": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvp_input_preservation",
+      "mapping": "present:E×I×M→M×D; view=(i,d); Both projections reduce from the product constructor; no external view-law assumption is required.",
+      "limitations": "Identity equality, pure total sequential calls; complete-refresh passive view only. M inhabited by initial; I or D may be empty, giving no view states. Input and display are disjoint components by construction. No automatic model-view observation, callbacks, async requests, supervising-controller variant or widget implementation. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "4b471b27790b614b0dc76180cbecf72d7e5cca925c038c51e0dee4c6a5b9c1db",
+      "expectedType": "∀ {M : Type u} {E : Type v} {I : Type w} {D : Type z} (ui : Catalog.ModelViewPresenter M E I D) (e : E) (m : M) (view : I × D), (ui.step e m view).2.1 = view.1 ∧ (ui.step e m view).2.2 = (ui.present e view.1 m).2",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewPresenter-basis": "Selected defining composition is discharged by actual function/product definitions; Both projections reduce from the product constructor; no external view-law assumption is required."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/ModelViewViewModel": {
+      "kind": "model",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.ModelViewViewModel",
+      "mapping": "s∈M×P; command:C×(M×P)→M×P; properties:M×P→B; render:B→V; Lean equality on carriers and total function application; initial supplies inhabited state.",
+      "limitations": "Identity equality, pure total sequential commands and synchronous settled one-way binding. M,P,B inhabited via initial and properties. C or V may be empty when the required functions admit it. No two-way binding, change-notification timing, reentrancy, observable collections, effects, lifecycle or framework implementation proof. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "2e305fd9c893ac9a15ba676e91f372cd5b9d9b06b0631c2aef1d7ef39743453e",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ModelViewViewModel-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvvm_basis",
+      "mapping": "s∈M×P; command:C×(M×P)→M×P; properties:M×P→B; render:B→V; Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields.",
+      "limitations": "Identity equality, pure total sequential commands and synchronous settled one-way binding. M,P,B inhabited via initial and properties. C or V may be empty when the required functions admit it. No two-way binding, change-notification timing, reentrancy, observable collections, effects, lifecycle or framework implementation proof. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "1823a824516b720249de73b937a12528f228287aaff3648fe6d09335b4b25fcf",
+      "expectedType": "∀ {M : Type u} {P : Type v} {C : Type w} {B : Type z} {V : Type _} (ui : Catalog.ModelViewViewModel M P C B) (render : B → V), ∀ c s, ui.step render c s = (ui.command c s, render (ui.properties (ui.command c s)))",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewViewModel-basis": "Selected defining composition is discharged by actual function/product definitions; Concrete structure fields are functions, and all displayed step equations hold by reduction; no target laws assumed as fields."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/ModelViewViewModel-observational-law": {
+      "kind": "witness",
+      "module": "Catalog.UIDesignPatterns",
+      "symbol": "Catalog.mvvm_binding_extensionality",
+      "mapping": "s∈M×P; command:C×(M×P)→M×P; properties:M×P→B; render:B→V; Apply congruence of the renderer to the assumed property equality; this is observational equality only.",
+      "limitations": "Identity equality, pure total sequential commands and synchronous settled one-way binding. M,P,B inhabited via initial and properties. C or V may be empty when the required functions admit it. No two-way binding, change-notification timing, reentrancy, observable collections, effects, lifecycle or framework implementation proof. No enforcement of architectural source-code dependency directions is proved.",
+      "catalogHash": "d303bfad8c8cc576caf06d355f1a18add9ab99082df655617d48933dc2c132ac",
+      "expectedType": "∀ {M : Type u} {P : Type v} {C : Type w} {B : Type z} {V : Type _} (ui : Catalog.ModelViewViewModel M P C B) (render : B → V) (s t : M × P), ui.properties s = ui.properties t → render (ui.properties s) = render (ui.properties t)",
+      "premiseMapping": {
+        "urn:csabs:axiom/ModelViewViewModel-basis": "Selected defining composition is discharged by actual function/product definitions; Apply congruence of the renderer to the assumed property equality; this is observational equality only."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
     }
   }
 }

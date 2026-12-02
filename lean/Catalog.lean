@@ -67,3 +67,7 @@ public import Catalog.ExtensionProfiles
 
 public import Catalog.TranslationRefinement
 public import Catalog.CategoryTheory
+
+public import Catalog.PolynomialUI
+
+public import Catalog.UIDesignPatterns
