@@ -20,6 +20,8 @@ An exactly normalized nonnegative mass function with finite support on a value c
 - [Finite single-letter distortion measure](DistortionMeasure.md) — `requiresConcept`
 - [Learning with errors (finite modular distribution profile)](LWE.md) — `requiresConcept`
 - [Empirical mode set (all observed frequency maximizers)](Mode.md) — `relatedConcept`
+- [Multinomial count distribution](MultinomialDistribution.md) — `specializationOf`
+- [Closed finite probability simplex](ProbabilitySimplex.md) — `specializationOf`
 - [Relative entropy (finite Kullback–Leibler divergence)](RelativeEntropy.md) — `requiresConcept`
 - [Short integer solution problem (Euclidean norm profile)](SIS.md) — `requiresConcept`
 - [Shannon entropy (finite discrete profile)](ShannonEntropy.md) — `requiresConcept`

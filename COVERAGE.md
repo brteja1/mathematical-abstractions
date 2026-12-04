@@ -187,7 +187,10 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | MonotoneFunction | 1 | 1 | 1 | 1 | defined-structure |
 | MooreTransducer | 4 | 1 | 2 | 4 | defined-structure |
 | Multimap | 3 | 3 | 1 | 1 | extensional-structural-definition |
-| Multiset | 5 | 3 | 1 | 1 | defined-structure |
+| MultinomialCoefficient | 1 | 1 | 0 | 2 | extensional-structural-definition |
+| MultinomialDistribution | 1 | 1 | 0 | 1 | extensional-structural-definition |
+| Multiset | 5 | 3 | 1 | 2 | defined-structure |
+| MultivariatePolynomial | 8 | 1 | 0 | 2 | extensional-structural-definition |
 | Mutex | 4 | 4 | 1 | 1 | operational-state-machine-definition |
 | MutualInformation | 2 | 1 | 0 | 2 | extensional-structural-definition |
 | NFA | 2 | 2 | 2 | 2 | defined-structure |
@@ -213,6 +216,7 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | PrefixFreeCode | 1 | 1 | 0 | 3 | extensional-structural-definition |
 | Preorder | 1 | 2 | 1 | 1 | defined-structure |
 | PriorityQueue | 3 | 3 | 1 | 1 | defined-structure |
+| ProbabilitySimplex | 2 | 1 | 0 | 1 | extensional-structural-definition |
 | ProbabilitySpace | 1 | 1 | 0 | 2 | defined-structure |
 | ProductType | 4 | 4 | 1 | 2 | extensional-type-theory |
 | PropertyGraph | 3 | 3 | 1 | 1 | extensional-structural-definition |
@@ -304,11 +308,12 @@ Generated from the ONTFS projection with SPARQL by `make coverage-report`. Count
 | VHDLGenericInterface | 2 | 3 | 2 | 0 | extensional-structural-definition |
 | VectorSpace | 3 | 3 | 0 | 1 | defined-structure |
 | VerdictCoverage | 4 | 1 | 2 | 2 | defined-structure |
+| WeakComposition | 2 | 1 | 0 | 1 | extensional-structural-definition |
 | WeakestPrecondition | 1 | 1 | 1 | 1 | defined-structure |
 | WeightedDirectedGraph | 3 | 2 | 1 | 1 | extensional-structural-definition |
 | WellFoundedRelation | 1 | 1 | 1 | 1 | defined-structure |
 | WidgetTree | 3 | 1 | 0 | 1 | extensional-structural-definition |
 
-304 of 304 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
+309 of 309 current entries document their basis. PigeonholePrinciple and StructuralInduction introduce theorem/proof schemas rather than primitive value operations; this is explicitly recorded.
 
 Use `ruleRole` to distinguish foundational axioms, structure constraints, and defining equations. Use `basisScope` for interface boundaries. Alternate language policies, intensional equality, IEEE payload/trap details, and formal proof artifacts require further formalization.

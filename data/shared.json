@@ -2830,6 +2830,47 @@
       "path": "lean/Catalog/StructuredData.lean",
       "accessedOn": "2026-12-02",
       "sourceRole": "consulted-inductive-model-source"
+    },
+    {
+      "id": "urn:csabs:source/multinomial-mathlib-pinned",
+      "type": "Source",
+      "label": "Mathlib pinned multinomial coefficient and expansion",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Nat/Choose/Multinomial.lean",
+      "accessedOn": "2026-12-04",
+      "sourceRole": "consulted-definition-and-theorem-reference"
+    },
+    {
+      "id": "urn:csabs:source/multivariate-polynomial-mathlib-pinned",
+      "type": "Source",
+      "label": "Mathlib pinned multivariate polynomial coefficient and evaluation presentation",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Algebra/MvPolynomial/Basic.lean",
+      "citation": "Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, Algebra/MvPolynomial/Basic.lean and Algebra/MvPolynomial/Eval.lean",
+      "accessedOn": "2026-12-04",
+      "sourceRole": "consulted-definition-and-theorem-reference"
+    },
+    {
+      "id": "urn:csabs:source/weak-composition-mathlib-pinned",
+      "type": "Source",
+      "label": "Mathlib pinned finite function antidiagonals",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Algebra/Order/Antidiag/Pi.lean",
+      "accessedOn": "2026-12-04",
+      "sourceRole": "consulted-definition-and-theorem-reference"
+    },
+    {
+      "id": "urn:csabs:source/multinomial-chen-stat512",
+      "type": "Source",
+      "label": "Yen-Chi Chen, STAT 512 Lecture 7: Multinomial distribution",
+      "url": "https://faculty.washington.edu/yenchic/20A_stat512/Lec7_Multinomial.html",
+      "accessedOn": "2026-12-04",
+      "sourceRole": "consulted-mathematical-reference"
+    },
+    {
+      "id": "urn:csabs:source/multinomial-lean-formulations",
+      "type": "Source",
+      "label": "Local multinomial models and compiled basis witnesses",
+      "path": "lean/Catalog/Multinomial.lean",
+      "accessedOn": "2026-12-04",
+      "sourceRole": "local-formulation-and-proof-source"
     }
   ]
 }

@@ -71,3 +71,4 @@ public import Catalog.CategoryTheory
 public import Catalog.PolynomialUI
 
 public import Catalog.UIDesignPatterns
+public import Catalog.Multinomial

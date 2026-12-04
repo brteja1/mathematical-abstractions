@@ -16,11 +16,14 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Mathematical integers](concepts/Integer.md)
   - [Min-plus semiring (tropical semiring, min convention)](concepts/MinPlusSemiring.md)
   - [Monoid](concepts/Monoid.md)
+  - [Multinomial coefficient of a labelled count vector](concepts/MultinomialCoefficient.md)
+  - [Formal multivariate polynomial over a commutative ring](concepts/MultivariatePolynomial.md)
   - [Formal univariate polynomial over a commutative ring](concepts/Polynomial.md)
   - [Unital ring (convention stated)](concepts/Ring.md)
   - [Semigroup](concepts/Semigroup.md)
   - [Semiring](concepts/Semiring.md)
   - [Vector space over a field](concepts/VectorSpace.md)
+  - [Labelled weak composition of a natural total](concepts/WeakComposition.md)
   - **Linear and multilinear algebra**
     - [Euclidean lattice (discrete integer-span lattice)](concepts/EuclideanLattice.md)
     - [Linear map](concepts/LinearMap.md)
@@ -147,6 +150,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 - **Geometry and manifolds**
   - [Euclidean lattice (discrete integer-span lattice)](concepts/EuclideanLattice.md)
   - [Topological manifold (fixed dimension, without boundary)](concepts/Manifold.md)
+  - [Closed finite probability simplex](concepts/ProbabilitySimplex.md)
   - [Smooth manifold (C∞, without boundary)](concepts/SmoothManifold.md)
   - [Tensor of specified valence on a finite-dimensional vector space](concepts/Tensor.md)
   - [UI layout box with nonnegative spacing](concepts/UILayoutBox.md)
@@ -280,10 +284,14 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
   - [Finitely supported probability distribution](concepts/FiniteDistribution.md)
   - [Markov chain (finite-state, discrete-time, time-homogeneous)](concepts/MarkovChain.md)
   - [Martingale (discrete-time real-valued)](concepts/Martingale.md)
+  - [Multinomial coefficient of a labelled count vector](concepts/MultinomialCoefficient.md)
+  - [Multinomial count distribution](concepts/MultinomialDistribution.md)
+  - [Closed finite probability simplex](concepts/ProbabilitySimplex.md)
   - [Probability space (normalized measure)](concepts/ProbabilitySpace.md)
   - [Random variable (measurable random element)](concepts/RandomVariable.md)
   - [Stochastic process (measurable random family)](concepts/StochasticProcess.md)
   - [Stopping time (discrete time, possibly infinite)](concepts/StoppingTime.md)
+  - [Labelled weak composition of a natural total](concepts/WeakComposition.md)
   - **Stochastic processes**
     - [Adapted stochastic process](concepts/AdaptedProcess.md)
     - [Filtration (increasing sub-sigma-algebras)](concepts/Filtration.md)
@@ -623,7 +631,10 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Monotone Function](concepts/MonotoneFunction.md) | Order and fixed points |
 | [Moore deterministic finite sequential transducer](concepts/MooreTransducer.md) | Behavior and transition systems |
 | [Finite set-valued multimap](concepts/Multimap.md) | Data structures → Sets and mappings |
+| [Multinomial coefficient of a labelled count vector](concepts/MultinomialCoefficient.md) | Algebra, Probability and stochastic models |
+| [Multinomial count distribution](concepts/MultinomialDistribution.md) | Probability and stochastic models |
 | [Multiset](concepts/Multiset.md) | Data structures → Sets and mappings |
+| [Formal multivariate polynomial over a commutative ring](concepts/MultivariatePolynomial.md) | Algebra |
 | [Mutex (non-reentrant mutual-exclusion lock)](concepts/Mutex.md) | Concurrency and distributed systems → Synchronization → Locks |
 | [Mutual information (finite discrete profile)](concepts/MutualInformation.md) | Information theory |
 | [Nondeterministic finite automaton without epsilon moves](concepts/NFA.md) | Languages and computation, Behavior and transition systems |
@@ -649,6 +660,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [Prefix-free binary source code](concepts/PrefixFreeCode.md) | Information theory → Coding theory → Source coding |
 | [Preorder](concepts/Preorder.md) | Order and fixed points |
 | [Priority Queue](concepts/PriorityQueue.md) | Data structures → Priority collections |
+| [Closed finite probability simplex](concepts/ProbabilitySimplex.md) | Probability and stochastic models, Geometry and manifolds |
 | [Probability space (normalized measure)](concepts/ProbabilitySpace.md) | Probability and stochastic models, Measure theory |
 | [Product Type](concepts/ProductType.md) | Types and semantics |
 | [Finite labelled property graph (single-valued profile)](concepts/PropertyGraph.md) | Relational data modelling |
@@ -740,6 +752,7 @@ Subjects organize navigation. They do not imply specialization or transfer mathe
 | [VHDL generic interfaces and whole-formal association](concepts/VHDLGenericInterface.md) | Programming-language semantics → Generic programming → VHDL generics |
 | [Vector space over a field](concepts/VectorSpace.md) | Algebra → Linear and multilinear algebra, Algebra |
 | [Finite verdict-label coverage](concepts/VerdictCoverage.md) | Programming-language semantics |
+| [Labelled weak composition of a natural total](concepts/WeakComposition.md) | Algebra, Probability and stochastic models |
 | [Weakest Precondition](concepts/WeakestPrecondition.md) | Programming-language semantics |
 | [Finite real-weighted directed multigraph](concepts/WeightedDirectedGraph.md) | Graph theory |
 | [Well Founded Relation](concepts/WellFoundedRelation.md) | Order and fixed points |

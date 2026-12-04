@@ -543,7 +543,7 @@
       "scope": "model",
       "mapping": "Mathlib Multiset A, quotient of lists by permutation, equivalent finite multiplicity representation.",
       "limitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-      "catalogHash": "1ab72b339086858823ab76dc13c6f831ad762e1b8ceb7b8bf7005f50ffcfa7e0"
+      "catalogHash": "1455f62c0d9a06ccd200d9d0cecb147dacd0a80c86a6b86c0aa2d92e5d498511"
     },
     "urn:csabs:concept/NFA": {
       "kind": "model",
@@ -1704,7 +1704,7 @@
       "scope": "model",
       "mapping": "BagRel(S)=Multiset(Tuple(S)). No tuple ordering; equal rows retain natural-number multiplicity. No SQL NULL, three-valued predicates, ordering or aggregation overflow. Schema fixed; projection adds multiplicities when distinct rows collapse.",
       "limitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-      "catalogHash": "1ab72b339086858823ab76dc13c6f831ad762e1b8ceb7b8bf7005f50ffcfa7e0"
+      "catalogHash": "1455f62c0d9a06ccd200d9d0cecb147dacd0a80c86a6b86c0aa2d92e5d498511"
     },
     "urn:csabs:concept/DocumentValue": {
       "kind": "model",
@@ -2143,7 +2143,7 @@
         "Quot.sound",
         "Classical.choice"
       ],
-      "catalogHash": "c2e600f4f7a379559787132c6f31a3deab8168021c324e034c95cc6feb61189e"
+      "catalogHash": "3aee81745dff3bc8fd8c82e8e9dd013f91157218604fd74c54ad1057fe283144"
     },
     "urn:csabs:law/DocumentValue-boolean-injective": {
       "kind": "witness",
@@ -6434,7 +6434,7 @@
       "symbol": "Catalog.PolynomialModel",
       "mapping": "R ↦ Polynomial R under CommRing R; coefficients indexed by ℕ, equality is Lean equality, arithmetic and evaluation are Mathlib operations.",
       "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
-      "catalogHash": "f5c78dff2822c6de3ebc4a56c2bfbc6f51268f7c5d37c1ff5397b98bbeb2ce8f",
+      "catalogHash": "0e88487c14220e1fb1aaf2b2306d147c598918c68c11152daa21104f98e5bb33",
       "scope": "model"
     },
     "urn:csabs:concept/UILayoutBox": {
@@ -6495,7 +6495,7 @@
       "symbol": "Catalog.polynomial_eval_hom",
       "mapping": "Evaluation is Polynomial.eval; CommRing R supplies the hypotheses for the library evaluation homomorphism.",
       "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
-      "catalogHash": "624cd7ffca72eeeac2596ce0b0af025edaed523b9c14cf22dfad2cc3b0f8c6f7",
+      "catalogHash": "bae4cc10fb8091dc7cd899859e1efbebd3b8422508c96e41e04551262854cd76",
       "expectedType": "∀ {R : Type u} [CommRing R] (p q : Polynomial R) (x : R), (p + q).eval x = p.eval x + q.eval x ∧\n    (p * q).eval x = p.eval x * q.eval x",
       "premiseMapping": {
         "urn:csabs:axiom/Polynomial-basis": "Finite sum evaluation and coefficient operations fixed by the basis; implemented by Polynomial.eval_add and Polynomial.eval_mul."
@@ -6512,7 +6512,7 @@
       "symbol": "Catalog.polynomial_basis",
       "mapping": "All equations in Polynomial-basis are proved obligations of the finite-support Mathlib carrier, not assumed law fields.",
       "limitations": "Exact commutative-ring coefficients only; formal equality differs from function equality. No roots/division/degree/algorithmic complexity or machine arithmetic claims.",
-      "catalogHash": "77c407c21fc812ae4ff25d64b87a0500d13a86f033d63a149e1985c2403dfdf4",
+      "catalogHash": "cc57aaa4379d473ca60a77ede798cde81bbea7f1b85055014c30463c6c8b9c5b",
       "expectedType": "∀ {R : Type u} [CommRing R], (∀ p q : Polynomial R, p = q ↔ ∀ n, p.coeff n = q.coeff n) ∧\n    (∀ n, (0 : Polynomial R).coeff n = 0) ∧\n    (∀ (a : R) n, (Polynomial.C a).coeff n = if n = 0 then a else 0) ∧\n    (∀ n, (Polynomial.X : Polynomial R).coeff n = if 1 = n then 1 else 0) ∧\n    (∀ (p q : Polynomial R) n, (p + q).coeff n = p.coeff n + q.coeff n) ∧\n    (∀ (p : Polynomial R) n, (-p).coeff n = -p.coeff n) ∧\n    (∀ (p q : Polynomial R) n, (p * q).coeff n =\n      ∑ ij ∈ Finset.antidiagonal n, p.coeff ij.1 * q.coeff ij.2) ∧\n    (∀ (p : Polynomial R) x, p.eval x = p.sum fun n a => a * x ^ n)",
       "premiseMapping": {
         "urn:csabs:axiom/Polynomial-basis": "Obligation discharged by Polynomial.ext_iff, coeff_zero/C/X/add/neg/mul and eval_eq_sum, as a single conjunction; carrier finite support is structural."
@@ -6696,6 +6696,193 @@
       "expectedType": "∀ {M : Type u} {P : Type v} {C : Type w} {B : Type z} {V : Type _} (ui : Catalog.ModelViewViewModel M P C B) (render : B → V) (s t : M × P), ui.properties s = ui.properties t → render (ui.properties s) = render (ui.properties t)",
       "premiseMapping": {
         "urn:csabs:axiom/ModelViewViewModel-basis": "Selected defining composition is discharged by actual function/product definitions; Apply congruence of the renderer to the assumed property equality; this is observational equality only."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/WeakComposition": {
+      "kind": "model",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.WeakCompositionModel",
+      "mapping": "C_I(n) ↦ {a:I→ℕ // ∑i,a i=n}; enumeration uses Finset.piAntidiag univ n. Equality ignores proof terms.",
+      "limitations": "No enumeration order, stars-and-bars cardinality, positive-parts composition or complexity claim.",
+      "catalogHash": "46bcbfa75bd165f4164b346502181b883710736f358d3812f9e27cc6fbac4279",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/WeakComposition-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.weakComposition_basis",
+      "mapping": "C_I(n) ↦ {a:I→ℕ // ∑i,a i=n}; enumeration uses Finset.piAntidiag univ n. Equality ignores proof terms.",
+      "limitations": "No enumeration order, stars-and-bars cardinality, positive-parts composition or complexity claim.",
+      "catalogHash": "1a06a9d815c797551803c7cd0509365269ac968d9f7fd266fd5583a956b8cfe7",
+      "expectedType": "∀ {I : Type u} [Fintype I] [DecidableEq I] (n : ℕ), (∀ a : Catalog.WeakCompositionModel I n, ∑ i, a.val i = n) ∧\n    (∀ a b : Catalog.WeakCompositionModel I n, a = b ↔ ∀ i, a.val i = b.val i) ∧\n    (∀ a : I → ℕ, a ∈ Finset.piAntidiag Finset.univ n ↔ ∑ i, a i = n) ∧\n    Finset.piAntidiag (Finset.univ : Finset I) 0 = {0}",
+      "premiseMapping": {
+        "urn:csabs:axiom/WeakComposition-basis": "Selected basis is a discharged obligation of the concrete carrier and operations, not a law assumed in a structure field."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/MultinomialCoefficient": {
+      "kind": "model",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.MultinomialCoefficientModel",
+      "mapping": "M(a) ↦ Nat.multinomial Finset.univ a; natural cast into a semiring is used for expansion and mass.",
+      "limitations": "No combinatorial bijection/counting proof registered; positivity and exact factorial identity are compiled.",
+      "catalogHash": "d74ecb468ce67b906bd166a0c7f9b6aba1351dd91d3724b9187e003dfc44dd49",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/MultinomialCoefficient-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multinomialCoefficient_basis",
+      "mapping": "M(a) ↦ Nat.multinomial Finset.univ a; natural cast into a semiring is used for expansion and mass.",
+      "limitations": "No combinatorial bijection/counting proof registered; positivity and exact factorial identity are compiled.",
+      "catalogHash": "c2171d46f96078787cc7f30a107e85b47cbc037034669ac743933d390fcb0c05",
+      "expectedType": "∀ {I : Type u} [Fintype I] (a : I → ℕ), Catalog.MultinomialCoefficientModel a = (∑ i, a i).factorial / ∏ i, (a i).factorial ∧\n    0 < Catalog.MultinomialCoefficientModel a ∧\n    (∏ i, (a i).factorial) * Catalog.MultinomialCoefficientModel a = (∑ i, a i).factorial",
+      "premiseMapping": {
+        "urn:csabs:axiom/MultinomialCoefficient-basis": "Selected basis is a discharged obligation of the concrete carrier and operations, not a law assumed in a structure field."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/MultivariatePolynomial": {
+      "kind": "model",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.MultivariatePolynomialModel",
+      "mapping": "I,R ↦ MvPolynomial I R under CommRing R; multi-index coefficient equality, standard C/X/add/neg/mul/eval.",
+      "limitations": "Selected coefficient/evaluation interface only; no roots, division, Gröbner basis, degree API, machine numerics or extensional function equality.",
+      "catalogHash": "182432562c5648a0cb99a095135118a4bace2cce0926b3a0c0e98fbf88330a29",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/MultivariatePolynomial-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multivariatePolynomial_basis",
+      "mapping": "I,R ↦ MvPolynomial I R under CommRing R; multi-index coefficient equality, standard C/X/add/neg/mul/eval.",
+      "limitations": "Selected coefficient/evaluation interface only; no roots, division, Gröbner basis, degree API, machine numerics or extensional function equality.",
+      "catalogHash": "7100656172ad58549f5b619ef36f4cc8bae78a55de42dcae2f124ed1c63d99db",
+      "expectedType": "∀ {I : Type u} {R : Type v} [DecidableEq I] [CommRing R], (∀ p q : MvPolynomial I R, p = q ↔ ∀ a, p.coeff a = q.coeff a) ∧\n    (∀ a, (0 : MvPolynomial I R).coeff a = 0) ∧\n    (∀ (r : R) a, (MvPolynomial.C r : MvPolynomial I R).coeff a = if 0 = a then r else 0) ∧\n    (∀ (i : I) a, (MvPolynomial.X i : MvPolynomial I R).coeff a =\n      if Finsupp.single i 1 = a then 1 else 0) ∧\n    (∀ (p q : MvPolynomial I R) a, (p + q).coeff a = p.coeff a + q.coeff a) ∧\n    (∀ (p : MvPolynomial I R) a, (-p).coeff a = -p.coeff a) ∧\n    (∀ (p q : MvPolynomial I R) a, (p * q).coeff a =\n      ∑ b ∈ Finset.antidiagonal a, p.coeff b.1 * q.coeff b.2) ∧\n    (∀ (p : MvPolynomial I R) (x : I → R), MvPolynomial.eval x p =\n      ∑ a ∈ p.support, p.coeff a * ∏ i ∈ a.support, x i ^ a i)",
+      "premiseMapping": {
+        "urn:csabs:axiom/MultivariatePolynomial-basis": "Selected basis is a discharged obligation of the concrete carrier and operations, not a law assumed in a structure field."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/ProbabilitySimplex": {
+      "kind": "model",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.ProbabilitySimplexModel",
+      "mapping": "Δ(I) ↦ subtype of NNReal functions with finite sum one; weights are .val, vertices are simplexVertex. Equality is pointwise.",
+      "limitations": "No metric geometry, convex-combination API, topology or statistical estimator; normalization excludes empty I.",
+      "catalogHash": "10035d11936b983702bb81bca4e402d84bcbc5acd18e52391acb8126b429fde5",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/ProbabilitySimplex-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.probabilitySimplex_basis",
+      "mapping": "Δ(I) ↦ subtype of NNReal functions with finite sum one; weights are .val, vertices are simplexVertex. Equality is pointwise.",
+      "limitations": "No metric geometry, convex-combination API, topology or statistical estimator; normalization excludes empty I.",
+      "catalogHash": "07cd73299937ec0f2c79bbc354d09b82e68d9db6565586995e946f893d43dd60",
+      "expectedType": "∀ {I : Type u} [Fintype I] [DecidableEq I], (∀ p q : Catalog.ProbabilitySimplexModel I, p = q ↔ ∀ i, p.val i = q.val i) ∧\n    (∀ p : Catalog.ProbabilitySimplexModel I, ∑ i, p.val i = 1) ∧\n    (∀ j i : I, (Catalog.simplexVertex j).val i = if i = j then 1 else 0)",
+      "premiseMapping": {
+        "urn:csabs:axiom/ProbabilitySimplex-basis": "Selected basis is a discharged obligation of the concrete carrier and operations, not a law assumed in a structure field."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:concept/MultinomialDistribution": {
+      "kind": "model",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.MultinomialDistributionModel",
+      "mapping": "mass family n,p ↦ function (I→ℕ)→NNReal. Count support is Finset.piAntidiag univ n; .val coersion yields parent real-valued finite masses. No injective parameter encoding is asserted.",
+      "limitations": "Mass-function interpretation, without PMF packaging, iid sample-space construction, moments, marginals, aggregation, sampling or floating-point approximation.",
+      "catalogHash": "1d6b64ca62c75156c2a769b4be9bd84f81100af2577d34c73f4149f9f4f2b28b",
+      "scope": "model"
+    },
+    "urn:csabs:theorem/MultinomialDistribution-model-satisfaction": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multinomialDistribution_basis",
+      "mapping": "mass family n,p ↦ function (I→ℕ)→NNReal. Count support is Finset.piAntidiag univ n; .val coersion yields parent real-valued finite masses. No injective parameter encoding is asserted.",
+      "limitations": "Mass-function interpretation, without PMF packaging, iid sample-space construction, moments, marginals, aggregation, sampling or floating-point approximation.",
+      "catalogHash": "841683398d021f8a392d378739f5df96418954674d5c036ce08663c083bcc07a",
+      "expectedType": "∀ {I : Type u} [Fintype I] [DecidableEq I]\n    (n : ℕ) (p : Catalog.ProbabilitySimplexModel I), (∀ a : I → ℕ, Catalog.MultinomialDistributionModel n p a =\n      if ∑ i, a i = n then (Catalog.MultinomialCoefficientModel a : NNReal) * ∏ i, p.val i ^ a i else 0) ∧\n    (∀ a : I → ℕ, (∑ i, a i) ≠ n → Catalog.MultinomialDistributionModel n p a = 0) ∧\n    (∑ a ∈ Finset.piAntidiag Finset.univ n, Catalog.MultinomialDistributionModel n p a) = 1",
+      "premiseMapping": {
+        "urn:csabs:axiom/MultinomialDistribution-basis": "Defining mass formula, zero outside sum constraint; proved by unfolding.",
+        "urn:csabs:theorem/MultinomialCoefficient-expansion": "Instantiate R=NNReal and x=p.val; rewrite finite sum of p to one.",
+        "urn:csabs:axiom/ProbabilitySimplex-basis": "p.property supplies sum of coordinates one; nonnegativity structural.",
+        "urn:csabs:axiom/WeakComposition-basis": "Membership in piAntidiag univ n is sum a=n; gives a finite support bound."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/MultinomialCoefficient-expansion": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multinomial_expansion",
+      "mapping": "Finite I and semiring R map to univ and natural casts; no noncommutative extension.",
+      "limitations": "No separate combinatorial word-counting bijection proof; compiled identity covers empty/boundary cases.",
+      "catalogHash": "03359ac4210a39720867d959c5edbda2b5221f67a7c8c54ca535249f357655e5",
+      "expectedType": "∀ {I : Type u} {R : Type v} [Fintype I] [DecidableEq I] [CommSemiring R] (x : I → R) (n : ℕ), (∑ i, x i)^n = ∑ a ∈ Finset.piAntidiag Finset.univ n, (Catalog.MultinomialCoefficientModel a : R) * ∏ i, x i ^ a i",
+      "premiseMapping": {
+        "urn:csabs:axiom/MultinomialCoefficient-basis": "Coefficient is Nat.multinomial univ; finite factorial multiplicity.",
+        "urn:csabs:axiom/WeakComposition-basis": "C_I(n) enumerated by piAntidiag univ n."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/MultivariatePolynomial-evaluation-homomorphism": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multivariatePolynomial_eval_hom",
+      "mapping": "Standard Mathlib eval; exact equality.",
+      "limitations": "No equality-of-functions criterion for formal polynomial identity.",
+      "catalogHash": "abde50c83a220612cd60c4bac29b6968b9e5176b4c6e26a4fc93c6b45f93f9b6",
+      "expectedType": "∀ {I : Type u} {R : Type v} [CommRing R] (p q : MvPolynomial I R) (x : I → R), MvPolynomial.eval x (p + q) = MvPolynomial.eval x p + MvPolynomial.eval x q ∧ MvPolynomial.eval x (p * q) = MvPolynomial.eval x p * MvPolynomial.eval x q",
+      "premiseMapping": {
+        "urn:csabs:axiom/MultivariatePolynomial-basis": "Finite coefficient operations and evaluation specified by the basis."
+      },
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "urn:csabs:theorem/Multiset-exponent-presentation": {
+      "kind": "witness",
+      "module": "Catalog.Multinomial",
+      "symbol": "Catalog.multiIndex_basis",
+      "mapping": "Alternative finite-support function presentation of existing Multiset(I); MultiIndexModel is a local alias I →₀ ℕ, count is application, empty is zero, union is addition and single(j,k) is k repetitions at one label. No new concept or inherited axioms.",
+      "limitations": "Selected exponent/count presentation only. Does not prove insertion/removal, all Multiset laws, or a Lean equivalence with its existing list-quotient binding. Legacy provenance gaps on existing premises are retained.",
+      "catalogHash": "efcb697d2ccfe66cc85b2ab9711629cd0c2d0a3b1fef6ef2d8d9a33c544ba4d4",
+      "expectedType": "∀ {I : Type u} [DecidableEq I], (∀ a b : Catalog.MultiIndexModel I, a = b ↔ ∀ i, a i = b i) ∧\n    (∀ i : I, (0 : Catalog.MultiIndexModel I) i = 0) ∧\n    (∀ (a b : Catalog.MultiIndexModel I) i, (a + b) i = a i + b i) ∧\n    (∀ (j : I) (k : ℕ) i, Finsupp.single j k i = if j = i then k else 0)",
+      "premiseMapping": {
+        "urn:csabs:axiom/Multiset-finite-support": "Concrete Finsupp I ℕ carrier provides exactly finite-support natural multiplicities.",
+        "urn:csabs:axiom/Multiset-count-extensionality": "Coordinate extensionality proved by Finsupp.ext.",
+        "urn:csabs:axiom/Multiset-operations": "Only empty and union equations used: zero and addition are pointwise. Single(j,k) is a direct finite-support function; removal and insertion laws are outside this witness."
       },
       "allowedAxioms": [
         "propext",

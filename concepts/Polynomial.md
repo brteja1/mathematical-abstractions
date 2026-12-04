@@ -12,7 +12,11 @@ A formal polynomial is a finite-support sequence of coefficients in an exact com
 
 **Prerequisites:** [Unital ring (convention stated)](Ring.md)
 
-**Specializes:** [Unital ring (convention stated)](Ring.md)
+**Specializes:** [Unital ring (convention stated)](Ring.md), [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md)
+
+## Backlinks
+
+- [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md) — `relatedConcept`
 
 ## Mathematical formulation
 
@@ -42,7 +46,7 @@ Read with the linked module’s imports, namespaces, universes and section varia
 
 **basisScope:** Natural exponents, finite support, exact total arithmetic. Zero ring permitted; empty coefficient support gives zero. No division, multivariate variables, rounding, degree API or injectivity of evaluation is claimed.
 
-**specializationNote:** Use R[X] as the parent carrier, polynomial addition/convolution multiplication, 0 and C(1); additive inverses coefficientwise. R is commutative; the resulting commutative unital ring satisfies the parent unital-ring convention, including the zero ring. No axioms are transferred by this link.
+**specializationNote:** Use R[X] as the parent carrier, polynomial addition/convolution multiplication, 0 and C(1); additive inverses coefficientwise. R is commutative; the resulting commutative unital ring satisfies the parent unital-ring convention, including the zero ring. No axioms are transferred by this link. As a MultivariatePolynomial instance, take variable index I to be a singleton and identify its finite-support natural exponent maps with ℕ. Coefficients, C, X, convolution and evaluation then agree with the one-variable presentation; this is an instantiation, not automatic axiom inheritance.
 
 **reviewStatus:** Sourced profile reviewed; concrete model-satisfaction witness registered separately.
 
@@ -341,9 +345,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:concept/Ring"
     ],
     "specializationOf": [
-      "urn:csabs:concept/Ring"
+      "urn:csabs:concept/Ring",
+      "urn:csabs:concept/MultivariatePolynomial"
     ],
-    "specializationNote": "Use R[X] as the parent carrier, polynomial addition/convolution multiplication, 0 and C(1); additive inverses coefficientwise. R is commutative; the resulting commutative unital ring satisfies the parent unital-ring convention, including the zero ring. No axioms are transferred by this link.",
+    "specializationNote": "Use R[X] as the parent carrier, polynomial addition/convolution multiplication, 0 and C(1); additive inverses coefficientwise. R is commutative; the resulting commutative unital ring satisfies the parent unital-ring convention, including the zero ring. No axioms are transferred by this link. As a MultivariatePolynomial instance, take variable index I to be a singleton and identify its finite-support natural exponent maps with ℕ. Coefficients, C, X, convolution and evaluation then agree with the one-variable presentation; this is an instantiation, not automatic axiom inheritance.",
     "leanFormulation": "abbrev PolynomialModel (R : Type u) [CommRing R] := Polynomial R",
     "formulationSource": "urn:csabs:source/polynomial-ui-lean-formulations",
     "formulationLocator": "Catalog.PolynomialModel",

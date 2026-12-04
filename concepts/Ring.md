@@ -17,6 +17,8 @@ A set whose addition is an abelian group and whose multiplication is associative
 - [Field](Field.md) — `requiresConcept`
 - [Field](Field.md) — `specializationOf`
 - [Modular Integer](ModularInteger.md) — `requiresConcept`
+- [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md) — `requiresConcept`
+- [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md) — `specializationOf`
 - [Formal univariate polynomial over a commutative ring](Polynomial.md) — `requiresConcept`
 - [Formal univariate polynomial over a commutative ring](Polynomial.md) — `specializationOf`
 
