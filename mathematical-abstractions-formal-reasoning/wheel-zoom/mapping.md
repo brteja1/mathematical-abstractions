@@ -1,0 +1,14 @@
+# Mapping version 1
+
+State: visible center `(cx,cy)`, positive visible span `s`, pending target and animation handle. Messages: finite browser wheel deltas, mode and pointer position; observations: actual SVG viewBox and screen transform. Browser dispatch is sequential; rendering and event delivery are tested separately from the pure mathematical kernel.
+
+| Catalog interface | Software interpretation and limits |
+| --- | --- |
+| `urn:csabs:concept/ModelViewUpdate`; `urn:csabs:op/ModelViewUpdate-initial`, `-update`, `-view`, `-run` (same full prefix) | Initial camera; normalized wheel-to-camera update; viewBox observation; finite event sequences. Side effects/RAF/DOM are concrete browser concerns outside the pure kernel. No claim of whole-app MVU conformance or inherited laws. |
+| `urn:csabs:concept/FloatingPointType`; `urn:csabs:operation/fp-add`, `fp-subtract`, `fp-multiply`, `fp-divide`, `fp-compare`, `fp-absolute-error` | JS Number arithmetic on finite camera values. Positive divisor/factor, fixed bounded spans. Numeric comparisons for direction; absolute camera tolerance `1e-7`, screen-anchor tolerance `.02` CSS px. Tolerance is an observation criterion, not an equivalence relation or exact real arithmetic. `Math.exp` is an implementation sensitivity choice outside the basic floating-point interface; no accuracy theorem asserted. |
+
+`moveView(next,false)` directly updates visible and target state, cancels animation, paints viewBox. `zoom(factor,anchor,false)` reads visible state; default animated `zoom` retains button target accumulation. Wheel handler converts mode to pixel-equivalent distance (line=16, page=SVG client height), caps magnitude at100 and applies factor `exp(-.002*distance)`. Positive distance increases span. Zero/nonfinite distance causes no transition. OS natural-scrolling preferences determine delivered sign; browser Ctrl-wheel pinch uses that same sign convention.
+
+ZOOM-001/002 map to direction assertions during a pending transition, alternating fractional history, and cancellation/visible-target agreement. ZOOM-003 maps to transforming a pre-event world point back to the same screen coordinates after dispatch. ZOOM-004 maps equivalent distance examples across all three modes and a bounded large event. ZOOM-005 maps repeated saturation with exact unchanged centers/spans plus the existing navigation/label browser suite. Tests instantiate definitions and task contract, not catalog theorem witnesses. No proof assistant evidence is required or claimed.
+
+Definedness: laid-out nonzero SVG viewport and invertible screen CTM, finite native event coordinates/deltas, valid initialized camera. Nonfinite synthetic deltas are ignored. Integer synthetic client coordinates avoid browser MouseEvent coordinate truncation masquerading as anchor drift. Browser-generated finite histories are sampled, not universally verified.

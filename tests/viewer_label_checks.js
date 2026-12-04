@@ -42,7 +42,48 @@ function verifyLabels(where){
  }
 }
 function nodeCoordinates(){return JSON.stringify([...nodeEls].map(([id,g])=>[id,g.querySelector('circle').getAttribute('cx'),g.querySelector('circle').getAttribute('cy')]));}
+// ZOOM-001..005; ModelViewUpdate update/view/run and FloatingPointType numeric
+// observations. Contract and tolerance mapping: wheel-zoom/mapping.md.
+function runWheelChecks(){
+ const reset=(span=1000)=>{moveView({x:120,y:-75,span},false);settleLabels();};
+ const bounds=svg.getBoundingClientRect();
+ const cursor={clientX:Math.round(bounds.left+bounds.width*.68),clientY:Math.round(bounds.top+bounds.height*.37)};
+ const wheel=(deltaY,deltaMode=0,extra={})=>svg.dispatchEvent(new WheelEvent('wheel',{...cursor,deltaY,deltaMode,bubbles:true,cancelable:true,...extra}));
+ const point=()=>new DOMPoint(cursor.clientX,cursor.clientY).matrixTransform(svg.getScreenCTM().inverse());
+ const anchored=(before,label)=>{
+  const after=new DOMPoint(before.x,before.y).matrixTransform(svg.getScreenCTM());
+  assertLabel(Math.hypot(after.x-cursor.clientX,after.y-cursor.clientY)<.02,label+' ('+Math.hypot(after.x-cursor.clientX,after.y-cursor.clientY)+'px)');
+ };
+ // A pending destination must not dictate the next visible scroll direction.
+ for(const [destination,delta] of [[500,12],[1500,-12]]){
+  reset();moveView({x:-300,y:200,span:destination});const before=point();wheel(delta);
+  assertLabel(delta>0?viewSpan>1000:viewSpan<1000,'ZOOM-001: wheel direction follows visible camera during animation');
+  assertLabel(animation===null&&targetView.span===viewSpan,'ZOOM-002: wheel cancels animation and commits visible camera immediately');
+  anchored(before,'ZOOM-003: interrupting animation preserves cursor anchor');
+ }
+ reset();const before=point();
+ for(let i=0;i<40;i++){
+  const previous=viewSpan,delta=i%2 ? .75 : -.75;wheel(delta);
+  assertLabel(delta>0?viewSpan>previous:viewSpan<previous,'ZOOM-001: fractional burst reverses immediately');
+ }
+ assertLabel(Math.abs(viewSpan-1000)<1e-7,'ZOOM-002: balanced fractional burst returns to initial scale');
+ anchored(before,'ZOOM-003: fractional burst preserves cursor anchor');
+ const spans=[];
+ for(const [delta,mode] of [[2,0],[2/16,1],[2/svg.clientHeight,2]]){reset();wheel(delta,mode);spans.push(viewSpan);}
+ assertLabel(spans.every(span=>Math.abs(span-spans[0])<1e-7),'ZOOM-004: pixel, line and page events normalize to equivalent distances');
+ reset();wheel(100);const capped=viewSpan;reset();wheel(10000);
+ assertLabel(viewSpan===capped,'ZOOM-004: large wheel events have bounded scale changes');
+ reset();wheel(-2,0,{ctrlKey:true});assertLabel(viewSpan<1000,'ZOOM-001: pinch-style Ctrl wheel uses same zoom direction');
+ for(const [span,delta] of [[140,-100],[overviewSpan*1.5,100]]){
+  reset(span);const at=point();for(let i=0;i<5;i++)wheel(delta);
+  assertLabel(viewSpan===span&&viewCenter.x===120&&viewCenter.y===-75,'ZOOM-005: saturated zoom neither changes scale nor drifts');
+  anchored(at,'ZOOM-005: saturated zoom preserves cursor anchor');
+ }
+ reset();wheel(0);assertLabel(viewSpan===1000,'ZOOM-001: horizontal-only wheel leaves zoom unchanged');
+ clear();settleLabels();
+}
 function runLabelChecks(){
+ runWheelChecks();
  const id=name=>'urn:csabs:concept/'+name;
  settleLabels();const before=nodeCoordinates();
  verifyLabels('overview');

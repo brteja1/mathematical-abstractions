@@ -786,6 +786,13 @@ function paintView() {
 function moveView(next, animate = true) {
   cancelAnimationFrame(animation);
   targetView = next;
+  if (!animate) {
+    animation = null;
+    viewCenter = {x: next.x, y: next.y};
+    viewSpan = next.span;
+    paintView();
+    return;
+  }
   const start = {
     ...viewCenter,
     span: viewSpan
@@ -844,18 +851,21 @@ function focusSelection() {
   if (camera) moveView(camera);else fit();
 }
 
-function zoom(factor, anchor) {
-  const span = Math.min(overviewSpan * 1.5, Math.max(140, targetView.span / factor));
-  const ratio = span / targetView.span;
+function zoom(factor, anchor, animate = true) {
+  // Direct gestures use the camera on screen, including mid-transition.
+  // Buttons retain animated, accumulating steps toward their destination.
+  const base = animate ? targetView : {...viewCenter, span: viewSpan};
+  const span = Math.min(overviewSpan * 1.5, Math.max(140, base.span / factor));
+  const ratio = span / base.span;
   const at = anchor || {
-    x: targetView.x,
-    y: targetView.y
+    x: base.x,
+    y: base.y
   };
   moveView({
-    x: at.x + (targetView.x - at.x) * ratio,
-    y: at.y + (targetView.y - at.y) * ratio,
+    x: at.x + (base.x - at.x) * ratio,
+    y: at.y + (base.y - at.y) * ratio,
     span
-  });
+  }, animate);
 }
 
 function onKeyDown(event) {
@@ -1016,9 +1026,13 @@ function bindEvents() {
   $('zoom-out').onclick = () => zoom(1 / zoomStep);
   $('fit').onclick = fit;
   svg.addEventListener('wheel', e => {
+    // Line size is a sensitivity policy; page size follows the graph viewport.
+    const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? svg.clientHeight : 1;
+    const delta = e.deltaY * unit;
+    if (!Number.isFinite(delta) || delta === 0) return;
     e.preventDefault();
     const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
-    zoom(Math.exp(-Math.max(-100, Math.min(100, e.deltaY)) * .002), pt);
+    zoom(Math.exp(-Math.max(-100, Math.min(100, delta)) * .002), pt, false);
   }, {
     passive: false
   });

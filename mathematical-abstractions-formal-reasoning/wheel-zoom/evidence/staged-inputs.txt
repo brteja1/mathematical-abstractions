@@ -1,0 +1,5 @@
+2026-12-04; isolated staged snapshot; generated viewer matches rebuild
+89ffebced7bb248271ffddda3f606a2a6daeb313e84dbf0c6a4a8895b2ba493d  visualization/app.js
+eaa8e9d26b6115d2a64b2e2ff5e80e5d7926f10f56d040af4c90c1bae3e0ac2b  visualization/index.html
+d5e248a228289e4aeb59d7277d1532a8d0cdcbce99d07476113cbf596c509c98  tests/viewer_label_checks.js
+5822cbd074e7e501233b59b685f7c175ad4fa7f22c7921d5580c0bb2c4b24e13  scripts/check_viewer_labels.py
