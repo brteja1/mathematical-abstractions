@@ -337,12 +337,29 @@ def assess(doc, root, ledger):
                               'Reports are not authenticated certificates.'}
 
 
+def compact_result(result, ledger=None):
+    """Presentation only: full receipts and default CLI output remain unchanged."""
+    if 'exitCode' in result:
+        return {key: result[key] for key in ('obligation', 'check', 'kind', 'scope', 'exitCode', 'checkedAt')} | {
+            'outputChars': len(result['output']),
+            'receipt': str(ledger.parent / '.assurance' / (digest([result['obligation'], result['check']]) + '.json'))}
+    if 'checks' in result:
+        counts = {state: sum(r['status'] == state for r in result['checks'])
+                  for state in ('missing', 'stale', 'failed', 'passed')}
+        return {'admitted': result['admitted'], 'statusCounts': counts,
+                'blockers': result['blockers'][:6], 'omittedBlockers': max(0, len(result['blockers']) - 6),
+                'ledger': str(ledger), 'detail': 'Repeat without --summary for full assessment; receipts remain in .assurance.',
+                'interpretation': result['interpretation']}
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     for name in ('check', 'impact', 'run'):
         p = sub.add_parser(name)
         p.add_argument('ledger', type=Path)
+        p.add_argument('--summary', action='store_true', help='compact presentation; preserve full receipts and exit codes')
         if name == 'run':
             p.add_argument('obligation')
             p.add_argument('check_id')
@@ -365,7 +382,11 @@ def main():
             else:
                 result = assess(doc, ledger.parent, ledger)
                 code = 0 if result['admitted'] else 1
-        print(json.dumps(result, ensure_ascii=False, indent=2))
+        if getattr(args, 'summary', False):
+            result = compact_result(result, ledger)
+            print(json.dumps(result, ensure_ascii=False, separators=(',', ':')))
+        else:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
         return code
     except (ValueError, KeyError, TypeError, OSError, subprocess.SubprocessError) as exc:
         print(json.dumps({'admitted': False, 'error': str(exc)}), file=sys.stderr)

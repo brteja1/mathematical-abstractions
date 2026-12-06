@@ -178,6 +178,10 @@ For example, ask an agent:
 
 The [backend selection guide](ai/skills/formal-model-checking/references/backend-selection.md) compares verification engines and state-space mitigation techniques; the [mutex TLA+ example](ai/skills/formal-model-checking/references/mutex-tla-example.md) includes a complete Ticket Lock specification and an executable Python state-space explorer demonstrating invariant checking and error-trace generation.
 
+## Optional skill observability
+
+Use the [renderer-independent observability tools](docs/SKILL_OBSERVABILITY.md) to export task evidence, query bounded records, browse an offline navigator, or explicitly capture skill/check attempts. Existing assurance admission remains authoritative. Full evidence stays in files; compact summaries and focused queries reduce repeated log dumps. Thanks to [Archify](https://github.com/tt-a1i/archify) for the observability proposal and optional offline rendering integration. Optional symbol mappings show concepts used by functions and tests, their direct requirement links, and test targets, with source freshness and declared/reconstructed provenance.
+
 ## Repository skill consistency
 
 `make check-skills` checks the 11 skills against a reviewed source baseline, local links, handoffs and a finite shared-policy model. See [the audit and limits](docs/SKILL_CONSISTENCY.md). It also runs as part of `make test-ai`; passing does not prove all natural-language instructions consistent.

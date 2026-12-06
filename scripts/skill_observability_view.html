@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Skill observability</title>
+<style>body{font:16px system-ui;margin:2rem;max-width:1100px;background:#101824;color:#e2eaf4;overflow-wrap:anywhere}button,input,select{font:inherit;padding:.5rem;margin:.25rem;background:#223248;color:inherit;border:1px solid #6b85a8;border-radius:5px}button{cursor:pointer;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#18263a;padding:1rem}a{color:#9dccff}li{margin:.7rem}small{color:#aebed3}table{width:100%;border-collapse:collapse}td,th{border:1px solid #6b85a8;padding:.6rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}td button{display:block;max-width:100%;overflow-wrap:anywhere;text-align:left}#matrix{overflow-x:auto}#matrix:empty{display:none}@media(max-width:700px){body{margin:.7rem}td,th{padding:.25rem;font-size:.85rem}td button{font-size:.85rem;padding:.25rem;margin:.1rem}}
+</style>
+<h1>Skill observability</h1><button id="overview">Admission, decisions and capture coverage</button><button id="authoring-overview">Requirements, functions, tests and concepts</button><p id="status"></p><p>Expected routing describes policy. Authoring links describe declared or reconstructed use. Source freshness, check results and requirement satisfaction remain separate.</p><div id="matrix"></div>
+<label>Section <select id="section"></select></label><label>Filter <input id="filter" placeholder="ID, status, source…"></label><button id="clear">Clear selection</button><p id="count"></p><ul id="list"></ul><h2 id="selected">Select a record</h2><div id="links"></div><pre id="detail"></pre>
+<script>
+const snapshot=/*SNAPSHOT*/null;
+const sections=['skills','handoffs','requirements','functions','tests','concepts','authoringLinks','artifacts','obligations','checks','traceability','gaps','events','spans','attempts','sources','bodies'];
+for(const section of sections)snapshot[section]??=[];
+const $=id=>document.getElementById(id),edges=snapshot.authoringLinks;
+$('status').textContent=`${snapshot.task} · ${snapshot.assurance.state} · admission: ${snapshot.assurance.result?.admitted ?? 'unavailable'} · ${snapshot.createdAt}`;
+for(const section of sections){const option=document.createElement('option');option.textContent=section;$('section').append(option)}
+function recordButton(section,id,label){const button=document.createElement('button');button.textContent=label||`${section}: ${id}`;button.onclick=()=>show(section,id);return button}
+function sourceLink(section,record){
+ const path=record.source?.absolutePath||record.receipt||record.path;
+ if(!path||record.source?.status==='unavailable')return null;
+ const href=new URL(path,'file://'+snapshot.task+'/');if(href.protocol!=='file:')return null;
+ const link=document.createElement('a');link.href=href.href;
+ link.textContent=section==='concepts'?'Concept definition':section==='functions'?'Implementation file':section==='tests'?'Test file':'Local source / receipt';
+ link.title=record.source?.startLine?`${record.source.path}:${record.source.startLine}–${record.source.endLine}`:path;
+ return link;
+}
+function appendSource(host,section,record){const link=sourceLink(section,record);if(link){host.append(document.createTextNode(' '),link)}}
+function show(section,id){
+ $('section').value=section;$('filter').value='';render();const record=snapshot[section].find(r=>r.id===id);if(!record)return;
+ $('selected').textContent=id;$('detail').textContent=JSON.stringify(record,null,2);$('links').replaceChildren();const linked=new Set();
+ const add=(s,i,label)=>{const key=JSON.stringify([s,i]);if(!linked.has(key)&&!(s===section&&i===id)){linked.add(key);$('links').append(recordButton(s,i,label))}};
+ for(const edge of edges)if((edge.fromSection===section&&edge.from===id)||(edge.toSection===section&&edge.to===id)||(section==='authoringLinks'&&edge.id===id)){
+  add('authoringLinks',edge.id,`${edge.relation} · ${edge.origin} · source ${edge.status}${edge.catalogStatus?' · catalog '+edge.catalogStatus:''}`);
+  add(edge.fromSection,edge.from);add(edge.toSection,edge.to);
+ }
+ // Base sections retain their earlier related-ID navigation; authoring uses typed edges above.
+ if(!['functions','tests','concepts','authoringLinks'].includes(section)){
+  const text=JSON.stringify(record);for(const other of sections)for(const target of snapshot[other])if(target!==record&&text.includes(JSON.stringify(target.id)))add(other,target.id);
+ }
+ appendSource($('links'),section,record);
+}
+function matrix(){
+ const host=$('matrix');host.replaceChildren();const note=document.createElement('p');
+ note.textContent=`Authoring: ${snapshot.authoring?.state??'unavailable'}. Only explicitly mapped symbols are shown. Test→requirement links are direct; they are never inherited from functions. Matching hashes establish location freshness, not correctness or actual consultation.`;host.append(note);
+ if(!snapshot.functions.length&&!snapshot.tests.length)return;
+ const table=document.createElement('table'),head=document.createElement('tr');for(const title of ['Requirement','Functions','Tests','Concepts used']){const th=document.createElement('th');th.textContent=title;head.append(th)}table.append(head);
+ const requirements=[...snapshot.requirements,{id:null,statement:'Symbols without a direct requirement mapping'}];
+ for(const req of requirements){
+  const entities=['functions','tests'].map(section=>snapshot[section].filter(e=>req.id===null?!edges.some(l=>l.fromSection===section&&l.from===e.id&&l.toSection==='requirements'):edges.some(l=>l.fromSection===section&&l.from===e.id&&l.toSection==='requirements'&&l.to===req.id)));
+  if(req.id===null&&!entities.some(a=>a.length))continue;
+  const tr=document.createElement('tr'),r=document.createElement('td');if(req.id!==null)r.append(recordButton('requirements',req.id,req.id));const desc=document.createElement('small');desc.textContent=req.statement;r.append(desc);tr.append(r);
+  const uses=new Set();for(let i=0;i<2;i++){const section=i?'tests':'functions',td=document.createElement('td');for(const entity of entities[i]){td.append(recordButton(section,entity.id,`${entity.symbol} · ${entity.status} · ${entity.origin}`));appendSource(td,section,entity);for(const edge of edges)if(edge.fromSection===section&&edge.from===entity.id&&edge.toSection==='concepts')uses.add(edge.to)}if(!entities[i].length)td.textContent='No direct mapping recorded';tr.append(td)}
+  const td=document.createElement('td');for(const id of uses){const concept=snapshot.concepts.find(c=>c.id===id);td.append(recordButton('concepts',id,concept?.record?.shortForm||id));if(concept)appendSource(td,'concepts',concept)}if(!uses.size)td.textContent='No concept use recorded';tr.append(td);table.append(tr);
+ }host.append(table);
+}
+function render(){const section=$('section').value,filter=$('filter').value.toLowerCase();const rows=snapshot[section].filter(r=>JSON.stringify(r).toLowerCase().includes(filter));$('count').textContent=`${rows.length} / ${snapshot[section].length} records. Full text stays in the selected record.`;$('list').replaceChildren();for(const row of rows){const li=document.createElement('li');li.append(recordButton(section,row.id,`${row.id}${row.status?' · '+row.status:''}${row.origin?' · '+row.origin:''}`));appendSource(li,section,row);$('list').append(li)}}
+$('overview').onclick=()=>{$('selected').textContent='Admission, decisions and capture coverage';$('links').replaceChildren();$('detail').textContent=JSON.stringify({assurance:snapshot.assurance,decisions:snapshot.decisions,capture:snapshot.capture,authoring:snapshot.authoring,interpretation:snapshot.interpretation},null,2)};
+$('authoring-overview').onclick=matrix;$('section').onchange=render;$('filter').oninput=render;$('clear').onclick=()=>{$('filter').value='';$('detail').textContent='';$('links').replaceChildren();render()};render();if(snapshot.functions.length||snapshot.tests.length)matrix();
+</script></html>

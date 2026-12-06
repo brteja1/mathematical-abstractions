@@ -21,6 +21,14 @@ Before delivery, use implementation-conformance in assurance review mode to chal
 
 Deliver the specification/mapping, implementation, ledger, runnable evidence, remaining decisions and precise trust boundary. Do not promise correctness relative to unstated human intent or uncontrolled deployment environments. This orchestrator coordinates existing tools; it does not supply a universal verification backend.
 
+## Optional skill observability
+
+At task entry, explicitly ask whether the user wants [skill observability](../../../docs/SKILL_OBSERVABILITY.md), unless their existing explicit request already answers this for the current task. For example: “Would you like optional skill observability for this task, such as a navigator/mapping and skill/check-attempt logging?” Clarify the selected parts when needed; consent to a static navigator does not authorize event or attempt logging.
+
+Keep optional observability disabled while the answer is pending or declined; continue authorized work. Only create or update observability maps, snapshots, navigators, event logs or attempt archives within the user's explicit opt-in scope. Do not infer consent from using this skill, existing observability files, silence or elapsed time, and do not backfill work performed without consent. Carry the user's choice and scope through skill handoffs using existing task notes; do not create an observability log to record a decline. Reuse that choice without asking repeatedly. If consent is withdrawn, stop future recording; retain existing files unless the user requests their removal.
+
+Required specifications, assurance receipts, catalog lookup logs and reasoning/evidence artifacts keep their existing requirements; the optional observability choice governs the additional observability layer. No automatic capture hook is installed.
+
 ## Maintenance-only scope
 
 For a request to refresh evidence or assess change impact, read [verification maintenance](references/verification-maintenance.md) and the existing ledger/change set. Perform the requested impact and rerun work without restarting requirements formalization or expanding into a full lifecycle task. Report absent traceability or unresolved inputs explicitly.

@@ -41,7 +41,7 @@
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
     "ai/skills/requirements-formalization/SKILL.md": "454c59fd5372b77ddb852de2a1f9f22a38a0c17ca448e3199aebc9532eee6e5c",
-    "ai/skills/spec-driven-development/SKILL.md": "09472a98181cb0f52b6f46fc6f87cdf073b8d1432814a4effc61d63d406e6d5f",
+    "ai/skills/spec-driven-development/SKILL.md": "3260d661648722f3b07a98adb00196f3e60ddade6341b1729e612eb9bad4443d",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
     "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
     "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
@@ -345,6 +345,10 @@
     "GAP-INVOKE": {
       "source": "ai/skills/mathematical-tests/references/catalog-use.md",
       "quote": "After reporting a confirmed gap, read and invoke abstraction-acquisition as the next dependent workflow step."
+    },
+    "OBSERVABILITY-CONSENT": {
+      "source": "ai/skills/spec-driven-development/SKILL.md",
+      "quote": "Only create or update observability maps, snapshots, navigators, event logs or attempt archives within the user's explicit opt-in scope."
     }
   },
   "handoffs": [
@@ -357,55 +361,55 @@
     {
       "from": "spec-driven-development",
       "to": "requirements-formalization",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
       "to": "specification-consistency",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts; user opt-in for conflict tradeoff analysis, when known",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts; user opt-in for conflict tradeoff analysis, when known; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
       "to": "implementation-mapping",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
       "to": "abstraction-acquisition",
-      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
       "to": "compositional-verification",
-      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "LIFECYCLE"
     },
     {
       "from": "spec-driven-development",
       "to": "implementation-refinement",
-      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "LIFECYCLE"
     },
     {
       "from": "spec-driven-development",
       "to": "mathematical-tests",
-      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "LIFECYCLE"
     },
     {
       "from": "spec-driven-development",
       "to": "formal-model-checking",
-      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "LIFECYCLE"
     },
     {
       "from": "spec-driven-development",
       "to": "implementation-conformance",
-      "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "REVIEW"
     },
     {
@@ -453,19 +457,19 @@
     {
       "from": "abstraction-acquisition",
       "to": "spec-driven-development",
-      "artifact": "Verified model/task claims, explicit retention choice and semantic mapping; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "artifact": "Verified model/task claims, explicit retention choice and semantic mapping; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-abstraction-acquisition"
     },
     {
       "from": "spec-driven-development",
       "to": "implementation-conformance",
-      "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-verification-maintenance"
     },
     {
       "from": "implementation-conformance",
       "to": "spec-driven-development",
-      "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-assurance-review"
     }
   ],
