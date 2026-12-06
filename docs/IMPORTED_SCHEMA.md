@@ -4,7 +4,7 @@ The authoritative concept records live in [`concepts/*.md`](../concepts/), in ea
 
 The ONTFS projection supplies RDF storage, SHACL validation and SPARQL coverage reporting. No monolithic JSON-LD catalog file is stored or generated. The structured context in `data/shared.json` is used internally when converting Markdown records to RDF; it does not require users to maintain a separate export. This guide documents the record fields and their RDF interpretation.
 
-[`CATALOG.md`](../CATALOG.md) is a discovery roadmap; [`CONCEPTS.md`](../CONCEPTS.md) indexes the concept pages.
+[`CATALOG.md`](../CATALOG.md) is a maintained subject guide; [`CONCEPTS.md`](../CONCEPTS.md) indexes the concept pages.
 
 ## Why a graph
 
@@ -75,9 +75,9 @@ Find concepts by category or concept kind by joining to category/kind nodes. Age
 - Keep descriptive definitions concise; put queryable details in operations and claim nodes. Use `formalStatement` for machine-readable mathematical notation where feasible, and identify the notation language when escaping or syntax matters.
 - Wikipedia/Wikidata are useful for discovery and identity reconciliation. For axioms and theorem statements, prefer textbooks, standards, original papers, or formal-library references and attach provenance.
 
-## Initial coverage
+## Current scope
 
-The graph starts with sets, relations, functions, products and power sets, equivalence/partitions, Boolean algebra, semigroups/monoids/groups, rings/semirings/fields, arrays/sequences/stacks/queues, integer models, and floating-point types. The roadmap in `CATALOG.md` identifies further areas to add, including logic, order theory, graphs, programming semantics, and concurrency.
+The catalog extends beyond the imported foundations to logic, order, graphs, programming and compiler semantics, concurrency, probability, information theory, cryptography, generic programming and UI models. Use [CATALOG.md](../CATALOG.md) for representative subject navigation and the generated [CONCEPTS.md](../CONCEPTS.md) for the complete record index. Consult each record for its precise profile; neither index establishes completeness.
 
 ## Local retrieval without an RDF service
 

@@ -29,7 +29,7 @@ Subject categories use `parentCategory` in `data/shared.json` for nesting. Broad
 
 The [Pages workflow](.github/workflows/pages.yml) rebuilds, validates and publishes the viewer on pushes to `main`.
 
-In **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source to use this workflow. The root `.nojekyll` marker also supports branch publishing without interpreting mathematical braces or code examples as Liquid templates; the root `index.html` redirects to the checked-in viewer. Keep the marker when publishing static files. The workflow publishes the rebuilt viewer directly at the site root.
+In **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source to use this workflow. It publishes the rebuilt viewer directly at the site root. For local use, run `make markdown` and open `visualization/index.html`. The root `.nojekyll` marker prevents Jekyll from interpreting mathematical Markdown when serving a prepared static tree. Branch publishing from a source-only checkout does not include the ignored generated viewer; use the Actions workflow for GitHub Pages.
 
 ## Installation
 
@@ -52,6 +52,7 @@ After reviewing catalog changes against their Lean mappings, run `make update-le
 | `mathematical-abstractions-formal-reasoning/` | Local task decisions, mappings and retained evidence; mostly ignored by Git. |
 | [`concepts/`](concepts/) | One editable Markdown file per concept, with typed links, backlinks, readable operations/claims, and an authoritative marked JSON record block. |
 | [`data/shared.json`](data/shared.json) | Authoritative categories, concept kinds, vocabulary and shared sources. |
+| [`CATALOG.md`](CATALOG.md) | Maintained subject guide with representative records and topic links. |
 | [`CONCEPTS.md`](CONCEPTS.md) | Generated complete concept index. |
 | [`COVERAGE.md`](COVERAGE.md) | Generated counts and basis coverage, not a completeness certificate. |
 | [`visualization/template.html`](visualization/template.html) | Readable page shell for the standalone viewer. |

@@ -16,7 +16,7 @@ python3 scripts/catalog.py get ID --sections operations axioms laws theorems
 python3 scripts/catalog.py get ID --sections dependencies sources
 ```
 
-The default `get` returns a concise concept record. Expand only sections relevant to the current problem; follow prerequisites explicitly. `requiresConcept` guides retrieval and is not an automatic inheritance rule. `dependsOn` connects claims to their derivation premises. Use README.md for storage and workflow, docs/IMPORTED_SCHEMA.md for the inherited schema and SPARQL examples, CONCEPTS.md for the complete page index, CATALOG.md for the imported roadmap, and COVERAGE.md for per-concept coverage. Do not infer mathematical completeness from counts or coverage labels.
+The default `get` returns a concise concept record. Expand only sections relevant to the current problem; follow prerequisites explicitly. `requiresConcept` guides retrieval and is not an automatic inheritance rule. `dependsOn` connects claims to their derivation premises. Use README.md for storage and workflow, docs/IMPORTED_SCHEMA.md for the inherited schema and SPARQL examples, CONCEPTS.md for the complete page index, CATALOG.md for maintained subject navigation, and COVERAGE.md for per-concept coverage. Do not infer mathematical completeness from counts or coverage labels.
 
 ## Entry requirements
 

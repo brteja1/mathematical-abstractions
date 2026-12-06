@@ -23,7 +23,7 @@ Start with the [repository overview](../README.md), [installation and validation
 | Record schema and import conventions | [Imported schema](IMPORTED_SCHEMA.md) |
 | Subject and specialization navigation | [Hierarchy](HIERARCHY.md) |
 | RDF projection and validation | [Ontology](ONTOLOGY.md), [SKOS](SKOS.md) |
-| Catalog roadmap | [Catalog roadmap](../CATALOG.md) |
+| Catalog subjects | [Catalog navigation](../CATALOG.md) |
 | Lean setup and bindings | [Lean project](../lean/README.md) |
 | Compiler obligations | [Compiler transformations](COMPILER_TRANSFORMS.md) |
 | Agent retrieval and reasoning | [Agent workflows](AGENT_WORKFLOWS.md) |
