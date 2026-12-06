@@ -41,6 +41,13 @@ After reviewing catalog changes against their Lean mappings, run `make update-le
 
 | Location | Role |
 | --- | --- |
+| [`docs/`](docs/README.md) | Topic guides, architecture and workflow documentation; start with the documentation index. |
+| [`lean/`](lean/README.md) | Pinned Lake project, Lean sources, bindings and proof-target registries. |
+| [`ai/`](ai/skills/spec-driven-development/SKILL.md) | Agent skills, skill consistency contract and evaluation fixtures. |
+| [`examples/`](examples/) | Runnable examples with their specifications and explanations beside the code. |
+| [`scripts/`](scripts/) and [`tests/`](tests/) | Catalog tools, build/check commands and regression tests. |
+| [`ontology/`](ontology/) and [`deps/`](deps/) | Ontology schema and pinned ONTFS dependency. |
+| `mathematical-abstractions-formal-reasoning/` | Local task decisions, mappings and retained evidence; mostly ignored by Git. |
 | [`concepts/`](concepts/) | One editable Markdown file per concept, with typed links, backlinks, readable operations/claims, and an authoritative marked JSON record block. |
 | [`data/shared.json`](data/shared.json) | Authoritative categories, concept kinds, vocabulary and shared sources. |
 | [`CONCEPTS.md`](CONCEPTS.md) | Generated complete concept index. |

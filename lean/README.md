@@ -73,7 +73,7 @@ Concept records expose `mathematicalFormulation` (readable mathematics), `leanFo
 | `Catalog/LogicSyntax.lean` | Countable signatures, named binders, guarded substitution and classical natural deduction; see [logic coverage](../docs/LOGIC.md) |
 | `Catalog/Languages.lean` | Languages, automata, context-free grammars and a Turing-machine interface |
 | `Catalog/Database.lean` | Schemas, dependent tuples, finite relations, functional dependencies and keys |
-| `Catalog/InformationTheory*.lean` | Finite information measures, concrete operational coding targets, matrices and 13 full witnesses; see [claim-by-claim status](INFORMATION_THEORY.md) |
+| `Catalog/InformationTheory*.lean` | Finite information measures, concrete operational coding targets, matrices and 13 full witnesses; see [claim-by-claim status](../docs/LEAN_INFORMATION_THEORY.md) |
 | `Catalog/StochasticProcesses.lean` | Measurable process families, filtrations, adapted processes, extended-natural stopping times and real discrete martingales; five constructive model-satisfaction witnesses; see [scope](../docs/STOCHASTIC_PROCESSES.md) |
 | `Catalog/Probability.lean` | Measurable/measure/probability spaces, random variables, conditioning and stochastic models |
 | `Catalog/DescriptiveStatistics.lean` | Finite-sample arithmetic mean, midpoint median and all-maximizer mode set; six individually mapped witnesses; see [scope](../docs/DESCRIPTIVE_STATISTICS.md) |

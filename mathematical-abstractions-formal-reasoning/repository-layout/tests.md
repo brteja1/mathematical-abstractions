@@ -1,0 +1,9 @@
+# Verification plan
+
+CHECK-001: compare moved guide content and required destinations with baseline. CHECK-002: resolve local Markdown links in changed guides and indexes, and search active tracked text for the removed path. CHECK-003: compare all unrelated existing tracked and untracked source files against baseline hashes. CHECK-004: git diff --check scoped to cleanup files. Full outputs and fingerprints retained in evidence. No new product tests: this is reversible documentation/cache cleanup.
+
+Results: CHECK-001 passed (content preserved with only relative-link substitutions; old path absent). CHECK-002 passed: 188 local Markdown links resolve in the five affected documents; no active tracked reference to the old path remains. CHECK-003 passed: 757 unrelated baseline files unchanged, including existing dirty/untracked sources. CHECK-004 passed: scoped git diff --check exit 0. See evidence/checks.json and evidence/inputs.json. Link checks verify destination existence, not heading anchors or remote URLs. Removed 39 bytecode files (470,220 bytes); evidence/removed-bytecode.json records exact paths.
+
+No Make build/test was run: authoritative graph data, generated artifacts, Lean sources, tool/skill implementations and dependency pins are unchanged. Documentation-only route in docs/MAKE_WORKFLOW.md selects relevant link/preservation checks. No old graph or compiler pass is presented as fresh cleanup evidence.
+
+Final same-agent conformance review: all LAYOUT-001..004 have concrete changes and check evidence. Incoming links from both guides were updated; all outgoing links in the relocated file resolve. Root/component entrypoints and historical audit evidence retained intentionally. No unrelated baseline file changes detected. There is no independent reviewer or universal cleanliness claim.
