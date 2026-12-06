@@ -9,3 +9,5 @@ Preservation: compare all preexisting tracked and untracked files outside the ex
 This is a documentary argument and finite filesystem check, not a solver or proof-assistant result.
 
 After: source preservation and link existence checks passed (evidence/checks.json). The old guide path is absent and all active tracked incoming references have been migrated. No further invalidation was found within the documented scope. Existing pre-task evidence was not rewritten.
+
+GEN-001/002: generated-file availability now requires a build after cloning. This expressly replaces immediate source-checkout availability; source retrieval and build-before-Pages-deploy guarantees remain. Direct reconstruction from an archive lacking the outputs provides a nonvacuous regeneration check. Full build/test/RDF results and ignored-index inspection pass for the working tree; no claim of remote workflow/deployment execution is made.

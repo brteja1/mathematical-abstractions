@@ -27,6 +27,18 @@ prerequisites, but different recipes can still run the same underlying checker.
 Keep graph generation before validation; avoid `-j` for overlapping generators
 and checks unless their independence has been established.
 
+## Generated files and Git
+
+`make` regenerates `CONCEPTS.md`, `COVERAGE.md` and
+`visualization/index.html`; these standalone outputs are ignored by Git.
+After a fresh clone, build before using them or running freshness checks.
+`make markdown` regenerates the index and viewer without ONTFS; coverage needs
+`make` or `make coverage-report`. Keep the viewer template, styles, JavaScript,
+scripts, ontology definitions and authoritative catalog data tracked.
+Concept Markdown files include generated prose alongside authoritative JSON
+blocks, so the files themselves remain tracked. GitHub Pages builds the viewer
+before publishing it; it does not require a committed generated HTML file.
+
 ## Keep output small and evidence complete
 
 Use `make -s TARGET...` to suppress recipe echoes. Programs retain their own

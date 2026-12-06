@@ -35,6 +35,8 @@ make VENV=/tmp/mathematical-abstractions-venv
 
 Make targets automatically select the environment's Python when it exists. Direct Python commands below use `.venv/bin/python`; adjust the path if you chose a different environment. You can also activate it with `source .venv/bin/activate`.
 
+The standalone outputs `CONCEPTS.md`, `COVERAGE.md` and `visualization/index.html` are regenerated locally by Make and are not stored in Git. Concept Markdown files remain tracked because their marked JSON blocks are authoritative source records.
+
 ## Browse and query
 
 Open `visualization/index.html` in a browser to explore the standalone atlas, or read [CONCEPTS.md](CONCEPTS.md) for the complete concept index.

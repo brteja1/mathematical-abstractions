@@ -12,3 +12,8 @@ lean/verification.json
 .ontfs.vectors/
 .vscode/
 /mathematical-abstractions-formal-reasoning/
+
+# Standalone Make outputs; regenerate with make (or make markdown for index/viewer).
+/CONCEPTS.md
+/COVERAGE.md
+/visualization/index.html

@@ -8,6 +8,8 @@ Key subject areas include logic and foundations (including [fuzzy sets and fuzzy
 
 Programming-semantics coverage includes [coroutines and cooperative execution](docs/COROUTINES.md), with explicit resume/yield lifecycles, waiting and scheduler handoff, and [compiler transformation obligations for LLVM and MLIR](docs/COMPILER_TRANSFORMS.md), including memory, numeric, control-flow, concurrency and runtime profiles.
 
+Run `make` after cloning to generate `CONCEPTS.md`, `COVERAGE.md` and `visualization/index.html`. These standalone build outputs are ignored by Git. `make markdown` generates the concept index and viewer using only Python’s standard library.
+
 ## What each concept records
 
 - A definition, notation, carrier, equality convention and chosen mathematical basis.
