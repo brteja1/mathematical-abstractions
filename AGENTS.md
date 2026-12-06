@@ -54,6 +54,10 @@ The standalone radial viewer is `visualization/index.html`. Edit `visualization/
 
 Project requirements belong in this file so future agents discover them at workspace entry. Keep it concise; put detailed mathematics in the graph and detailed usage in README.md. Preserve the mandatory source policy when updating this context.
 
+## Efficient Make use in AI workflows
+
+Use Make for repository builds and checks; defer Tup integration. Follow [the Make workflow](docs/MAKE_WORKFLOW.md) across repository AI tasks: prefer `make -s`, retain complete check logs with their exit status and input identity, and return compact summaries with evidence paths. Select targets from change impact while preserving every mandatory check above and below. Combine compatible goals in one invocation where ordering permits; avoid repeating successful checks unless relevant inputs changed, freshness is unresolved, or another requirement calls for a rerun. Quiet output is not incremental execution. Most current targets are phony; never treat `make -q`, a timestamp or an old success log as proof of fresh verification. Preserve complete catalog fetches and failure diagnostics; log capture must not bypass either policy.
+
 ## Persistent reasoning artifacts and skill invocation
 
 Before every modification, read `mathematical-abstractions-formal-reasoning/PROJECT_MEMORY.md` and the affected task index; select and read the relevant `ai/skills/*/SKILL.md` workflows before editing, recording the selection and actual skill paths. Reassess skills when scope changes. Use the skill routes below for requirements, consistency, mapping, tests, discovery, proofs, concurrency and lifecycle work; skill-policy edits also use the available `skill-creator` skill. Every modification uses the evidence-impact guidance in `ai/skills/spec-driven-development/references/verification-maintenance.md`; standalone edits do not require the full lifecycle or a ledger.

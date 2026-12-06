@@ -94,3 +94,14 @@ The implementing agent reviewed these clauses and handoffs; this is not independ
 ## Observability consent review (2026-12-06)
 
 The orchestrator asks once whether optional observability is wanted, unless an explicit task request already supplies consent. Pending/declined keeps it off; consent is scoped to selected outputs, carried across handoffs and can be withdrawn. No backfill or inference from silence/existing files is permitted. Required lookup logs, specifications and verification evidence remain required. Reviewed orchestrator handoffs now carry choice/scope; optional telemetry creates no new required lifecycle artifact. The OBSERVABILITY-CONSENT anchor and selectively refreshed orchestrator hash cover documentary drift. The finite Boolean encoding is unchanged and does not model this conversation sequence or enforce real agent consent. Same-agent review; no behavioral efficacy evaluation claimed.
+
+## Make execution policy review (2026-12-06)
+
+The implementing agent reviewed the new AGENTS-wide execution rule and
+[Make workflow](MAKE_WORKFLOW.md) against the existing maintenance and skill
+handoffs. Quiet execution and compact summaries retain full required evidence,
+exit failures, complete catalog fetches and freshness/admission checks. Target
+selection preserves mandatory validation; optional observability remains opt-in.
+No skill handoff, finite policy formula or proof-admission rule changes. Only
+the reviewed AGENTS source hash is refreshed. This is documentary same-agent
+review, not independent review or measured whole-agent token efficacy.

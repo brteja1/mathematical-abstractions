@@ -95,6 +95,8 @@ Checks cover unique IDs and short forms, typed references, operation ownership, 
 
 Validation checks structure and citation metadata. Mathematical correctness, source entailment and informal-to-formal correspondence require separate review; compiled proof evidence is checked through the Lean workflow.
 
+For AI build/check execution, follow the [Make workflow](docs/MAKE_WORKFLOW.md): quiet commands, retained full logs, impact-based target selection and fresh evidence. Tup integration is deferred.
+
 ## Acquiring missing mathematical abstractions
 
 The [abstraction-acquisition skill](ai/skills/abstraction-acquisition/SKILL.md) lets the AI workflows fill required gaps before returning to a problem. It reuses existing entries, prefers the pinned Lean/Mathlib and consulted primary sources, or constructs a sourced model. Lean checks establish satisfaction of the selected axiom basis and the additional claims needed by the task; they do not establish software refinement or absolute consistency.
