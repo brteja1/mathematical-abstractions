@@ -1,5 +1,0 @@
-# Consistency argument
-
-The added invocation requirement applies after a confirmed gap report and within authorized scope. It preserves independent-work permission, complete retrieval, backend/mathematics distinction, verified evidence, explicit retention, conditional continuation and truthful partial delivery. Acquisition itself records and returns obligations rather than recursively invoking itself. No rule asserts an intended conclusion merely because the obligation is retained.
-
-Reviewed scenarios: (1) applicable required composition law absent -> report, acquire, verify/retain, resume test; (2) law premise false for target -> justify mismatch and select applicable model without adding a product promise; (3) unavailable backend -> setup/fallback policy, not absent-math claim; (4) proof unavailable -> visible blocked obligation and independent work, no false completion. These are prose reviews, not empirical agent evaluations. Existing finite checker does not encode temporal invocation or semantic obligation coverage.

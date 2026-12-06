@@ -1,6 +1,0 @@
-2026-12-04; local dirty workspace; browser checks passed
-Google Chrome 158.0.8127.107
-0dda5d780de48ddca6c7941ad5fd6e01be46ad850e729f488c5e724d8c67bf1f  visualization/app.js
-0cf2ac3de54ac6b018ea615a08784b2138692be7fa6155a248d1331660045ceb  visualization/index.html
-d5e248a228289e4aeb59d7277d1532a8d0cdcbce99d07476113cbf596c509c98  tests/viewer_label_checks.js
-5822cbd074e7e501233b59b685f7c175ad4fa7f22c7921d5580c0bb2c4b24e13  scripts/check_viewer_labels.py

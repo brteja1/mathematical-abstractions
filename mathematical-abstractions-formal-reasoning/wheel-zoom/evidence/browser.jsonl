@@ -1,5 +1,0 @@
-{"scenario": "overview", "ok": true, "checks": 16419, "viewport": 1600, "visibleLabels": 327}
-{"scenario": "dense", "ok": true, "checks": 16419, "viewport": 1600, "visibleLabels": 327}
-{"scenario": "nested", "ok": true, "checks": 16419, "viewport": 1600, "visibleLabels": 328}
-{"scenario": "selected", "ok": true, "checks": 16419, "viewport": 1100, "visibleLabels": 305}
-{"scenario": "dense", "ok": true, "checks": 16419, "viewport": 600, "visibleLabels": 327}
