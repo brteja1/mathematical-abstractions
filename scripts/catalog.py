@@ -18,12 +18,39 @@ def main():
     get=sub.add_parser('get'); get.add_argument('id'); get.add_argument('--sections',nargs='*',choices=list(SECTIONS),default=[])
     get.add_argument('--view', choices=VIEWS, default='focused')
     sub.add_parser('coverage', help='Report recorded claims and whether an axiom basis is documented')
+    for name, help_text in [('sources', 'Citation details for any stable node ID or concept name'),
+                            ('source-usage', 'Find records citing a Source ID'),
+                            ('provenance', 'Audit citation coverage, including operations')]:
+        query = sub.add_parser(name, help=help_text)
+        query.add_argument('--offset', type=int, default=0)
+        query.add_argument('--limit', type=int, default=20)
+        if name != 'provenance':
+            query.add_argument('id')
+        if name == 'sources':
+            query.add_argument('--members', action='store_true', help='Include a concept\'s operations and claims')
+            query.add_argument('--premises', action='store_true', help='Follow explicit dependsOn links recursively')
+        if name == 'provenance':
+            from provenance import INFORMATION_TYPES
+            query.add_argument('--type', choices=INFORMATION_TYPES)
+            query.add_argument('--missing', action='store_true', help='List missing or incomplete citations')
     check=sub.add_parser('check'); check.add_argument('--rdf',action='store_true')
     args=parser.parse_args()
     from markdown_graph import load_graph
     doc=json.loads(args.file.read_text()) if args.file else load_graph(); graph=doc['@graph']; index={n['id']:n for n in graph}
     concepts=[n for n in graph if n.get('type')=='Concept']
-    if args.command=='list':
+    if args.command in {'sources', 'source-usage', 'provenance'}:
+        from provenance import sources, usage, audit
+        try:
+            bounds = {'offset': args.offset, 'limit': args.limit}
+            if args.command == 'sources':
+                result = sources(index, args.id, args.members, args.premises, **bounds)
+            elif args.command == 'source-usage':
+                result = usage(index, args.id, **bounds)
+            else:
+                result = audit(index, args.type, args.missing, **bounds)
+        except (ValueError, KeyError) as exc:
+            parser.error(str(exc))
+    elif args.command=='list':
         result=[{k:n[k] for k in ['shortForm','fullName','category','kind']} for n in concepts
                 if (not args.category or in_category(index, n, args.category))
                 and args.search.casefold() in (json.dumps(n,ensure_ascii=False)).casefold()]

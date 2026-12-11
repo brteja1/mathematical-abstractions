@@ -40,6 +40,14 @@ A new Source needs a title (`label`), `url`, `path`, or full bibliographic `cita
 
 ## Validation and generated artifacts
 
+Keep attribution queryable for each information record, including operations.
+Use `python3 scripts/catalog.py sources ID` for direct source details,
+`source-usage SOURCE_ID` for reverse citations, and `provenance --missing` to
+review gaps; see docs/PROVENANCE.md. Record each item's own source links and
+locators rather than substituting its concept's bibliography or local Lean
+formulation sources. Preserve explicit historical gaps until references have
+actually been consulted.
+
 After editing Markdown graph records or shared data, run `make build`, then `make test`. Also run `make test-rdf` to validate the fresh ONTFS projection with SHACL and SPARQL. Full builds install the backend automatically; report dependency blockers honestly. These check graph structure, sources, ownership, typed references, derivation cycles, and RDF/SPARQL access, not mathematical truth. Use `make coverage` for the queryable coverage summary.
 
 Regenerate the derived artifacts after changing the graph:
