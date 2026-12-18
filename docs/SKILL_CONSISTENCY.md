@@ -177,3 +177,12 @@ Gate metadata is the sole earlier write exception. Handoffs carry gate identity 
 The executable checkpoints reject premature edits and stale specification or evidence inputs.
 Existing provenance, consent, acquisition, and proof admission rules remain applicable.
 The finite Boolean policy model is unchanged. This is not an agent efficacy result or an editor write hook.
+
+## Ontology discovery guide review (2026-12-18)
+
+Same-agent review covers the shared retrieval guide. The field list describes
+current defaults; ontology subproperty declarations select searchable literals
+on concepts and explicitly linked operations. Candidate review, bounded retrieval
+and explicit claim selection remain required. No handoff or finite policy rule
+changes. Refresh only the reviewed retrieval guide hash. This review does not
+measure agent efficacy.

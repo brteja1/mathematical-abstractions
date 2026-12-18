@@ -42,13 +42,15 @@ Search always returns compact candidate summaries regardless of view. View selec
 
 | Command | Purpose |
 | --- | --- |
-| `search TERM --category CATEGORY` | Compact concept candidates by substring of name, definition, notation, basis, readable mathematical formulation, or linked operation name/description/signature; category is optional. Try semantic synonyms as separate searches. Use `search '' --category data-structures` for a bounded category listing. |
+| `search TERM --category CATEGORY` | Compact concept candidates by substring of name, synonyms, definition, notation, basis, readable mathematical formulation, or linked operation name/description/signature; category is optional. Results include authoritative synonyms. Try semantic synonyms as separate searches. Use `search '' --category data-structures` for a bounded category listing. |
 | `interface CONCEPT --sections operations` | The concept and explicitly linked operations; root appears first. Operations are the only default section. Request `axioms`, `laws` or `theorems` only for a current obligation. Prefer a known operation ID via `node` over the whole operation list when possible. |
 | `claims CONCEPT --kind law` | Only explicitly linked axioms, laws or theorems of the chosen kind. |
 | `node ID` | One record in the selected view, preserving assumptions, applicability, provenance and dependency IDs where recorded. Short forms resolve concepts; other record types need stable IDs. `--view full` retrieves the complete canonical record. |
 | `premises CLAIM --depth 1` | Claim/operation plus explicit `dependsOn` premises up to that depth; no inheritance or unrelated prerequisite closure. Depth range 0–6. |
 | `sources ID --kind citation` | Direct mathematical citations through `source` only; this is the default. A concept citation does not become a direct citation for its laws. |
 | `sources ID --kind formulation` | Direct local Lean sources through `formulationSource` only. These describe a formal interpretation, independently of citation gaps or proof status. |
+
+Search fields are selected by the ontology: literal-valued predicates with an explicit `rdfs:subPropertyOf*` path to `ca:discoveryText` are searched on concepts and their explicitly linked operations. The table lists the current fields. A new marked field can extend search without a Python field-list change; unmarked fields do not match. See [ontology discovery](../../../../docs/ONTOLOGY.md) for the declaration policy. Search results are candidates; inspect their definitions and assumptions before use. This selection does not transfer axioms or establish suitability.
 
 Read [formulations.md](formulations.md) only when field interpretation, typed correspondence or witness evidence is needed. `--view lean` exposes Lean declarations and JSON-encoded premise mappings; `<skill_dir>/../../../scripts/lean.py get ID` checks the selected binding and evidence. A registered proposition is not proof evidence just because retrieval succeeded. The dependency-free `<skill_dir>/../../../scripts/catalog.py get` and `<skill_dir>/../../../scripts/agent_query.py node` commands also default to `focused` and accept `--view lean|full`.
 

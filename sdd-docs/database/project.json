@@ -3100,6 +3100,43 @@
         "SF-3",
         "SF-4"
       ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/ontology-discovery-guide.md",
+      "assumedRequirements": [
+        "OD-1..5 unchanged"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "7a18b007587bdd30a417176afa1154786e7664e99296761ebbbb5dcaa4b465c9",
+        "ai/skills/sdd-test/references/retrieval.md": "e89eee39571d16f28b1411dee37aa43efa97b249549d315b07142a0ecea55fe1",
+        "docs/SKILL_CONSISTENCY.md": "1eace42995be0c3696b9c5d63b7539130d7fc64ffbd6fd23d51336e060a7f4ac",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "8d09c7c3d28ef90215e2529a9d7a14f8a15384997c86f79c6d8b9603c4eb681a",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/guide-result.json": "2b0c76a5c1193ca84598e5712020b14a8e088a59b1ccf686311da7956737f8cb",
+        "sdd-docs/reviews/ontology-discovery-guide.md": "49ec9e7d743438a9085c9a735e6f92cb5bbe981025d99926c51f4c89b2387f36"
+      },
+      "gaps": [
+        "Same-agent review; no agent efficacy measurement"
+      ],
+      "id": "OD-guide-review",
+      "inputs": [
+        "ai/skills/sdd-test/references/retrieval.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/guide-result.json",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md"
+      ],
+      "kind": "review",
+      "next": "Maintain guide with ontology selection policy",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Clarified ontology-selected search fields; skill and AI checks pass",
+      "suppliedRequirements": [
+        "Apply the proposed retrieval guide clarification"
+      ]
     }
   ],
   "schemaVersion": 1,
