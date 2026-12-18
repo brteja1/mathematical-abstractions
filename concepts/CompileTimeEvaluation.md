@@ -14,6 +14,8 @@ A pure partial evaluator for closed signed-integer literal, addition, multiplica
 
 **Related concepts:** [Kinded partial template metafunction](TemplateMetafunction.md), [Termination Variant](TerminationVariant.md)
 
+**Synonyms:** Checked integer constant evaluation
+
 ## Backlinks
 
 - [Kinded partial template metafunction](TemplateMetafunction.md) — `relatedConcept`
@@ -326,7 +328,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Closed Lit/Add/Mul/Boolean-branch syntax and an Option Int evaluator with per-step signed range checks. Instantiate width at least 16 and a signed type of rank at least int; literal leaves are in range.",
     "leanModelLimitations": "Not a complete constexpr machine: no calls, recursion, pointers, state, promotions or required-context classification. Exclude malformed literals and record target integer width and compiler resource limits. No new law/theorem witness is registered.",
-    "mathematicalFormulation": "Expressions are lit(z), add(e,f), mul(e,f), or branch(b,e,f). Evaluation at positive width w uses the range −2^{w−1}≤z≤2^{w−1}−1; every intermediate literal/add/multiply is checked and overflow returns none. A branch evaluates only its selected arm. This is a small pure language, not the full C++ constexpr semantics."
+    "mathematicalFormulation": "Expressions are lit(z), add(e,f), mul(e,f), or branch(b,e,f). Evaluation at positive width w uses the range −2^{w−1}≤z≤2^{w−1}−1; every intermediate literal/add/multiply is checked and overflow returns none. A branch evaluates only its selected arm. This is a small pure language, not the full C++ constexpr semantics.",
+    "synonyms": [
+      "Checked integer constant evaluation"
+    ]
   },
   {
     "id": "urn:csabs:operation/CompileTimeEvaluation-evaluate",

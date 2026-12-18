@@ -14,6 +14,8 @@ A proof principle for inductively generated finite values: prove the property fo
 
 **Related concepts:** [Finite ordered binary tree with node labels](BinaryTree.md)
 
+**Synonyms:** Induction on inductive structure
+
 ## Backlinks
 
 - [Finite ordered binary tree with node labels](BinaryTree.md) — `relatedConcept`
@@ -213,7 +215,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Induction proposition for a representative binary inductive tree; use each datatype own recursor for general constructor signatures. BinaryTree separately instantiates this schema with empty and labelled binary-node constructors; the existing representative InductiveTree declaration is unchanged.",
     "leanModelLimitations": "Representative binary-tree signature only; generic arbitrary finitary signatures and their semantic bridge are not implemented.",
-    "mathematicalFormulation": "For the representative datatype T(A)=leaf(A)+branch(T(A)×T(A)): [(∀a,P(leaf(a))) ∧ (∀s,t,P(s)∧P(t)⇒P(branch(s,t)))] ⇒ ∀t∈T(A),P(t). Other constructor signatures require their own recursors."
+    "mathematicalFormulation": "For the representative datatype T(A)=leaf(A)+branch(T(A)×T(A)): [(∀a,P(leaf(a))) ∧ (∀s,t,P(s)∧P(t)⇒P(branch(s,t)))] ⇒ ∀t∈T(A),P(t). Other constructor signatures require their own recursors.",
+    "synonyms": [
+      "Induction on inductive structure"
+    ]
   },
   {
     "id": "urn:csabs:axiom/StructuralInduction-least-carrier",

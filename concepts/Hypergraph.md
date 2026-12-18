@@ -12,6 +12,8 @@ A finite set of vertices and a set of undirected hyperedges, each a vertex subse
 
 **Prerequisites:** [Finite set collection](FiniteSet.md), [Power set](PowerSet.md)
 
+**Synonyms:** Simple undirected set-system hypergraph
+
 ## Backlinks
 
 - [Graph](Graph.md) — `specializationOf`
@@ -353,7 +355,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(V,H), H⊆𝒫(V), ∀e∈H, |e|≥2. Selected NIST convention excludes empty and singleton edges. V and H may be empty. No parallel hyperedges, orientation, repeated incidence or edge identities beyond vertex subsets. Equality is literal finite-set equality.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected finite simple hypergraph is (V,H) with H⊆℘(V) finite and ∀e∈H,|e|≥2. Repeated hyperedges, empty edges and singleton edges are excluded."
+    "mathematicalFormulation": "The selected finite simple hypergraph is (V,H) with H⊆℘(V) finite and ∀e∈H,|e|≥2. Repeated hyperedges, empty edges and singleton edges are excluded.",
+    "synonyms": [
+      "Simple undirected set-system hypergraph"
+    ]
   },
   {
     "id": "urn:csabs:operation/Hypergraph-edges",

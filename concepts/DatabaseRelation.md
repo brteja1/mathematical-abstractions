@@ -16,6 +16,8 @@ A finite set of admissible named tuples over one schema; row order and duplicate
 
 **Related concepts:** [Binary relation](Relation.md), [Multiset](Multiset.md), [Functional dependency on a relational schema](FunctionalDependency.md)
 
+**Synonyms:** Set-valued database relation; Codd-style finite set relation
+
 ## Backlinks
 
 - [Finite database relation under bag semantics](BagRelation.md) — `requiresConcept`
@@ -813,6 +815,7 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
     "mathematicalFormulation": "For schema (Attr,D), Tuple=Π_a D(a) and Relation=FinSet(Tuple). Tuple equality is pointwise; duplicate rows collapse and a relation may be empty.",
     "synonyms": [
+      "Set-valued database relation",
       "Codd-style finite set relation"
     ]
   },

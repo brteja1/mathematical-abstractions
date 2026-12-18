@@ -16,6 +16,8 @@ A join semilattice of abstract program effects equipped with associative sequent
 
 **Related concepts:** [Conservative resource effect summary](EffectSummary.md), [Relational method contract with write effects](MethodContract.md), [Call-boundary behavior and effect contract](CallEffectContract.md), [Exclusive finite-heap separation predicates](HeapSeparation.md)
 
+**Synonyms:** Sequential program effect quantale (total profile)
+
 ## Backlinks
 
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
@@ -369,7 +371,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Programs.EffectAlgebra",
     "formulationScope": "model",
     "leanModelMapping": "Total join and sequence on E, sequential identity and explicit semilattice/monoid/distributivity fields; subeffect is join-induced ordering.",
-    "leanModelLimitations": "No interpretation of concrete program executions, effect-inference soundness, atomic effects, iteration, concurrency, or quantum-logical effects. No registered theorem witnesses."
+    "leanModelLimitations": "No interpretation of concrete program executions, effect-inference soundness, atomic effects, iteration, concurrency, or quantum-logical effects. No registered theorem witnesses.",
+    "synonyms": [
+      "Sequential program effect quantale (total profile)"
+    ]
   },
   {
     "id": "urn:csabs:operation/EffectAlgebra-sequence",

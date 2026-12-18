@@ -16,6 +16,8 @@ An arbitrary set of finite words over a fixed finite alphabet. The set of words 
 
 **Related concepts:** [Monoid](Monoid.md), [Regular language over a finite alphabet](RegularLanguage.md), [Context-free grammar of finite words](ContextFreeGrammar.md)
 
+**Synonyms:** Set of finite words
+
 ## Backlinks
 
 - [Context-free grammar of finite words](ContextFreeGrammar.md) — `requiresConcept`
@@ -464,7 +466,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Language A = Set (List A), finite words including empty word.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Over alphabet A, a formal language is L⊆A*, where A*=List(A) contains the empty word ε. Union, intersection and concatenation use ordinary word equality and list append."
+    "mathematicalFormulation": "Over alphabet A, a formal language is L⊆A*, where A*=List(A) contains the empty word ε. Union, intersection and concatenation use ordinary word equality and list append.",
+    "synonyms": [
+      "Set of finite words"
+    ]
   },
   {
     "id": "urn:csabs:operation/FormalLanguage-contains",

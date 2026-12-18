@@ -16,6 +16,8 @@ A finite-state word recognizer that may choose any of a set of successors for ea
 
 **Related concepts:** [Deterministic finite automaton with total transition](DFA.md), [Regular language over a finite alphabet](RegularLanguage.md)
 
+**Synonyms:** Nondeterministic finite-state automaton (epsilon-free)
+
 ## Backlinks
 
 - [Deterministic finite automaton with total transition](DFA.md) — `relatedConcept`
@@ -392,7 +394,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib NFA restricted to a singleton start set; finite alphabet and states, no epsilon transitions.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For finite A,Q, an NFA has δ:Q×A→℘(Q), one initial q₀ and accepting F⊆Q. A word is accepted iff some δ-path from q₀ ends in F. This selected transition type has no ε-moves."
+    "mathematicalFormulation": "For finite A,Q, an NFA has δ:Q×A→℘(Q), one initial q₀ and accepting F⊆Q. A word is accepted iff some δ-path from q₀ ends in F. This selected transition type has no ε-moves.",
+    "synonyms": [
+      "Nondeterministic finite-state automaton (epsilon-free)"
+    ]
   },
   {
     "id": "urn:csabs:operation/NFA-runSet",

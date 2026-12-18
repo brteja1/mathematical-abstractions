@@ -12,6 +12,8 @@ The set containing exactly all subsets of a given set.
 
 **Related concepts:** [Set](Set.md)
 
+**Synonyms:** Powerset; Set of subsets
+
 ## Backlinks
 
 - [Finite simple undirected hypergraph](Hypergraph.md) — `requiresConcept`
@@ -213,7 +215,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Set A, the type of predicates on a fixed ambient carrier A; membership is predicate application.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "℘(A)={S | S⊆A}, represented by predicates A→Prop. Membership is predicate evaluation; S=T ⇔ ∀a, a∈S↔a∈T. Union, intersection and complement are pointwise logical operations."
+    "mathematicalFormulation": "℘(A)={S | S⊆A}, represented by predicates A→Prop. Membership is predicate evaluation; S=T ⇔ ∀a, a∈S↔a∈T. Union, intersection and complement are pointwise logical operations.",
+    "synonyms": [
+      "Powerset",
+      "Set of subsets"
+    ]
   },
   {
     "id": "urn:csabs:operation/powerset-membership",

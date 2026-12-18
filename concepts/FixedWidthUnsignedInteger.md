@@ -12,6 +12,8 @@ A fixed-width unsigned integer with canonical values 0 through 2^w−1 and wrapp
 
 **Related concepts:** [Mathematical integers](Integer.md)
 
+**Synonyms:** Bounded unsigned machine integer
+
 ## Backlinks
 
 - [Fixed-width bit vector](BitVector.md) — `relatedConcept`
@@ -273,7 +275,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean BitVec width with explicit positive-width proof; modulo 2^width arithmetic and unsigned natural quotient/remainder. Zero-divisor behavior of totalized library operations is outside catalog definedness.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For w>0, U_w={0,…,2^w−1}. The selected BitVec interpretation uses (x+y) mod 2^w and (xy) mod 2^w. Equality is value equality at fixed width."
+    "mathematicalFormulation": "For w>0, U_w={0,…,2^w−1}. The selected BitVec interpretation uses (x+y) mod 2^w and (xy) mod 2^w. Equality is value equality at fixed width.",
+    "synonyms": [
+      "Bounded unsigned machine integer"
+    ]
   },
   {
     "id": "urn:csabs:operation/unsigned-add",

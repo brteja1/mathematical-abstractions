@@ -14,6 +14,8 @@ A value that is either absent or a present payload, using a tag to distinguish a
 
 **Specializes:** [Sum Type](SumType.md)
 
+**Synonyms:** Maybe type; Optional value type
+
 ## Backlinks
 
 - [Nonce-based authenticated encryption with associated data](AEAD.md) — `requiresConcept`
@@ -383,7 +385,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Option A; none and some are disjoint constructors.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Option(A)=1+A with constructors none and some(a). some(a)=some(b) ⇔ a=b; none≠some(a). Case analysis distinguishes absence from every present value."
+    "mathematicalFormulation": "Option(A)=1+A with constructors none and some(a). some(a)=some(b) ⇔ a=b; none≠some(a). Case analysis distinguishes absence from every present value.",
+    "synonyms": [
+      "Maybe type",
+      "Optional value type"
+    ]
   },
   {
     "id": "urn:csabs:operation/OptionType-some",

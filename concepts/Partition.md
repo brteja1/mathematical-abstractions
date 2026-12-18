@@ -10,6 +10,8 @@ A family of nonempty, pairwise disjoint subsets whose union is the entire carrie
 
 **Kind:** Mathematical construction
 
+**Synonyms:** Disjoint exhaustive set decomposition
+
 ## Backlinks
 
 - [Union Find (disjoint-set union with representatives)](DisjointSet.md) — `requiresConcept`
@@ -228,7 +230,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Set of nonempty pairwise disjoint blocks covering A; empty carrier admits empty partition.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A partition Π⊆℘(A) satisfies (∀B∈Π, B≠∅), ⋃Π=A, and ∀B,C∈Π, B≠C⇒B∩C=∅. For A=∅ these constraints force Π=∅."
+    "mathematicalFormulation": "A partition Π⊆℘(A) satisfies (∀B∈Π, B≠∅), ⋃Π=A, and ∀B,C∈Π, B≠C⇒B∩C=∅. For A=∅ these constraints force Π=∅.",
+    "synonyms": [
+      "Disjoint exhaustive set decomposition"
+    ]
   },
   {
     "id": "urn:csabs:operation/Partition-basis-blockOf",

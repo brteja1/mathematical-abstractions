@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 1,
+  "type": "skill-observability-snapshot",
+  "createdAt": "2026-12-18T16:23:36.341445+00:00",
+  "task": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery",
+  "repository": {
+    "path": "/linuxdev/github/mathematical-abstractions",
+    "revision": "da6591910805a0c495300c741548eeb4ea42a048",
+    "dirty": "M README.md\n M ai/skill-consistency/contract.json\n M ai/skills/sdd-test/references/retrieval.md\n M concepts/AEAD.md\n M concepts/AES.md\n M concepts/AESGCM.md\n M concepts/AbstractInterpretation.md\n M concepts/AcyclicGraph.md\n M concepts/AdaptedProcess.md\n M concepts/AliasAnalysis.md\n M concepts/AnalysisPreservation.md\n M concepts/ArbitraryPrecisionInteger.md\n M concepts/ArithmeticMean.md\n M concepts/Array.md\n M concepts/AsymmetricCoroutine.md\n M concepts/AtomicMemoryModel.md\n M concepts/BM25.md\n M concepts/BM25FTS5.md\n M concepts/BTree.md\n M concepts/BackwardSimulation.md\n M concepts/BagRelation.md\n M concepts/BayesianNetwork.md\n M concepts/BehaviorRefinement.md\n M concepts/BehavioralSubtyping.md\n M concepts/Binary128.md\n M concepts/Binary16.md\n M concepts/Binary32.md\n M concepts/Binary64.md\n M concepts/BinaryHeap.md\n M concepts/BinarySearchTree.md\n M concepts/BinaryTree.md\n M concepts/BipartiteGraph.md\n M concepts/Bisimulation.md\n M concepts/BitVector.md\n M concepts/BlockCipher.md\n M concepts/BlockCode.md\n M concepts/BooleanAlgebra.md\n M concepts/BooleanType.md\n M concepts/ByteMemory.md\n M concepts/CVP.md\n M concepts/CalendarDate.md\n M concepts/CallEffectContract.md\n M concepts/CandidateKey.md\n M concepts/CartesianProduct.md\n M concepts/Category.md\n M concepts/ChannelCapacity.md\n M concepts/CheckedInteger.md\n M concepts/CholeskyDecomposition.md\n M concepts/ClassTable.md\n M concepts/ClosedInterval.md\n M concepts/ClosureOperator.md\n M concepts/CollisionFreeDigest.md\n M concepts/CompileTimeEvaluation.md\n M concepts/CompleteLattice.md\n M concepts/ComplexNumber.md\n M concepts/ConditionalEntropy.md\n M concepts/ConditionalProbability.md\n M concepts/ConsistentCut.md\n M concepts/ContextFreeGrammar.md\n M concepts/ContextFreeLanguage.md\n M concepts/ControlFlowGraph.md\n M concepts/ControlFlowRefinement.md\n M concepts/ConvergentExecution.md\n M concepts/CooperativeScheduler.md\n M concepts/DAG.md\n M concepts/DFA.md\n M concepts/DataLayout.md\n M concepts/DatabaseRelation.md\n M concepts/DecisionTable.md\n M concepts/DependentFunction.md\n M concepts/DependentNameLookup.md\n M concepts/DependentPair.md\n M concepts/Deque.md\n M concepts/DialectConversion.md\n M concepts/DiffieHellman.md\n M concepts/DigestFunction.md\n M concepts/DirectedGraph.md\n M concepts/DirectedMultigraph.md\n M concepts/DiscreteMemorylessChannel.md\n M concepts/DisjointSet.md\n M concepts/DistortionMeasure.md\n M concepts/DocumentValue.md\n M concepts/Dominance.md\n M concepts/DualCode.md\n M concepts/ECC.md\n M concepts/ECDH.md\n M concepts/EffectAlgebra.md\n M concepts/EffectSummary.md\n M concepts/EigenDecomposition.md\n M concepts/EmptyType.md\n M concepts/EntityRelationshipModel.md\n M concepts/EquivalenceRelation.md\n M concepts/EuclideanLattice.md\n M concepts/ExceptionalControlFlow.md\n M concepts/Field.md\n M concepts/Filtration.md\n M concepts/FiniteDistribution.md\n M concepts/FiniteField.md\n M concepts/FiniteIterator.md\n M concepts/FiniteSet.md\n M concepts/FiniteType.md\n M concepts/FirstHitDecisionTable.md\n M concepts/FirstOrderFormula.md\n M concepts/FirstOrderNaturalDeduction.md\n M concepts/FirstOrderSignature.md\n M concepts/FixedPoint.md\n M concepts/FixedWidthSignedInteger.md\n M concepts/FixedWidthUnsignedInteger.md\n M concepts/FloatingPointType.md\n M concepts/FormalLanguage.md\n M concepts/ForwardSimulation.md\n M concepts/Function.md\n M concepts/FunctionType.md\n M concepts/FunctionalDependency.md\n M concepts/Functor.md\n M concepts/FuzzySet.md\n M concepts/GCM.md\n M concepts/GHASH.md\n M concepts/GaloisConnection.md\n M concepts/GeneratorMatrix.md\n M concepts/GenericArgumentBinding.md\n M concepts/GenericSignature.md\n M concepts/Graph.md\n M concepts/Group.md\n M concepts/GuardedRewrite.md\n M concepts/HammingSpace.md\n M concepts/HappensBefore.md\n M concepts/HeapSeparation.md\n M concepts/HeapStore.md\n M concepts/HoareTriple.md\n M concepts/Hypergraph.md\n M concepts/IdempotentSemiring.md\n M concepts/Integer.md\n M concepts/IntegerAffineMap.md\n M concepts/IntervalDomain.md\n M concepts/JavaParameterizedType.md\n M concepts/JavaTypeErasure.md\n M concepts/JavaTypeInference.md\n M concepts/JavaWildcardCapture.md\n M concepts/JoinSemilattice.md\n M concepts/KleeneLogic.md\n M concepts/KripkeStructure.md\n M concepts/LLVMAttributeContract.md\n M concepts/LLVMFloatingPointSemantics.md\n M concepts/LLVMIntegerSemantics.md\n M concepts/LLVMPoisonSemantics.md\n M concepts/LUDecomposition.md\n M concepts/LWE.md\n M concepts/LabelledTransitionSystem.md\n M concepts/LamportBakery.md\n M concepts/Lattice.md\n M concepts/LinearBlockCode.md\n M concepts/LinearMap.md\n M concepts/LinearTemporalLogic.md\n M concepts/Linearizability.md\n M concepts/LivenessProperty.md\n M concepts/Lock.md\n M concepts/LoopDependence.md\n M concepts/LoopInvariant.md\n M concepts/LoopIterationMapping.md\n M concepts/Manifold.md\n M concepts/Map.md\n M concepts/MarkovChain.md\n M concepts/Martingale.md\n M concepts/Matrix.md\n M concepts/MatrixDecomposition.md\n M concepts/MealyTransducer.md\n M concepts/MeasurableFunction.md\n M concepts/MeasurableSpace.md\n M concepts/MeasureSpace.md\n M concepts/Median.md\n M concepts/MemorySSA.md\n M concepts/MethodContract.md\n M concepts/MinPlusSemiring.md\n M concepts/ModalLogic.md\n M concepts/Mode.md\n M concepts/ModelViewController.md\n M concepts/ModelViewPresenter.md\n M concepts/ModelViewUpdate.md\n M concepts/ModelViewViewModel.md\n M concepts/ModularInteger.md\n M concepts/Monoid.md\n M concepts/MonotoneDataflow.md\n M concepts/MonotoneFunction.md\n M concepts/MooreTransducer.md\n M concepts/Multimap.md\n M concepts/MultinomialCoefficient.md\n M concepts/MultinomialDistribution.md\n M concepts/Multiset.md\n M concepts/MultivariatePolynomial.md\n M concepts/Mutex.md\n M concepts/MutualInformation.md\n M concepts/NFA.md\n M concepts/NaturalNumber.md\n M concepts/NaturalTransformation.md\n M concepts/NonlinearBlockCode.md\n M concepts/ObjectHeap.md\n M concepts/ObjectInvariant.md\n M concepts/OptionType.md\n M concepts/OrderLinearExtension.md\n M concepts/OrderedSet.md\n M concepts/ParametricInstantiation.md\n M concepts/ParityCheckMatrix.md\n M concepts/PartialFunction.md\n M concepts/PartialOrder.md\n M concepts/Partition.md\n M concepts/PigeonholePrinciple.md\n M concepts/PointerProvenance.md\n M concepts/Polynomial.md\n M concepts/PowerSet.md\n M concepts/PredicateLogic.md\n M concepts/PredicatedVectorSemantics.md\n M concepts/PrefixFreeCode.md\n M concepts/Preorder.md\n M concepts/PriorityQueue.md\n M concepts/ProbabilitySimplex.md\n M concepts/ProbabilitySpace.md\n M concepts/ProductType.md\n M concepts/PropertyGraph.md\n M concepts/PropositionalFormula.md\n M concepts/PropositionalLogic.md\n M concepts/PropositionalNaturalDeduction.md\n M concepts/QRDecomposition.md\n M concepts/QaryLattice.md\n M concepts/Queue.md\n M concepts/QuorumSystem.md\n M concepts/QuotientType.md\n M concepts/RDFDataset.md\n M concepts/RDFGraph.md\n M concepts/RSA.md\n M concepts/RandomVariable.md\n M concepts/RankedRetrieval.md\n M concepts/RateDistortion.md\n M concepts/RationalNumber.md\n M concepts/RealNumber.md\n M concepts/RegularExpression.md\n M concepts/RegularLanguage.md\n M concepts/Relation.md\n M concepts/RelationalSchema.md\n M concepts/RelativeEntropy.md\n M concepts/ResiduatedFuzzyLogic.md\n M concepts/RewriteSystem.md\n M concepts/Ring.md\n M concepts/RootedTree.md\n M concepts/RoseTree.md\n M concepts/RuntimeInstrumentation.md\n M concepts/SIS.md\n M concepts/SKOS.md\n M concepts/SSAForm.md\n M concepts/SVD.md\n M concepts/SVP.md\n M concepts/SafetyProperty.md\n M concepts/SaturatingInteger.md\n M concepts/ScalarRecurrence.md\n M concepts/SemanticVersionOrder.md\n M concepts/Semigroup.md\n M concepts/Semiring.md\n M concepts/Sequence.md\n M concepts/SequentialConsistency.md\n M concepts/Set.md\n M concepts/ShannonEntropy.md\n M concepts/Simulation.md\n M concepts/SingleParentForest.md\n M concepts/SmoothManifold.md\n M concepts/SparseVector.md\n M concepts/SpeculationSafety.md\n M concepts/Stack.md\n M concepts/StateBasedCRDT.md\n M concepts/StateRepresentation.md\n M concepts/StochasticChannel.md\n M concepts/StochasticProcess.md\n M concepts/StoppingTime.md\n M concepts/Stream.md\n M concepts/StreamCipher.md\n M concepts/StructuralInduction.md\n M concepts/Subtype.md\n M concepts/SumType.md\n M concepts/SymbolLinkage.md\n M concepts/Syndrome.md\n M concepts/TConorm.md\n M concepts/TNorm.md\n M concepts/TemplateConstraint.md\n M concepts/TemplateMetafunction.md\n M concepts/TemplateParameterPack.md\n M concepts/TemplateSpecialization.md\n M concepts/TemplateSubstitution.md\n M concepts/Tensor.md\n M concepts/TensorProduct.md\n M concepts/TermAlgebra.md\n M concepts/TerminationVariant.md\n M concepts/TopologicalSpace.md\n M concepts/TotalOrder.md\n M concepts/TraceEquivalence.md\n M concepts/TransitionSystem.md\n M concepts/TranslationRefinement.md\n M concepts/TranslationValidation.md\n M concepts/Tree.md\n M concepts/Trie.md\n M concepts/TuringMachine.md\n M concepts/TypedEdgeSchema.md\n M concepts/UILayoutBox.md\n M concepts/UniquelyDecodableCode.md\n M concepts/UnitType.md\n M concepts/VHDLGenericElaboration.md\n M concepts/VHDLGenericInterface.md\n M concepts/VectorSpace.md\n M concepts/VerdictCoverage.md\n M concepts/WeakComposition.md\n M concepts/WeakestPrecondition.md\n M concepts/WeightedDirectedGraph.md\n M concepts/WellFoundedRelation.md\n M concepts/WidgetTree.md\n M data/shared.json\n M deps/ONTFS\n M docs/AGENT_WORKFLOWS.md\n M docs/GENERIC_PROGRAMMING.md\n M docs/IMPORTED_SCHEMA.md\n M docs/OBJECT_ORIENTED_MODELS.md\n M docs/ONTOLOGY.md\n M docs/TEMPLATE_METAPROGRAMMING.md\n M docs/duplicate-audit/spec.md\n M lean/Catalog.lean\n M lean/Catalog/Semantics.lean\n M lean/bindings.json\n M ontology/model.ttl\n M ontology/shapes.ttl\n M scripts/agent_query.py\n M scripts/audit_duplicates.py\n M scripts/catalog.py\n M scripts/markdown_graph.py\n M scripts/test_context.py\n M scripts/validate_graph.py\n M sdd-docs/database/project.json\n M sdd-docs/database/technical-vocabulary.md\n M tests/test_audit_duplicates.py\n M tests/test_lean_proofs.py\n M tests/test_test_context.py\n M visualization/app.js\n?? .codex/\n?? concepts/SingleDecreeConsensus.md\n?? docs/presentations/ai-skills-for-reliable-software.pptx\n?? examples/readability/\n?? sdd-docs/architecture/ontology-discovery-sdd-design.md\n?? sdd-docs/changes/ontology-discovery-consistency.json\n?? sdd-docs/database/requirement-gates/\n?? sdd-docs/implementation/ontology-discovery.md\n?? sdd-docs/requirements/ontology-discovery-sdd-specify.md\n?? sdd-docs/requirements/ontology-discovery.md\n?? sdd-docs/reviews/ontology-discovery-sdd-review.md\n?? sdd-docs/tests/ontology-discovery-sdd-test.md\n?? sdd-docs/verification/ontology-discovery-sdd-validate-spec.md\n?? tests/test_concept_names.py"
+  },
+  "tool": {
+    "path": "/linuxdev/github/mathematical-abstractions/scripts/skill_observability.py",
+    "sha256": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+    "headSha256": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+    "matchesHead": true
+  },
+  "interpretation": "Local observations only; no proof of mapping adequacy, reviewer identity or execution-platform correctness.",
+  "decisions": [],
+  "assurance": {
+    "state": "ledger-free",
+    "result": null
+  },
+  "skills": [
+    {
+      "id": "abstraction-acquisition",
+      "path": "ai/skills/abstraction-acquisition/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:30:STAGE-abstraction-acquisition"
+      ]
+    },
+    {
+      "id": "abstraction-discovery",
+      "path": "ai/skills/abstraction-discovery/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:29:STAGE-abstraction-discovery"
+      ]
+    },
+    {
+      "id": "compositional-verification",
+      "path": "ai/skills/compositional-verification/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:5:LIFECYCLE",
+        "handoff:14:H-compositional-verification"
+      ]
+    },
+    {
+      "id": "formal-model-checking",
+      "path": "ai/skills/formal-model-checking/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:8:LIFECYCLE",
+        "handoff:14:H-compositional-verification",
+        "handoff:16:H-formal-model-checking"
+      ]
+    },
+    {
+      "id": "implementation-conformance",
+      "path": "ai/skills/implementation-conformance/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:28:STAGE-implementation-conformance"
+      ]
+    },
+    {
+      "id": "implementation-mapping",
+      "path": "ai/skills/implementation-mapping/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:26:STAGE-implementation-mapping"
+      ]
+    },
+    {
+      "id": "implementation-refinement",
+      "path": "ai/skills/implementation-refinement/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:6:LIFECYCLE",
+        "handoff:15:H-implementation-refinement"
+      ]
+    },
+    {
+      "id": "mathematical-tests",
+      "path": "ai/skills/mathematical-tests/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:27:STAGE-mathematical-tests"
+      ]
+    },
+    {
+      "id": "requirements-formalization",
+      "path": "ai/skills/requirements-formalization/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:24:STAGE-requirements-formalization"
+      ]
+    },
+    {
+      "id": "sdd-acquire-abstractions",
+      "path": "ai/skills/sdd-acquire-abstractions/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:4:H-spec-driven-development",
+        "handoff:12:H-sdd-review",
+        "handoff:17:H-sdd-acquire-abstractions",
+        "handoff:30:STAGE-abstraction-acquisition"
+      ]
+    },
+    {
+      "id": "sdd-design",
+      "path": "ai/skills/sdd-design/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:3:H-spec-driven-development",
+        "handoff:10:H-sdd-design",
+        "handoff:11:H-sdd-design",
+        "handoff:13:H-sdd-discover-abstractions",
+        "handoff:16:H-formal-model-checking",
+        "handoff:26:STAGE-implementation-mapping"
+      ]
+    },
+    {
+      "id": "sdd-discover-abstractions",
+      "path": "ai/skills/sdd-discover-abstractions/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:13:H-sdd-discover-abstractions",
+        "handoff:29:STAGE-abstraction-discovery"
+      ]
+    },
+    {
+      "id": "sdd-implement",
+      "path": "ai/skills/sdd-implement/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:21:STAGE-sdd-implement"
+      ]
+    },
+    {
+      "id": "sdd-maintain",
+      "path": "ai/skills/sdd-maintain/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:23:STAGE-sdd-maintain"
+      ]
+    },
+    {
+      "id": "sdd-plan",
+      "path": "ai/skills/sdd-plan/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:20:STAGE-sdd-plan"
+      ]
+    },
+    {
+      "id": "sdd-review",
+      "path": "ai/skills/sdd-review/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:9:REVIEW",
+        "handoff:11:H-sdd-design",
+        "handoff:12:H-sdd-review",
+        "handoff:18:H-verification-maintenance",
+        "handoff:19:H-assurance-review",
+        "handoff:28:STAGE-implementation-conformance"
+      ]
+    },
+    {
+      "id": "sdd-specify",
+      "path": "ai/skills/sdd-specify/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:0:H-sdd-specify",
+        "handoff:1:H-spec-driven-development",
+        "handoff:24:STAGE-requirements-formalization"
+      ]
+    },
+    {
+      "id": "sdd-test",
+      "path": "ai/skills/sdd-test/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:7:LIFECYCLE",
+        "handoff:10:H-sdd-design",
+        "handoff:15:H-implementation-refinement",
+        "handoff:27:STAGE-mathematical-tests"
+      ]
+    },
+    {
+      "id": "sdd-validate-spec",
+      "path": "ai/skills/sdd-validate-spec/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:0:H-sdd-specify",
+        "handoff:2:H-spec-driven-development",
+        "handoff:25:STAGE-specification-consistency"
+      ]
+    },
+    {
+      "id": "sdd-verify",
+      "path": "ai/skills/sdd-verify/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:22:STAGE-sdd-verify"
+      ]
+    },
+    {
+      "id": "spec-driven-development",
+      "path": "ai/skills/spec-driven-development/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:1:H-spec-driven-development",
+        "handoff:2:H-spec-driven-development",
+        "handoff:3:H-spec-driven-development",
+        "handoff:4:H-spec-driven-development",
+        "handoff:5:LIFECYCLE",
+        "handoff:6:LIFECYCLE",
+        "handoff:7:LIFECYCLE",
+        "handoff:8:LIFECYCLE",
+        "handoff:9:REVIEW",
+        "handoff:17:H-sdd-acquire-abstractions",
+        "handoff:18:H-verification-maintenance",
+        "handoff:19:H-assurance-review",
+        "handoff:20:STAGE-sdd-plan",
+        "handoff:21:STAGE-sdd-implement",
+        "handoff:22:STAGE-sdd-verify",
+        "handoff:23:STAGE-sdd-maintain"
+      ]
+    },
+    {
+      "id": "specification-consistency",
+      "path": "ai/skills/specification-consistency/SKILL.md",
+      "origin": "expected",
+      "handoffs": [
+        "handoff:25:STAGE-specification-consistency"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "from": "sdd-specify",
+      "to": "sdd-validate-spec",
+      "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; user opt-in for conflict tradeoff analysis, when known; applicable clause-to-model mapping and review status",
+      "clause": "H-sdd-specify",
+      "id": "handoff:0:H-sdd-specify",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-specify/SKILL.md",
+        "quote": "Use sdd-validate-spec for joint satisfiability, input/output coverage and nonvacuity."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-specify",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-spec-driven-development",
+      "id": "handoff:1:H-spec-driven-development",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Route intent to sdd-specify, conflicts to sdd-validate-spec, representation/API decisions to sdd-design, and required mathematical gaps to sdd-acquire-abstractions after reporting them."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-validate-spec",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts; user opt-in for conflict tradeoff analysis, when known; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-spec-driven-development",
+      "id": "handoff:2:H-spec-driven-development",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Route intent to sdd-specify, conflicts to sdd-validate-spec, representation/API decisions to sdd-design, and required mathematical gaps to sdd-acquire-abstractions after reporting them."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-design",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-spec-driven-development",
+      "id": "handoff:3:H-spec-driven-development",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Route intent to sdd-specify, conflicts to sdd-validate-spec, representation/API decisions to sdd-design, and required mathematical gaps to sdd-acquire-abstractions after reporting them."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-acquire-abstractions",
+      "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-spec-driven-development",
+      "id": "handoff:4:H-spec-driven-development",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Route intent to sdd-specify, conflicts to sdd-validate-spec, representation/API decisions to sdd-design, and required mathematical gaps to sdd-acquire-abstractions after reporting them."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "compositional-verification",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "LIFECYCLE",
+      "id": "handoff:5:LIFECYCLE",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, sdd-test for behavior tests and formal-model-checking for concurrent models."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "implementation-refinement",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "LIFECYCLE",
+      "id": "handoff:6:LIFECYCLE",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, sdd-test for behavior tests and formal-model-checking for concurrent models."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-test",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "LIFECYCLE",
+      "id": "handoff:7:LIFECYCLE",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, sdd-test for behavior tests and formal-model-checking for concurrent models."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "formal-model-checking",
+      "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "LIFECYCLE",
+      "id": "handoff:8:LIFECYCLE",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, sdd-test for behavior tests and formal-model-checking for concurrent models."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-review",
+      "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "REVIEW",
+      "id": "handoff:9:REVIEW",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/SKILL.md",
+        "quote": "Before delivery, use sdd-review in assurance review mode to challenge the contract and result."
+      }
+    },
+    {
+      "from": "sdd-design",
+      "to": "sdd-test",
+      "artifact": "Clause/catalog-to-API mapping with preconditions and numeric semantics; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "clause": "H-sdd-design",
+      "id": "handoff:10:H-sdd-design",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-design/SKILL.md",
+        "quote": "Use [sdd-test](../sdd-test/SKILL.md) for derived tests and [sdd-review](../sdd-review/SKILL.md) for comparison against the mapping."
+      }
+    },
+    {
+      "from": "sdd-design",
+      "to": "sdd-review",
+      "artifact": "Normative clauses, versioned mapping and code; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "clause": "H-sdd-design",
+      "id": "handoff:11:H-sdd-design",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-design/SKILL.md",
+        "quote": "Use [sdd-test](../sdd-test/SKILL.md) for derived tests and [sdd-review](../sdd-review/SKILL.md) for comparison against the mapping."
+      }
+    },
+    {
+      "from": "sdd-review",
+      "to": "sdd-acquire-abstractions",
+      "artifact": "Reported mathematical gap, searched candidates and blocked obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "clause": "H-sdd-review",
+      "id": "handoff:12:H-sdd-review",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-review/SKILL.md",
+        "quote": "use the acquisition workflow for catalog edits and proof promotion when a required mathematical gap is found."
+      }
+    },
+    {
+      "from": "sdd-discover-abstractions",
+      "to": "sdd-design",
+      "artifact": "Concrete operations, candidate concepts, law evidence and counterexamples; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "clause": "H-sdd-discover-abstractions",
+      "id": "handoff:13:H-sdd-discover-abstractions",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
+        "quote": "Use [sdd-design](../sdd-design/SKILL.md) to formalize the updated API contract."
+      }
+    },
+    {
+      "from": "compositional-verification",
+      "to": "formal-model-checking",
+      "artifact": "Composition boundary, concurrency assumptions and progress obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "clause": "H-compositional-verification",
+      "id": "handoff:14:H-compositional-verification",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/compositional-verification/SKILL.md",
+        "quote": "Keep each as a separate obligation and use formal-model-checking where appropriate."
+      }
+    },
+    {
+      "from": "implementation-refinement",
+      "to": "sdd-test",
+      "artifact": "Actual-source mapping, inputs/outcomes and proof trust boundary; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
+      "clause": "H-implementation-refinement",
+      "id": "handoff:15:H-implementation-refinement",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/implementation-refinement/SKILL.md",
+        "quote": "Use sdd-test for API tests and sdd-review to challenge the mapping;"
+      }
+    },
+    {
+      "from": "formal-model-checking",
+      "to": "sdd-design",
+      "artifact": "Checked model actions, bounds and justified code correspondence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
+      "clause": "H-formal-model-checking",
+      "id": "handoff:16:H-formal-model-checking",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/formal-model-checking/SKILL.md",
+        "quote": "Use [sdd-design](../sdd-design/SKILL.md) to formalize the checked atomic actions into concrete code methods."
+      }
+    },
+    {
+      "from": "sdd-acquire-abstractions",
+      "to": "spec-driven-development",
+      "artifact": "Verified model/task claims, explicit retention choice and semantic mapping; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-sdd-acquire-abstractions",
+      "id": "handoff:17:H-sdd-acquire-abstractions",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
+        "quote": "Resume the original skill and task using a versioned mapping from the acquired operations and proved propositions to its inputs, API or specification."
+      }
+    },
+    {
+      "from": "spec-driven-development",
+      "to": "sdd-review",
+      "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-verification-maintenance",
+      "id": "handoff:18:H-verification-maintenance",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/spec-driven-development/references/verification-maintenance.md",
+        "quote": "Rerun affected checks using the run command, then check admission."
+      }
+    },
+    {
+      "from": "sdd-review",
+      "to": "spec-driven-development",
+      "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
+      "clause": "H-assurance-review",
+      "id": "handoff:19:H-assurance-review",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-review/references/assurance-review.md",
+        "quote": "Deliver findings with clause/obligation IDs, source locators, reproduction commands and consequence."
+      }
+    },
+    {
+      "from": "sdd-plan",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-plan",
+      "id": "handoff:20:STAGE-sdd-plan",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-plan/SKILL.md",
+        "quote": "Check the database baseline and affected records."
+      }
+    },
+    {
+      "from": "sdd-implement",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-implement",
+      "id": "handoff:21:STAGE-sdd-implement",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-implement/SKILL.md",
+        "quote": "Check the database baseline and affected records."
+      }
+    },
+    {
+      "from": "sdd-verify",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-verify",
+      "id": "handoff:22:STAGE-sdd-verify",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-verify/SKILL.md",
+        "quote": "Check the database baseline and affected records."
+      }
+    },
+    {
+      "from": "sdd-maintain",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-maintain",
+      "id": "handoff:23:STAGE-sdd-maintain",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/sdd-maintain/SKILL.md",
+        "quote": "Check the database baseline and affected records."
+      }
+    },
+    {
+      "from": "requirements-formalization",
+      "to": "sdd-specify",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-requirements-formalization",
+      "id": "handoff:24:STAGE-requirements-formalization",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/requirements-formalization/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "specification-consistency",
+      "to": "sdd-validate-spec",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-specification-consistency",
+      "id": "handoff:25:STAGE-specification-consistency",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/specification-consistency/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "implementation-mapping",
+      "to": "sdd-design",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-implementation-mapping",
+      "id": "handoff:26:STAGE-implementation-mapping",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/implementation-mapping/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "mathematical-tests",
+      "to": "sdd-test",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-mathematical-tests",
+      "id": "handoff:27:STAGE-mathematical-tests",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/mathematical-tests/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "implementation-conformance",
+      "to": "sdd-review",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-implementation-conformance",
+      "id": "handoff:28:STAGE-implementation-conformance",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/implementation-conformance/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "abstraction-discovery",
+      "to": "sdd-discover-abstractions",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-abstraction-discovery",
+      "id": "handoff:29:STAGE-abstraction-discovery",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/abstraction-discovery/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    },
+    {
+      "from": "abstraction-acquisition",
+      "to": "sdd-acquire-abstractions",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-abstraction-acquisition",
+      "id": "handoff:30:STAGE-abstraction-acquisition",
+      "origin": "expected",
+      "condition": {
+        "source": "ai/skills/abstraction-acquisition/SKILL.md",
+        "quote": "Use the same sdd-docs database and task records."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/AGENTS.md",
+      "sha256": "46376a2dd12fb84d7a4850b452974a1add5a10661b7a85396af50ea4603de112",
+      "headSha256": "46376a2dd12fb84d7a4850b452974a1add5a10661b7a85396af50ea4603de112",
+      "matchesHead": true,
+      "id": "AGENTS.md",
+      "recordedSha256": "46376a2dd12fb84d7a4850b452974a1add5a10661b7a85396af50ea4603de112",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/abstraction-acquisition/SKILL.md",
+      "sha256": "7b6a57607b831f28443924dfc878c665e2001fb400b67e09f497d8568e400cf0",
+      "headSha256": "7b6a57607b831f28443924dfc878c665e2001fb400b67e09f497d8568e400cf0",
+      "matchesHead": true,
+      "id": "ai/skills/abstraction-acquisition/SKILL.md",
+      "recordedSha256": "7b6a57607b831f28443924dfc878c665e2001fb400b67e09f497d8568e400cf0",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/abstraction-discovery/SKILL.md",
+      "sha256": "041160208f2a20f2eed718d6fce786a3f8611ea98fd638c0cbe4f95c911023c3",
+      "headSha256": "041160208f2a20f2eed718d6fce786a3f8611ea98fd638c0cbe4f95c911023c3",
+      "matchesHead": true,
+      "id": "ai/skills/abstraction-discovery/SKILL.md",
+      "recordedSha256": "041160208f2a20f2eed718d6fce786a3f8611ea98fd638c0cbe4f95c911023c3",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/compositional-verification/SKILL.md",
+      "sha256": "619715eeb19f3a0534dd5c6b355a71bcffd2122b6cf838880b1d58748810692a",
+      "headSha256": "619715eeb19f3a0534dd5c6b355a71bcffd2122b6cf838880b1d58748810692a",
+      "matchesHead": true,
+      "id": "ai/skills/compositional-verification/SKILL.md",
+      "recordedSha256": "619715eeb19f3a0534dd5c6b355a71bcffd2122b6cf838880b1d58748810692a",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/formal-model-checking/SKILL.md",
+      "sha256": "59cbc7cf5a0f19e2df3922fae426da2f18de311148cc99105c8739564c539a21",
+      "headSha256": "59cbc7cf5a0f19e2df3922fae426da2f18de311148cc99105c8739564c539a21",
+      "matchesHead": true,
+      "id": "ai/skills/formal-model-checking/SKILL.md",
+      "recordedSha256": "59cbc7cf5a0f19e2df3922fae426da2f18de311148cc99105c8739564c539a21",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/formal-model-checking/references/backend-selection.md",
+      "sha256": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
+      "headSha256": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
+      "matchesHead": true,
+      "id": "ai/skills/formal-model-checking/references/backend-selection.md",
+      "recordedSha256": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/formal-model-checking/references/mutex-tla-example.md",
+      "sha256": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
+      "headSha256": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
+      "matchesHead": true,
+      "id": "ai/skills/formal-model-checking/references/mutex-tla-example.md",
+      "recordedSha256": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/implementation-conformance/SKILL.md",
+      "sha256": "2e187992b163a271863e5ccd60ad201b433d38b4380358634d04fe40c5e19c42",
+      "headSha256": "2e187992b163a271863e5ccd60ad201b433d38b4380358634d04fe40c5e19c42",
+      "matchesHead": true,
+      "id": "ai/skills/implementation-conformance/SKILL.md",
+      "recordedSha256": "2e187992b163a271863e5ccd60ad201b433d38b4380358634d04fe40c5e19c42",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/implementation-mapping/SKILL.md",
+      "sha256": "2d253f1a7d32781145bc9a55582de44a4257faedadf4cc5932bc701a77ba5f93",
+      "headSha256": "2d253f1a7d32781145bc9a55582de44a4257faedadf4cc5932bc701a77ba5f93",
+      "matchesHead": true,
+      "id": "ai/skills/implementation-mapping/SKILL.md",
+      "recordedSha256": "2d253f1a7d32781145bc9a55582de44a4257faedadf4cc5932bc701a77ba5f93",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/implementation-refinement/SKILL.md",
+      "sha256": "81ec38e49f35a5e1479e04f017ede434079adc330cc7ab06fdac73f7d210e20b",
+      "headSha256": "81ec38e49f35a5e1479e04f017ede434079adc330cc7ab06fdac73f7d210e20b",
+      "matchesHead": true,
+      "id": "ai/skills/implementation-refinement/SKILL.md",
+      "recordedSha256": "81ec38e49f35a5e1479e04f017ede434079adc330cc7ab06fdac73f7d210e20b",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/mathematical-tests/SKILL.md",
+      "sha256": "b2b7ab88abea8f071b1a7fe807aa6529b3fcc4fad8146298cc71237c3bcf0a90",
+      "headSha256": "b2b7ab88abea8f071b1a7fe807aa6529b3fcc4fad8146298cc71237c3bcf0a90",
+      "matchesHead": true,
+      "id": "ai/skills/mathematical-tests/SKILL.md",
+      "recordedSha256": "b2b7ab88abea8f071b1a7fe807aa6529b3fcc4fad8146298cc71237c3bcf0a90",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/requirements-formalization/SKILL.md",
+      "sha256": "8265cf289f019b642bc2d7735f71042dbba6a23ffff602dcb60c89c6ef60d428",
+      "headSha256": "8265cf289f019b642bc2d7735f71042dbba6a23ffff602dcb60c89c6ef60d428",
+      "matchesHead": true,
+      "id": "ai/skills/requirements-formalization/SKILL.md",
+      "recordedSha256": "8265cf289f019b642bc2d7735f71042dbba6a23ffff602dcb60c89c6ef60d428",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-acquire-abstractions/SKILL.md",
+      "sha256": "54efbe00cfbe930a7d56b350009693887d2657dd5ef22c731de819fb5b7a395e",
+      "headSha256": "54efbe00cfbe930a7d56b350009693887d2657dd5ef22c731de819fb5b7a395e",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-acquire-abstractions/SKILL.md",
+      "recordedSha256": "54efbe00cfbe930a7d56b350009693887d2657dd5ef22c731de819fb5b7a395e",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-acquire-abstractions/references/acquisition.md",
+      "sha256": "f034558e82046978ab1eaec69875440605aaecc66f56e695317da6ffa0a28b40",
+      "headSha256": "f034558e82046978ab1eaec69875440605aaecc66f56e695317da6ffa0a28b40",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-acquire-abstractions/references/acquisition.md",
+      "recordedSha256": "f034558e82046978ab1eaec69875440605aaecc66f56e695317da6ffa0a28b40",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-acquire-abstractions/references/watermark-example.md",
+      "sha256": "209e43d81b63acbcc9c07f4c7a03cd061b7740710ab3594c454a93a056b0c228",
+      "headSha256": "209e43d81b63acbcc9c07f4c7a03cd061b7740710ab3594c454a93a056b0c228",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-acquire-abstractions/references/watermark-example.md",
+      "recordedSha256": "209e43d81b63acbcc9c07f4c7a03cd061b7740710ab3594c454a93a056b0c228",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-design/SKILL.md",
+      "sha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532",
+      "headSha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-design/SKILL.md",
+      "recordedSha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-design/assets/implementation-map.md",
+      "sha256": "b38abe1de00156846f6c493be25c8550e0ed6d0c07a4e15bb157c3c8c7452bb7",
+      "headSha256": "b38abe1de00156846f6c493be25c8550e0ed6d0c07a4e15bb157c3c8c7452bb7",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-design/assets/implementation-map.md",
+      "recordedSha256": "b38abe1de00156846f6c493be25c8550e0ed6d0c07a4e15bb157c3c8c7452bb7",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-design/references/abstraction-review.md",
+      "sha256": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
+      "headSha256": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-design/references/abstraction-review.md",
+      "recordedSha256": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-design/references/stack-example.md",
+      "sha256": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
+      "headSha256": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-design/references/stack-example.md",
+      "recordedSha256": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-discover-abstractions/SKILL.md",
+      "sha256": "554da00a1905eac3db98973ce2ff90163b3a844362967a420c83b014463cc113",
+      "headSha256": "554da00a1905eac3db98973ce2ff90163b3a844362967a420c83b014463cc113",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-discover-abstractions/SKILL.md",
+      "recordedSha256": "554da00a1905eac3db98973ce2ff90163b3a844362967a420c83b014463cc113",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-discover-abstractions/references/discovery-guide.md",
+      "sha256": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
+      "headSha256": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-discover-abstractions/references/discovery-guide.md",
+      "recordedSha256": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-discover-abstractions/references/metrics-example.md",
+      "sha256": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
+      "headSha256": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-discover-abstractions/references/metrics-example.md",
+      "recordedSha256": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-implement/SKILL.md",
+      "sha256": "7afa9609d49b1e9f4701c991c30ec5c721d62073019a881c0e8b5e709877a399",
+      "headSha256": "7afa9609d49b1e9f4701c991c30ec5c721d62073019a881c0e8b5e709877a399",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-implement/SKILL.md",
+      "recordedSha256": "7afa9609d49b1e9f4701c991c30ec5c721d62073019a881c0e8b5e709877a399",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-maintain/SKILL.md",
+      "sha256": "190dc2faacf74ffc6f06b4fafa3506a1e8f9d12576a539c2c1d6877f0556377d",
+      "headSha256": "190dc2faacf74ffc6f06b4fafa3506a1e8f9d12576a539c2c1d6877f0556377d",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-maintain/SKILL.md",
+      "recordedSha256": "190dc2faacf74ffc6f06b4fafa3506a1e8f9d12576a539c2c1d6877f0556377d",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-plan/SKILL.md",
+      "sha256": "0daf94be61ae276efa402e32cd3ed290808c7c57a75a5a123e63e8a2150ee6ab",
+      "headSha256": "0daf94be61ae276efa402e32cd3ed290808c7c57a75a5a123e63e8a2150ee6ab",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-plan/SKILL.md",
+      "recordedSha256": "0daf94be61ae276efa402e32cd3ed290808c7c57a75a5a123e63e8a2150ee6ab",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-review/SKILL.md",
+      "sha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416",
+      "headSha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-review/SKILL.md",
+      "recordedSha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-review/references/assurance-review.md",
+      "sha256": "e3d4480f46983727a72d557b7e84ea0bca9ffbfac763f2e371bef4697292d426",
+      "headSha256": "e3d4480f46983727a72d557b7e84ea0bca9ffbfac763f2e371bef4697292d426",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-review/references/assurance-review.md",
+      "recordedSha256": "e3d4480f46983727a72d557b7e84ea0bca9ffbfac763f2e371bef4697292d426",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-specify/SKILL.md",
+      "sha256": "448aaa31f8155ddebcb63834d24849ea10ffe93e6050a116f87825131f824c0a",
+      "headSha256": "448aaa31f8155ddebcb63834d24849ea10ffe93e6050a116f87825131f824c0a",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-specify/SKILL.md",
+      "recordedSha256": "448aaa31f8155ddebcb63834d24849ea10ffe93e6050a116f87825131f824c0a",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/SKILL.md",
+      "sha256": "071707ede7f3c6c638f9c43660f43928e0234ba6cfa24b3b7397ad6503e63e43",
+      "headSha256": "071707ede7f3c6c638f9c43660f43928e0234ba6cfa24b3b7397ad6503e63e43",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-test/SKILL.md",
+      "recordedSha256": "071707ede7f3c6c638f9c43660f43928e0234ba6cfa24b3b7397ad6503e63e43",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/references/catalog-lookup-log.md",
+      "sha256": "c05a6453b0d377558ba1cc9451cb8c2f7c678d69bfb47372d397e52b7b47724e",
+      "headSha256": "c05a6453b0d377558ba1cc9451cb8c2f7c678d69bfb47372d397e52b7b47724e",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-test/references/catalog-lookup-log.md",
+      "recordedSha256": "c05a6453b0d377558ba1cc9451cb8c2f7c678d69bfb47372d397e52b7b47724e",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/references/catalog-use.md",
+      "sha256": "4770d8e2ef04dd13173021ff29d4c9c4df1f53b536ee4ed142dbdbf6bfd2eb1a",
+      "headSha256": "4770d8e2ef04dd13173021ff29d4c9c4df1f53b536ee4ed142dbdbf6bfd2eb1a",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-test/references/catalog-use.md",
+      "recordedSha256": "4770d8e2ef04dd13173021ff29d4c9c4df1f53b536ee4ed142dbdbf6bfd2eb1a",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/references/formulations.md",
+      "sha256": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
+      "headSha256": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-test/references/formulations.md",
+      "recordedSha256": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/references/retrieval.md",
+      "sha256": "cef576008fc60a7fe591b0b041f4a95323d0790cf414e43cacb78ea750a8a617",
+      "headSha256": "6a70e02d8e8e348cc83fd29bf91de7d76c8af81b3e66bc2b48cb6b1203851cc4",
+      "matchesHead": false,
+      "id": "ai/skills/sdd-test/references/retrieval.md",
+      "recordedSha256": "cef576008fc60a7fe591b0b041f4a95323d0790cf414e43cacb78ea750a8a617",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-test/references/test-design.md",
+      "sha256": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
+      "headSha256": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-test/references/test-design.md",
+      "recordedSha256": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-validate-spec/SKILL.md",
+      "sha256": "d3f7c65b62e7c96b2cec610e1200df9453e18b0301927773ac0019c4afd8dd64",
+      "headSha256": "d3f7c65b62e7c96b2cec610e1200df9453e18b0301927773ac0019c4afd8dd64",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-validate-spec/SKILL.md",
+      "recordedSha256": "d3f7c65b62e7c96b2cec610e1200df9453e18b0301927773ac0019c4afd8dd64",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-validate-spec/references/boolean-example.md",
+      "sha256": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
+      "headSha256": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-validate-spec/references/boolean-example.md",
+      "recordedSha256": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-validate-spec/references/checking-and-reporting.md",
+      "sha256": "e0eb123234ac38f7d60ac96d06a0447cfbe882943a3c1ac7ed28e126074270b5",
+      "headSha256": "e0eb123234ac38f7d60ac96d06a0447cfbe882943a3c1ac7ed28e126074270b5",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-validate-spec/references/checking-and-reporting.md",
+      "recordedSha256": "e0eb123234ac38f7d60ac96d06a0447cfbe882943a3c1ac7ed28e126074270b5",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-verify/SKILL.md",
+      "sha256": "3935871cf5e8088e571865651beeb0900c7ed944f5d5a460fdbf94df06f63e65",
+      "headSha256": "3935871cf5e8088e571865651beeb0900c7ed944f5d5a460fdbf94df06f63e65",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-verify/SKILL.md",
+      "recordedSha256": "3935871cf5e8088e571865651beeb0900c7ed944f5d5a460fdbf94df06f63e65",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/SKILL.md",
+      "sha256": "6ba1d54bba873c872ee2de9e3281ac5a253a7b23e3a0a836e6970c020fc0ec4b",
+      "headSha256": "6ba1d54bba873c872ee2de9e3281ac5a253a7b23e3a0a836e6970c020fc0ec4b",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/SKILL.md",
+      "recordedSha256": "6ba1d54bba873c872ee2de9e3281ac5a253a7b23e3a0a836e6970c020fc0ec4b",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/assurance.md",
+      "sha256": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
+      "headSha256": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/assurance.md",
+      "recordedSha256": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/invocation.md",
+      "sha256": "3146dd51916e1e0f535d2c174bde5b729535a0e1bdec47e1e48d5af8ad7e296c",
+      "headSha256": "3146dd51916e1e0f535d2c174bde5b729535a0e1bdec47e1e48d5af8ad7e296c",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/invocation.md",
+      "recordedSha256": "3146dd51916e1e0f535d2c174bde5b729535a0e1bdec47e1e48d5af8ad7e296c",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/lhl-verification.md",
+      "sha256": "0bb27339c359670e79997719bc8b5fdd12ca1faa6690aa5e9e20f0d47f85835b",
+      "headSha256": "0bb27339c359670e79997719bc8b5fdd12ca1faa6690aa5e9e20f0d47f85835b",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/lhl-verification.md",
+      "recordedSha256": "0bb27339c359670e79997719bc8b5fdd12ca1faa6690aa5e9e20f0d47f85835b",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/project-store.md",
+      "sha256": "d884284c9bec966adae5fde6a3b96cc58055fadc93fdc1768d182546fec1cf84",
+      "headSha256": "d884284c9bec966adae5fde6a3b96cc58055fadc93fdc1768d182546fec1cf84",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/project-store.md",
+      "recordedSha256": "d884284c9bec966adae5fde6a3b96cc58055fadc93fdc1768d182546fec1cf84",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/requirement-change.md",
+      "sha256": "7d9b813d43d7e4dcfac48699a4853dd6610f0498e08e142f5287f10da8e421ff",
+      "headSha256": "7d9b813d43d7e4dcfac48699a4853dd6610f0498e08e142f5287f10da8e421ff",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/requirement-change.md",
+      "recordedSha256": "7d9b813d43d7e4dcfac48699a4853dd6610f0498e08e142f5287f10da8e421ff",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/ste-writing.md",
+      "sha256": "72fa48bb5efde707140bce88a48131942026fe95981ee40bf7e06d9f73cfedc7",
+      "headSha256": "72fa48bb5efde707140bce88a48131942026fe95981ee40bf7e06d9f73cfedc7",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/ste-writing.md",
+      "recordedSha256": "72fa48bb5efde707140bce88a48131942026fe95981ee40bf7e06d9f73cfedc7",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/spec-driven-development/references/verification-maintenance.md",
+      "sha256": "1d1c60d446fd25e46dc11794f6ecdf2cdbd34ed7abbd1a2c692c9c83ff0e66f8",
+      "headSha256": "1d1c60d446fd25e46dc11794f6ecdf2cdbd34ed7abbd1a2c692c9c83ff0e66f8",
+      "matchesHead": true,
+      "id": "ai/skills/spec-driven-development/references/verification-maintenance.md",
+      "recordedSha256": "1d1c60d446fd25e46dc11794f6ecdf2cdbd34ed7abbd1a2c692c9c83ff0e66f8",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/specification-consistency/SKILL.md",
+      "sha256": "c0ecc31807fecffa33e4a2895a1b9ae2ccc43946372d219bffb6f692c5d53057",
+      "headSha256": "c0ecc31807fecffa33e4a2895a1b9ae2ccc43946372d219bffb6f692c5d53057",
+      "matchesHead": true,
+      "id": "ai/skills/specification-consistency/SKILL.md",
+      "recordedSha256": "c0ecc31807fecffa33e4a2895a1b9ae2ccc43946372d219bffb6f692c5d53057",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-verify/references/abstract-interpretation.md",
+      "sha256": "53a602d6cd482af2ccb952e3cf994d1b8a064bb6f06df593e4f95f05b700384a",
+      "headSha256": "53a602d6cd482af2ccb952e3cf994d1b8a064bb6f06df593e4f95f05b700384a",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-verify/references/abstract-interpretation.md",
+      "recordedSha256": "53a602d6cd482af2ccb952e3cf994d1b8a064bb6f06df593e4f95f05b700384a",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-verify/references/abstract-interpretation-backends.md",
+      "sha256": "e62bcf38c77dac071ed2ed29001b582cb73334a6e742ee6136f57164c8564639",
+      "headSha256": "e62bcf38c77dac071ed2ed29001b582cb73334a6e742ee6136f57164c8564639",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-verify/references/abstract-interpretation-backends.md",
+      "recordedSha256": "e62bcf38c77dac071ed2ed29001b582cb73334a6e742ee6136f57164c8564639",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-verify/references/abstract-interpretation-evaluation.md",
+      "sha256": "7cc22a881e5bddad44754104e03ae90d629720bdb4574755a619a63edc8a567d",
+      "headSha256": "7cc22a881e5bddad44754104e03ae90d629720bdb4574755a619a63edc8a567d",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-verify/references/abstract-interpretation-evaluation.md",
+      "recordedSha256": "7cc22a881e5bddad44754104e03ae90d629720bdb4574755a619a63edc8a567d",
+      "drift": false
+    },
+    {
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skills/sdd-verify/assets/analysis-contract.md",
+      "sha256": "648e812b55690e9227507b523e74dfacf56b8552273c7b29145b80e2ccac67fa",
+      "headSha256": "648e812b55690e9227507b523e74dfacf56b8552273c7b29145b80e2ccac67fa",
+      "matchesHead": true,
+      "id": "ai/skills/sdd-verify/assets/analysis-contract.md",
+      "recordedSha256": "648e812b55690e9227507b523e74dfacf56b8552273c7b29145b80e2ccac67fa",
+      "drift": false
+    },
+    {
+      "id": "routing-contract",
+      "path": "/linuxdev/github/mathematical-abstractions/ai/skill-consistency/contract.json",
+      "sha256": "a18575f027ddc883f07c6011c81316a4b39a067502afbb8c9df3774ea884692a",
+      "headSha256": "03732cc3fc73ce27b6686d4ba9be5786837246cd6ecd7fab8a401ad651d1c970",
+      "matchesHead": false
+    },
+    {
+      "id": "assurance-tool",
+      "path": "/linuxdev/github/mathematical-abstractions/scripts/assurance.py",
+      "sha256": "7f4a83a7dc1f800417b6eb3cbb1b3ac5fcda605c048de85819342e085722e311",
+      "headSha256": "7f4a83a7dc1f800417b6eb3cbb1b3ac5fcda605c048de85819342e085722e311",
+      "matchesHead": true
+    },
+    {
+      "id": "authoring-tool",
+      "path": "/linuxdev/github/mathematical-abstractions/scripts/skill_observability_authoring.py",
+      "sha256": "912e602bdf477dc389f4bff567a63c4f0c5a3b5e87949ec9610164a8bb8029eb",
+      "headSha256": "912e602bdf477dc389f4bff567a63c4f0c5a3b5e87949ec9610164a8bb8029eb",
+      "matchesHead": true
+    },
+    {
+      "id": "capture-tool",
+      "path": "/linuxdev/github/mathematical-abstractions/scripts/skill_observability_capture.py",
+      "sha256": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+      "headSha256": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+      "matchesHead": true
+    },
+    {
+      "id": "navigator-template",
+      "path": "/linuxdev/github/mathematical-abstractions/scripts/skill_observability_view.html",
+      "sha256": "594653c6aeff8753399af0112b5a866515cce2324f070b42a9ff30a93d80350d",
+      "headSha256": "594653c6aeff8753399af0112b5a866515cce2324f070b42a9ff30a93d80350d",
+      "matchesHead": true
+    },
+    {
+      "id": "task:README.md",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/README.md",
+      "sha256": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:consistency.md",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+      "sha256": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:logs/checks.log",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/logs/checks.log",
+      "sha256": "f4ab95b67ce896a9ee73fbba7b409a10e9eeeb87bd3669529af31e491227aa00",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:logs/inputs.json",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/logs/inputs.json",
+      "sha256": "e0d372ed41336dab4e2128f373dd5b79116bdb60386b8d3d9c7dc0a94fc7bc43",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:logs/projection-input.json",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/logs/projection-input.json",
+      "sha256": "4cc3aea613cc5cb384b1cbc6557f744fa4acb6517b8c7a05ddd0d03eab4b6f19",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:logs/result.json",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/logs/result.json",
+      "sha256": "f3ef9627ed707225a1b159e0c1a862ee523cdeb689f7287185a7713dfd6fbf57",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "task:observability-map.json",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/observability-map.json",
+      "sha256": "47f730d037a4511a98d1aeb71a104ed3aaa280e5a2d8bd72431cdf7ec12eb224",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "capture:events.jsonl",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/.assurance/observability/events.jsonl",
+      "sha256": "067255c8938d63d9bddb99c257fd7c95dede63342a8febd48a8fecb83895be3a",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "authoring-map",
+      "path": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/observability-map.json",
+      "sha256": "47f730d037a4511a98d1aeb71a104ed3aaa280e5a2d8bd72431cdf7ec12eb224",
+      "headSha256": null,
+      "matchesHead": false
+    },
+    {
+      "id": "authoring-source:0",
+      "path": "/linuxdev/github/mathematical-abstractions/scripts/test_context.py",
+      "sha256": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+      "headSha256": "4e41452d795708bca0bc7fb2000718061bc9cf681b3b7d7a2d7cc7dfeae2d682",
+      "matchesHead": false
+    },
+    {
+      "id": "authoring-source:1",
+      "path": "/linuxdev/github/mathematical-abstractions/tests/test_test_context.py",
+      "sha256": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75",
+      "headSha256": "e001166de54cb07729fe5b09529dd4ec3f864aa9b0b51ead8637bfbc307732d7",
+      "matchesHead": false
+    }
+  ],
+  "requirements": [
+    {
+      "id": "OD-1",
+      "statement": "Use ontology declarations to select discovery text fields.",
+      "source": "sdd-docs/requirements/ontology-discovery.md",
+      "locator": "OD-1"
+    },
+    {
+      "id": "OD-2",
+      "statement": "Preserve bounded literal search and category filtering.",
+      "source": "sdd-docs/requirements/ontology-discovery.md",
+      "locator": "OD-2"
+    },
+    {
+      "id": "OD-3",
+      "statement": "Support marked field extensions and exclude unmarked fields.",
+      "source": "sdd-docs/requirements/ontology-discovery.md",
+      "locator": "OD-3"
+    },
+    {
+      "id": "OD-4",
+      "statement": "Preserve explicit links, records and pins.",
+      "source": "sdd-docs/requirements/ontology-discovery.md",
+      "locator": "OD-4"
+    },
+    {
+      "id": "OD-5",
+      "statement": "Deliver task evidence and authorized navigator and event logs.",
+      "source": "sdd-docs/requirements/ontology-discovery.md",
+      "locator": "OD-5"
+    }
+  ],
+  "artifacts": [],
+  "obligations": [],
+  "checks": [],
+  "traceability": [],
+  "gaps": [
+    {
+      "id": "authoring:no-concepts:search",
+      "entity": "search",
+      "question": "No concept use recorded; consult rationale, not an inferred absence of mathematics"
+    },
+    {
+      "id": "authoring:no-concepts:extension-test",
+      "entity": "extension-test",
+      "question": "No concept use recorded; consult rationale, not an inferred absence of mathematics"
+    }
+  ],
+  "events": [
+    {
+      "schemaVersion": 1,
+      "id": "286d7d0f-438f-452c-944b-99827ad61d45",
+      "taskId": "ontology-discovery:1e766287984e",
+      "runId": "10e920e3-a3be-47d0-bd6c-ad7ec0ea0378",
+      "spanId": "a03a76ab-a9f3-4f45-a78c-609a852506c1",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-design/SKILL.md",
+        "sha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532"
+      },
+      "kind": "start",
+      "boundary": "skill",
+      "timestamp": "2026-12-18T16:17:13.585986+00:00",
+      "origin": "agent-declared",
+      "outcome": "started",
+      "reason": null,
+      "obligations": [],
+      "artifacts": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "84af0d8d-1c7e-4513-b812-3da9d66806ba",
+      "taskId": "ontology-discovery:1e766287984e",
+      "runId": "10e920e3-a3be-47d0-bd6c-ad7ec0ea0378",
+      "spanId": "a03a76ab-a9f3-4f45-a78c-609a852506c1",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-design/SKILL.md",
+        "sha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532"
+      },
+      "kind": "end",
+      "boundary": "skill",
+      "timestamp": "2026-12-18T16:18:24.499150+00:00",
+      "origin": "agent-declared",
+      "outcome": "completed",
+      "reason": null,
+      "obligations": [],
+      "artifacts": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cabb7df7-b677-4c2f-9012-6357d132ca4e",
+      "taskId": "ontology-discovery:1e766287984e",
+      "runId": "4823fc6d-9abc-481b-9623-c197c5b6639d",
+      "spanId": "599e97e4-d437-4c74-9cfe-f91eaa157b1c",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-review/SKILL.md",
+        "sha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416"
+      },
+      "kind": "start",
+      "boundary": "skill",
+      "timestamp": "2026-12-18T16:18:24.570162+00:00",
+      "origin": "agent-declared",
+      "outcome": "started",
+      "reason": null,
+      "obligations": [],
+      "artifacts": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "d9edf8dd-ab33-431b-b1aa-0923af353054",
+      "taskId": "ontology-discovery:1e766287984e",
+      "runId": "4823fc6d-9abc-481b-9623-c197c5b6639d",
+      "spanId": "599e97e4-d437-4c74-9cfe-f91eaa157b1c",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-review/SKILL.md",
+        "sha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416"
+      },
+      "kind": "end",
+      "boundary": "skill",
+      "timestamp": "2026-12-18T16:23:36.098869+00:00",
+      "origin": "agent-declared",
+      "outcome": "completed",
+      "reason": null,
+      "obligations": [],
+      "artifacts": []
+    }
+  ],
+  "spans": [
+    {
+      "id": "10e920e3-a3be-47d0-bd6c-ad7ec0ea0378/a03a76ab-a9f3-4f45-a78c-609a852506c1",
+      "runId": "10e920e3-a3be-47d0-bd6c-ad7ec0ea0378",
+      "spanId": "a03a76ab-a9f3-4f45-a78c-609a852506c1",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-design/SKILL.md",
+        "sha256": "fe28fbe5b4f18343fb335e6695f4b8303c9e6822dd514bf7a5cc6078d9eea532"
+      },
+      "origin": "agent-declared",
+      "status": "completed",
+      "durationSeconds": null,
+      "events": [
+        "286d7d0f-438f-452c-944b-99827ad61d45",
+        "84af0d8d-1c7e-4513-b812-3da9d66806ba"
+      ],
+      "obligations": [],
+      "interpretation": "Recorded span only; unknown duration is not zero; absent events do not prove a policy violation.",
+      "expectedSkill": "sdd-design",
+      "expectedHandoffs": [
+        "handoff:3:H-spec-driven-development",
+        "handoff:10:H-sdd-design",
+        "handoff:11:H-sdd-design",
+        "handoff:13:H-sdd-discover-abstractions",
+        "handoff:16:H-formal-model-checking",
+        "handoff:26:STAGE-implementation-mapping"
+      ],
+      "routingInterpretation": "Incident expected handoffs are policy context only; no observed traversal or policy verdict is inferred."
+    },
+    {
+      "id": "4823fc6d-9abc-481b-9623-c197c5b6639d/599e97e4-d437-4c74-9cfe-f91eaa157b1c",
+      "runId": "4823fc6d-9abc-481b-9623-c197c5b6639d",
+      "spanId": "599e97e4-d437-4c74-9cfe-f91eaa157b1c",
+      "parentId": null,
+      "skill": {
+        "path": "ai/skills/sdd-review/SKILL.md",
+        "sha256": "9de6025c04875c6a3fc7feb6967d0fa6b32756a67f1da7912092367c2d528416"
+      },
+      "origin": "agent-declared",
+      "status": "completed",
+      "durationSeconds": null,
+      "events": [
+        "cabb7df7-b677-4c2f-9012-6357d132ca4e",
+        "d9edf8dd-ab33-431b-b1aa-0923af353054"
+      ],
+      "obligations": [],
+      "interpretation": "Recorded span only; unknown duration is not zero; absent events do not prove a policy violation.",
+      "expectedSkill": "sdd-review",
+      "expectedHandoffs": [
+        "handoff:9:REVIEW",
+        "handoff:11:H-sdd-design",
+        "handoff:12:H-sdd-review",
+        "handoff:18:H-verification-maintenance",
+        "handoff:19:H-assurance-review",
+        "handoff:28:STAGE-implementation-conformance"
+      ],
+      "routingInterpretation": "Incident expected handoffs are policy context only; no observed traversal or policy verdict is inferred."
+    }
+  ],
+  "attempts": [],
+  "bodies": [],
+  "functions": [
+    {
+      "id": "search",
+      "kind": "function",
+      "symbol": "TestContext.search",
+      "source": {
+        "path": "scripts/test_context.py",
+        "sha256": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "absolutePath": "/linuxdev/github/mathematical-abstractions/scripts/test_context.py",
+        "currentSha256": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "status": "current",
+        "startLine": 143,
+        "endLine": 157
+      },
+      "requirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4"
+      ],
+      "rationale": "Select literal fields through explicit subproperty paths.",
+      "origin": "reconstructed",
+      "status": "current"
+    }
+  ],
+  "tests": [
+    {
+      "id": "extension-test",
+      "kind": "test",
+      "symbol": "OntfsTestContextTests.test_ontology_selects_additional_discovery_fields",
+      "source": {
+        "path": "tests/test_test_context.py",
+        "sha256": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75",
+        "absolutePath": "/linuxdev/github/mathematical-abstractions/tests/test_test_context.py",
+        "currentSha256": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75",
+        "status": "current",
+        "startLine": 80,
+        "endLine": 108
+      },
+      "requirements": [
+        "OD-1",
+        "OD-3"
+      ],
+      "rationale": "Check marked concept and operation values, transitive fields and exclusion boundaries.",
+      "origin": "reconstructed",
+      "testsFunctions": [
+        "search"
+      ],
+      "status": "current"
+    }
+  ],
+  "concepts": [],
+  "authoringLinks": [
+    {
+      "id": "authoring:0",
+      "from": "search",
+      "fromSection": "functions",
+      "to": "OD-1",
+      "toSection": "requirements",
+      "relation": "implements",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Select literal fields through explicit subproperty paths."
+    },
+    {
+      "id": "authoring:1",
+      "from": "search",
+      "fromSection": "functions",
+      "to": "OD-2",
+      "toSection": "requirements",
+      "relation": "implements",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Select literal fields through explicit subproperty paths."
+    },
+    {
+      "id": "authoring:2",
+      "from": "search",
+      "fromSection": "functions",
+      "to": "OD-3",
+      "toSection": "requirements",
+      "relation": "implements",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Select literal fields through explicit subproperty paths."
+    },
+    {
+      "id": "authoring:3",
+      "from": "search",
+      "fromSection": "functions",
+      "to": "OD-4",
+      "toSection": "requirements",
+      "relation": "implements",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Select literal fields through explicit subproperty paths."
+    },
+    {
+      "id": "authoring:4",
+      "from": "extension-test",
+      "fromSection": "tests",
+      "to": "OD-1",
+      "toSection": "requirements",
+      "relation": "tests-requirement",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Check marked concept and operation values, transitive fields and exclusion boundaries."
+    },
+    {
+      "id": "authoring:5",
+      "from": "extension-test",
+      "fromSection": "tests",
+      "to": "OD-3",
+      "toSection": "requirements",
+      "relation": "tests-requirement",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Check marked concept and operation values, transitive fields and exclusion boundaries."
+    },
+    {
+      "id": "authoring:6",
+      "from": "extension-test",
+      "fromSection": "tests",
+      "to": "search",
+      "toSection": "functions",
+      "relation": "tests-function",
+      "origin": "reconstructed",
+      "status": "current",
+      "rationale": "Check marked concept and operation values, transitive fields and exclusion boundaries."
+    }
+  ],
+  "capture": {
+    "state": "recorded",
+    "history": "unavailable",
+    "interpretation": "Opt-in records only. Coverage outside recorded boundaries is unknown. Expected routing is separate; no policy violations inferred."
+  },
+  "authoring": {
+    "state": "partial",
+    "map": "/linuxdev/github/mathematical-abstractions/sdd-docs/formal-reasoning/ontology-discovery/observability-map.json",
+    "sourceRoot": "/linuxdev/github/mathematical-abstractions",
+    "interpretation": "Declared/reconstructed authoring links only. Matching source hashes establish location freshness, not semantic correctness, actual concept consultation, test execution or requirement satisfaction.",
+    "inventory": "Only explicitly listed symbols; unlisted symbols have unknown mappings"
+  },
+  "collectionSeconds": 0.32409810899116565
+}

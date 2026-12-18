@@ -12,6 +12,8 @@ A finite recursive tagged value: null, Boolean, exact finite decimal, Unicode sc
 
 **Prerequisites:** [Two-valued Boolean type](BooleanType.md), [Exact rational number](RationalNumber.md), [Finite sequence (List datatype)](Sequence.md), [Map](Map.md), [Structural Induction](StructuralInduction.md)
 
+**Synonyms:** Interoperable JSON value
+
 ## Mathematical formulation
 
 The selected finite JSON value syntax is V=Null+Bool+Decimal+String+List(V)+FiniteMap(String,V), where Decimal={m·10^e∈ℚ | m,e∈ℤ}. Arrays retain order; objects have unique keys and extensional member equality. Numeric spelling, whitespace and object member order are not observations.
@@ -408,7 +410,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite inductive value tree; DecimalRational={q:Rat | ∃m e:Int,q=m*10^e}; String uses Lean Unicode scalars. Objects use finite key sets and dependent child functions, extensionally equivalent to finite String-key maps. D=μX.(1+Bool+Dec+String+Seq(X)+Map(String,X)); Dec={m·10^e | m,e∈ℤ}. Chosen semantic profile, stricter than accepting every RFC syntax: object keys unique; strings scalar Unicode sequences; numbers exact finite decimal rationals, numeric spellings and negative zero identified by value. Objects unordered, arrays ordered. No duplicate-key policy, unpaired surrogates, reference cycles, NaN, infinity or parser/serializer claim.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected finite JSON value syntax is V=Null+Bool+Decimal+String+List(V)+FiniteMap(String,V), where Decimal={m·10^e∈ℚ | m,e∈ℤ}. Arrays retain order; objects have unique keys and extensional member equality. Numeric spelling, whitespace and object member order are not observations."
+    "mathematicalFormulation": "The selected finite JSON value syntax is V=Null+Bool+Decimal+String+List(V)+FiniteMap(String,V), where Decimal={m·10^e∈ℚ | m,e∈ℤ}. Arrays retain order; objects have unique keys and extensional member equality. Numeric spelling, whitespace and object member order are not observations.",
+    "synonyms": [
+      "Interoperable JSON value"
+    ]
   },
   {
     "id": "urn:csabs:operation/DocumentValue-construct",

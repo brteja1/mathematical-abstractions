@@ -12,6 +12,8 @@ A row-normalized probability kernel from input symbols to output symbols.
 
 **Prerequisites:** [Finitely supported probability distribution](FiniteDistribution.md), [Finite rectangular matrix over a field](Matrix.md)
 
+**Synonyms:** Stochastic kernel between finite sets
+
 ## Backlinks
 
 - [Discrete memoryless channel (stationary finite profile)](DiscreteMemorylessChannel.md) — `requiresConcept`
@@ -226,7 +228,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A→Law B with exact nonnegative normalized rows; outputMass/output compute the finite output distribution, whose nonnegativity and normalization are proved.",
     "leanModelLimitations": "No random sampler, floating-point implementation or channel-memory model.",
-    "mathematicalFormulation": "A finite-output channel is W:A→Law(B), i.e. W(b|a)≥0 and ∀a,Σ_b W(b|a)=1. For input p, output q(b)=Σ_a p(a)W(b|a). The kernel alone does not select an input distribution."
+    "mathematicalFormulation": "A finite-output channel is W:A→Law(B), i.e. W(b|a)≥0 and ∀a,Σ_b W(b|a)=1. For input p, output q(b)=Σ_a p(a)W(b|a). The kernel alone does not select an input distribution.",
+    "synonyms": [
+      "Stochastic kernel between finite sets"
+    ]
   },
   {
     "id": "urn:csabs:operation/StochasticChannel-output-law",

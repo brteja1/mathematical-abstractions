@@ -14,6 +14,8 @@ A relational contract for calls including argument/state preconditions, possible
 
 **Related concepts:** [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md), [Scoped LLVM attribute, flag and metadata contract](LLVMAttributeContract.md), [Environment-indexed symbol resolution and reachability](SymbolLinkage.md), [Control-sensitive communicating thread instances](ConvergentExecution.md)
 
+**Synonyms:** Call-site effect contract
+
 ## Backlinks
 
 - [Control-sensitive communicating thread instances](ConvergentExecution.md) — `relatedConcept`
@@ -280,7 +282,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.CallEffectContract",
     "formulationScope": "partial",
     "leanModelMapping": "Precondition, full outcome relation and allowed-effect relation with effectSound.",
-    "leanModelLimitations": "No evaluator, ABI, stack, determinism, termination, exception, bundle or external-library model. Outcome types must explicitly include all relevant behaviors."
+    "leanModelLimitations": "No evaluator, ABI, stack, determinism, termination, exception, bundle or external-library model. Outcome types must explicitly include all relevant behaviors.",
+    "synonyms": [
+      "Call-site effect contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/CallEffectContract-invoke",

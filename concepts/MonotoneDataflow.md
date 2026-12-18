@@ -14,6 +14,8 @@ A finite dependency graph with complete-lattice facts, boundary facts and monoto
 
 **Related concepts:** [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md), [Control-flow graph (single entry, single exit)](ControlFlowGraph.md), [Integer interval abstract domain (empty and unbounded intervals)](IntervalDomain.md), [Fixed Point](FixedPoint.md)
 
+**Synonyms:** Forward join-based monotone dataflow analysis
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `relatedConcept`
@@ -327,7 +329,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Programs.MonotoneDataflow",
     "formulationScope": "partial",
     "leanModelMapping": "Finite graph, complete lattice, boundary facts and edge-qualified monotone transfers. The step declaration uses suprema for the forward join equations.",
-    "leanModelLimitations": "No concretization soundness proof, solver, convergence proof or registered least-solution witness."
+    "leanModelLimitations": "No concretization soundness proof, solver, convergence proof or registered least-solution witness.",
+    "synonyms": [
+      "Forward join-based monotone dataflow analysis"
+    ]
   },
   {
     "id": "urn:csabs:operation/MonotoneDataflow-transfer",

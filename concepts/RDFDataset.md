@@ -12,6 +12,8 @@ One default RDF graph and a finite partial map from IRI-or-blank graph names to 
 
 **Prerequisites:** [Finite RDF 1.1 graph](RDFGraph.md), [Map](Map.md), [Option Type](OptionType.md)
 
+**Synonyms:** RDF default-and-named-graph dataset
+
 ## Mathematical formulation
 
 A dataset is (G₀,N), G₀ an RDF graph and N a finite partial map (I+B)⇀Graph. A missing graph name differs from a present name mapped to the empty graph. Shared blank-node scope must be instantiated explicitly.
@@ -324,7 +326,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Default Finset triple graph plus Catalog.Map (I⊕B) RDFGraph; blank scopes and validated term carriers are caller obligations. Dataset=(G_default, N:(I⊎B)⇀fin RDFGraph). Graph names unique; no literal names. Blank identities share an explicit dataset scope and may occur in multiple graphs. Default graph is not assumed to be the union of named graphs. Absent graph differs from present empty graph. Dataset equality retains names and blank identities; no entailment or dataset-canonicalization claim.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A dataset is (G₀,N), G₀ an RDF graph and N a finite partial map (I+B)⇀Graph. A missing graph name differs from a present name mapped to the empty graph. Shared blank-node scope must be instantiated explicitly."
+    "mathematicalFormulation": "A dataset is (G₀,N), G₀ an RDF graph and N a finite partial map (I+B)⇀Graph. A missing graph name differs from a present name mapped to the empty graph. Shared blank-node scope must be instantiated explicitly.",
+    "synonyms": [
+      "RDF default-and-named-graph dataset"
+    ]
   },
   {
     "id": "urn:csabs:operation/RDFDataset-default",

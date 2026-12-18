@@ -14,6 +14,8 @@ A finite ordered binary tree whose inorder key sequence is strictly increasing u
 
 **Specializes:** [Finite ordered binary tree with node labels](BinaryTree.md)
 
+**Synonyms:** BST with strict ordering
+
 ## Backlinks
 
 - [B-tree (balanced multiway search tree)](BTree.md) — `relatedConcept`
@@ -361,7 +363,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "BST(A)={t∈BT(A) | inorder(t) strictly increasing}. Set-valued key profile: duplicates excluded, empty tree allowed. Equality retains tree shape; different trees with identical keys can differ. No balancing or logarithmic bound. Insert/delete are invariant-preserving specifications and may admit several shapes.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected carrier is {t∈BT(A) | inorder(t) is strictly increasing}, for a linear order A. Membership is x∈inorder(t); duplicate keys are excluded and the empty tree is permitted."
+    "mathematicalFormulation": "The selected carrier is {t∈BT(A) | inorder(t) is strictly increasing}, for a linear order A. Membership is x∈inorder(t); duplicate keys are excluded and the empty tree is permitted.",
+    "synonyms": [
+      "BST with strict ordering"
+    ]
   },
   {
     "id": "urn:csabs:operation/BinarySearchTree-member",

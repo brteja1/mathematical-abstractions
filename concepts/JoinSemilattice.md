@@ -14,6 +14,8 @@ A partially ordered carrier with a least upper bound for each pair.
 
 **Specializes:** [Partial Order](PartialOrder.md)
 
+**Synonyms:** Upper semilattice; Sup-semilattice
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `requiresConcept`
@@ -710,7 +712,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(S,≤,⊔). Binary joins only. A bottom element, meets, completeness or distributivity is additional structure. Equality is the carrier equality used by antisymmetry; empty carrier allowed.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A join semilattice is a partial order with x⊔y the least upper bound of x,y: x≤x⊔y, y≤x⊔y, and x≤z∧y≤z⇒x⊔y≤z. No bottom is required by this carrier. Utility profile: Optional least element ⊥ satisfying ∀a,⊥≤a. Not required by the base JoinSemilattice and not inferred from finite binary joins.; Fold binary join from ⊥; empty join is ⊥. Nonempty finite joins need no bottom but this total empty-capable operation does."
+    "mathematicalFormulation": "A join semilattice is a partial order with x⊔y the least upper bound of x,y: x≤x⊔y, y≤x⊔y, and x≤z∧y≤z⇒x⊔y≤z. No bottom is required by this carrier. Utility profile: Optional least element ⊥ satisfying ∀a,⊥≤a. Not required by the base JoinSemilattice and not inferred from finite binary joins.; Fold binary join from ⊥; empty join is ⊥. Nonempty finite joins need no bottom but this total empty-capable operation does.",
+    "synonyms": [
+      "Upper semilattice",
+      "Sup-semilattice"
+    ]
   },
   {
     "id": "urn:csabs:operation/JoinSemilattice-order",

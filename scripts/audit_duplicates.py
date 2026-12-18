@@ -27,7 +27,7 @@ from markdown_graph import ROOT, anchor, load_graph, read_records
 from validate_graph import LINK_TYPES, validate
 
 PROFILE = 'DA-P1'
-VERSION = '0.1.0'
+VERSION = '0.2.0'
 CHANNELS = ('name', 'description', 'interface', 'basis', 'context')
 WEIGHTS = {'concept': (20, 20, 25, 25, 10), 'claim': (10, 35, 0, 40, 15)}
 CLOSURE_LINKS = ('hasOperation', 'hasAxiom', 'hasLaw', 'hasTheorem', 'dependsOn',
@@ -36,7 +36,7 @@ SUBJECT_TYPES = {'Concept': 'concept', 'Axiom': 'claim', 'Law': 'claim', 'Theore
 DECISIONS = {'same_meaning', 'specialization', 'semantic_variant', 'distinct', 'undecided'}
 STATES = ('unreviewed', 'stale', 'confirmed_duplicate', 'undecided', 'reviewed_distinct')
 LOCAL_MODULES = ('scripts/audit_duplicates.py', 'scripts/markdown_graph.py',
-                 'scripts/subjects.py', 'scripts/validate_graph.py')
+                 'scripts/subjects.py', 'scripts/validate_graph.py', 'scripts/concept_names.py')
 POLICY_FILES = ('provenance_legacy.json', 'data/import_manifest.json')
 LIMITATIONS = [
     'Heuristic candidates are not mathematical equivalence, inconsistency or merge authorization.',
@@ -280,14 +280,14 @@ class Audit:
 
     def exact_names(self, ident):
         n = self.index[ident]
-        names = ([n.get('shortForm'), n.get('fullName'), *self.aliases.get(ident, [])]
+        names = ([n.get('shortForm'), n.get('fullName'), *n.get('synonyms', []), *self.aliases.get(ident, [])]
                  if n['type'] == 'Concept' else [n.get('name')])
         return {normalize(v) for v in names if isinstance(v, str) and normalize(v)}
 
     def extract_features(self, ident):
         n = self.index[ident]
         if n['type'] == 'Concept':
-            name = [n.get('shortForm'), n.get('fullName'), *self.aliases.get(ident, [])]
+            name = [n.get('shortForm'), n.get('fullName'), *n.get('synonyms', []), *self.aliases.get(ident, [])]
             description = [n.get('definition'), n.get('mathematicalFormulation')]
             interface = [[self.index[x].get(k) for k in ('name', 'signature', 'precondition', 'totality', 'outcome', 'postcondition')]
                          for x in n.get('hasOperation', [])]

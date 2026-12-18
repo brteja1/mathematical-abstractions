@@ -14,6 +14,8 @@ A model of convergent operation instances whose permitted results depend on thei
 
 **Related concepts:** [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md), [Lane-indexed vector execution and inactive-lane policy](PredicatedVectorSemantics.md), [Call-boundary behavior and effect contract](CallEffectContract.md)
 
+**Synonyms:** Convergent thread execution contract
+
 ## Backlinks
 
 - [Call-boundary behavior and effect contract](CallEffectContract.md) — `relatedConcept`
@@ -273,7 +275,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.ConvergentExecution",
     "formulationScope": "partial",
     "leanModelMapping": "Instance-indexed participant sets and allowedResult/sameCommunication predicates.",
-    "leanModelLimitations": "No dynamic instance/token semantics, thread-group construction, uniformity analysis or proof of LLVM convergence restrictions; raw client predicates are partial interfaces."
+    "leanModelLimitations": "No dynamic instance/token semantics, thread-group construction, uniformity analysis or proof of LLVM convergence restrictions; raw client predicates are partial interfaces.",
+    "synonyms": [
+      "Convergent thread execution contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/ConvergentExecution-participants",

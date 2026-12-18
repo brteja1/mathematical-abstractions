@@ -14,6 +14,8 @@ A synchronization contract for one resource, represented by a finite partial map
 
 **Related concepts:** [Happens Before](HappensBefore.md), [Linearizability](Linearizability.md)
 
+**Synonyms:** Compatible-mode lock
+
 ## Backlinks
 
 - [Mutex (non-reentrant mutual-exclusion lock)](Mutex.md) — `requiresConcept`
@@ -390,7 +392,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite-support P→Option M holder map, symmetric compatibility C and pairwise compatibility proof. Identity equality of holder maps; at most one mode per process. canAcquire and guarded acquires/releases correspond to the recorded atomic state steps.",
     "leanModelLimitations": "No waiting queues, scheduling, Boolean decision wrappers, timeouts, memory visibility or implementation refinement. No compiled witnesses for the new graph claims.",
-    "mathematicalFormulation": "A lock state is finite-support h:P→Option(M), with symmetric compatibility C⊆M×M and ∀p≠q,h(p)=some(a)∧h(q)=some(b)⇒C(a,b). Acquire(p,m) requires h(p)=none and ∀q,a,h(q)=some(a)⇒C(m,a), then changes only h(p)."
+    "mathematicalFormulation": "A lock state is finite-support h:P→Option(M), with symmetric compatibility C⊆M×M and ∀p≠q,h(p)=some(a)∧h(q)=some(b)⇒C(a,b). Acquire(p,m) requires h(p)=none and ∀q,a,h(q)=some(a)⇒C(m,a), then changes only h(p).",
+    "synonyms": [
+      "Compatible-mode lock"
+    ]
   },
   {
     "id": "urn:csabs:operation/Lock-initial",

@@ -16,6 +16,8 @@ A Hausdorff, second-countable topological space locally homeomorphic to open sub
 
 **Related concepts:** [Smooth manifold (C∞, without boundary)](SmoothManifold.md)
 
+**Synonyms:** Topological manifold without boundary
+
 ## Backlinks
 
 - [Smooth manifold (C∞, without boundary)](SmoothManifold.md) — `requiresConcept`
@@ -332,7 +334,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Boundaryless Euclidean ChartedSpace with Hausdorff and second-countable hypotheses explicit, fixed natural dimension.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The selected boundaryless real n-manifold has Hausdorff, second-countable M and a covering family of charts φ:U≅V, with U open in M and V open in ℝ^n. Its charted-space and topological structures are supplied Lean parameters."
+    "mathematicalFormulation": "The selected boundaryless real n-manifold has Hausdorff, second-countable M and a covering family of charts φ:U≅V, with U open in M and V open in ℝ^n. Its charted-space and topological structures are supplied Lean parameters.",
+    "synonyms": [
+      "Topological manifold without boundary"
+    ]
   },
   {
     "id": "urn:csabs:operation/Manifold-coordinate",

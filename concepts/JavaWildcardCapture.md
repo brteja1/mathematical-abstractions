@@ -14,6 +14,8 @@ A nonrecursive conversion of wildcard arguments in one parameterized type to fre
 
 **Related concepts:** [Java generic inference constraints and resolution obligations](JavaTypeInference.md), [Predicate-restricted subtype](Subtype.md)
 
+**Synonyms:** Capture conversion for Java wildcards
+
 ## Backlinks
 
 - [Java bounded parameterized types and nominal subtyping](JavaParameterizedType.md) — `relatedConcept`
@@ -298,7 +300,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Exact/unbounded/upper/lower argument constructors; per-slot capture bounds, simultaneous declared-bound adapter, fresh distinct variables and nonrecursive outer-argument processing.",
     "leanModelLimitations": "Resolved nominal identities, intersection validity, well-formed input bounds and Java scoping remain frontend obligations. Capture is relational, not a unique runtime conversion.",
-    "mathematicalFormulation": "For each argument position, an exact T stays T. A wildcard creates a fresh variable X with lower/upper bounds: ? gives (Null,B), ? extends T gives (Null,glb(T,B)), and ? super T gives (T,B). Bounds use simultaneous captured arguments; freshness is pairwise and relative to the environment, and glb validity is a supplied guard."
+    "mathematicalFormulation": "For each argument position, an exact T stays T. A wildcard creates a fresh variable X with lower/upper bounds: ? gives (Null,B), ? extends T gives (Null,glb(T,B)), and ? super T gives (T,B). Bounds use simultaneous captured arguments; freshness is pairwise and relative to the environment, and glb validity is a supplied guard.",
+    "synonyms": [
+      "Capture conversion for Java wildcards"
+    ]
   },
   {
     "id": "urn:csabs:operation/JavaWildcardCapture-capture",

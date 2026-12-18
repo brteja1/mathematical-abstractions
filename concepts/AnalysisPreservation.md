@@ -14,6 +14,8 @@ A relation connecting valid analysis facts before and after a transformation: a 
 
 **Related concepts:** [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md), [Reachability-qualified control-flow dominance](Dominance.md), [Typed static single assignment with scoped uses](SSAForm.md), [Conservative SSA indexing of memory versions](MemorySSA.md), [Conservative alias and Mod/Ref query contract](AliasAnalysis.md), [Scoped induction recurrence and trip-count facts](ScalarRecurrence.md)
 
+**Synonyms:** IR analysis preservation contract
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `relatedConcept`
@@ -275,7 +277,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.AnalysisPreservation",
     "formulationScope": "partial",
     "leanModelMapping": "IR-indexed validity relation, transform and update functions with an explicit preservation law.",
-    "leanModelLimitations": "No LLVM pass-manager/cache implementation or automatic invalidation proof. The preservation field is a client hypothesis, not verification of a pass declaration."
+    "leanModelLimitations": "No LLVM pass-manager/cache implementation or automatic invalidation proof. The preservation field is a client hypothesis, not verification of a pass declaration.",
+    "synonyms": [
+      "IR analysis preservation contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/AnalysisPreservation-preserves",

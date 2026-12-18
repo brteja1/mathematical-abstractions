@@ -14,6 +14,8 @@ Normalized conjunction/disjunction trees whose satisfaction short-circuits and w
 
 **Related concepts:** [Class template partial-specialization selection](TemplateSpecialization.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md), [Predicate Logic](PredicateLogic.md)
 
+**Synonyms:** Atomic-identity template constraint model
+
 ## Backlinks
 
 - [Java generic inference constraints and resolution obligations](JavaTypeInference.md) — `relatedConcept`
@@ -379,7 +381,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Atom/conjunction/disjunction trees, three-way short-circuit satisfaction, DNF/CNF clauses and identity-based subsumption. Atom equality must encode resolved source-expression origin and parameter mappings.",
     "leanModelLimitations": "Actual C++ normalization, argument substitution, atomic equivalence and constant-expression checking remain adapters. Invalid normalization/IFNDR and later-standard fold-expanded subsumption are outside the profile.",
-    "mathematicalFormulation": "Normalized constraints are identity-bearing syntax C ::= atom(a) | C∧C | C∨C. Satisfaction is ordered short-circuit evaluation into {satisfied,unsatisfied,illFormed}. p subsumes q iff every clause L of DNF(p) and R of CNF(q) share an identical atom: ∀L∈DNF(p),R∈CNF(q),∃a∈L,b∈R,a=b."
+    "mathematicalFormulation": "Normalized constraints are identity-bearing syntax C ::= atom(a) | C∧C | C∨C. Satisfaction is ordered short-circuit evaluation into {satisfied,unsatisfied,illFormed}. p subsumes q iff every clause L of DNF(p) and R of CNF(q) share an identical atom: ∀L∈DNF(p),R∈CNF(q),∃a∈L,b∈R,a=b.",
+    "synonyms": [
+      "Atomic-identity template constraint model"
+    ]
   },
   {
     "id": "urn:csabs:operation/TemplateConstraint-satisfy",

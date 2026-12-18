@@ -14,6 +14,8 @@ A correspondence between active source and transformed dynamic loop events, sepa
 
 **Related concepts:** [Scoped induction recurrence and trip-count facts](ScalarRecurrence.md), [Integer quasi-affine index map](IntegerAffineMap.md), [Lane-indexed vector execution and inactive-lane policy](PredicatedVectorSemantics.md)
 
+**Synonyms:** Loop iteration-domain correspondence
+
 ## Backlinks
 
 - [Memory dependence and legal loop rescheduling](LoopDependence.md) — `relatedConcept`
@@ -278,7 +280,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.LoopIterationMapping",
     "formulationScope": "partial",
     "leanModelMapping": "Active source/target sets, original-event map and explicit active/injective/covering laws.",
-    "leanModelLimitations": "No schedule, loop exit, scalar-value, recurrence, runtime-dispatch or dependence proof. Bijection is not presented as a complete characterization of loop correctness."
+    "leanModelLimitations": "No schedule, loop exit, scalar-value, recurrence, runtime-dispatch or dependence proof. Bijection is not presented as a complete characterization of loop correctness.",
+    "synonyms": [
+      "Loop iteration-domain correspondence"
+    ]
   },
   {
     "id": "urn:csabs:operation/LoopIterationMapping-original-event",

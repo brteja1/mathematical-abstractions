@@ -12,6 +12,8 @@ A property of infinite executions for which every violating trace has a finite p
 
 **Prerequisites:** [Transition System](TransitionSystem.md)
 
+**Synonyms:** Safety condition on executions
+
 ## Backlinks
 
 - [Single-thread cooperative scheduler with explicit waiting](CooperativeScheduler.md) — `relatedConcept`
@@ -190,7 +192,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Every violating infinite trace has a finite initial segment excluding every satisfying extension.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For P⊆A^ℕ, Safety(P) ⇔ ∀α∉P,∃n∈ℕ,∀β,[(∀i<n,β(i)=α(i))⇒β∉P]. Thus a finite prefix witnesses every violation, over the selected full infinite-trace carrier."
+    "mathematicalFormulation": "For P⊆A^ℕ, Safety(P) ⇔ ∀α∉P,∃n∈ℕ,∀β,[(∀i<n,β(i)=α(i))⇒β∉P]. Thus a finite prefix witnesses every violation, over the selected full infinite-trace carrier.",
+    "synonyms": [
+      "Safety condition on executions"
+    ]
   },
   {
     "id": "urn:csabs:operation/SafetyProperty-basis-badPrefix",

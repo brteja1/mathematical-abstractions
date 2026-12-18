@@ -14,6 +14,8 @@ A versioned integer instruction profile over positive-width bit vectors with sig
 
 **Related concepts:** [Scoped induction recurrence and trip-count facts](ScalarRecurrence.md), [Guarded contextual program rewrite](GuardedRewrite.md)
 
+**Synonyms:** LLVM integer arithmetic contract
+
 ## Backlinks
 
 - [Scoped LLVM attribute, flag and metadata contract](LLVMAttributeContract.md) — `relatedConcept`
@@ -272,7 +274,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.LLVMIntegerSemantics",
     "formulationScope": "partial",
     "leanModelMapping": "Positive width and client-supplied opcode evaluation to sets of tagged concrete/undef/poison or immediate-UB outcomes.",
-    "leanModelLimitations": "Lean supplies the typed outcome interface only; it does not implement opcodes, flags, casts, comparisons, undef choices or their arithmetic laws."
+    "leanModelLimitations": "Lean supplies the typed outcome interface only; it does not implement opcodes, flags, casts, comparisons, undef choices or their arithmetic laws.",
+    "synonyms": [
+      "LLVM integer arithmetic contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/LLVMIntegerSemantics-evaluate",

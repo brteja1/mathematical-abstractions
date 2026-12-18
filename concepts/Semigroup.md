@@ -10,6 +10,8 @@ A set with a closed associative binary operation.
 
 **Kind:** Mathematical structure
 
+**Synonyms:** Associative magma
+
 ## Backlinks
 
 - [Monoid](Monoid.md) — `requiresConcept`
@@ -255,7 +257,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Semigroup plus explicit Nonempty A; multiplication total, associative and not necessarily commutative.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A semigroup is (A,·) with A≠∅, ·:A×A→A, and ∀a,b,c∈A, (a·b)·c=a·(b·c). No identity or inverse operation is required."
+    "mathematicalFormulation": "A semigroup is (A,·) with A≠∅, ·:A×A→A, and ∀a,b,c∈A, (a·b)·c=a·(b·c). No identity or inverse operation is required.",
+    "synonyms": [
+      "Associative magma"
+    ]
   },
   {
     "id": "urn:csabs:operation/semigroup-product",

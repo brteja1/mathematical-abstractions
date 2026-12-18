@@ -12,6 +12,8 @@ A viewmodel exposes commands and presentation properties over domain and present
 
 **Related concepts:** [Model–view–controller (synchronous observation profile)](ModelViewController.md), [Model–view–presenter (passive-view profile)](ModelViewPresenter.md), [Pure model–view–update UI kernel](ModelViewUpdate.md)
 
+**Synonyms:** MVVM UI architecture; Model view viewmodel pattern
+
 ## Backlinks
 
 - [Model–view–controller (synchronous observation profile)](ModelViewController.md) — `relatedConcept`

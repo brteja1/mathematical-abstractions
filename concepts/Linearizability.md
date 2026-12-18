@@ -12,6 +12,8 @@ A concurrent operation history can be completed by appending responses to some p
 
 **Prerequisites:** [Binary relation](Relation.md)
 
+**Synonyms:** Atomic consistency of concurrent histories
+
 ## Backlinks
 
 - [Lock with compatible access modes](Lock.md) — `relatedConcept`
@@ -211,7 +213,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Permissible completion admitting a legal sequential witness preserving process and real-time order.",
     "leanModelLimitations": "Well-formed histories, matching, projections and permissible completions are abstract client predicates; event-level consistency conditions remain to be instantiated.",
-    "mathematicalFormulation": "Lin(h) ⇔ wellFormed(h)∧∃h′,s,permissibleCompletion(h,h′)∧completed(h′)∧legal(s)∧equivalent(h′,s)∧processOrderPreserved(h′,s)∧realTimePreserved(h,s). Event-level meanings are supplied by the history model."
+    "mathematicalFormulation": "Lin(h) ⇔ wellFormed(h)∧∃h′,s,permissibleCompletion(h,h′)∧completed(h′)∧legal(s)∧equivalent(h′,s)∧processOrderPreserved(h′,s)∧realTimePreserved(h,s). Event-level meanings are supplied by the history model.",
+    "synonyms": [
+      "Atomic consistency of concurrent histories"
+    ]
   },
   {
     "id": "urn:csabs:operation/Linearizability-basis-isLinearizable",

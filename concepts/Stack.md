@@ -10,6 +10,8 @@ A collection supporting last-in, first-out insertion and removal, with empty beh
 
 **Kind:** Abstract data type
 
+**Synonyms:** LIFO stack
+
 ## Mathematical formulation
 
 Stack(A)=A\*. empty=[]; push(s,x)=x::s; top(x::s)=some(x); pop(x::s)=some(s,x); top([])=pop([])=none. Option totalizes the catalog's partial observers; sequence equality is structural.
@@ -336,7 +338,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "List A with head as top; pop/top return Option and are none exactly on empty.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Stack(A)=A*. empty=[]; push(s,x)=x::s; top(x::s)=some(x); pop(x::s)=some(s,x); top([])=pop([])=none. Option totalizes the catalog's partial observers; sequence equality is structural."
+    "mathematicalFormulation": "Stack(A)=A*. empty=[]; push(s,x)=x::s; top(x::s)=some(x); pop(x::s)=some(s,x); top([])=pop([])=none. Option totalizes the catalog's partial observers; sequence equality is structural.",
+    "synonyms": [
+      "LIFO stack"
+    ]
   },
   {
     "id": "urn:csabs:operation/stack-push",

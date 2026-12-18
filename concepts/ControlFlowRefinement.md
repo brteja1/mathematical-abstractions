@@ -14,6 +14,8 @@ A proof interface for CFG rewrites allowing finite source paths to match target 
 
 **Related concepts:** [Reachability-qualified control-flow dominance](Dominance.md), [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md), [Control-sensitive communicating thread instances](ConvergentExecution.md), [Control-flow graph (single entry, single exit)](ControlFlowGraph.md)
 
+**Synonyms:** Control-flow graph refinement with progress
+
 ## Backlinks
 
 - [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
@@ -287,7 +289,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.ControlFlowRefinement",
     "formulationScope": "partial",
     "leanModelMapping": "Related source/target states and target-step matching on source-safe states by reflexive-transitive source steps.",
-    "leanModelLimitations": "Lean contains only the safe-source step diagram; no initial/final/trace correspondence, target-progress or well-founded stuttering rank is encoded, so it proves no full CFG refinement theorem."
+    "leanModelLimitations": "Lean contains only the safe-source step diagram; no initial/final/trace correspondence, target-progress or well-founded stuttering rank is encoded, so it proves no full CFG refinement theorem.",
+    "synonyms": [
+      "Control-flow graph refinement with progress"
+    ]
   },
   {
     "id": "urn:csabs:operation/ControlFlowRefinement-relate",

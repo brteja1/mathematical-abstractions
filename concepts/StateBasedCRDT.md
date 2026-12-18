@@ -12,6 +12,8 @@ A join-semilattice state space with bottom and inflationary local updates, merge
 
 **Prerequisites:** [Join semilattice](JoinSemilattice.md), [Partial Order](PartialOrder.md)
 
+**Synonyms:** Convergent replicated data type; CvRDT
+
 ## Mathematical formulation
 
 For a join semilattice S with bottom, merge(s,t)=s⊔t and each update u\_o:S→S satisfies s≤u\_o(s). The structure imposes no commutativity on updates and no network delivery or liveness condition.
@@ -352,7 +354,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(S,≤,⊔,⊥,update). Pure state-based algebra only. Updates need not commute or be order preserving beyond inflation. Eventual convergence requires delivery assumptions outside this record; no loss-free transport, liveness or Byzantine tolerance is asserted.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For a join semilattice S with bottom, merge(s,t)=s⊔t and each update u_o:S→S satisfies s≤u_o(s). The structure imposes no commutativity on updates and no network delivery or liveness condition."
+    "mathematicalFormulation": "For a join semilattice S with bottom, merge(s,t)=s⊔t and each update u_o:S→S satisfies s≤u_o(s). The structure imposes no commutativity on updates and no network delivery or liveness condition.",
+    "synonyms": [
+      "Convergent replicated data type",
+      "CvRDT"
+    ]
   },
   {
     "id": "urn:csabs:operation/StateBasedCRDT-initial",

@@ -14,6 +14,8 @@ First-order formulas over a signature, interpreted in a nonempty domain with var
 
 **Related concepts:** [Classical first-order natural deduction with equality](FirstOrderNaturalDeduction.md)
 
+**Synonyms:** First-order predicate logic
+
 ## Backlinks
 
 - [First-order formula syntax with named variables](FirstOrderFormula.md) — `relatedConcept`
@@ -475,7 +477,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Arity-indexed first-order syntax, total function-symbol interpretation, nonempty domain, de Bruijn quantification and equality.",
     "leanModelLimitations": "Existing de Bruijn satisfaction model, distinct from the new raw named-variable syntax. No named/de Bruijn translation theorem or substitution correspondence is registered. Semantic queries and the new metatheorems have no compiled witnesses.",
-    "mathematicalFormulation": "For nonempty domain D, arity-indexed functions and predicates, and environment ρ:ℕ→D, ⟦var(i)⟧_ρ=ρ(i), ⟦f(t₁,…,t_n)⟧_ρ=f_D(⟦t₁⟧_ρ,…). Equality uses D-equality; ρ⊨∀φ ⇔ ∀d∈D,extend(ρ,d)⊨φ. This semantic syntax uses de Bruijn binders; named syntax is a separate interface."
+    "mathematicalFormulation": "For nonempty domain D, arity-indexed functions and predicates, and environment ρ:ℕ→D, ⟦var(i)⟧_ρ=ρ(i), ⟦f(t₁,…,t_n)⟧_ρ=f_D(⟦t₁⟧_ρ,…). Equality uses D-equality; ρ⊨∀φ ⇔ ∀d∈D,extend(ρ,d)⊨φ. This semantic syntax uses de Bruijn binders; named syntax is a separate interface.",
+    "synonyms": [
+      "First-order predicate logic"
+    ]
   },
   {
     "id": "urn:csabs:operation/PredicateLogic-basis-satisfies",

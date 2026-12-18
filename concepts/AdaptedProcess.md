@@ -14,6 +14,8 @@ A stochastic process equipped with a specified filtration such that the coordina
 
 **Specializes:** [Stochastic process (measurable random family)](StochasticProcess.md)
 
+**Synonyms:** Process adapted to an information filtration
+
 ## Backlinks
 
 - [Martingale (discrete-time real-valued)](Martingale.md) — `requiresConcept`

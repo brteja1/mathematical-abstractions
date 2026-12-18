@@ -12,6 +12,8 @@ A bounded signed integer with two’s-complement value range, modeled here by ex
 
 **Related concepts:** [Mathematical integers](Integer.md)
 
+**Synonyms:** Bounded signed machine integer
+
 ## Backlinks
 
 - [Fixed-width bit vector](BitVector.md) — `relatedConcept`
@@ -257,7 +259,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Positive-width twos-complement Int range; signedAdd and truncating signedDiv return Option, excluding zero divisor and overflow.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For w>0, I_w={z∈ℤ | −2^{w−1}≤z<2^{w−1}}. Addition returns some(x+y) exactly when x+y∈I_w, otherwise none. Division uses truncation toward zero and is undefined for zero divisor or an unrepresentable quotient."
+    "mathematicalFormulation": "For w>0, I_w={z∈ℤ | −2^{w−1}≤z<2^{w−1}}. Addition returns some(x+y) exactly when x+y∈I_w, otherwise none. Division uses truncation toward zero and is undefined for zero divisor or an unrepresentable quotient.",
+    "synonyms": [
+      "Bounded signed machine integer"
+    ]
   },
   {
     "id": "urn:csabs:operation/signed-add",

@@ -14,6 +14,8 @@ A memory state over addressed cells with allocation/lifetime, byte-range accesse
 
 **Related concepts:** [Finite allocated heap store](HeapStore.md), [Exclusive finite-heap separation predicates](HeapSeparation.md), [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md)
 
+**Synonyms:** Byte-addressable memory model
+
 ## Backlinks
 
 - [Conservative alias and Mod/Ref query contract](AliasAnalysis.md) — `requiresConcept`
@@ -277,7 +279,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.ByteMemory",
     "formulationScope": "partial",
     "leanModelMapping": "Allocation/lifetime sets, cell contents and list-address reads, with readLaw identifying reads with mapped contents.",
-    "leanModelLimitations": "Lean exposes only the read interface; typed encoding, store/frame, pointer external state, poison bytes, allocation transitions, atomics and volatile semantics remain obligations."
+    "leanModelLimitations": "Lean exposes only the read interface; typed encoding, store/frame, pointer external state, poison bytes, allocation transitions, atomics and volatile semantics remain obligations.",
+    "synonyms": [
+      "Byte-addressable memory model"
+    ]
   },
   {
     "id": "urn:csabs:operation/ByteMemory-load",

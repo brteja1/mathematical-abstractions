@@ -12,6 +12,8 @@ For a command and postcondition, the weakest predicate ensuring termination and 
 
 **Prerequisites:** [Hoare Triple](HoareTriple.md)
 
+**Synonyms:** Dijkstra weakest precondition
+
 ## Mathematical formulation
 
 For a supplied total-command interface C and postcondition Q, wp(C,Q)(s) ⇔ allTerminateNormally\_C(s) ∧ ∀t,normal\_C(s,t)⇒Q(t). The interface also requires allTerminateNormally\_C(s)⇒∃t,normal\_C(s,t); correspondence to actual executions is an instantiation obligation.
@@ -182,7 +184,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "All-normal-termination predicate plus universal postcondition over normal outcomes; execution/scheduler semantics must substantiate the supplied predicate.",
     "leanModelLimitations": "Operational all-executions termination/no-fault semantics is supplied by clients, not derived from a concrete command language.",
-    "mathematicalFormulation": "For a supplied total-command interface C and postcondition Q, wp(C,Q)(s) ⇔ allTerminateNormally_C(s) ∧ ∀t,normal_C(s,t)⇒Q(t). The interface also requires allTerminateNormally_C(s)⇒∃t,normal_C(s,t); correspondence to actual executions is an instantiation obligation."
+    "mathematicalFormulation": "For a supplied total-command interface C and postcondition Q, wp(C,Q)(s) ⇔ allTerminateNormally_C(s) ∧ ∀t,normal_C(s,t)⇒Q(t). The interface also requires allTerminateNormally_C(s)⇒∃t,normal_C(s,t); correspondence to actual executions is an instantiation obligation.",
+    "synonyms": [
+      "Dijkstra weakest precondition"
+    ]
   },
   {
     "id": "urn:csabs:operation/WeakestPrecondition-wp",

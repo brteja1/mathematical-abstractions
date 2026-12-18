@@ -12,6 +12,8 @@ A deterministic nonce-based interface that encrypts a plaintext while authentica
 
 **Prerequisites:** [Finite sequence (List datatype)](Sequence.md), [Option Type](OptionType.md)
 
+**Synonyms:** Authenticated encryption with associated data
+
 ## Backlinks
 
 - [Galois/Counter Mode (96-bit IV, 128-bit tag profile)](GCM.md) — `requiresConcept`
@@ -260,7 +262,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Abstract deterministic seal/open and functional correctness as a structure hypothesis. Option.none denotes FAIL; some empty plaintext remains distinct.",
     "leanModelLimitations": "Length domains, byte encoding, nonce histories, failure-release behavior and computational security are not encoded. No registered claim witness.",
-    "mathematicalFormulation": "Given carriers K,N,A,P,W, encrypt:K×N×A×P→W and decrypt:K×N×A×W→Option(P) satisfy decrypt(k,n,a,encrypt(k,n,a,p))=some(p). This is functional correctness under matching nonce and associated data; security and length/encoding constraints are outside this interface."
+    "mathematicalFormulation": "Given carriers K,N,A,P,W, encrypt:K×N×A×P→W and decrypt:K×N×A×W→Option(P) satisfy decrypt(k,n,a,encrypt(k,n,a,p))=some(p). This is functional correctness under matching nonce and associated data; security and length/encoding constraints are outside this interface.",
+    "synonyms": [
+      "Authenticated encryption with associated data"
+    ]
   },
   {
     "id": "urn:csabs:operation/AEAD-seal",

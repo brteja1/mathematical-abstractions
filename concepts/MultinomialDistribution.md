@@ -16,6 +16,8 @@ The normalized finite-support mass function of category counts for a natural num
 
 **Related concepts:** [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md)
 
+**Synonyms:** Multinomial probability distribution; Multinomial count law
+
 ## Backlinks
 
 - [Multinomial coefficient of a labelled count vector](MultinomialCoefficient.md) — `relatedConcept`

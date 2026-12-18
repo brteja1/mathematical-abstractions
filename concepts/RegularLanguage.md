@@ -16,6 +16,8 @@ A language recognized by some deterministic finite automaton over the same alpha
 
 **Related concepts:** [Nondeterministic finite automaton without epsilon moves](NFA.md), [Context-free grammar of finite words](ContextFreeGrammar.md)
 
+**Synonyms:** Finite-automaton-recognizable language
+
 ## Backlinks
 
 - [Context-free grammar of finite words](ContextFreeGrammar.md) — `relatedConcept`
@@ -349,7 +351,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Language.IsRegular (existence of finite-state DFA) over an explicit finite alphabet.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a finite alphabet A, Regular(L) ⇔ ∃ finite-state DFA M,L=L(M), using the library's regular-language predicate. This is a proposition about L⊆A*, not a representation by one chosen automaton."
+    "mathematicalFormulation": "For a finite alphabet A, Regular(L) ⇔ ∃ finite-state DFA M,L=L(M), using the library's regular-language predicate. This is a proposition about L⊆A*, not a representation by one chosen automaton.",
+    "synonyms": [
+      "Finite-automaton-recognizable language"
+    ]
   },
   {
     "id": "urn:csabs:operation/RegularLanguage-union",

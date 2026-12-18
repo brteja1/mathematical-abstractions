@@ -16,6 +16,8 @@ A total order on exactly the same carrier as a given partial order that preserve
 
 **Related concepts:** [Monotone Function](MonotoneFunction.md)
 
+**Synonyms:** Szpilrajn order extension; Same-carrier total order extension
+
 ## Mathematical formulation
 
 Ext(A,r)={s:A→A→Prop | IsLinearOrder(A,s) ∧ ∀a,b,r(a,b)⇒s(a,b)}. Szpilrajn: IsPartialOrder(A,r) ⇒ Ext(A,r)≠∅.

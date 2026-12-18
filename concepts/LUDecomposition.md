@@ -14,6 +14,8 @@ An exact square-matrix factorization with an explicit row permutation, unit lowe
 
 **Specializes:** [Exact structured matrix decomposition witness](MatrixDecomposition.md)
 
+**Synonyms:** Pivoted LU factorization (PA=LU)
+
 ## Mathematical formulation
 
 For A∈F^{n×n}, choose a permutation p of {0,…,n−1}, P\_ij=1 when j=p(i) and 0 otherwise, unit lower-triangular L and upper-triangular U, with PA=LU. Thus (PA)\_ij=A\_{p(i),j} and A=PᵀLU. U may be singular. The unpivoted variant sets P=I and may fail even for invertible A; no unpivoted-existence guarantee follows here.
@@ -277,7 +279,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LUDecomposition",
     "formulationScope": "model",
     "leanModelMapping": "Equiv.Perm (Fin n), explicit lower and upper matrices, triangular/unit-diagonal proof fields and rowPermute p A = L*U. The helper rowPermute p A evaluates A(p i,j), fixing the permutation convention.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Pivoted LU factorization (PA=LU)"
+    ]
   },
   {
     "id": "urn:csabs:operation/LUDecomposition-factors",

@@ -14,6 +14,8 @@ The selected GCM profile instantiated with AES-128, AES-192 or AES-256, with exp
 
 **Specializes:** [Galois/Counter Mode (96-bit IV, 128-bit tag profile)](GCM.md)
 
+**Synonyms:** AES Galois Counter Mode (96-bit nonce, full tag)
+
 ## Mathematical formulation
 
 The current Lean composition carrier is AESGCMInterface={aes:AESInterface}. It supplies the AES-shaped permutation component only. The catalog's GCM profile, nonce obligations and tag/decryption algorithms are not encoded by this structure.
@@ -313,7 +315,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Carrier containing the partial AES component interface.",
     "leanModelLimitations": "No FIPS algorithm implementation, AES/GCM composition equations, byte wire encoding, authenticated decryption or security proof.",
-    "mathematicalFormulation": "The current Lean composition carrier is AESGCMInterface={aes:AESInterface}. It supplies the AES-shaped permutation component only. The catalog's GCM profile, nonce obligations and tag/decryption algorithms are not encoded by this structure."
+    "mathematicalFormulation": "The current Lean composition carrier is AESGCMInterface={aes:AESInterface}. It supplies the AES-shaped permutation component only. The catalog's GCM profile, nonce obligations and tag/decryption algorithms are not encoded by this structure.",
+    "synonyms": [
+      "AES Galois Counter Mode (96-bit nonce, full tag)"
+    ]
   },
   {
     "id": "urn:csabs:operation/AESGCM-seal",

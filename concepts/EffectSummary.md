@@ -14,6 +14,8 @@ An overapproximation of resources and actions an operation may affect, with unkn
 
 **Related concepts:** [Relational method contract with write effects](MethodContract.md), [Finite allocated heap store](HeapStore.md), [Defined terminating silent speculation](SpeculationSafety.md), [Memory dependence and legal loop rescheduling](LoopDependence.md), [Conservative alias and Mod/Ref query contract](AliasAnalysis.md), [Conservative SSA indexing of memory versions](MemorySSA.md), [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md), [Call-boundary behavior and effect contract](CallEffectContract.md), [Control-sensitive communicating thread instances](ConvergentExecution.md), [Program side-effect algebra (total sequential effect-quantale profile)](EffectAlgebra.md)
 
+**Synonyms:** Resource read-write effect summary
+
 ## Backlinks
 
 - [Conservative alias and Mod/Ref query contract](AliasAnalysis.md) — `relatedConcept`
@@ -280,7 +282,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.EffectSummary",
     "formulationScope": "partial",
     "leanModelMapping": "Supplied actual and summary sets over a resource/event carrier with an inclusion law.",
-    "leanModelLimitations": "Lean omits event stages, alias algorithm and conflict calculus. Disjoint summaries alone do not prove arbitrary concurrent commutation or speculation."
+    "leanModelLimitations": "Lean omits event stages, alias algorithm and conflict calculus. Disjoint summaries alone do not prove arbitrary concurrent commutation or speculation.",
+    "synonyms": [
+      "Resource read-write effect summary"
+    ]
   },
   {
     "id": "urn:csabs:operation/EffectSummary-summarize",

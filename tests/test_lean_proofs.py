@@ -113,7 +113,7 @@ example (states : ℕ → Empty) : False := Empty.elim (states 0)
             self.assertIn('CATALOG_WITNESS Catalog.CSLib.' + name + ' |', result.stdout)
 
     def acquisition_source(self):
-        return (ROOT / 'ai/skills/abstraction-acquisition/references/watermark.lean').read_text()
+        return (ROOT / 'ai/skills/sdd-acquire-abstractions/references/watermark.lean').read_text()
 
     def compile_acquisition(self, source):
         # Keep the example outside the catalog library and authoritative graph.

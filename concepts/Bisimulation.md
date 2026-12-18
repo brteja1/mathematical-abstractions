@@ -14,6 +14,8 @@ A relation that matches transitions in both directions, with observations preser
 
 **Specializes:** [Simulation](Simulation.md)
 
+**Synonyms:** Back-and-forth transition simulation
+
 ## Backlinks
 
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
@@ -199,7 +201,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Strong forward and reverse simulations; use labelled observations if observation preservation is needed.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "R⊆S×T is a strong bisimulation iff Simulation(S,T,R) ∧ Simulation(T,S,R⁻¹), with identical visible action labels on matched steps. No silent-step quotient is implicit."
+    "mathematicalFormulation": "R⊆S×T is a strong bisimulation iff Simulation(S,T,R) ∧ Simulation(T,S,R⁻¹), with identical visible action labels on matched steps. No silent-step quotient is implicit.",
+    "synonyms": [
+      "Back-and-forth transition simulation"
+    ]
   },
   {
     "id": "urn:csabs:operation/Bisimulation-basis-matchesBoth",

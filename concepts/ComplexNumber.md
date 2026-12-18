@@ -14,6 +14,8 @@ Pairs of exact real coordinates equipped with complex-field arithmetic.
 
 **Specializes:** [Field](Field.md)
 
+**Synonyms:** Complex scalar with exact arithmetic
+
 ## Backlinks
 
 - [Cholesky decomposition (Hermitian positive definite, lower profile)](CholeskyDecomposition.md) — `requiresConcept`
@@ -412,7 +414,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Complex with Real re/im, coordinate equality and the complex field instance. ℂ=ℝ×ℝ; (a,b)=a+bi. Equality is coordinate equality. No compatible linear ordered-field structure, floating-point rounding or branch convention for complex transcendental functions is assumed. Division requires nonzero pair.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "ℂ=ℝ×ℝ with (a,b)+(c,d)=(a+c,b+d), (a,b)(c,d)=(ac−bd,ad+bc), and i=(0,1). Equality is equality of both real coordinates."
+    "mathematicalFormulation": "ℂ=ℝ×ℝ with (a,b)+(c,d)=(a+c,b+d), (a,b)(c,d)=(ac−bd,ad+bc), and i=(0,1). Equality is equality of both real coordinates.",
+    "synonyms": [
+      "Complex scalar with exact arithmetic"
+    ]
   },
   {
     "id": "urn:csabs:operation/ComplexNumber-construct",

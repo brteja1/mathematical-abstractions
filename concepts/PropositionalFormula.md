@@ -14,6 +14,8 @@ The free finite formula syntax over a fixed set A of atoms with primitive falsit
 
 **Related concepts:** [Free ranked term algebra with variables](TermAlgebra.md), [Propositional Logic](PropositionalLogic.md)
 
+**Synonyms:** Propositional logical formula syntax
+
 ## Backlinks
 
 - [First-order formula syntax with named variables](FirstOrderFormula.md) — `relatedConcept`
@@ -326,7 +328,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Raw finite syntax over arbitrary AP, primitive atom/bottom/neg/conj. Equality is constructor identity. The catalog macro connectives expand into this basis.",
     "leanModelLimitations": "Compiled carrier and selected interface only. No new graph law or metatheorem is registered as a proof witness. In particular substitution-support, semantic correspondence, soundness, completeness, compactness and normal-form existence are editorial claims here; grammar/rule declarations do not prove them.",
-    "mathematicalFormulation": "For atoms AP, formulas are the free inductive syntax φ ::= atom(p) | ⊥ | ¬φ | (φ∧φ). Equality is constructor equality of finite syntax trees, distinct from logical equivalence under all valuations."
+    "mathematicalFormulation": "For atoms AP, formulas are the free inductive syntax φ ::= atom(p) | ⊥ | ¬φ | (φ∧φ). Equality is constructor equality of finite syntax trees, distinct from logical equivalence under all valuations.",
+    "synonyms": [
+      "Propositional logical formula syntax"
+    ]
   },
   {
     "id": "urn:csabs:operation/PropositionalFormula-construct",

@@ -14,6 +14,8 @@ An inclusion-minimal attribute set whose agreement identifies an entire row in e
 
 **Related concepts:** [Named relational schema with attribute domains](RelationalSchema.md), [Map](Map.md)
 
+**Synonyms:** Minimal relational superkey
+
 ## Backlinks
 
 - [Functional dependency on a relational schema](FunctionalDependency.md) — `relatedConcept`
@@ -321,7 +323,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Minimal superkey relative to explicit FD theory, with semantic implication over all finite instances.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Relative to an FD theory F, K is a candidate key iff F⊨K→Attr and ∀J⊊K,F⊭J→Attr, where entailment quantifies over all finite instances satisfying F. Minimality is by inclusion, not minimum cardinality."
+    "mathematicalFormulation": "Relative to an FD theory F, K is a candidate key iff F⊨K→Attr and ∀J⊊K,F⊭J→Attr, where entailment quantifies over all finite instances satisfying F. Minimality is by inclusion, not minimum cardinality.",
+    "synonyms": [
+      "Minimal relational superkey"
+    ]
   },
   {
     "id": "urn:csabs:operation/CandidateKey-isSuperkey",

@@ -10,6 +10,8 @@ A ring-like structure whose addition is a commutative monoid rather than a group
 
 **Kind:** Mathematical structure
 
+**Synonyms:** Rig (unital semiring convention)
+
 ## Backlinks
 
 - [Idempotent semiring (additively idempotent, unital)](IdempotentSemiring.md) — `requiresConcept`
@@ -407,7 +409,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib unital Semiring, allowing zero = one and noncommutative multiplication.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A semiring is (S,+,0,·,1): (S,+,0) is a commutative monoid, (S,·,1) is a monoid, multiplication distributes over addition on both sides, and 0·a=0=a·0. Multiplication may be noncommutative; 0=1 is allowed."
+    "mathematicalFormulation": "A semiring is (S,+,0,·,1): (S,+,0) is a commutative monoid, (S,·,1) is a monoid, multiplication distributes over addition on both sides, and 0·a=0=a·0. Multiplication may be noncommutative; 0=1 is allowed.",
+    "synonyms": [
+      "Rig (unital semiring convention)"
+    ]
   },
   {
     "id": "urn:csabs:operation/semiring-addition",

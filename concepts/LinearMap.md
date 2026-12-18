@@ -16,6 +16,8 @@ A total function between vector spaces over the same field that preserves vector
 
 **Related concepts:** [Finite rectangular matrix over a field](Matrix.md)
 
+**Synonyms:** Linear transformation
+
 ## Backlinks
 
 - [Linear block code over a finite field](LinearBlockCode.md) — `requiresConcept`
@@ -290,7 +292,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib V ->ₗ[F] W over the same explicit field and module structures.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For F-vector spaces V,W, Hom_F(V,W)={f:V→W | ∀u,v,f(u+v)=f(u)+f(v) ∧ ∀a,v,f(av)=a f(v)}. Equality is pointwise equality; zero preservation follows from these conditions."
+    "mathematicalFormulation": "For F-vector spaces V,W, Hom_F(V,W)={f:V→W | ∀u,v,f(u+v)=f(u)+f(v) ∧ ∀a,v,f(av)=a f(v)}. Equality is pointwise equality; zero preservation follows from these conditions.",
+    "synonyms": [
+      "Linear transformation"
+    ]
   },
   {
     "id": "urn:csabs:operation/LinearMap-apply",

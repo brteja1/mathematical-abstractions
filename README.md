@@ -74,6 +74,9 @@ Python 3 and the standard library are sufficient; no service, credentials, embed
 
 ```sh
 python3 scripts/catalog.py list --search group
+python3 scripts/catalog.py list --search "Galois field"
+python3 scripts/catalog.py get "Galois field" --sections operations
+python3 scripts/catalog.py name-collisions
 python3 scripts/catalog.py list --category probability
 python3 scripts/catalog.py get Group --sections operations
 python3 scripts/agent_query.py node urn:csabs:concept/Group
@@ -83,6 +86,7 @@ Category queries include all descendant subjects and accept a suffix or full cat
 
 Retrieve provenance for any concept or stable claim/operation ID with `python3 scripts/catalog.py sources Group`; add `--members` for its operations, axioms, laws and theorems, or `--premises` for explicit derivation premises. `python3 scripts/catalog.py provenance --missing` audits source gaps; `source-usage SOURCE_ID` finds incoming citations. Results include source details, locators, notes, attribution kind and explicit pagination. See [source maintenance and queries](docs/PROVENANCE.md), including historical gaps and the distinction between direct citations, concept references and local Lean sources.
 
+Every concept records `synonyms`: alternative names, acronyms and descriptive discovery labels within its stated mathematical profile. The CLI, bounded ONTFS search, duplicate auditor, Markdown index and offline viewer expose these names. `catalog.py get` and `agent_query.py` accept exact synonyms as well as stable IDs; the offline CLI also ignores case, punctuation and spacing in name lookup. `name-collisions` lists normalized names shared by concepts. Ambiguous lookup reports candidate IDs; use an ID to disambiguate. Name matches flag candidates for review and cannot guarantee absence of semantic duplicates. Keep convention-sensitive names qualified, such as “Tropical semiring (min-plus convention)”.
 
 Commands emit JSON and read current Markdown records directly. `get` expands only requested sections; `node` fetches a selected stable concept/claim/operation/source ID. Focused fields are the default, with `--view lean` for needed typed material and `--view full` for complete records. Fetch a theorem by ID or request `--sections theorems` only when its result or proof is required. `neighbors` supports chosen edge types and incoming edges. Use a `dossier` only when the task needs its broader interface/prerequisite/claim closure; its node limit is not a relevance filter. Retrieve only needed omitted premises before relying on a truncated result.
 

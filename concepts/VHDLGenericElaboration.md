@@ -14,6 +14,8 @@ A staged elaboration relation that binds generic actuals in formal declaration o
 
 **Related concepts:** [Checked signed-integer constant-evaluation fragment](CompileTimeEvaluation.md), [Transition System](TransitionSystem.md)
 
+**Synonyms:** VHDL static generic generation model
+
 ## Backlinks
 
 - [Contextual parametric declaration instantiation](ParametricInstantiation.md) — `relatedConcept`
@@ -371,7 +373,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Ordered event execution with partial environment steps and final instance construction; separate staticness predicates and finite list-valued for/if generation.",
     "leanModelLimitations": "Events must encode declaration order and applicable header phases; concrete VHDL evaluation, conformance, staticness, configurations, package identity and simulation are not implemented. GHDL examples require separate tool evidence.",
-    "mathematicalFormulation": "For partial step:Env×Event⇀Env, run(e,[])=some(e), run(e,a::as)=step(e,a) >>= (e′↦run(e′,as)); elaborate(e,as)=run(e,as) >>= finish. forGenerate(xs,b)=map(b,xs); ifGenerate(true,b)=[b], ifGenerate(false,b)=[]. Staticness predicates and language event semantics remain supplied."
+    "mathematicalFormulation": "For partial step:Env×Event⇀Env, run(e,[])=some(e), run(e,a::as)=step(e,a) >>= (e′↦run(e′,as)); elaborate(e,as)=run(e,as) >>= finish. forGenerate(xs,b)=map(b,xs); ifGenerate(true,b)=[b], ifGenerate(false,b)=[]. Staticness predicates and language event semantics remain supplied.",
+    "synonyms": [
+      "VHDL static generic generation model"
+    ]
   },
   {
     "id": "urn:csabs:operation/VHDLGenericElaboration-elaborate",

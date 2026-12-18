@@ -14,6 +14,8 @@ An outcome algebra separating return, unwind, divergence and UB, with handlers/c
 
 **Related concepts:** [Call-boundary behavior and effect contract](CallEffectContract.md), [Instrumented trace projection and runtime contract](RuntimeInstrumentation.md)
 
+**Synonyms:** Exceptional and nonlocal control-flow contract
+
 ## Backlinks
 
 - [Call-boundary behavior and effect contract](CallEffectContract.md) — `relatedConcept`
@@ -274,7 +276,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.ExceptionalControlFlow",
     "formulationScope": "partial",
     "leanModelMapping": "Tagged returned/unwound/diverged/immediateUB outcome carrier.",
-    "leanModelLimitations": "No personality evaluator, landingpad/funclet machine, cleanup stack, setjmp/longjmp or deoptimization implementation; only the outcome distinction is encoded."
+    "leanModelLimitations": "No personality evaluator, landingpad/funclet machine, cleanup stack, setjmp/longjmp or deoptimization implementation; only the outcome distinction is encoded.",
+    "synonyms": [
+      "Exceptional and nonlocal control-flow contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/ExceptionalControlFlow-dispatch",

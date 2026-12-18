@@ -14,6 +14,8 @@ Authenticated encryption combining counter-mode use of a 128-bit block cipher wi
 
 **Specializes:** [Nonce-based authenticated encryption with associated data](AEAD.md)
 
+**Synonyms:** Galois Counter Mode (96-bit IV, full tag)
+
 ## Backlinks
 
 - [AES-GCM (96-bit nonce, 128-bit tag profile)](AESGCM.md) — `requiresConcept`
@@ -403,7 +405,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Carrier for a parameterized 128-bit keyed block permutation.",
     "leanModelLimitations": "Counter transform, GHASH composition, nonce/tag lengths, length blocks, tag verification, uniqueness discipline and GCM claims remain unformalized.",
-    "mathematicalFormulation": "The current Lean component carrier is BlockCipher(K,128) packaged as GCMInterface(K). Counter increments, length encoding, nonce processing, authentication tags and decryption equations remain outside this partial model; consult the separately sourced catalog rules for the algorithm."
+    "mathematicalFormulation": "The current Lean component carrier is BlockCipher(K,128) packaged as GCMInterface(K). Counter increments, length encoding, nonce processing, authentication tags and decryption equations remain outside this partial model; consult the separately sourced catalog rules for the algorithm.",
+    "synonyms": [
+      "Galois Counter Mode (96-bit IV, full tag)"
+    ]
   },
   {
     "id": "urn:csabs:operation/GCM-inc32",

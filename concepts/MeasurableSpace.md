@@ -12,6 +12,8 @@ A carrier X equipped with a family Σ of measurable subsets closed under complem
 
 **Prerequisites:** [Set](Set.md), [Power set](PowerSet.md)
 
+**Synonyms:** Sigma-algebra equipped set
+
 ## Backlinks
 
 - [Filtration (increasing sub-sigma-algebras)](Filtration.md) — `requiresConcept`
@@ -268,7 +270,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib sigma-algebra on explicit carrier; empty/complement/countable-union closure.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A measurable space is (Ω,Σ), Σ⊆℘(Ω), with ∅∈Σ, A∈Σ⇒Ω∖A∈Σ, and (∀n,A_n∈Σ)⇒⋃_{n∈ℕ}A_n∈Σ. No measure is included in this structure."
+    "mathematicalFormulation": "A measurable space is (Ω,Σ), Σ⊆℘(Ω), with ∅∈Σ, A∈Σ⇒Ω∖A∈Σ, and (∀n,A_n∈Σ)⇒⋃_{n∈ℕ}A_n∈Σ. No measure is included in this structure.",
+    "synonyms": [
+      "Sigma-algebra equipped set"
+    ]
   },
   {
     "id": "urn:csabs:operation/MeasurableSpace-complement",

@@ -14,6 +14,8 @@ A target-indexed interpretation of sized IR types into storage size, allocation 
 
 **Related concepts:** [Integer quasi-affine index map](IntegerAffineMap.md), [Allocation-associated pointer provenance and lifetime](PointerProvenance.md), [Byte-addressed memory with typed access obligations](ByteMemory.md)
 
+**Synonyms:** Target ABI storage layout
+
 ## Backlinks
 
 - [Byte-addressed memory with typed access obligations](ByteMemory.md) — `requiresConcept`
@@ -277,7 +279,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.DataLayout",
     "formulationScope": "partial",
     "leanModelMapping": "Sized-type predicate and store/allocation/alignment/pointer-width query functions; littleEndian is explicit.",
-    "leanModelLimitations": "No full layout parser, field-offset evaluator, scalable-size algebra, GEP flag checker or ABI implementation. The store/allocation constraint is an editorial obligation, not enforced by this raw Lean interface."
+    "leanModelLimitations": "No full layout parser, field-offset evaluator, scalable-size algebra, GEP flag checker or ABI implementation. The store/allocation constraint is an editorial obligation, not enforced by this raw Lean interface.",
+    "synonyms": [
+      "Target ABI storage layout"
+    ]
   },
   {
     "id": "urn:csabs:operation/DataLayout-layout",

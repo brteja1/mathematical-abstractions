@@ -16,6 +16,7 @@ Every `Concept` node has:
 
 - `shortForm`: stable compact identifier, unique within this catalog.
 - `fullName`: preferred human-readable name.
+- `synonyms`: nonempty array of alternative names, acronyms or descriptive discovery labels within the recorded definition/profile. These are string literals, not concept-equivalence or inheritance links. Use qualified names for convention-sensitive terms. Search, alias lookup and duplicate-candidate auditing consume these labels; name collisions require review.
 - `category`: one or more broad subject areas.
 - `kind`: controlled concept kind, such as `mathematical-structure`, `relation`, `function`, `principle`, `data-type`, `abstract-data-type`, or `semantic-model`.
 - `definition`: descriptive-language definition.

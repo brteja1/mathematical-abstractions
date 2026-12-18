@@ -14,6 +14,8 @@ Full-row-rank matrix whose row span is the specified code.
 
 **Related concepts:** [Parity-check matrix of a linear block code (row convention)](ParityCheckMatrix.md)
 
+**Synonyms:** Linear-code generator matrix (row vectors)
+
 ## Backlinks
 
 - [Parity-check matrix of a linear block code (row convention)](ParityCheckMatrix.md) — `relatedConcept`
@@ -229,7 +231,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A finite row basis of the exact code subspace, its inverse coordinate linear equivalence, and an explicit generatorMatrix with a compiled coordinate equation identifying encoding with mG.",
     "leanModelLimitations": "No efficient basis-finding algorithm or runtime representation refinement.",
-    "mathematicalFormulation": "The selected model stores a basis (g_i)_{i∈Fin(k)} of C≤F^n. Its coordinate matrix is G_ij=(g_i)_j and encoding is enc(m)=Σ_i m_i g_i, equivalently the row-vector product mG. The abstract basis carrier and concrete matrix are linked by a separate coordinate theorem."
+    "mathematicalFormulation": "The selected model stores a basis (g_i)_{i∈Fin(k)} of C≤F^n. Its coordinate matrix is G_ij=(g_i)_j and encoding is enc(m)=Σ_i m_i g_i, equivalently the row-vector product mG. The abstract basis carrier and concrete matrix are linked by a separate coordinate theorem.",
+    "synonyms": [
+      "Linear-code generator matrix (row vectors)"
+    ]
   },
   {
     "id": "urn:csabs:operation/GeneratorMatrix-linear-encode",

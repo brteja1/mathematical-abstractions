@@ -14,6 +14,8 @@ Extended-real information divergence between two laws on the same alphabet.
 
 **Related concepts:** [Shannon entropy (finite discrete profile)](ShannonEntropy.md)
 
+**Synonyms:** Kullback-Leibler divergence; KL divergence
+
 ## Backlinks
 
 - [Mutual information (finite discrete profile)](MutualInformation.md) — `requiresConcept`
@@ -202,7 +204,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Two exact normalized finite laws; None denotes positive infinity on support mismatch; Some value is the finite KL sum in bits.",
     "leanModelLimitations": "No Gibbs inequality witness; Option encoding of extended values needs API mapping. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For normalized finite laws p,q on A, D(p∥q)=Σ_a p(a)log₂(p(a)/q(a)) if supp(p)⊆supp(q); otherwise D=+∞. Terms with p(a)=0 contribute 0; the Lean result none encodes +∞."
+    "mathematicalFormulation": "For normalized finite laws p,q on A, D(p∥q)=Σ_a p(a)log₂(p(a)/q(a)) if supp(p)⊆supp(q); otherwise D=+∞. Terms with p(a)=0 contribute 0; the Lean result none encodes +∞.",
+    "synonyms": [
+      "Kullback-Leibler divergence",
+      "KL divergence"
+    ]
   },
   {
     "id": "urn:csabs:operation/RelativeEntropy-divergence",

@@ -12,6 +12,8 @@ A type with no values; its eliminator supplies a unique total function into any 
 
 **Prerequisites:** [Total function](Function.md)
 
+**Synonyms:** Uninhabited type; Bottom type (empty carrier)
+
 ## Backlinks
 
 - [Sum Type](SumType.md) — `requiresConcept`
@@ -196,7 +198,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Empty and its eliminator; no inhabitants.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The carrier 0=∅ has no constructors. For every type B the eliminator abort_B:0→B is uniquely determined because no input exists."
+    "mathematicalFormulation": "The carrier 0=∅ has no constructors. For every type B the eliminator abort_B:0→B is uniquely determined because no input exists.",
+    "synonyms": [
+      "Uninhabited type",
+      "Bottom type (empty carrier)"
+    ]
   },
   {
     "id": "urn:csabs:operation/empty-absurd",

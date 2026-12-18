@@ -14,6 +14,8 @@ A finite controller reads and writes an unbounded one-sided tape, moving its hea
 
 **Related concepts:** [Deterministic finite automaton with total transition](DFA.md)
 
+**Synonyms:** Deterministic single-tape Turing machine
+
 ## Mathematical formulation
 
 The selected deterministic one-tape interface has finite Q,Γ, distinct accept/reject states, blank∈Γ and total δ:(Q∖{accept,reject})×Γ→Q×Γ×{left,right}. Configurations are (q,h,t) with h∈ℕ,t:ℕ→Γ. At h=0 a left move stays at 0; halting states have no next step. Eventual-blank and recognition semantics are not fully encoded.
@@ -428,7 +430,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Finite control/tape alphabet and total nonhalting transition table, one-sided tape, distinguished halting states, input initialization and deterministic step.",
     "leanModelLimitations": "Finite controller, input initialization and deterministic stay-at-zero left-boundary step are modeled. The configuration type currently admits arbitrary tapes; the eventual-blank invariant, halting outcome and recognition/decidability semantics remain to be formalized.",
-    "mathematicalFormulation": "The selected deterministic one-tape interface has finite Q,Γ, distinct accept/reject states, blank∈Γ and total δ:(Q∖{accept,reject})×Γ→Q×Γ×{left,right}. Configurations are (q,h,t) with h∈ℕ,t:ℕ→Γ. At h=0 a left move stays at 0; halting states have no next step. Eventual-blank and recognition semantics are not fully encoded."
+    "mathematicalFormulation": "The selected deterministic one-tape interface has finite Q,Γ, distinct accept/reject states, blank∈Γ and total δ:(Q∖{accept,reject})×Γ→Q×Γ×{left,right}. Configurations are (q,h,t) with h∈ℕ,t:ℕ→Γ. At h=0 a left move stays at 0; halting states have no next step. Eventual-blank and recognition semantics are not fully encoded.",
+    "synonyms": [
+      "Deterministic single-tape Turing machine"
+    ]
   },
   {
     "id": "urn:csabs:operation/TuringMachine-step",

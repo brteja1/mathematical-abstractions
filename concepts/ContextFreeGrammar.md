@@ -14,6 +14,8 @@ Finite productions replace one nonterminal by a finite word of terminals and non
 
 **Related concepts:** [Regular language over a finite alphabet](RegularLanguage.md)
 
+**Synonyms:** CFG for finite words
+
 ## Backlinks
 
 - [Context-free language over a finite alphabet](ContextFreeLanguage.md) — `requiresConcept`
@@ -351,7 +353,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib ContextFreeGrammar with finite terminals and finite nonterminals; finite rewrite-rule set.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A finite context-free grammar is (N,A,P,S), with finite nonterminals N, finite alphabet A, S∈N, and finite productions P⊆N×(N+A)*. L(G)={w∈A* | S⇒*_P w}; rewriting replaces one nonterminal by a production right-hand side."
+    "mathematicalFormulation": "A finite context-free grammar is (N,A,P,S), with finite nonterminals N, finite alphabet A, S∈N, and finite productions P⊆N×(N+A)*. L(G)={w∈A* | S⇒*_P w}; rewriting replaces one nonterminal by a production right-hand side.",
+    "synonyms": [
+      "CFG for finite words"
+    ]
   },
   {
     "id": "urn:csabs:operation/ContextFreeGrammar-deriveOne",

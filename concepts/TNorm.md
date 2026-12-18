@@ -16,6 +16,8 @@ An associative, commutative, order-monotone binary operation on the real unit in
 
 **Related concepts:** [Triangular conorm (t-conorm)](TConorm.md), [Fuzzy set (unit-interval membership, min/max profile)](FuzzySet.md)
 
+**Synonyms:** Fuzzy triangular norm
+
 ## Backlinks
 
 - [Residuated fuzzy truth-value algebra (left-continuous t-norm profile)](ResiduatedFuzzyLogic.md) — `specializationOf`
@@ -307,7 +309,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.TNorm",
     "formulationScope": "model",
     "leanModelMapping": "Structure on the bounded real subtype with combine and the four explicit structure laws. Equality is subtype equality, equivalent to real equality.",
-    "leanModelLimitations": "No instance construction or general t-norm theorem witnesses are registered; min/product/Łukasiewicz are documented examples, not separately proved Lean instances."
+    "leanModelLimitations": "No instance construction or general t-norm theorem witnesses are registered; min/product/Łukasiewicz are documented examples, not separately proved Lean instances.",
+    "synonyms": [
+      "Fuzzy triangular norm"
+    ]
   },
   {
     "id": "urn:csabs:operation/TNorm-combine",

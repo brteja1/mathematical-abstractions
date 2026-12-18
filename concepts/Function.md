@@ -14,6 +14,8 @@ A mapping assigning each element of a domain exactly one element of a codomain.
 
 **Related concepts:** [Partial function](PartialFunction.md), [Cartesian product](CartesianProduct.md)
 
+**Synonyms:** Total map between sets
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `requiresConcept`
@@ -427,7 +429,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Total typed A -> B; function equality is Lean equality, with funext when needed.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Fun(A,B)=A→B with total evaluation. f=g ⇔ ∀a∈A, f(a)=g(a); (g∘f)(a)=g(f(a)); id_A(a)=a. Empty domains and codomains follow the ordinary typed function conventions."
+    "mathematicalFormulation": "Fun(A,B)=A→B with total evaluation. f=g ⇔ ∀a∈A, f(a)=g(a); (g∘f)(a)=g(f(a)); id_A(a)=a. Empty domains and codomains follow the ordinary typed function conventions.",
+    "synonyms": [
+      "Total map between sets"
+    ]
   },
   {
     "id": "urn:csabs:operation/function-identity",

@@ -14,6 +14,8 @@ A partially ordered set where every pair has a greatest lower bound and a least 
 
 **Specializes:** [Partial Order](PartialOrder.md), [Join semilattice](JoinSemilattice.md)
 
+**Synonyms:** Meet-and-join lattice
+
 ## Backlinks
 
 - [Boolean algebra](BooleanAlgebra.md) — `specializationOf`
@@ -251,7 +253,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Lattice, meet/join given by their ordered universal properties.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "In a partial order, a⊓b is the greatest lower bound and a⊔b the least upper bound of {a,b}: x≤a⊓b ⇔ x≤a∧x≤b; a⊔b≤x ⇔ a≤x∧b≤x."
+    "mathematicalFormulation": "In a partial order, a⊓b is the greatest lower bound and a⊔b the least upper bound of {a,b}: x≤a⊓b ⇔ x≤a∧x≤b; a⊔b≤x ⇔ a≤x∧b≤x.",
+    "synonyms": [
+      "Meet-and-join lattice"
+    ]
   },
   {
     "id": "urn:csabs:operation/Lattice-meet",

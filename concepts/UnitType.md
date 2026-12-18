@@ -12,6 +12,8 @@ A type with one value, used as the terminal object for total functions.
 
 **Prerequisites:** [Total function](Function.md)
 
+**Synonyms:** Singleton type
+
 ## Backlinks
 
 - [Option Type](OptionType.md) — `requiresConcept`
@@ -195,7 +197,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Unit, with its unique constructor.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The carrier 1={⋆} has one constructor. ∀x∈1, x=⋆; every function A→1 is the constant function a↦⋆, including when A is empty."
+    "mathematicalFormulation": "The carrier 1={⋆} has one constructor. ∀x∈1, x=⋆; every function A→1 is the constant function a↦⋆, including when A is empty.",
+    "synonyms": [
+      "Singleton type"
+    ]
   },
   {
     "id": "urn:csabs:operation/unit-value",

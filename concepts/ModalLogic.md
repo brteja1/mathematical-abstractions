@@ -14,6 +14,8 @@ Classical propositional formulas extended by modalities interpreted over an arbi
 
 **Related concepts:** [Finite serial Kripke structure for model checking](KripkeStructure.md), [Predicate Logic](PredicateLogic.md), [Linear temporal logic on infinite discrete traces](LinearTemporalLogic.md)
 
+**Synonyms:** Normal modal logic K
+
 ## Backlinks
 
 - [Finite serial Kripke structure for model checking](KripkeStructure.md) — `relatedConcept`
@@ -374,7 +376,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Modal K formulas evaluated on arbitrary accessibility relations; box quantifies all successors, including vacuous dead ends.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For accessibility R⊆W×W and valuation v:W×AP→Prop, w⊨□φ ⇔ ∀t,R(w,t)⇒t⊨φ; atoms use v and ⊥,¬,∧ use their classical clauses. No reflexivity, transitivity or seriality is imposed on R by this evaluator."
+    "mathematicalFormulation": "For accessibility R⊆W×W and valuation v:W×AP→Prop, w⊨□φ ⇔ ∀t,R(w,t)⇒t⊨φ; atoms use v and ⊥,¬,∧ use their classical clauses. No reflexivity, transitivity or seriality is imposed on R by this evaluator.",
+    "synonyms": [
+      "Normal modal logic K"
+    ]
   },
   {
     "id": "urn:csabs:operation/ModalLogic-satisfies",

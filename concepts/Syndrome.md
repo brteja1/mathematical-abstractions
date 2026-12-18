@@ -12,6 +12,8 @@ Linear check-value map that identifies error cosets relative to a chosen check m
 
 **Prerequisites:** [Parity-check matrix of a linear block code (row convention)](ParityCheckMatrix.md), [Linear map](LinearMap.md)
 
+**Synonyms:** Linear-code syndrome transformation
+
 ## Mathematical formulation
 
 For a supplied parity-check map h:F^n→F^{n−k}, syndrome(y)=h(y). The argument structure requires ker(h)=C and surjectivity; syndrome equality is ordinary vector equality.
@@ -222,7 +224,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Actual check linear map applied to finite-field received vectors; parity_coordinates identifies it with a concrete check-matrix product. The full zero/coset/error-invariance theorem is proved.",
     "leanModelLimitations": "No error-leader selection or efficient error reconstruction.",
-    "mathematicalFormulation": "For a supplied parity-check map h:F^n→F^{n−k}, syndrome(y)=h(y). The argument structure requires ker(h)=C and surjectivity; syndrome equality is ordinary vector equality."
+    "mathematicalFormulation": "For a supplied parity-check map h:F^n→F^{n−k}, syndrome(y)=h(y). The argument structure requires ker(h)=C and surjectivity; syndrome equality is ordinary vector equality.",
+    "synonyms": [
+      "Linear-code syndrome transformation"
+    ]
   },
   {
     "id": "urn:csabs:operation/Syndrome-syndrome",

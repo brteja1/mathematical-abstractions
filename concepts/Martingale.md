@@ -14,6 +14,8 @@ A real-valued adapted process on a probability space, integrable at every intege
 
 **Specializes:** [Adapted stochastic process](AdaptedProcess.md)
 
+**Synonyms:** Integrable real discrete-time martingale; Fair-game process (real discrete time)
+
 ## Mathematical formulation
 
 X:ℕ→Ω→ℝ; E[|Xₙ|]<∞; E[Xₘ | 𝓕ₙ]=Xₙ P-a.s. for n≤m. For every n, Xₙ is 𝓕ₙ-measurable and P-integrable; for all n≤m, E[Xₘ | 𝓕ₙ]=Xₙ almost surely. Real values with Borel sigma-algebra; integer times n≥0; a fixed probability space and filtration. No independent increments, boundedness, convergence or optional-stopping assumptions. Equality is pointwise in all supplied arguments; almost-sure equality and equality in distribution are distinct.

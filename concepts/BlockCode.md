@@ -14,6 +14,8 @@ Nonempty codebook of fixed-length words, with encoding and decoding interfaces k
 
 **Related concepts:** [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md)
 
+**Synonyms:** Fixed-length code in Hamming space
+
 ## Backlinks
 
 - [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md) — `relatedConcept`
@@ -361,7 +363,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Nonempty Finset of Fin n→A with positive n. Instantiate a finite alphabet with at least two symbols.",
     "leanModelLimitations": "Encoder bijection, nearest-set decoder, failure, distance distribution and partial dmin operations omitted. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "A block code is a nonempty finite C⊆A^n with n>0. Equality is set equality of codewords. The selected interface leaves minimum distance undefined when |C|<2."
+    "mathematicalFormulation": "A block code is a nonempty finite C⊆A^n with n>0. Equality is set equality of codewords. The selected interface leaves minimum distance undefined when |C|<2.",
+    "synonyms": [
+      "Fixed-length code in Hamming space"
+    ]
   },
   {
     "id": "urn:csabs:operation/BlockCode-encode",

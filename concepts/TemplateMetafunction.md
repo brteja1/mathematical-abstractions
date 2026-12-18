@@ -16,6 +16,8 @@ An environment-indexed partial function from finite, kind-correct template argum
 
 **Related concepts:** [Dependent function (Pi type)](DependentFunction.md), [Class template partial-specialization selection](TemplateSpecialization.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md), [Checked signed-integer constant-evaluation fragment](CompileTimeEvaluation.md)
 
+**Synonyms:** Partial type-level template function
+
 ## Backlinks
 
 - [Checked signed-integer constant-evaluation fragment](CompileTimeEvaluation.md) — `relatedConcept`
@@ -365,7 +367,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Kind-correct List Arg to Option Result in a fixed environment; TemplateArgument supplies disjoint type/value/template tags; partial composition is explicit. Instantiate carriers with canonical argument identities and result observations.",
     "leanModelLimitations": "The function is a mathematical interpretation, not a decision procedure for compilation, equivalence, instantiation termination or compiler limits. Apply only after target-environment and canonical-argument mapping.",
-    "mathematicalFormulation": "A selected environment supplies kinded:Arg*→Prop and apply:Arg*→Option(Result), with apply(args)=some(r)⇒kinded(args). Composition is Option bind. This partial semantic observation does not decide all C++ instantiations or distinguish every cause of undefinedness."
+    "mathematicalFormulation": "A selected environment supplies kinded:Arg*→Prop and apply:Arg*→Option(Result), with apply(args)=some(r)⇒kinded(args). Composition is Option bind. This partial semantic observation does not decide all C++ instantiations or distinguish every cause of undefinedness.",
+    "synonyms": [
+      "Partial type-level template function"
+    ]
   },
   {
     "id": "urn:csabs:operation/TemplateMetafunction-well-kinded",

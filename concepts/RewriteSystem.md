@@ -16,6 +16,8 @@ A carrier equipped with an arbitrary one-step reduction relation and its finite 
 
 **Related concepts:** [Guarded contextual program rewrite](GuardedRewrite.md), [Free ranked term algebra with variables](TermAlgebra.md), [Termination Variant](TerminationVariant.md)
 
+**Synonyms:** Abstract reduction system
+
 ## Backlinks
 
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
@@ -853,7 +855,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Programs.RewriteSystem",
     "formulationScope": "partial",
     "leanModelMapping": "Arbitrary step relation on A; reduces is Relation.ReflTransGen and normalForm excludes step successors.",
-    "leanModelLimitations": "No matching engine, term substitution/context closure, strategy, termination, confluence or refinement proof."
+    "leanModelLimitations": "No matching engine, term substitution/context closure, strategy, termination, confluence or refinement proof.",
+    "synonyms": [
+      "Abstract reduction system"
+    ]
   },
   {
     "id": "urn:csabs:operation/RewriteSystem-step",

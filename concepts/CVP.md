@@ -14,6 +14,8 @@ The search problem of finding a lattice point closest to an arbitrary target, wi
 
 **Related concepts:** [Shortest vector problem (Euclidean search relation)](SVP.md)
 
+**Synonyms:** Euclidean closest lattice vector problem
+
 ## Backlinks
 
 - [Learning with errors (finite modular distribution profile)](LWE.md) — `relatedConcept`
@@ -296,7 +298,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "EuclideanLattice, target and gamma>=1; admissible uses squared Euclidean residuals against every lattice competitor; permits ties and rank zero.",
     "leanModelLimitations": "No distance/minimizer construction, relation-equivalence or attainment witness, solver or finite bit encoding. Correspondence of the all-competitor relation to the minimum-distance formulation remains unproved.",
-    "mathematicalFormulation": "For lattice L, target t∈ℝ^d and γ≥1, admissible(v) ⇔ v∈L ∧ ∀w∈L,‖t−v‖²≤γ²‖t−w‖². Ties and rank zero are allowed; the relation does not supply a closest-point algorithm."
+    "mathematicalFormulation": "For lattice L, target t∈ℝ^d and γ≥1, admissible(v) ⇔ v∈L ∧ ∀w∈L,‖t−v‖²≤γ²‖t−w‖². Ties and rank zero are allowed; the relation does not supply a closest-point algorithm.",
+    "synonyms": [
+      "Euclidean closest lattice vector problem"
+    ]
   },
   {
     "id": "urn:csabs:operation/CVP-distance",

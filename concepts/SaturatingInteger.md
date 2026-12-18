@@ -12,6 +12,8 @@ A bounded integer whose arithmetic clamps exact results to the nearest bound whe
 
 **Prerequisites:** [Mathematical integers](Integer.md)
 
+**Synonyms:** Clamped integer arithmetic type
+
 ## Mathematical formulation
 
 For L≤U, clamp(z)=min(U,max(L,z)) and satAdd(x,y)=clamp(x+y) on {z∈ℤ | L≤z≤U}. Every input has a result; this differs from checked addition on overflow.
@@ -244,7 +246,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Same bounded carrier with min/max clamp; saturatingAdd computes exact Int sum then clamps.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For L≤U, clamp(z)=min(U,max(L,z)) and satAdd(x,y)=clamp(x+y) on {z∈ℤ | L≤z≤U}. Every input has a result; this differs from checked addition on overflow."
+    "mathematicalFormulation": "For L≤U, clamp(z)=min(U,max(L,z)) and satAdd(x,y)=clamp(x+y) on {z∈ℤ | L≤z≤U}. Every input has a result; this differs from checked addition on overflow.",
+    "synonyms": [
+      "Clamped integer arithmetic type"
+    ]
   },
   {
     "id": "urn:csabs:operation/SaturatingInteger-add",

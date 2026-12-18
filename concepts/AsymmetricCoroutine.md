@@ -16,6 +16,8 @@ A resumable computation retains a continuation, receives input from a fixed dire
 
 **Related concepts:** [Single-thread cooperative scheduler with explicit waiting](CooperativeScheduler.md), [Finite fused sequence iterator](FiniteIterator.md)
 
+**Synonyms:** Resumable asymmetric coroutine
+
 ## Backlinks
 
 - [Single-thread cooperative scheduler with explicit waiting](CooperativeScheduler.md) — `relatedConcept`
@@ -434,7 +436,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:concept/FiniteIterator"
     ],
     "mathematicalFormulation": "Created(k) or Suspended(k) —Resume(i)→ Running(accept(k,i)); Running(k) —Internal→ Running(k′) iff τ(k,k′); —Yield(o)→ Suspended(k′) iff Y(k,o,k′); —Return(r)→ Returned(r) iff Ret(k,r); —Raise(e)→ Failed(e) iff Err(k,e). No other steps. Initial state is Created(k₀).",
-    "leanFormulation": "structure AsymmetricCoroutine (K I O R E : Type u) where\n  entry : K\n  accept : K → I → K\n  internal : K → K → Prop\n  yields : K → O → K → Prop\n  returns : K → R → Prop\n  raises : K → E → Prop"
+    "leanFormulation": "structure AsymmetricCoroutine (K I O R E : Type u) where\n  entry : K\n  accept : K → I → K\n  internal : K → K → Prop\n  yields : K → O → K → Prop\n  returns : K → R → Prop\n  raises : K → E → Prop",
+    "synonyms": [
+      "Resumable asymmetric coroutine"
+    ]
   },
   {
     "id": "urn:csabs:operation/AsymmetricCoroutine-create",

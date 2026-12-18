@@ -16,6 +16,8 @@ The finite set of observed values with maximal occurrence count in a finite mult
 
 **Related concepts:** [Arithmetic mean of a finite real sample](ArithmeticMean.md), [Numeric sample median (midpoint convention)](Median.md), [Finitely supported probability distribution](FiniteDistribution.md)
 
+**Synonyms:** mode; sample modes; modal set; frequency argmax; Set of sample frequency maximizers
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `relatedConcept`
@@ -297,7 +299,8 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "mode",
       "sample modes",
       "modal set",
-      "frequency argmax"
+      "frequency argmax",
+      "Set of sample frequency maximizers"
     ],
     "category": [
       "urn:csabs:category/descriptive-statistics"

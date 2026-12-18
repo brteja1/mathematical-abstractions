@@ -14,6 +14,8 @@ An IR discipline giving each value identity one definition and requiring each us
 
 **Related concepts:** [Finite directed multigraph with edge identities](DirectedMultigraph.md), [Free ranked term algebra with variables](TermAlgebra.md), [Typed IR legalization with representation relation](DialectConversion.md)
 
+**Synonyms:** Static single assignment form
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `relatedConcept`
@@ -283,7 +285,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.SSAForm",
     "formulationScope": "partial",
     "leanModelMapping": "Definition function and operand/type/availability functions with explicit typed-use and availability structure laws.",
-    "leanModelLimitations": "No parser, CFG path construction, edge-argument semantics or hierarchical visibility implementation. Structural validity does not prove a value replacement semantically sound."
+    "leanModelLimitations": "No parser, CFG path construction, edge-argument semantics or hierarchical visibility implementation. Structural validity does not prove a value replacement semantically sound.",
+    "synonyms": [
+      "Static single assignment form"
+    ]
   },
   {
     "id": "urn:csabs:operation/SSAForm-definition",

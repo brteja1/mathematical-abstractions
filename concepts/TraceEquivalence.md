@@ -16,6 +16,8 @@ Two states of one fixed labelled transition system are equivalent when their set
 
 **Related concepts:** [Bisimulation](Bisimulation.md), [Formal language of finite words](FormalLanguage.md)
 
+**Synonyms:** Finite partial-trace equality (strong profile)
+
 ## Backlinks
 
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
@@ -314,7 +316,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Equality of all finite partial trace sets from two designated states; includes empty trace, no acceptance or silent-action abstraction.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For pointed LTSs (S,x),(T,y), x≡tr y ⇔ Traces_finite(S,x)=Traces_finite(T,y). This chosen interpretation compares finite action words, including the empty trace, rather than infinite traces or branching structure."
+    "mathematicalFormulation": "For pointed LTSs (S,x),(T,y), x≡tr y ⇔ Traces_finite(S,x)=Traces_finite(T,y). This chosen interpretation compares finite action words, including the empty trace, rather than infinite traces or branching structure.",
+    "synonyms": [
+      "Finite partial-trace equality (strong profile)"
+    ]
   },
   {
     "id": "urn:csabs:operation/TraceEquivalence-equivalent",

@@ -12,6 +12,8 @@ Mapping more elements into fewer finite slots forces two distinct elements to sh
 
 **Prerequisites:** [Total function](Function.md), [Set](Set.md)
 
+**Synonyms:** Dirichlet box principle
+
 ## Backlinks
 
 - [Digest with explicit collision freedom on a specified set](CollisionFreeDigest.md) — `relatedConcept`
@@ -185,7 +187,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Explicit finite-cardinality proposition over any function A -> B, not an assumed theorem.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For finite types A,B, |B|<|A| ⇒ ∀f:A→B, ∃x,y∈A, x≠y ∧ f(x)=f(y). This defines the proposition to establish; it does not assume it as a global axiom."
+    "mathematicalFormulation": "For finite types A,B, |B|<|A| ⇒ ∀f:A→B, ∃x,y∈A, x≠y ∧ f(x)=f(y). This defines the proposition to establish; it does not assume it as a global axiom.",
+    "synonyms": [
+      "Dirichlet box principle"
+    ]
   },
   {
     "id": "urn:csabs:axiom/PigeonholePrinciple-finite-counting-context",

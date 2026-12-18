@@ -14,6 +14,8 @@ A family of measurable random elements on one probability space, indexed by a se
 
 **Related concepts:** [Markov chain (finite-state, discrete-time, time-homogeneous)](MarkovChain.md)
 
+**Synonyms:** Random process; Measurable stochastic process
+
 ## Backlinks
 
 - [Adapted stochastic process](AdaptedProcess.md) — `requiresConcept`

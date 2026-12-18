@@ -14,6 +14,8 @@ Finite raw first-order formulas over a single-sorted signature, using the existi
 
 **Related concepts:** [Finite propositional formula syntax](PropositionalFormula.md), [Predicate Logic](PredicateLogic.md)
 
+**Synonyms:** First-order logical formula syntax
+
 ## Backlinks
 
 - [Classical first-order natural deduction with equality](FirstOrderNaturalDeduction.md) — `requiresConcept`
@@ -322,7 +324,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Nat names provide the countably infinite variable supply. Arity-indexed Fn/Pred instantiate the signature; terms reuse FirstOrderTerm, a ranked term algebra. Raw named binders preserve syntactic identity. freeVariables and term variables are Set-valued supports (finite by syntax, without a registered finiteness witness). Public substitute requires freeFor; rawSubstitute alone has no capture-free contract.",
     "leanModelLimitations": "Compiled carrier and selected interface only. No new graph law or metatheorem is registered as a proof witness. In particular substitution-support, semantic correspondence, soundness, completeness, compactness and normal-form existence are editorial claims here; grammar/rule declarations do not prove them.",
-    "mathematicalFormulation": "For arity-indexed Fn,Pred and named variables in ℕ, terms are var(x) or app(f,t₁,…,t_n); formulas are atom(p,t₁,…,t_n), t=u, ⊥, ¬φ, φ∧ψ or ∀x.φ. Equality retains binder names. Substitution φ[t/x] requires the free-for predicate to exclude capture; no alpha quotient is imposed."
+    "mathematicalFormulation": "For arity-indexed Fn,Pred and named variables in ℕ, terms are var(x) or app(f,t₁,…,t_n); formulas are atom(p,t₁,…,t_n), t=u, ⊥, ¬φ, φ∧ψ or ∀x.φ. Equality retains binder names. Substitution φ[t/x] requires the free-for predicate to exclude capture; no alpha quotient is imposed.",
+    "synonyms": [
+      "First-order logical formula syntax"
+    ]
   },
   {
     "id": "urn:csabs:operation/FirstOrderFormula-construct",

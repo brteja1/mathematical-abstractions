@@ -12,6 +12,8 @@ A carrier A equipped with an exhaustive duplicate-free finite set of all its val
 
 **Prerequisites:** [Finite set collection](FiniteSet.md), [Natural Number](NaturalNumber.md)
 
+**Synonyms:** Finitely enumerable type
+
 ## Backlinks
 
 - [Digest with explicit collision freedom on a specified set](CollisionFreeDigest.md) — `requiresConcept`
@@ -304,7 +306,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Catalog.FiniteType A is Fintype A evidence, bundling a Finset enumeration and completeness proof; A remains the actual value carrier. Finite(A) ⇔ ∃U∈FinSet(A), ∀a:A, a∈U. The empty carrier is permitted. Enumeration has no observable order; finiteness is evidence about A, not a finite collection drawn from a possibly infinite carrier. Equality of evidence is proof irrelevant in the Lean model.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A finite-type structure on A supplies an enumeration E containing each a∈A exactly once. |A| is the enumeration cardinality; the empty type is permitted."
+    "mathematicalFormulation": "A finite-type structure on A supplies an enumeration E containing each a∈A exactly once. |A| is the enumeration cardinality; the empty type is permitted.",
+    "synonyms": [
+      "Finitely enumerable type"
+    ]
   },
   {
     "id": "urn:csabs:operation/FiniteType-universe",

@@ -14,6 +14,8 @@ Minimum mutual information among reconstruction kernels meeting an expected dist
 
 **Related concepts:** [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md)
 
+**Synonyms:** Shannon rate-distortion function (finite iid profile)
+
 ## Backlinks
 
 - [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md) — `relatedConcept`
@@ -232,7 +234,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Extended-nonnegative-real infimum of mutual information over actual normalized reconstruction kernels meeting kernelCost≤D; inf ∅=∞. Separate operationalRD uses iid source blocks, deterministic lossy codes and eventual upper bounds on rate and expected average distortion. Instantiate D≥0 and finite nonempty alphabets.",
     "leanModelLimitations": "Monotonicity/convexity and Shannon rate-distortion equality are formulated but unproved. ENNReal.ofReal encodes nonnegative information values; general MI nonnegativity remains an explicit unproved target.",
-    "mathematicalFormulation": "For finite source law p, nonnegative distortion d and budget D, R_I(D)=inf{I(p,W) | W:A→Law(B), Σ_{a,b}p(a)W(b|a)d(a,b)≤D}, valued in [0,+∞] with inf∅=+∞. The Lean binding uses ENNReal.ofReal on mutual information; nonnegativity and equality to operational rate are separate targets."
+    "mathematicalFormulation": "For finite source law p, nonnegative distortion d and budget D, R_I(D)=inf{I(p,W) | W:A→Law(B), Σ_{a,b}p(a)W(b|a)d(a,b)≤D}, valued in [0,+∞] with inf∅=+∞. The Lean binding uses ENNReal.ofReal on mutual information; nonnegativity and equality to operational rate are separate targets.",
+    "synonyms": [
+      "Shannon rate-distortion function (finite iid profile)"
+    ]
   },
   {
     "id": "urn:csabs:operation/RateDistortion-rate-distortion",

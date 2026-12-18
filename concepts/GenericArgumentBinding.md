@@ -14,6 +14,8 @@ Completion of resolved parameter slots from supplied actual arguments or permitt
 
 **Related concepts:** [Contextual parametric declaration instantiation](ParametricInstantiation.md), [VHDL generic interfaces and whole-formal association](VHDLGenericInterface.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md)
 
+**Synonyms:** Generic parameter-to-argument association
+
 ## Backlinks
 
 - [Finite kinded generic parameter signature](GenericSignature.md) — `relatedConcept`
@@ -298,7 +300,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Resolved actual slots and prefix-dependent defaults; bind traverses declaration slots, gives explicit actuals precedence, checks kinds and appends one result per slot. Decidable kind equality is an implementation convention.",
     "leanModelLimitations": "Association syntax, duplicate/unknown-name rejection, inference and full simultaneous bounds are preceding/following language adapters. Selected ordered-default profile only.",
-    "mathematicalFormulation": "Binding proceeds in declaration order. At slot i, choose actual(i) when present, otherwise default(i,prefix); fail if neither exists or its kind differs from k_i, otherwise append it to prefix. The result is Option(List(Arg)), preserving the signature's parameter order."
+    "mathematicalFormulation": "Binding proceeds in declaration order. At slot i, choose actual(i) when present, otherwise default(i,prefix); fail if neither exists or its kind differs from k_i, otherwise append it to prefix. The result is Option(List(Arg)), preserving the signature's parameter order.",
+    "synonyms": [
+      "Generic parameter-to-argument association"
+    ]
   },
   {
     "id": "urn:csabs:operation/GenericArgumentBinding-bind",

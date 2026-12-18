@@ -14,6 +14,8 @@ A partially ordered set in which every subset, including the empty subset, has a
 
 **Specializes:** [Lattice](Lattice.md)
 
+**Synonyms:** Order with all suprema and infima
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `relatedConcept`
@@ -249,7 +251,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib CompleteLattice, including sup/inf of the empty subset.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A complete lattice has sup(S) and inf(S) for every S⊆A, with sup(S)≤x ⇔ ∀s∈S,s≤x and x≤inf(S) ⇔ ∀s∈S,x≤s. In particular sup(∅)=⊥ and inf(∅)=⊤."
+    "mathematicalFormulation": "A complete lattice has sup(S) and inf(S) for every S⊆A, with sup(S)≤x ⇔ ∀s∈S,s≤x and x≤inf(S) ⇔ ∀s∈S,x≤s. In particular sup(∅)=⊥ and inf(∅)=⊤.",
+    "synonyms": [
+      "Order with all suprema and infima"
+    ]
   },
   {
     "id": "urn:csabs:operation/CompleteLattice-supremum",

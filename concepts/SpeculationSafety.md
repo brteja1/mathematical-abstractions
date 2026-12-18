@@ -14,6 +14,8 @@ A sufficient semantic condition for introducing execution on formerly unexecuted
 
 **Related concepts:** [Hoare Triple](HoareTriple.md), [Termination Variant](TerminationVariant.md), [LLVM scalar deferred undefinedness and freeze](LLVMPoisonSemantics.md)
 
+**Synonyms:** Safe speculative evaluation contract
+
 ## Backlinks
 
 - [Conservative resource effect summary](EffectSummary.md) — `relatedConcept`
@@ -246,7 +248,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.SpeculationSafety",
     "formulationScope": "partial",
     "leanModelMapping": "Predicate on supplied newly-executed states and defined/terminates/silent predicates.",
-    "leanModelLimitations": "Does not implement MLIR speculatability queries or prove code motion; reachability, operand availability and denotational adequacy remain external."
+    "leanModelLimitations": "Does not implement MLIR speculatability queries or prove code motion; reachability, operand availability and denotational adequacy remain external.",
+    "synonyms": [
+      "Safe speculative evaluation contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/SpeculationSafety-safe-to-introduce",

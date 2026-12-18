@@ -14,6 +14,8 @@ The finite abelian point group and selected prime-order subgroup used as an alge
 
 **Specializes:** [Group](Group.md)
 
+**Synonyms:** Prime-field elliptic curve group for cryptography
+
 ## Backlinks
 
 - [Elliptic curve Diffie–Hellman (validated full-point profile)](ECDH.md) — `requiresConcept`
@@ -343,7 +345,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Abstract AddCommGroup Point with a basePoint and subgroupOrder; publicPoint uses natural scalar multiplication. Equality is Lean point equality; zero interprets O.",
     "leanModelLimitations": "No field/affine representation, nonsingularity, selected subgroup, base-point order, coordinate equivalence or correspondence to the slope formulas is established.",
-    "mathematicalFormulation": "The partial interpretation uses an abstract abelian additive group E with G∈E and subgroupOrder∈ℕ; publicPoint(a)=aG for a∈ℕ. Coordinates, curve nonsingularity and the exact order of G are not encoded."
+    "mathematicalFormulation": "The partial interpretation uses an abstract abelian additive group E with G∈E and subgroupOrder∈ℕ; publicPoint(a)=aG for a∈ℕ. Coordinates, curve nonsingularity and the exact order of G are not encoded.",
+    "synonyms": [
+      "Prime-field elliptic curve group for cryptography"
+    ]
   },
   {
     "id": "urn:csabs:operation/ECC-add",

@@ -12,6 +12,8 @@ The Union Find (UnionFind, disjoint-set union, DSU) abstract data structure: a f
 
 **Prerequisites:** [Partition of a set](Partition.md), [Equivalence relation](EquivalenceRelation.md), [Finite carrier with exhaustive enumeration](FiniteType.md)
 
+**Synonyms:** Union-find; Disjoint-set union; DSU
+
 ## Mathematical formulation
 
 On Fin(n), a disjoint-set value is r:Fin(n)→Fin(n) satisfying r(r(x))=r(x). connected(x,y) ⇔ r(x)=r(y). A union replaces both affected classes' representatives by one of their two old representatives.
@@ -401,7 +403,12 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "D_n={r:Fin(n)→Fin(n) | r(r(x))=r(x)}. Fixed universe {0,…,n-1}, including n=0. Representative identity observable; union may choose either previous root. No path compression/rank representation or complexity bound. Equality is equality of representative maps.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "On Fin(n), a disjoint-set value is r:Fin(n)→Fin(n) satisfying r(r(x))=r(x). connected(x,y) ⇔ r(x)=r(y). A union replaces both affected classes' representatives by one of their two old representatives."
+    "mathematicalFormulation": "On Fin(n), a disjoint-set value is r:Fin(n)→Fin(n) satisfying r(r(x))=r(x). connected(x,y) ⇔ r(x)=r(y). A union replaces both affected classes' representatives by one of their two old representatives.",
+    "synonyms": [
+      "Union-find",
+      "Disjoint-set union",
+      "DSU"
+    ]
   },
   {
     "id": "urn:csabs:operation/DisjointSet-initial",

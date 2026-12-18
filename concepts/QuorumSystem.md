@@ -12,6 +12,8 @@ A nonempty family of pairwise-intersecting subsets of a finite set of participan
 
 **Prerequisites:** [Finite set collection](FiniteSet.md)
 
+**Synonyms:** Pairwise-intersecting quorum family
+
 ## Mathematical formulation
 
 Q is nonempty, each q ∈ Q is a subset of U, and every q,r ∈ Q satisfy q ∩ r ≠ ∅, including q = r.

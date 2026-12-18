@@ -14,6 +14,8 @@ A finite directed multigraph with a string label per vertex and edge and a finit
 
 **Specializes:** [Finite directed multigraph with edge identities](DirectedMultigraph.md)
 
+**Synonyms:** Labelled attributed graph (single-valued properties)
+
 ## Backlinks
 
 - [Finite RDF 1.1 graph](RDFGraph.md) — `relatedConcept`
@@ -345,7 +347,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(V,E,s,t,label_V,label_E,prop_V,prop_E). Separate vertex/edge identities; loops and parallel edges allowed. Fixed property-value carrier Value; absence differs from a stored null-like Value. Selected single-label, single-valued property profile; TinkerPop multi/meta-properties require an extension. No automatic relationship-to-RDF encoding or schema constraint.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected property graph is a finite edge-identity directed multigraph (V,E,s,t) with labels ℓ_V:V→String, ℓ_E:E→String and finite partial property maps p_V:V→(String⇀Value), p_E:E→(String⇀Value). Each vertex/edge has one label and each property key at most one value."
+    "mathematicalFormulation": "The selected property graph is a finite edge-identity directed multigraph (V,E,s,t) with labels ℓ_V:V→String, ℓ_E:E→String and finite partial property maps p_V:V→(String⇀Value), p_E:E→(String⇀Value). Each vertex/edge has one label and each property key at most one value.",
+    "synonyms": [
+      "Labelled attributed graph (single-valued properties)"
+    ]
   },
   {
     "id": "urn:csabs:operation/PropertyGraph-endpoints",

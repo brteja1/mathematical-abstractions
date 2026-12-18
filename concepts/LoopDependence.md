@@ -16,6 +16,8 @@ A relation on dynamic access events with equal modeled locations, at least one w
 
 **Related concepts:** [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md), [Directed Graph](DirectedGraph.md), [Guarded loop event-domain correspondence](LoopIterationMapping.md), [Scoped induction recurrence and trip-count facts](ScalarRecurrence.md), [Conservative alias and Mod/Ref query contract](AliasAnalysis.md), [Lane-indexed vector execution and inactive-lane policy](PredicatedVectorSemantics.md)
 
+**Synonyms:** Loop-carried memory dependence contract
+
 ## Backlinks
 
 - [Conservative resource effect summary](EffectSummary.md) — `relatedConcept`
@@ -288,7 +290,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.LoopDependence",
     "formulationScope": "partial",
     "leanModelMapping": "Access-event carrier with location, write, active and source-order functions; preservesDependence supplies timestamp-order obligation.",
-    "leanModelLimitations": "No affine dependence solver, byte-range alias implementation or theorem proving full loop transformation correctness. The memory-order condition alone omits scalar/control effects."
+    "leanModelLimitations": "No affine dependence solver, byte-range alias implementation or theorem proving full loop transformation correctness. The memory-order condition alone omits scalar/control effects.",
+    "synonyms": [
+      "Loop-carried memory dependence contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/LoopDependence-dependent",

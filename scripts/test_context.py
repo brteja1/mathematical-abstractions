@@ -108,7 +108,7 @@ class TestContext:
         term = self.literal(value)
         types = 'ca:Concept' if concept else 'ca:Concept ca:Operation ca:Axiom ca:Law ca:Theorem ca:Source'
         rows = self.query('SELECT DISTINCT ?id WHERE { VALUES ?type { ' + types + ' } '
-                          '?id a ?type . OPTIONAL { ?id ca:shortForm ?name } '
+                          '?id a ?type . OPTIONAL { ?id ?nameField ?name . VALUES ?nameField { ca:shortForm ca:fullName ca:synonyms } } '
                           'FILTER(STR(?id) = ' + term + ' || LCASE(STR(?name)) = LCASE(' + term + ')) } LIMIT 2')
         if len(rows) != 1 or str(rows[0][0]) not in self.index:
             raise ValueError('Unknown or ambiguous catalog ' + ('concept: ' if concept else 'ID: ') + value)
@@ -131,7 +131,7 @@ class TestContext:
                 raise ValueError('ONTFS query returned a non-catalog record: ' + ident)
             record = self.index[ident]
             if compact:
-                record = {key: record[key] for key in ('id', 'type', 'shortForm', 'fullName', 'category') if key in record}
+                record = {key: record[key] for key in ('id', 'type', 'shortForm', 'fullName', 'synonyms', 'category') if key in record}
             else:
                 record = record_view(record, view, selected_links)
             records.append(record)

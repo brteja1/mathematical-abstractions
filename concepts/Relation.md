@@ -12,6 +12,8 @@ A relation from A to B is a set of ordered pairs with first component in A and s
 
 **Related concepts:** [Set](Set.md), [Cartesian product](CartesianProduct.md), [Equivalence relation](EquivalenceRelation.md)
 
+**Synonyms:** Two-place relation
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `requiresConcept`
@@ -283,7 +285,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A -> B -> Prop; relational composition is existential over the middle carrier.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Rel(A,B)=A→B→Prop, equivalently ℘(A×B). R=S ⇔ ∀a∈A ∀b∈B, R(a,b)↔S(a,b). No totality, functionality or nonemptiness is imposed."
+    "mathematicalFormulation": "Rel(A,B)=A→B→Prop, equivalently ℘(A×B). R=S ⇔ ∀a∈A ∀b∈B, R(a,b)↔S(a,b). No totality, functionality or nonemptiness is imposed.",
+    "synonyms": [
+      "Two-place relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/relation-inverse",

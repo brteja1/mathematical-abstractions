@@ -67,7 +67,7 @@ python3 scripts/agent_query.py node urn:csabs:law/JavaTypeInference-target-narro
 python3 scripts/agent_query.py node urn:csabs:law/VHDLGenericInterface-named-permutation
 ```
 
-Use [implementation-mapping](../ai/skills/sdd-design/SKILL.md) to select a profile and connect clauses to language types, parameter identity, substitution, bounds, defaults, elaboration phases and observable outcomes. Use [implementation-conformance](../ai/skills/sdd-review/SKILL.md) and [mathematical-tests](../ai/skills/sdd-test/SKILL.md) for reviews and executable evidence. A cross-language analogy alone is not an applicable axiom.
+Use [sdd-design](../ai/skills/sdd-design/SKILL.md) to select a profile and connect clauses to language types, parameter identity, substitution, bounds, defaults, elaboration phases and observable outcomes. Use [sdd-review](../ai/skills/sdd-review/SKILL.md) and [sdd-test](../ai/skills/sdd-test/SKILL.md) for reviews and executable evidence. A cross-language analogy alone is not an applicable axiom.
 
 ## Lean coverage
 

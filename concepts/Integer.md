@@ -12,6 +12,8 @@ The unbounded integers with exact arithmetic and the usual order.
 
 **Related concepts:** [Fixed-width unsigned integer](FixedWidthUnsignedInteger.md), [Fixed-width signed integer](FixedWidthSignedInteger.md)
 
+**Synonyms:** Mathematical integer; Unbounded integer
+
 ## Backlinks
 
 - [Arbitrary Precision Integer](ArbitraryPrecisionInteger.md) — `requiresConcept`
@@ -316,7 +318,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Int, exact unbounded mathematical value semantics; no resource-exhaustion claims.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "ℤ is the exact unbounded integer carrier with ordinary addition, multiplication and order. There is no machine overflow; equality is integer value equality. Its Lean declaration is named Catalog.Integer."
+    "mathematicalFormulation": "ℤ is the exact unbounded integer carrier with ordinary addition, multiplication and order. There is no machine overflow; equality is integer value equality. Its Lean declaration is named Catalog.Integer.",
+    "synonyms": [
+      "Mathematical integer",
+      "Unbounded integer"
+    ]
   },
   {
     "id": "urn:csabs:operation/integer-add",

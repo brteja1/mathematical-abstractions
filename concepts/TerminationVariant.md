@@ -12,6 +12,8 @@ A measure from states into a well-founded carrier that strictly decreases on eac
 
 **Prerequisites:** [Well Founded Relation](WellFoundedRelation.md)
 
+**Synonyms:** Ranking function; Loop variant
+
 ## Backlinks
 
 - [Checked signed-integer constant-evaluation fragment](CompileTimeEvaluation.md) — `relatedConcept`
@@ -241,7 +243,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Explicit well-founded target relation and measure strictly decreasing on body transitions.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A variant is m:S→W with a well-founded relation ≺ on W such that ∀s,t,C(s,t)⇒m(t)≺m(s). The selected structure explicitly carries both well-foundedness and decrease hypotheses."
+    "mathematicalFormulation": "A variant is m:S→W with a well-founded relation ≺ on W such that ∀s,t,C(s,t)⇒m(t)≺m(s). The selected structure explicitly carries both well-foundedness and decrease hypotheses.",
+    "synonyms": [
+      "Ranking function",
+      "Loop variant"
+    ]
   },
   {
     "id": "urn:csabs:operation/TerminationVariant-basis-measure",

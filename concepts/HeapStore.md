@@ -12,6 +12,8 @@ A finite map from nonnull addresses to values, with partial allocated-cell acces
 
 **Prerequisites:** [Map](Map.md), [Option Type](OptionType.md), [Natural Number](NaturalNumber.md)
 
+**Synonyms:** Allocated finite heap model
+
 ## Backlinks
 
 - [Byte-addressed memory with typed access obligations](ByteMemory.md) — `relatedConcept`
@@ -380,7 +382,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Catalog.Map PNat V; write/free wrap absent cases in None, allocates is a relational fresh-address specification. Heap(V)=Addr⇀fin V; Addr=ℕ_{>0}. Pure mathematical snapshots. Unallocated read/write/free is undefined (None); stored values may themselves encode options. Allocation nondeterministically chooses any fresh positive address; address reuse after free allowed. No pointer arithmetic, GC, permissions, typing or concurrency assumed.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A heap is a finite partial map h:ℕ_{>0}⇀V. write/free require a∈dom(h); allocation chooses a∉dom(h) and produces h[a↦v]. Invalid accesses return none and allocation is relational."
+    "mathematicalFormulation": "A heap is a finite partial map h:ℕ_{>0}⇀V. write/free require a∈dom(h); allocation chooses a∉dom(h) and produces h[a↦v]. Invalid accesses return none and allocation is relational.",
+    "synonyms": [
+      "Allocated finite heap model"
+    ]
   },
   {
     "id": "urn:csabs:operation/HeapStore-read",

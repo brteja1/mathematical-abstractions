@@ -12,6 +12,8 @@ The tagged disjoint union of A and B: each value is exactly a left-tagged A valu
 
 **Prerequisites:** [Set](Set.md), [Function type](FunctionType.md), [Empty type](EmptyType.md), [Unit type](UnitType.md)
 
+**Synonyms:** Disjoint union type; Tagged union type
+
 ## Backlinks
 
 - [Checked Integer](CheckedInteger.md) — `requiresConcept`
@@ -631,7 +633,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Sum A B with disjoint injective constructors and recursor.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A+B has disjoint constructors inl:A→A+B and inr:B→A+B. Each constructor is injective, inl(a)≠inr(b), and case(f,g)(inl(a))=f(a), case(f,g)(inr(b))=g(b)."
+    "mathematicalFormulation": "A+B has disjoint constructors inl:A→A+B and inr:B→A+B. Each constructor is injective, inl(a)≠inr(b), and case(f,g)(inl(a))=f(a), case(f,g)(inr(b))=g(b).",
+    "synonyms": [
+      "Disjoint union type",
+      "Tagged union type"
+    ]
   },
   {
     "id": "urn:csabs:operation/SumType-injectLeft",

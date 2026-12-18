@@ -14,6 +14,8 @@ A contract-based relation between subtype and supertype specifications, using an
 
 **Related concepts:** [Single-inheritance class table and dynamic dispatch](ClassTable.md), [Simulation](Simulation.md), [Predicate-restricted subtype](Subtype.md)
 
+**Synonyms:** Liskov substitution with history constraints
+
 ## Backlinks
 
 - [Single-inheritance class table and dynamic dispatch](ClassTable.md) — `relatedConcept`
@@ -404,7 +406,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Explicit legal-state, method-coverage, pre/post and history-constraint implications under an abstraction function and method map. Fixed input/outcome carriers encode already-compatible signatures; historyPair records all admissible ordered history pairs.",
     "leanModelLimitations": "The semantic implications are modeled, but connection of historyPair to actual executions, general signature adapters, full trace/contextual substitutability and total correctness remain obligations. No nominal inheritance implication or subtype theorem is asserted.",
-    "mathematicalFormulation": "For abstraction α:S_sub→S_sup and method renaming ρ, the selected relation requires Inv_sub⇒Inv_sup∘α, availability of every renamed super method, Pre_sup(α(s),i)⇒Pre_sub(s,i) on invariant states, and Post_sub(s,i,t,o)⇒Inv_sub(t)∧Post_sup(α(s),i,α(t),o). It also requires sub history constraints to imply the abstract super constraints; full adapters and execution/history correspondence remain explicit obligations."
+    "mathematicalFormulation": "For abstraction α:S_sub→S_sup and method renaming ρ, the selected relation requires Inv_sub⇒Inv_sup∘α, availability of every renamed super method, Pre_sup(α(s),i)⇒Pre_sub(s,i) on invariant states, and Post_sub(s,i,t,o)⇒Inv_sub(t)∧Post_sup(α(s),i,α(t),o). It also requires sub history constraints to imply the abstract super constraints; full adapters and execution/history correspondence remain explicit obligations.",
+    "synonyms": [
+      "Liskov substitution with history constraints"
+    ]
   },
   {
     "id": "urn:csabs:operation/BehavioralSubtyping-invariant-map",

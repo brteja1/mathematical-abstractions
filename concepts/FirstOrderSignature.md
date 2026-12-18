@@ -12,6 +12,8 @@ A countable collection of function and relation symbols, each with a specified f
 
 **Prerequisites:** [Free ranked term algebra with variables](TermAlgebra.md)
 
+**Synonyms:** Single-sorted logical signature
+
 ## Backlinks
 
 - [First-order formula syntax with named variables](FirstOrderFormula.md) — `requiresConcept`
@@ -224,7 +226,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Countable tagged symbol families: functions n and relations n are subsets of Nat, with n the arity. Instantiate Fn n and Pred n as their subtypes. Nullary symbols are allowed; sorts remain distinct.",
     "leanModelLimitations": "Compiled carrier and selected interface only. No new graph law or metatheorem is registered as a proof witness. In particular substitution-support, semantic correspondence, soundness, completeness, compactness and normal-form existence are editorial claims here; grammar/rule declarations do not prove them.",
-    "mathematicalFormulation": "The selected countable signature is (Fn_n,Pred_n)_{n∈ℕ}, with Fn_n⊆ℕ and Pred_n⊆ℕ identifying symbols of arity n. Tags distinguish symbol sorts and arities even when their numerical names coincide."
+    "mathematicalFormulation": "The selected countable signature is (Fn_n,Pred_n)_{n∈ℕ}, with Fn_n⊆ℕ and Pred_n⊆ℕ identifying symbols of arity n. Tags distinguish symbol sorts and arities even when their numerical names coincide.",
+    "synonyms": [
+      "Single-sorted logical signature"
+    ]
   },
   {
     "id": "urn:csabs:operation/FirstOrderSignature-arity",

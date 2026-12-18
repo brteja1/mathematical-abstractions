@@ -12,6 +12,8 @@ A finite sequence allowing insertion and removal at both ends, with explicit emp
 
 **Prerequisites:** [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Double-ended queue
+
 ## Mathematical formulation
 
 Deque(A)=A\*. pushFront(q,x)=x::q; pushBack(q,x)=q++[x]. popFront(x::q)=some(q,x); popBack(q++[x])=some(q,x); either pop on [] gives none.
@@ -267,7 +269,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "List A with front/back insertion and Option endpoint removal.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Deque(A)=A*. pushFront(q,x)=x::q; pushBack(q,x)=q++[x]. popFront(x::q)=some(q,x); popBack(q++[x])=some(q,x); either pop on [] gives none."
+    "mathematicalFormulation": "Deque(A)=A*. pushFront(q,x)=x::q; pushBack(q,x)=q++[x]. popFront(x::q)=some(q,x); popBack(q++[x])=some(q,x); either pop on [] gives none.",
+    "synonyms": [
+      "Double-ended queue"
+    ]
   },
   {
     "id": "urn:csabs:operation/Deque-pushFront",

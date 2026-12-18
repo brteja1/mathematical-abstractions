@@ -1,0 +1,35 @@
+Readability example: behavioral execution evidence
+Recorded UTC: 2026-11-14T11:20:22.461248+00:00
+Python: 3.13.9
+Command: /opt/anaconda3/bin/python3 -m unittest discover -s examples/readability -p test_*.py -v
+Exit code: 0
+
+test_associative_closed_merge (test_summaries.SummaryContractTests.test_associative_closed_merge) ... ok
+test_duplicate_summary_counts_twice (test_summaries.SummaryContractTests.test_duplicate_summary_counts_twice) ... ok
+test_large_integers_and_cancellation (test_summaries.SummaryContractTests.test_large_integers_and_cancellation) ... ok
+test_partition_independence (test_summaries.SummaryContractTests.test_partition_independence) ... ok
+test_readings_against_independent_oracle (test_summaries.SummaryContractTests.test_readings_against_independent_oracle) ... ok
+test_two_sided_empty_identity (test_summaries.SummaryContractTests.test_two_sided_empty_identity) ... ok
+test_unequal_batch_sizes_preserve_weighting (test_summaries.SummaryContractTests.test_unequal_batch_sizes_preserve_weighting) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK
+
+Bounds per implementation:
+- 121 sequences: lengths 0..4 over {-2, 0, 3}.
+- 547 sequence/split pairs, including empty partitions.
+- 343 triples over 7 independently constructed valid summaries.
+- Identity examples include empty, negative, zero total and 10**100.
+- Explicit exact cancellation, unequal batches and duplicate-summary checks.
+
+SHA-256 of reviewed artifacts:
+d9e175ca9023109b565708a169523ba337042e0e83ea8e8b3ca9ab20bf2fdef5  spec.md
+1d048465b40f2274975064782d419f8b7ac0b54b26e85a9c3522cd323be089c6  mapping.md
+5a34d0eca3a262953a1b6ef37553900d3b007574bb09f02ef3a00ea010f8e758  baseline.py
+970545853917308e4029b19d126430e7712f41aaccb60416d0b82ad50eb1a72c  guided.py
+bad63ff6eb3a50df2c7280b369f72fb5f9c466af4c4d373e8179bcf0f8d873a3  test_summaries.py
+67b5c2adaaac4e0bcae0be1a1c8fa7c2101d6639381378fa12741418c9d2128c  README.md
+
+Scope: finite software tests only. No human readability measurements or formal refinement proof.

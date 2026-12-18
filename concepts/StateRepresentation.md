@@ -16,6 +16,8 @@ A relation between different state carriers that retains relevant observations a
 
 **Related concepts:** [Byte-addressed memory with typed access obligations](ByteMemory.md), [Typed static single assignment with scoped uses](SSAForm.md), [Typed IR legalization with representation relation](DialectConversion.md), [Simulation](Simulation.md)
 
+**Synonyms:** Observable representation correspondence
+
 ## Backlinks
 
 - [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
@@ -290,7 +292,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.StateRepresentation",
     "formulationScope": "partial",
     "leanModelMapping": "Cross-carrier relation and source/target observation functions with observationAgreement.",
-    "leanModelLimitations": "No representation invariant implementation, memory promotion/SROA algorithm, operation simulation, GC relocation or coroutine frame proof. Observation agreement alone supplies no full refinement theorem."
+    "leanModelLimitations": "No representation invariant implementation, memory promotion/SROA algorithm, operation simulation, GC relocation or coroutine frame proof. Observation agreement alone supplies no full refinement theorem.",
+    "synonyms": [
+      "Observable representation correspondence"
+    ]
   },
   {
     "id": "urn:csabs:operation/StateRepresentation-represents",

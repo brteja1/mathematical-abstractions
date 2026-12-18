@@ -14,6 +14,8 @@ A bounded distributive complemented lattice, equivalently an algebra satisfying 
 
 **Related concepts:** [Set](Set.md)
 
+**Synonyms:** Complemented distributive lattice
+
 ## Backlinks
 
 - [Two-valued Boolean type](BooleanType.md) — `specializationOf`
@@ -366,7 +368,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib BooleanAlgebra; trivial carrier permitted.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A Boolean algebra is a bounded distributive lattice with complement ¬a satisfying a⊓¬a=⊥ and a⊔¬a=⊤. The selected library structure permits the trivial carrier ⊥=⊤."
+    "mathematicalFormulation": "A Boolean algebra is a bounded distributive lattice with complement ¬a satisfying a⊓¬a=⊥ and a⊔¬a=⊤. The selected library structure permits the trivial carrier ⊥=⊤.",
+    "synonyms": [
+      "Complemented distributive lattice"
+    ]
   },
   {
     "id": "urn:csabs:operation/boolean-join",

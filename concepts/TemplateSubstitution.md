@@ -14,6 +14,8 @@ A staged function-template deduction model that distinguishes immediate-context 
 
 **Related concepts:** [Kinded partial template metafunction](TemplateMetafunction.md), [Normalized template constraints with atomic identity](TemplateConstraint.md)
 
+**Synonyms:** Immediate-context template substitution
+
 ## Backlinks
 
 - [Definition/instantiation lookup for dependent calls](DependentNameLookup.md) — `relatedConcept`
@@ -323,7 +325,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Ordered Continue/ImmediateInvalid/RequiredHardError events with a stopping scan; a supplied frontend connects environment, substitution and syntax to events and a successful artifact.",
     "leanModelLimitations": "Actual syntactic substitution, lexical event generation, access checking and immediate-context/side-effect classification remain frontend obligations. IFNDR cases are excluded. No complete C++ deduction algorithm or SFINAE theorem is registered.",
-    "mathematicalFormulation": "A supplied frontend maps (env,subst,syntax) to an ordered event list and optional artifact. scan([])=success; scan(continue::es)=scan(es); scan(immediateInvalid::es)=deductionFailure; scan(requiredHardError::es)=hardError. A success result requires an artifact. Lexical event generation and immediate-context classification are frontend obligations."
+    "mathematicalFormulation": "A supplied frontend maps (env,subst,syntax) to an ordered event list and optional artifact. scan([])=success; scan(continue::es)=scan(es); scan(immediateInvalid::es)=deductionFailure; scan(requiredHardError::es)=hardError. A success result requires an artifact. Lexical event generation and immediate-context classification are frontend obligations.",
+    "synonyms": [
+      "Immediate-context template substitution"
+    ]
   },
   {
     "id": "urn:csabs:operation/TemplateSubstitution-attempt",

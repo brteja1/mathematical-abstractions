@@ -16,6 +16,8 @@ A unital semiring whose addition is idempotent. Its canonical order is defined b
 
 **Related concepts:** [Join semilattice](JoinSemilattice.md)
 
+**Synonyms:** Additively idempotent unital semiring
+
 ## Backlinks
 
 - [Min-plus semiring (tropical semiring, min convention)](MinPlusSemiring.md) — `requiresConcept`
@@ -406,7 +408,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Catalog.IdempotentSemiring A extends Mathlib Semiring A with the structural law ∀ a, a+a=a. Same carrier equality and total operations; zero=one allowed. canonicalSemiringOrder a b is a+b=b.",
     "leanModelLimitations": "Carrier and interface binding only. No registered witness for the new canonical-order theorems; the graph statements and source correspondence remain editorial.",
-    "mathematicalFormulation": "An idempotent semiring is a semiring S with ∀a∈S,a+a=a. Its canonical relation is a≼b ⇔ a+b=b. The selected unital convention allows 0=1."
+    "mathematicalFormulation": "An idempotent semiring is a semiring S with ∀a∈S,a+a=a. Its canonical relation is a≼b ⇔ a+b=b. The selected unital convention allows 0=1.",
+    "synonyms": [
+      "Additively idempotent unital semiring"
+    ]
   },
   {
     "id": "urn:csabs:operation/IdempotentSemiring-addition",

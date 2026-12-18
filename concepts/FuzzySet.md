@@ -16,6 +16,8 @@ A total membership function from a fixed universe X into the real unit interval,
 
 **Related concepts:** [Set](Set.md), [Boolean algebra](BooleanAlgebra.md)
 
+**Synonyms:** Unit-interval-valued membership function
+
 ## Backlinks
 
 - [Triangular conorm (t-conorm)](TConorm.md) — `relatedConcept`
@@ -436,7 +438,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.FuzzySet",
     "formulationScope": "model",
     "leanModelMapping": "X→{r:ℝ // 0≤r ∧ r≤1}; function equality is extensional. The module supplies constants, min/max, complement and weak alphaCut. Empty X is allowed.",
-    "leanModelLimitations": "Exact carrier and selected operations only; no claim in this entry is registered as a compiled proof witness. No approximate membership or probabilistic interpretation."
+    "leanModelLimitations": "Exact carrier and selected operations only; no claim in this entry is registered as a compiled proof witness. No approximate membership or probabilistic interpretation.",
+    "synonyms": [
+      "Unit-interval-valued membership function"
+    ]
   },
   {
     "id": "urn:csabs:operation/FuzzySet-membership",

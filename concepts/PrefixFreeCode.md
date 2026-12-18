@@ -14,6 +14,8 @@ Injective symbol code for which no distinct codeword is a prefix of another.
 
 **Specializes:** [Uniquely decodable binary source code](UniquelyDecodableCode.md)
 
+**Synonyms:** Instantaneous binary source code
+
 ## Mathematical formulation
 
 The selected binary code f:M→{0,1}\* has ∀m,f(m)≠ε and ∀a,b,f(a) is a prefix of f(b)⇒a=b. Empty codewords are explicitly excluded.
@@ -281,7 +283,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "M→List Bool with positive lengths and prefix implication forcing equal source symbols.",
     "leanModelLimitations": "Parsing and correspondence to UniqueCode omitted; no unique-decoding theorem witness. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "The selected binary code f:M→{0,1}* has ∀m,f(m)≠ε and ∀a,b,f(a) is a prefix of f(b)⇒a=b. Empty codewords are explicitly excluded."
+    "mathematicalFormulation": "The selected binary code f:M→{0,1}* has ∀m,f(m)≠ε and ∀a,b,f(a) is a prefix of f(b)⇒a=b. Empty codewords are explicitly excluded.",
+    "synonyms": [
+      "Instantaneous binary source code"
+    ]
   },
   {
     "id": "urn:csabs:operation/PrefixFreeCode-parse",

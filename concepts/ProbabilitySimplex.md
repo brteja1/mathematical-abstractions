@@ -14,6 +14,8 @@ The normalized nonnegative weights on a finite labelled category set, including 
 
 **Related concepts:** [Multinomial count distribution](MultinomialDistribution.md)
 
+**Synonyms:** Finite probability vector; Closed standard probability simplex
+
 ## Backlinks
 
 - [Multinomial count distribution](MultinomialDistribution.md) — `requiresConcept`

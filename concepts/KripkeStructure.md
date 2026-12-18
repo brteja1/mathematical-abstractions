@@ -16,6 +16,8 @@ A finite transition system whose states carry propositional valuations, with at 
 
 **Related concepts:** [Classical propositional modal logic K](ModalLogic.md), [Linear temporal logic on infinite discrete traces](LinearTemporalLogic.md)
 
+**Synonyms:** Finite serial state-labelled transition model
+
 ## Backlinks
 
 - [Linear temporal logic on infinite discrete traces](LinearTemporalLogic.md) — `requiresConcept`
@@ -363,7 +365,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite state type, initial set, serial transition relation and propositional labels.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A Kripke structure is (S,I,R,L) with finite S, I⊆S, serial R⊆S×S satisfying ∀s∃t,R(s,t), and L:S→℘(AP). I may be empty; the label records atomic propositions true at each state."
+    "mathematicalFormulation": "A Kripke structure is (S,I,R,L) with finite S, I⊆S, serial R⊆S×S satisfying ∀s∃t,R(s,t), and L:S→℘(AP). I may be empty; the label records atomic propositions true at each state.",
+    "synonyms": [
+      "Finite serial state-labelled transition model"
+    ]
   },
   {
     "id": "urn:csabs:operation/KripkeStructure-successors",

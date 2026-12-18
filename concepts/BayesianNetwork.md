@@ -14,6 +14,8 @@ A finite directed acyclic graph equipped with a nonempty finite value set per no
 
 **Specializes:** [Directed acyclic graph](DAG.md)
 
+**Synonyms:** Bayesian belief network
+
 ## Mathematical formulation
 
 For a finite DAG (V,E), finite nonempty value carriers X\_v and normalized conditional tables p\_v(x\_v|x\_pa(v)), the joint weight is p(x)=∏\_{v∈V}p\_v(x\_v|x\_pa(v)). The Lean interface stores the DAG and tables; joint normalization is not supplied as a registered proof witness.
@@ -265,7 +267,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite DAG and nonempty finite variable carriers with normalized PMF conditional tables; joint defined by finite factorization.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a finite DAG (V,E), finite nonempty value carriers X_v and normalized conditional tables p_v(x_v|x_pa(v)), the joint weight is p(x)=∏_{v∈V}p_v(x_v|x_pa(v)). The Lean interface stores the DAG and tables; joint normalization is not supplied as a registered proof witness."
+    "mathematicalFormulation": "For a finite DAG (V,E), finite nonempty value carriers X_v and normalized conditional tables p_v(x_v|x_pa(v)), the joint weight is p(x)=∏_{v∈V}p_v(x_v|x_pa(v)). The Lean interface stores the DAG and tables; joint normalization is not supplied as a registered proof witness.",
+    "synonyms": [
+      "Bayesian belief network"
+    ]
   },
   {
     "id": "urn:csabs:operation/BayesianNetwork-joint",

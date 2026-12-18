@@ -14,6 +14,8 @@ An interpretation of the SKOS Core vocabulary for concepts, schemes, lexical lab
 
 **Related concepts:** [Preorder](Preorder.md), [Equivalence relation](EquivalenceRelation.md)
 
+**Synonyms:** Simple Knowledge Organization System Core
+
 ## Mathematical formulation
 
 Relational interpretation of SKOS Core S1–S46 at the instance level, with the S14 erratum. D is a nonempty resource domain including literal values; class extensions are subsets of D and property extensions subsets of D×D. C=Concept, S=ConceptScheme, K=Collection, O=OrderedCollection; P\_p denotes the extension of property p, with skos: prefix omitted. RDF names denote resources without a unique-name assumption; model equality is resource identity, distinct from RDF term equality and exactMatch. Plain⊆D denotes 2009 RDF plain-literal values; lang:Plain→LanguageTag⊎{none} uses case-insensitive normalized tags; none is a separate language key. LV⊆D denotes literal values. RDF list typing and first/rest/nil interpretation are supplied by the RDF semantic environment; item(l,x) holds when x is a first value at a cell reachable from l by finitely many rest links. No finite-domain, closed-world, acyclicity, total labeling, unique notation, or single-scheme assumption. Empty class/property extensions and empty asserted graphs are allowed. This is an instance-level relational presentation, not an implementation of the complete RDF/RDFS/OWL Full metamodel or a claim of equivalence to it; SKOS-XL is excluded. Schema declarations retain their W3C locators; OWL class/property categories are recorded descriptively rather than reified in this first-order signature. Let T\_SKOS be the conjunction of the defining rules below. A graph G is satisfiable when ∃M, M⊨T\_SKOS∧G; G⊨\_SKOS φ iff ∀M,(M⊨T\_SKOS∧G⇒M⊨φ). Blank nodes are existentially interpreted, not fixed global names. Transitive superrelations need not equal the least transitive closure of asserted broader edges.
@@ -657,7 +659,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:operation/SKOS-satisfiable",
       "urn:csabs:operation/SKOS-entails"
     ],
-    "hasTheorem": []
+    "hasTheorem": [],
+    "synonyms": [
+      "Simple Knowledge Organization System Core"
+    ]
   },
   {
     "id": "urn:csabs:operation/SKOS-class-extension",

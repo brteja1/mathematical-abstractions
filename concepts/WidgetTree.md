@@ -14,6 +14,8 @@ A finite nonempty rooted composition of widget descriptor occurrences with order
 
 **Related concepts:** [Pure model–view–update UI kernel](ModelViewUpdate.md), [UI layout box with nonnegative spacing](UILayoutBox.md)
 
+**Synonyms:** UI composition tree; Ordered widget occurrence tree
+
 ## Backlinks
 
 - [Pure model–view–update UI kernel](ModelViewUpdate.md) — `relatedConcept`

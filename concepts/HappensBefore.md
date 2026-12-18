@@ -12,6 +12,8 @@ The transitive closure of per-process event order and message send-before-receiv
 
 **Prerequisites:** [Partial Order](PartialOrder.md)
 
+**Synonyms:** Happens-before relation
+
 ## Backlinks
 
 - [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md) — `requiresConcept`
@@ -212,7 +214,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Positive transitive closure of process/send-receive edges, with explicit no-causal-cycle condition.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Let R=processOrder∪sendReceive on events E. The selected happens-before relation is R⁺, with ∀e,¬R⁺(e,e) required explicitly. This is strict causal order, not reflexive closure or wall-clock order."
+    "mathematicalFormulation": "Let R=processOrder∪sendReceive on events E. The selected happens-before relation is R⁺, with ∀e,¬R⁺(e,e) required explicitly. This is strict causal order, not reflexive closure or wall-clock order.",
+    "synonyms": [
+      "Happens-before relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/HappensBefore-basis-precedes",

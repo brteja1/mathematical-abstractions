@@ -14,6 +14,8 @@ A pointer interpretation retaining allocation/address-space associations and der
 
 **Related concepts:** [Byte-addressed memory with typed access obligations](ByteMemory.md), [Conservative alias and Mod/Ref query contract](AliasAnalysis.md), [LLVM scalar deferred undefinedness and freeze](LLVMPoisonSemantics.md)
 
+**Synonyms:** Allocation-aware pointer model
+
 ## Backlinks
 
 - [Byte-addressed memory with typed access obligations](ByteMemory.md) — `requiresConcept`
@@ -273,7 +275,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.PointerProvenance",
     "formulationScope": "partial",
     "leanModelMapping": "Pointer-to-object association sets and basedOn relation with an explicit association-preservation law.",
-    "leanModelLimitations": "No complete LLVM pointer model, capture analysis, allocation/lifetime transition system or non-integral external-state semantics; offset/address equality are not modeled in Lean."
+    "leanModelLimitations": "No complete LLVM pointer model, capture analysis, allocation/lifetime transition system or non-integral external-state semantics; offset/address equality are not modeled in Lean.",
+    "synonyms": [
+      "Allocation-aware pointer model"
+    ]
   },
   {
     "id": "urn:csabs:operation/PointerProvenance-derive",

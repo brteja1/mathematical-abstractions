@@ -14,6 +14,8 @@ A context-dependent analysis of memory locations comprising pointer and size, re
 
 **Related concepts:** [Conservative resource effect summary](EffectSummary.md), [Conservative SSA indexing of memory versions](MemorySSA.md)
 
+**Synonyms:** May-alias analysis contract
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `relatedConcept`
@@ -274,7 +276,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.AliasAnalysis",
     "formulationScope": "partial",
     "leanModelMapping": "Four-way alias verdict and a supplied possible-conflict relation with a NoAlias soundness field.",
-    "leanModelLimitations": "No BasicAA/TBAA/scoped-noalias implementation, size geometry, positive-result laws or Mod/Ref evaluator in Lean; query context must be encoded by the client."
+    "leanModelLimitations": "No BasicAA/TBAA/scoped-noalias implementation, size geometry, positive-result laws or Mod/Ref evaluator in Lean; query context must be encoded by the client.",
+    "synonyms": [
+      "May-alias analysis contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/AliasAnalysis-alias",

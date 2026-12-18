@@ -12,6 +12,8 @@ Event probability conditioned on a measurable event B of strictly positive proba
 
 **Prerequisites:** [Probability space (normalized measure)](ProbabilitySpace.md)
 
+**Synonyms:** Event-conditioned probability (positive denominator)
+
 ## Backlinks
 
 - [Bayesian network (finite discrete variables)](BayesianNetwork.md) — `requiresConcept`
@@ -227,7 +229,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Real ratio of measurable intersection/event probabilities with explicit positive-denominator precondition.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For measurable E,G with P(G)>0, P(E|G)=P(E∩G)/P(G). The Lean arguments carry measurability and positive-denominator proofs; conditioning on null events is outside this interface."
+    "mathematicalFormulation": "For measurable E,G with P(G)>0, P(E|G)=P(E∩G)/P(G). The Lean arguments carry measurability and positive-denominator proofs; conditioning on null events is outside this interface.",
+    "synonyms": [
+      "Event-conditioned probability (positive denominator)"
+    ]
   },
   {
     "id": "urn:csabs:operation/ConditionalProbability-condition",

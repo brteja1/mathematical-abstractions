@@ -14,6 +14,8 @@ A function between ordered sets that preserves their order.
 
 **Specializes:** [Total function](Function.md)
 
+**Synonyms:** Order-preserving map; Isotone function
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `requiresConcept`
@@ -199,7 +201,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib OrderHom A B, packaging a total map and monotonicity.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For preorders A,B, Mon(A,B)={f:A→B | ∀a,a′,a≤a′⇒f(a)≤f(a′)}. Equality of these maps is pointwise carrier equality."
+    "mathematicalFormulation": "For preorders A,B, Mon(A,B)={f:A→B | ∀a,a′,a≤a′⇒f(a)≤f(a′)}. Equality of these maps is pointwise carrier equality.",
+    "synonyms": [
+      "Order-preserving map",
+      "Isotone function"
+    ]
   },
   {
     "id": "urn:csabs:operation/MonotoneFunction-application",

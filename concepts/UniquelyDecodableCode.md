@@ -12,6 +12,8 @@ Symbol encoding whose concatenation extension is injective on finite source stri
 
 **Prerequisites:** [Finite sequence (List datatype)](Sequence.md), [Total function](Function.md)
 
+**Synonyms:** Uniquely decipherable binary source code
+
 ## Backlinks
 
 - [Prefix-free binary source code](PrefixFreeCode.md) — `requiresConcept`
@@ -251,7 +253,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "M→List Bool with nonempty words and injective flatMap concatenation on List M; word equality.",
     "leanModelLimitations": "Decoding inverse and expected-length operation omitted; no Kraft witness. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "A binary code f:M→{0,1}* has positive word lengths and injective extension f*:M*→{0,1}*, where f* concatenates codewords. Thus f*(s)=f*(t)⇒s=t for every pair of finite message sequences."
+    "mathematicalFormulation": "A binary code f:M→{0,1}* has positive word lengths and injective extension f*:M*→{0,1}*, where f* concatenates codewords. Thus f*(s)=f*(t)⇒s=t for every pair of finite message sequences.",
+    "synonyms": [
+      "Uniquely decipherable binary source code"
+    ]
   },
   {
     "id": "urn:csabs:operation/UniquelyDecodableCode-extend",

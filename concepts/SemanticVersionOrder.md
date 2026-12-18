@@ -16,6 +16,8 @@ Total precedence preorder on parsed valid semantic versions; build metadata rema
 
 **Related concepts:** [Total Order](TotalOrder.md)
 
+**Synonyms:** SemVer precedence; Semantic-version release order
+
 ## Mathematical formulation
 
 Key=ℕ×lexℕ×lexℕ×lex WithTop(NonemptyList(ℕ⊕lex NonNumericASCIIWord)). SemVer=Key×List(ASCIIWord). v≼w ⇔ key(v)≤key(w). Key order is antisymmetric; the release relation is generally not antisymmetric because builds may differ.

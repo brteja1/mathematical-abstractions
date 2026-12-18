@@ -14,6 +14,8 @@ An exact-real adaptation of SQLite FTS5 BM25 over phrase hits and weighted colum
 
 **Related concepts:** [BM25 score model (positive-IDF, normalized single-field profile)](BM25.md)
 
+**Synonyms:** FTS5 BM25 exact-real profile; SQLite weighted phrase ranking
+
 ## Backlinks
 
 - [BM25 score model (positive-IDF, normalized single-field profile)](BM25.md) — `relatedConcept`

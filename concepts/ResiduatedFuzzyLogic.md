@@ -16,6 +16,8 @@ A real-unit-interval truth-value algebra pairing a left-continuous t-norm with i
 
 **Related concepts:** [Triangular conorm (t-conorm)](TConorm.md), [Propositional Logic](PropositionalLogic.md), [Lattice](Lattice.md)
 
+**Synonyms:** Left-continuous t-norm residuated algebra
+
 ## Mathematical formulation
 
 a⇒b=max{c∈I:T(a,c)≤b}; T(a,c)≤b ⇔ c≤(a⇒b); ¬a=(a⇒0). Exact I=[0,1], real equality/order. Fix a left-continuous t-norm: for every a and nondecreasing sequence c\_n→c in I, T(a,c\_n)→T(a,c). Only degree 1 is designated true. No assumption of involutive negation, divisibility or Boolean excluded middle. Weak conjunction min differs from strong conjunction T.
@@ -422,7 +424,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.ResiduatedFuzzyLogic",
     "formulationScope": "partial",
     "leanModelMapping": "Extends TNorm with residuum and explicit adjunction on bounded real degrees. Adjunction restricts combine to residuated t-norms; no independent arbitrary implication is admitted.",
-    "leanModelLimitations": "Partial interface: adjunction models the left-continuous profile, but its equivalence to the displayed sequential continuity condition, derived negation, min/max and designated-truth semantics are not separately formalized. No formula syntax, proof system or registered witnesses."
+    "leanModelLimitations": "Partial interface: adjunction models the left-continuous profile, but its equivalence to the displayed sequential continuity condition, derived negation, min/max and designated-truth semantics are not separately formalized. No formula syntax, proof system or registered witnesses.",
+    "synonyms": [
+      "Left-continuous t-norm residuated algebra"
+    ]
   },
   {
     "id": "urn:csabs:operation/ResiduatedFuzzyLogic-conjunction",

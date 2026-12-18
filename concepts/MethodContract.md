@@ -14,6 +14,8 @@ A receiver-and-argument method specification separating a precondition, normal/e
 
 **Related concepts:** [Sequential object heap with reference identity](ObjectHeap.md), [Visible-state object invariant protocol](ObjectInvariant.md), [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md)
 
+**Synonyms:** Method pre-post relation with frame effects
+
 ## Backlinks
 
 - [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md) — `requiresConcept`
@@ -353,7 +355,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Pre/post/writable predicates over fixed-domain total stores; trace after-state, outcome and all writes; allows, satisfies and covered match the selected relational profile. Instantiate Outcome with Sum Result Exception.",
     "leanModelLimitations": "Allocation, faults outside the outcome carrier, execution instrumentation correctness and termination are not modeled. Preconditions may be empty and coverage is separate.",
-    "mathematicalFormulation": "A contract is (Pre,Post,Writable). For state s,input i and trace (s′,o,W), allows ⇔ Pre(s,i)∧Post(s,i,s′,o)∧W⊆Writable(s,i)∧∀l∉W,s′(l)=s(l). Execution satisfaction quantifies over all traces from Pre; a separate covered predicate requires some allowed trace for each admissible input."
+    "mathematicalFormulation": "A contract is (Pre,Post,Writable). For state s,input i and trace (s′,o,W), allows ⇔ Pre(s,i)∧Post(s,i,s′,o)∧W⊆Writable(s,i)∧∀l∉W,s′(l)=s(l). Execution satisfaction quantifies over all traces from Pre; a separate covered predicate requires some allowed trace for each admissible input.",
+    "synonyms": [
+      "Method pre-post relation with frame effects"
+    ]
   },
   {
     "id": "urn:csabs:operation/MethodContract-allows",

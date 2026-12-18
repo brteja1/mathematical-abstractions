@@ -14,6 +14,8 @@ Finite vertex and edge carriers with source and target functions; different edge
 
 **Related concepts:** [Directed Graph](DirectedGraph.md)
 
+**Synonyms:** Directed graph with parallel edge identities
+
 ## Backlinks
 
 - [Finite labelled property graph (single-valued profile)](PropertyGraph.md) — `requiresConcept`
@@ -340,7 +342,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(V,E,s:E→V,t:E→V). Empty carriers permitted when endpoint functions exist: V empty forces E empty. Loops and parallel edges allowed. Equality retains carriers, edge identities and endpoints; not equality up to graph isomorphism.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A finite directed multigraph is (V,E,s,t) with source s:E→V and target t:E→V. Distinct edge identities may share endpoints and s(e)=t(e) is allowed."
+    "mathematicalFormulation": "A finite directed multigraph is (V,E,s,t) with source s:E→V and target t:E→V. Distinct edge identities may share endpoints and s(e)=t(e) is allowed.",
+    "synonyms": [
+      "Directed graph with parallel edge identities"
+    ]
   },
   {
     "id": "urn:csabs:operation/DirectedMultigraph-source",

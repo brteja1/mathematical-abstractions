@@ -12,6 +12,8 @@ An integer residue class modulo an explicit integer modulus n≥2.
 
 **Prerequisites:** [Unital ring (convention stated)](Ring.md), [Field](Field.md)
 
+**Synonyms:** Residue class integer
+
 ## Backlinks
 
 - [Finite field (Galois field)](FiniteField.md) — `relatedConcept`
@@ -202,7 +204,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib ZMod modulus with explicit proof modulus >= 2.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For m≥2, the carrier is ℤ/mℤ with [a]=[b] ⇔ m divides a−b; [a]+[b]=[a+b] and [a][b]=[ab]. This model chooses no ordering on residue classes."
+    "mathematicalFormulation": "For m≥2, the carrier is ℤ/mℤ with [a]=[b] ⇔ m divides a−b; [a]+[b]=[a+b] and [a][b]=[ab]. This model chooses no ordering on residue classes.",
+    "synonyms": [
+      "Residue class integer"
+    ]
   },
   {
     "id": "urn:csabs:operation/ModularInteger-add",

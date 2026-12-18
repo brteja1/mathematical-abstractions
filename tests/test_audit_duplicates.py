@@ -31,7 +31,7 @@ def concept(name):
     claim = lambda kind, prefix: dict(id=prefix + name, type=kind, name=prefix + name,
         statement='Statement ' + name, formalStatement='Formula ' + name, assumptions=['Carrier ' + name],
         appliesTo=[ident], reviewStatus='fixture', ruleRole='defining-rule', **provenance)
-    return [dict(id=ident, type='Concept', shortForm=name, fullName=name, category=['cat:test'],
+    return [dict(id=ident, type='Concept', shortForm=name, fullName=name, synonyms=['Fixture ' + name], category=['cat:test'],
         kind='kind:test', definition='Definition ' + name, notation=name, axiomBasis='Basis ' + name,
         basisKind='defined-structure', basisScope='Scope ' + name, coverageStatus='fixture',
         hasOperation=['o:' + name], hasAxiom=['a:' + name], hasLaw=['l:' + name], hasTheorem=[], **provenance),
@@ -175,6 +175,16 @@ class DuplicateAuditTests(unittest.TestCase):
         self.assertIn('exact_name', pairs['c:A', 'c:B']['triggers'])
         self.assertIn('exact_statement', pairs['a:B', 'l:A']['triggers'])
         self.assertEqual(engine.aliases['c:B'], ['a'])
+
+    def test_authoritative_synonym_forces_candidate_without_alias_file(self):
+        """AC-07/O-05: shared catalog name triggers review at maximum threshold."""
+        nodes = concept('B'); nodes[0]['synonyms'] = ['A']
+        write_page(self.root, 'B', nodes)
+        engine = self.engine()
+        report = engine.build_report(threshold=10000, limit=100)
+        pairs = {tuple(r['pair']): r for r in report['candidates']}
+        self.assertIn('exact_name', pairs['c:A', 'c:B']['triggers'])
+        self.assertFalse(engine.aliases)
 
     def test_source_only_is_not_similarity_and_semantic_fields_remain_visible(self):
         """AC-08,17/O-09: sharing a citation cannot invent similarity; scope/proof roles survive."""

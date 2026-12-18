@@ -14,6 +14,8 @@ A complete Archimedean linearly ordered field extending the rational numbers.
 
 **Specializes:** [Field](Field.md)
 
+**Synonyms:** Real scalar with exact arithmetic
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `requiresConcept`
@@ -346,7 +348,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Real and its conditionally complete linear ordered field; the graph sup operation corresponds to sSup only under nonempty/bounded hypotheses. ℝ. Classical exact real equality/order, generally noncomputable; no claim of a finite representation or decision algorithm. Supremum requires nonempty bounded-above set. Division requires nonzero divisor.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "ℝ is the exact complete ordered field interpretation. It has no floating-point rounding or finite-width overflow; field equality is exact real equality."
+    "mathematicalFormulation": "ℝ is the exact complete ordered field interpretation. It has no floating-point rounding or finite-width overflow; field equality is exact real equality.",
+    "synonyms": [
+      "Real scalar with exact arithmetic"
+    ]
   },
   {
     "id": "urn:csabs:operation/RealNumber-arithmetic",

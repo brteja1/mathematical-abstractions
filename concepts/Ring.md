@@ -12,6 +12,8 @@ A set whose addition is an abelian group and whose multiplication is associative
 
 **Specializes:** [Semiring](Semiring.md)
 
+**Synonyms:** Ring with multiplicative identity
+
 ## Backlinks
 
 - [Field](Field.md) — `requiresConcept`
@@ -430,7 +432,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib unital Ring, allowing zero = one and noncommutative multiplication.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A ring is (R,+,0,−,·,1): (R,+,0,−) is an abelian group, (R,·,1) is a monoid and multiplication distributes over addition. This selected unital convention permits 0=1 and noncommutative multiplication."
+    "mathematicalFormulation": "A ring is (R,+,0,−,·,1): (R,+,0,−) is an abelian group, (R,·,1) is a monoid and multiplication distributes over addition. This selected unital convention permits 0=1 and noncommutative multiplication.",
+    "synonyms": [
+      "Ring with multiplicative identity"
+    ]
   },
   {
     "id": "urn:csabs:operation/ring-addition",

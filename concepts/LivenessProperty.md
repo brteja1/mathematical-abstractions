@@ -12,6 +12,8 @@ A trace property for which every finite prefix has at least one infinite extensi
 
 **Prerequisites:** [Transition System](TransitionSystem.md)
 
+**Synonyms:** Liveness condition on executions
+
 ## Backlinks
 
 - [Single-thread cooperative scheduler with explicit waiting](CooperativeScheduler.md) — `relatedConcept`
@@ -189,7 +191,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Each finite List prefix admits a satisfying infinite trace; empty-alphabet cases stay explicit in types.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For P⊆A^ℕ, Liveness(P) ⇔ ∀w∈A*,∃α∈P,∀i<|w|,α(i)=w_i. Every finite word has a satisfying infinite extension; no scheduler or fairness assumption is built into P."
+    "mathematicalFormulation": "For P⊆A^ℕ, Liveness(P) ⇔ ∀w∈A*,∃α∈P,∀i<|w|,α(i)=w_i. Every finite word has a satisfying infinite extension; no scheduler or fairness assumption is built into P.",
+    "synonyms": [
+      "Liveness condition on executions"
+    ]
   },
   {
     "id": "urn:csabs:operation/LivenessProperty-basis-extendible",

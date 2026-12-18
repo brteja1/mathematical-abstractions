@@ -14,6 +14,8 @@ A deterministic finite-state input/output machine with total next-state and outp
 
 **Related concepts:** [Deterministic finite automaton with total transition](DFA.md), [Action-labelled transition system with initial states](LabelledTransitionSystem.md), [Moore deterministic finite sequential transducer](MooreTransducer.md)
 
+**Synonyms:** Mealy machine; Transition-output finite sequential transducer
+
 ## Backlinks
 
 - [Moore deterministic finite sequential transducer](MooreTransducer.md) — `relatedConcept`

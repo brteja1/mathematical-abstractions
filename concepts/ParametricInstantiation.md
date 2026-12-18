@@ -14,6 +14,8 @@ A staged relation connecting a parameterized declaration and valid argument bind
 
 **Related concepts:** [Dependent function (Pi type)](DependentFunction.md), [Kinded partial template metafunction](TemplateMetafunction.md), [Java bounded parameterized types and nominal subtyping](JavaParameterizedType.md), [VHDL generic elaboration and static structural generation](VHDLGenericElaboration.md)
 
+**Synonyms:** Parametric declaration specialization in context
+
 ## Backlinks
 
 - [Resolved generic argument binding with ordered defaults](GenericArgumentBinding.md) — `relatedConcept`
@@ -301,7 +303,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Explicit signature, admissibility and realization relation with simultaneous name/argument zip. Instantiation remains a relation, allowing fresh/generative instance identities.",
     "leanModelLimitations": "Actual syntax substitution, binder hygiene, language body semantics and realization/instance identity are supplied. A complete shared substitution calculus is not implemented.",
-    "mathematicalFormulation": "Inst(env,decl,args,value) ⇔ kindCorrect(signature(decl),args)∧admissible(env,decl,args)∧realizes(env,decl,zip(parameterNames,args),value). realizes is a supplied relation; determinism, hygienic substitution and language-specific phase semantics are not implicit."
+    "mathematicalFormulation": "Inst(env,decl,args,value) ⇔ kindCorrect(signature(decl),args)∧admissible(env,decl,args)∧realizes(env,decl,zip(parameterNames,args),value). realizes is a supplied relation; determinism, hygienic substitution and language-specific phase semantics are not implicit.",
+    "synonyms": [
+      "Parametric declaration specialization in context"
+    ]
   },
   {
     "id": "urn:csabs:operation/ParametricInstantiation-substitute",

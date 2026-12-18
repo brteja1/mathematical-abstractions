@@ -14,6 +14,8 @@ States, initial states, and a transition relation describe allowed executions.
 
 **Related concepts:** [Action-labelled transition system with initial states](LabelledTransitionSystem.md), [Finite serial Kripke structure for model checking](KripkeStructure.md)
 
+**Synonyms:** State-transition system
+
 ## Backlinks
 
 - [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `requiresConcept`
@@ -491,7 +493,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Initial-state set and arbitrary binary next relation; reachable via ReflTransGen from an initial state.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A transition system is (S,I,→) with I⊆S and →⊆S×S. reachable(s) ⇔ ∃i∈I,i→*s, where →* is reflexive-transitive closure. Initial states and transition successors may be absent. Utility profile: enabled(s) iff ∃t,next(s,t); counts stuttering self-loops as transitions.; terminal(s) iff ¬enabled(s), without adding implicit stuttering.; goal(G,s) iff s∈G, an external designated predicate independent of enabledness.; deadlock(G,s) iff terminal(s) and s∉G; this chosen goal-relative convention distinguishes successful termination.; ∀i<|xs|,Q(xs[i])⇒∃j<i,P(xs[j]); strict earlier occurrence; Q at index zero violates precedence. Empty and Q-free traces satisfy it vacuously. Apply to valid finite state paths separately; no fairness or infinite-time claim."
+    "mathematicalFormulation": "A transition system is (S,I,→) with I⊆S and →⊆S×S. reachable(s) ⇔ ∃i∈I,i→*s, where →* is reflexive-transitive closure. Initial states and transition successors may be absent. Utility profile: enabled(s) iff ∃t,next(s,t); counts stuttering self-loops as transitions.; terminal(s) iff ¬enabled(s), without adding implicit stuttering.; goal(G,s) iff s∈G, an external designated predicate independent of enabledness.; deadlock(G,s) iff terminal(s) and s∉G; this chosen goal-relative convention distinguishes successful termination.; ∀i<|xs|,Q(xs[i])⇒∃j<i,P(xs[j]); strict earlier occurrence; Q at index zero violates precedence. Empty and Q-free traces satisfy it vacuously. Apply to valid finite state paths separately; no fairness or infinite-time claim.",
+    "synonyms": [
+      "State-transition system"
+    ]
   },
   {
     "id": "urn:csabs:operation/TransitionSystem-post",

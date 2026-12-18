@@ -14,6 +14,8 @@ An intraprocedural virtual def-use graph over whole-memory versions using Memory
 
 **Related concepts:** [Analysis validity across IR mutation](AnalysisPreservation.md), [Byte-addressed memory with typed access obligations](ByteMemory.md), [Reachability-qualified control-flow dominance](Dominance.md)
 
+**Synonyms:** Memory static single assignment analysis
+
 ## Backlinks
 
 - [Conservative alias and Mod/Ref query contract](AliasAnalysis.md) — `relatedConcept`
@@ -272,7 +274,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.MemorySSA",
     "formulationScope": "partial",
     "leanModelMapping": "Access-kind tag and actual/candidate clobber relations with conservative inclusion.",
-    "leanModelLimitations": "No graph construction, dominance/PHI verifier, walker, updater, alias integration or concrete loaded-value equality proof."
+    "leanModelLimitations": "No graph construction, dominance/PHI verifier, walker, updater, alias integration or concrete loaded-value equality proof.",
+    "synonyms": [
+      "Memory static single assignment analysis"
+    ]
   },
   {
     "id": "urn:csabs:operation/MemorySSA-clobbers",

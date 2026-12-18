@@ -12,6 +12,8 @@ Values of a carrier A satisfying a fixed predicate P, with evidence irrelevant t
 
 **Prerequisites:** [Set](Set.md), [Predicate Logic](PredicateLogic.md)
 
+**Synonyms:** Refinement type by a predicate
+
 ## Backlinks
 
 - [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md) — `relatedConcept`
@@ -352,7 +354,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Subtype P, with proof-irrelevant P: A→Prop. {a:A | P(a)}. P:A→Prop is a mathematical predicate; construction requires evidence of P, not a promise of a runtime decision procedure. The carrier may be empty.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "{a:A | P(a)} consists of pairs (a,h) with h:P(a). Equality is determined by the underlying a, with proof components irrelevant; the carrier may be empty."
+    "mathematicalFormulation": "{a:A | P(a)} consists of pairs (a,h) with h:P(a). Equality is determined by the underlying a, with proof components irrelevant; the carrier may be empty.",
+    "synonyms": [
+      "Refinement type by a predicate"
+    ]
   },
   {
     "id": "urn:csabs:operation/Subtype-pack",

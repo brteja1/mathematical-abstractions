@@ -14,6 +14,8 @@ A versioned floating-point contract retaining bit-level exceptional values, envi
 
 **Related concepts:** [Guarded contextual program rewrite](GuardedRewrite.md), [Lane-indexed vector execution and inactive-lane policy](PredicatedVectorSemantics.md)
 
+**Synonyms:** LLVM floating-point rewrite contract
+
 ## Backlinks
 
 - [Scoped LLVM attribute, flag and metadata contract](LLVMAttributeContract.md) — `relatedConcept`
@@ -271,7 +273,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.LLVMFloatingPointSemantics",
     "formulationScope": "partial",
     "leanModelMapping": "Abstract value/environment carriers, NaN/infinity predicates, outcome relation and a permittedRewrite relation.",
-    "leanModelLimitations": "No implemented IEEE arithmetic, bit encodings, NaN payload propagation, constrained-FP engine or complete fast-math semantics; value/exception/permission predicates are client supplied."
+    "leanModelLimitations": "No implemented IEEE arithmetic, bit encodings, NaN payload propagation, constrained-FP engine or complete fast-math semantics; value/exception/permission predicates are client supplied.",
+    "synonyms": [
+      "LLVM floating-point rewrite contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/LLVMFloatingPointSemantics-evaluate",

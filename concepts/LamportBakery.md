@@ -14,6 +14,8 @@ A shared-memory mutual-exclusion protocol in which each process announces ticket
 
 **Related concepts:** [Safety Property](SafetyProperty.md), [Liveness Property](LivenessProperty.md), [Sequential Consistency](SequentialConsistency.md)
 
+**Synonyms:** Bakery mutual-exclusion algorithm
+
 ## Mathematical formulation
 
 The current raw state is (choosing:Fin(n)→Bool, number:Fin(n)→ℕ, pc:Fin(n)→ℕ, scanIndex:Fin(n)→ℕ, localReads:Fin(n)→Fin(n)→ℕ). This product carrier has no protocol transition relation or reachability/mutual-exclusion assertion.
@@ -389,7 +391,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Raw state for Fin n processes: choosing flags, unbounded Nat tickets, and uninterpreted natural program counters, scan indices and per-process local read data.",
     "leanModelLimitations": "No legal control-state invariant, SC transition relation, reachability, protocol refinement, fairness, mutual-exclusion proof or failure/weak-memory model. This binding supplies raw state fields only.",
-    "mathematicalFormulation": "The current raw state is (choosing:Fin(n)→Bool, number:Fin(n)→ℕ, pc:Fin(n)→ℕ, scanIndex:Fin(n)→ℕ, localReads:Fin(n)→Fin(n)→ℕ). This product carrier has no protocol transition relation or reachability/mutual-exclusion assertion."
+    "mathematicalFormulation": "The current raw state is (choosing:Fin(n)→Bool, number:Fin(n)→ℕ, pc:Fin(n)→ℕ, scanIndex:Fin(n)→ℕ, localReads:Fin(n)→Fin(n)→ℕ). This product carrier has no protocol transition relation or reachability/mutual-exclusion assertion.",
+    "synonyms": [
+      "Bakery mutual-exclusion algorithm"
+    ]
   },
   {
     "id": "urn:csabs:operation/LamportBakery-doorway",

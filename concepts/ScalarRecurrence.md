@@ -14,6 +14,8 @@ A recurrence interpretation for induction variables with explicit arithmetic wid
 
 **Related concepts:** [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md), [Guarded loop event-domain correspondence](LoopIterationMapping.md)
 
+**Synonyms:** Induction-variable recurrence contract
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `relatedConcept`
@@ -272,7 +274,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.ScalarRecurrence",
     "formulationScope": "partial",
     "leanModelMapping": "Exact Int start/stride record and recurrenceValue definition; no fixed-width lifting is implicit.",
-    "leanModelLimitations": "No SCEV DAG, higher-order recurrence, exit solver, range/nowrap analysis, count sentinel adapter or correspondence to LLVM instructions."
+    "leanModelLimitations": "No SCEV DAG, higher-order recurrence, exit solver, range/nowrap analysis, count sentinel adapter or correspondence to LLVM instructions.",
+    "synonyms": [
+      "Induction-variable recurrence contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/ScalarRecurrence-evaluate",

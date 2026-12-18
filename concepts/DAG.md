@@ -14,6 +14,8 @@ A directed graph with no directed cycle.
 
 **Specializes:** [Directed Graph](DirectedGraph.md)
 
+**Synonyms:** Acyclic directed graph
+
 ## Backlinks
 
 - [Finite acyclic undirected graph (forest)](AcyclicGraph.md) — `relatedConcept`
@@ -396,7 +398,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Directed edge relation plus absence of positive TransGen cycles.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A DAG is (V,E) with E⊆V×V and ∀v,¬E⁺(v,v), where E⁺ is nonempty finite-path reachability. The declaration does not require finite V."
+    "mathematicalFormulation": "A DAG is (V,E) with E⊆V×V and ∀v,¬E⁺(v,v), where E⁺ is nonempty finite-path reachability. The declaration does not require finite V.",
+    "synonyms": [
+      "Acyclic directed graph"
+    ]
   },
   {
     "id": "urn:csabs:operation/DAG-basis-successors",

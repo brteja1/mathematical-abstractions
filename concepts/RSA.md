@@ -14,6 +14,8 @@ Mutually inverse exponent maps on all residue representatives for a modulus buil
 
 **Related concepts:** [Finite field (Galois field)](FiniteField.md)
 
+**Synonyms:** Two-prime RSA exponentiation core
+
 ## Mathematical formulation
 
 The partial exponent interface stores n,e,d∈ℕ and defines publicMap(m)=m^e mod n and privateMap(c)=c^d mod n. Prime-factor, inverse-exponent and representative-range conditions are not encoded by this interface, so no round-trip assertion follows from it alone.
@@ -258,7 +260,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Nat modulus and public/private exponents; publicMap/privateMap compute exact natural powers modulo modulus. On valid catalog keys and representatives these are the selected exponent maps.",
     "leanModelLimitations": "The interface is broader than the catalog: zero modulus, invalid exponents and out-of-range representatives are not rejected. Prime factors, lambda congruence, errors, inverse equations, byte encoding, OAEP and PSS are not modeled.",
-    "mathematicalFormulation": "The partial exponent interface stores n,e,d∈ℕ and defines publicMap(m)=m^e mod n and privateMap(c)=c^d mod n. Prime-factor, inverse-exponent and representative-range conditions are not encoded by this interface, so no round-trip assertion follows from it alone."
+    "mathematicalFormulation": "The partial exponent interface stores n,e,d∈ℕ and defines publicMap(m)=m^e mod n and privateMap(c)=c^d mod n. Prime-factor, inverse-exponent and representative-range conditions are not encoded by this interface, so no round-trip assertion follows from it alone.",
+    "synonyms": [
+      "Two-prime RSA exponentiation core"
+    ]
   },
   {
     "id": "urn:csabs:operation/RSA-public-map",

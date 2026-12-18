@@ -12,6 +12,8 @@ A family of permutations on fixed-length bit strings, indexed by a nonempty key 
 
 **Prerequisites:** [Fixed-width bit vector](BitVector.md)
 
+**Synonyms:** Key-indexed block permutation
+
 ## Backlinks
 
 - [Advanced Encryption Standard (AES)](AES.md) — `requiresConcept`
@@ -229,7 +231,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Key-indexed Equiv on Fin n → Bool, with exact function equality. Require n≥1 and nonempty K at instantiation.",
     "leanModelLimitations": "Permutation model only; no key-generation distribution, pseudorandomness, mode or side-channel properties.",
-    "mathematicalFormulation": "For B={0,1}^{Fin(n)}, BlockCipher(K,n)=K→Equiv(B,B). Each key selects a permutation E_k with two-sided inverse D_k; this carrier alone has no pseudorandomness assertion."
+    "mathematicalFormulation": "For B={0,1}^{Fin(n)}, BlockCipher(K,n)=K→Equiv(B,B). Each key selects a permutation E_k with two-sided inverse D_k; this carrier alone has no pseudorandomness assertion.",
+    "synonyms": [
+      "Key-indexed block permutation"
+    ]
   },
   {
     "id": "urn:csabs:operation/BlockCipher-encrypt",

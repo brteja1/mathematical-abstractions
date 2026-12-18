@@ -16,6 +16,8 @@ A finite nonempty simple undirected connected acyclic graph with a distinguished
 
 **Related concepts:** [Finite single-parent rooted forest](SingleParentForest.md)
 
+**Synonyms:** Undirected tree with a distinguished root
+
 ## Backlinks
 
 - [Finite ordered rose tree](RoseTree.md) — `relatedConcept`
@@ -340,7 +342,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(V,E,r), r∈V; (V,E) a Tree. Vertex identities retained; child order and labels not built in. Single-vertex tree valid. Parent of root undefined. No empty rooted tree, binary branching constraint or pointer representation.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A rooted tree is (V,E,r), with V finite, r∈V and (V,E) a connected acyclic simple undirected graph. The distinguished root guarantees V≠∅."
+    "mathematicalFormulation": "A rooted tree is (V,E,r), with V finite, r∈V and (V,E) a connected acyclic simple undirected graph. The distinguished root guarantees V≠∅.",
+    "synonyms": [
+      "Undirected tree with a distinguished root"
+    ]
   },
   {
     "id": "urn:csabs:operation/RootedTree-root",

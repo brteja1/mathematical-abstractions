@@ -14,6 +14,8 @@ A finite simple undirected graph with a designated Boolean color for each vertex
 
 **Specializes:** [Graph](Graph.md)
 
+**Synonyms:** Graph with a chosen two-part vertex partition
+
 ## Mathematical formulation
 
 The selected carrier is a finite simple graph with a chosen color c:V→Bool satisfying Adj(u,v)⇒c(u)≠c(v). The two parts are the inverse images of false and true; either part may be empty.
@@ -378,7 +380,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(G,c:V→Bool), Adj(u,v)⇒c(u)≠c(v). The chosen coloring is observable: swapping colors gives a possibly different value. Empty graph and empty color classes allowed. This is a bundled bipartition, not only the existential property of admitting one.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected carrier is a finite simple graph with a chosen color c:V→Bool satisfying Adj(u,v)⇒c(u)≠c(v). The two parts are the inverse images of false and true; either part may be empty."
+    "mathematicalFormulation": "The selected carrier is a finite simple graph with a chosen color c:V→Bool satisfying Adj(u,v)⇒c(u)≠c(v). The two parts are the inverse images of false and true; either part may be empty.",
+    "synonyms": [
+      "Graph with a chosen two-part vertex partition"
+    ]
   },
   {
     "id": "urn:csabs:operation/BipartiteGraph-color",

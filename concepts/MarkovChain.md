@@ -16,6 +16,8 @@ A stochastic process on a nonempty finite state set whose next-state distributio
 
 **Related concepts:** [Transition System](TransitionSystem.md), [Directed Graph](DirectedGraph.md)
 
+**Synonyms:** Finite homogeneous DTMC
+
 ## Backlinks
 
 - [Stochastic process (measurable random family)](StochasticProcess.md) — `relatedConcept`
@@ -286,6 +288,9 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "leanModelMapping": "Finite nonempty state PMF initial law and homogeneous stochastic PMF kernel; finite path probabilities defined by products.",
     "leanModelLimitations": "Infinite sample process, conditional Markov property and its equivalence to this finite path construction are not formalized.",
     "mathematicalFormulation": "The selected finite-state homogeneous kernel is (π,K), π:S→[0,1], K:S×S→[0,1], Σ_sπ(s)=1 and ∀s,Σ_tK(s,t)=1. A nonempty path (s₀,…,s_n) has weight π(s₀)∏_{i<n}K(s_i,s_{i+1}); the empty path has weight 1. Infinite-process construction is separate.",
+    "synonyms": [
+      "Finite homogeneous DTMC"
+    ],
     "specializationOf": [
       "urn:csabs:concept/StochasticProcess"
     ],

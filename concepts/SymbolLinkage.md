@@ -14,6 +14,8 @@ A module interpretation parameterized by admissible link/runtime environments, r
 
 **Related concepts:** [Observable state representation relation](StateRepresentation.md), [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md)
 
+**Synonyms:** Symbol binding and reachability contract
+
 ## Backlinks
 
 - [Call-boundary behavior and effect contract](CallEffectContract.md) — `relatedConcept`
@@ -270,7 +272,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.SymbolLinkage",
     "formulationScope": "partial",
     "leanModelMapping": "Environment-admissibility predicate, set-valued resolution and exposed-symbol relation.",
-    "leanModelLimitations": "No linker, COMDAT/ODR/interposition algorithm, root closure or whole-program callgraph proof. The environment must model platform ABI and runtime uses explicitly."
+    "leanModelLimitations": "No linker, COMDAT/ODR/interposition algorithm, root closure or whole-program callgraph proof. The environment must model platform ABI and runtime uses explicitly.",
+    "synonyms": [
+      "Symbol binding and reachability contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/SymbolLinkage-resolve",

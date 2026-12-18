@@ -14,6 +14,8 @@ A finite multiset of well-typed named tuples over a fixed relational schema.
 
 **Specializes:** [Multiset](Multiset.md)
 
+**Synonyms:** Multiset database relation
+
 ## Mathematical formulation
 
 For schema s, BagRelation(s)=Multiset(Π\_a D(a)). Equality compares each tuple's multiplicity and bag union adds multiplicities; row order is not observable.
@@ -421,7 +423,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "BagRel(S)=Multiset(Tuple(S)). No tuple ordering; equal rows retain natural-number multiplicity. No SQL NULL, three-valued predicates, ordering or aggregation overflow. Schema fixed; projection adds multiplicities when distinct rows collapse.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For schema s, BagRelation(s)=Multiset(Π_a D(a)). Equality compares each tuple's multiplicity and bag union adds multiplicities; row order is not observable."
+    "mathematicalFormulation": "For schema s, BagRelation(s)=Multiset(Π_a D(a)). Equality compares each tuple's multiplicity and bag union adds multiplicities; row order is not observable.",
+    "synonyms": [
+      "Multiset database relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/BagRelation-multiplicity",

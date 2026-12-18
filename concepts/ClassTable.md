@@ -14,6 +14,8 @@ A finite rooted acyclic nominal class hierarchy with finite local method declara
 
 **Related concepts:** [Sequential object heap with reference identity](ObjectHeap.md), [Partial Order](PartialOrder.md), [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md), [Finite single-parent rooted forest](SingleParentForest.md)
 
+**Synonyms:** Single-inheritance dispatch model
+
 ## Backlinks
 
 - [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md) — `relatedConcept`
@@ -406,7 +408,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Classes are Fin(n+1); parent/root, finite local declarations and a decreasing auxiliary rank certify the single-inheritance profile. Ancestor/lookup traversal uses n+1 fuel; dispatch reads the heap class tag. Erase rank evidence for extensional table equality.",
     "leanModelLimitations": "Lookup and ancestors are implemented, but the general proof that n+1 fuel suffices and correspondence with the recursive graph equations is not registered. Bodies are opaque; type safety and behavioral compatibility are absent.",
-    "mathematicalFormulation": "The selected finite single-inheritance table has root r∈Fin(n+1), parent:Fin(n+1)→Option(Fin(n+1)), parent(r)=none, and every nonroot has a parent. A rank decreases along parent edges, excluding cycles. Method tables are finite maps; lookup scans the receiver class and ancestors with fuel n+1."
+    "mathematicalFormulation": "The selected finite single-inheritance table has root r∈Fin(n+1), parent:Fin(n+1)→Option(Fin(n+1)), parent(r)=none, and every nonroot has a parent. A rank decreases along parent edges, excluding cycles. Method tables are finite maps; lookup scans the receiver class and ancestors with fuel n+1.",
+    "synonyms": [
+      "Single-inheritance dispatch model"
+    ]
   },
   {
     "id": "urn:csabs:operation/ClassTable-ancestors",

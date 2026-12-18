@@ -16,6 +16,8 @@ A finite directed graph with distinct boundary nodes entry and exit, the unique 
 
 **Related concepts:** [Reachability-qualified control-flow dominance](Dominance.md), [CFG refinement with path correspondence and progress](ControlFlowRefinement.md), [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md)
 
+**Synonyms:** CFG with single entry and exit
+
 ## Backlinks
 
 - [CFG refinement with path correspondence and progress](ControlFlowRefinement.md) — `relatedConcept`
@@ -307,7 +309,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Programs.ControlFlowGraph",
     "formulationScope": "model",
     "leanModelMapping": "Finite vertex carrier; directed relation, distinct entry/exit and explicit unique-source/sink conditions.",
-    "leanModelLimitations": "No normalization algorithm, path enumeration, or proof of the recorded maximal-path law; boundary structure does not imply termination."
+    "leanModelLimitations": "No normalization algorithm, path enumeration, or proof of the recorded maximal-path law; boundary structure does not imply termination.",
+    "synonyms": [
+      "CFG with single entry and exit"
+    ]
   },
   {
     "id": "urn:csabs:operation/ControlFlowGraph-predecessors",

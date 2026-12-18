@@ -12,6 +12,8 @@ Two parties combine private exponents and exchanged group elements to obtain the
 
 **Prerequisites:** [Group](Group.md)
 
+**Synonyms:** DH key agreement (prime-order group)
+
 ## Backlinks
 
 - [Elliptic curve Diffie–Hellman (validated full-point profile)](ECDH.md) — `requiresConcept`
@@ -283,7 +285,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Group H with an explicit generator and subgroupOrder; publicValue uses natural group power and Lean equality.",
     "leanModelLimitations": "Does not enforce finite prime order, generator order, secret range, subgroup membership, sampling, shared-secret agreement, encodings, KDF or authentication.",
-    "mathematicalFormulation": "The partial group interface stores g∈H and a natural subgroupOrder parameter; publicValue(a)=g^a for a∈ℕ. The model does not enforce that g generates a prime-order subgroup or that secrets/peer values are valid."
+    "mathematicalFormulation": "The partial group interface stores g∈H and a natural subgroupOrder parameter; publicValue(a)=g^a for a∈ℕ. The model does not enforce that g generates a prime-order subgroup or that secrets/peer values are valid.",
+    "synonyms": [
+      "DH key agreement (prime-order group)"
+    ]
   },
   {
     "id": "urn:csabs:operation/DiffieHellman-public",

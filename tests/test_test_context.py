@@ -107,6 +107,12 @@ class OntfsTestContextTests(unittest.TestCase):
             for triple in triples:
                 graph.remove(triple)
 
+    def test_synonyms_are_searchable_resolvable_and_visible(self):
+        result = self.context.search('Bignum', limit=4)
+        self.assertEqual([n['shortForm'] for n in result['records']], ['ArbitraryPrecisionInteger'])
+        self.assertIn('Bignum', result['records'][0]['synonyms'])
+        self.assertEqual(self.context.resolve('bignum'), 'urn:csabs:concept/ArbitraryPrecisionInteger')
+
     def test_search_finds_readable_formulation_semantics(self):
         # This phrase describes an order convention in the readable formulation,
         # rather than a concept/operation name. Search still returns compact IDs.

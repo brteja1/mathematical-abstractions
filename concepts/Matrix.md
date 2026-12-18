@@ -16,6 +16,8 @@ A function from a finite row-index and column-index product to a specified field
 
 **Related concepts:** [Fixed-length array](Array.md), [Linear map](LinearMap.md), [Tensor of specified valence on a finite-dimensional vector space](Tensor.md), [Exact structured matrix decomposition witness](MatrixDecomposition.md)
 
+**Synonyms:** Rectangular field-valued matrix
+
 ## Backlinks
 
 - [Euclidean lattice (discrete integer-span lattice)](EuclideanLattice.md) — `requiresConcept`
@@ -402,7 +404,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Matrix (Fin m) (Fin n) F over a field; zero dimensions permitted; extensional entry equality.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Mat_F(m,n)=Fin(m)→Fin(n)→F. Equality is entrywise; (AB)ᵢⱼ=Σ_{k∈Fin(n)}AᵢₖBₖⱼ for conformable dimensions. Zero dimensions are allowed and an empty sum is 0."
+    "mathematicalFormulation": "Mat_F(m,n)=Fin(m)→Fin(n)→F. Equality is entrywise; (AB)ᵢⱼ=Σ_{k∈Fin(n)}AᵢₖBₖⱼ for conformable dimensions. Zero dimensions are allowed and an empty sum is 0.",
+    "synonyms": [
+      "Rectangular field-valued matrix"
+    ]
   },
   {
     "id": "urn:csabs:operation/Matrix-entry",

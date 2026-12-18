@@ -14,6 +14,8 @@ A finite obligation set of verdict labels and finite observed labels, measuring 
 
 **Related concepts:** [Finite unique-hit decision table](DecisionTable.md)
 
+**Synonyms:** Verdict-label coverage; Finite outcome-category coverage; Finite label-observation coverage
+
 ## Backlinks
 
 - [Finite unique-hit decision table](DecisionTable.md) — `relatedConcept`

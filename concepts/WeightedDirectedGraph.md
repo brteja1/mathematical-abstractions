@@ -14,6 +14,8 @@ A directed multigraph assigning an exact real weight to each edge identity.
 
 **Specializes:** [Finite directed multigraph with edge identities](DirectedMultigraph.md)
 
+**Synonyms:** Real-weighted directed multigraph
+
 ## Mathematical formulation
 
 A weighted finite directed multigraph adds w:E→ℝ to (V,E,s,t). The weight of an edge list [e₁,…,e\_k] is Σ\_i w(e\_i), including 0 for the empty list. Path composability is a separate predicate.
@@ -336,7 +338,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "(V,E,s,t,w:E→ℝ). Negative, zero and positive weights allowed; parallel edges may have different weights. Weight of any finite edge list is defined even if not a walk. No shortest-path existence, nonnegative-weight or Dijkstra assumption.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A weighted finite directed multigraph adds w:E→ℝ to (V,E,s,t). The weight of an edge list [e₁,…,e_k] is Σ_i w(e_i), including 0 for the empty list. Path composability is a separate predicate."
+    "mathematicalFormulation": "A weighted finite directed multigraph adds w:E→ℝ to (V,E,s,t). The weight of an edge list [e₁,…,e_k] is Σ_i w(e_i), including 0 for the empty list. Path composability is a separate predicate.",
+    "synonyms": [
+      "Real-weighted directed multigraph"
+    ]
   },
   {
     "id": "urn:csabs:operation/WeightedDirectedGraph-weight",

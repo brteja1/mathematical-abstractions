@@ -14,6 +14,8 @@ A formal polynomial is a finite-support sequence of coefficients in an exact com
 
 **Specializes:** [Unital ring (convention stated)](Ring.md), [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md)
 
+**Synonyms:** Univariate formal polynomial; Polynomial ring in one indeterminate
+
 ## Backlinks
 
 - [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md) — `relatedConcept`

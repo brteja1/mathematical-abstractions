@@ -12,6 +12,8 @@ Finite word space equipped with the number of unequal coordinates.
 
 **Prerequisites:** [Finite set collection](FiniteSet.md), [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Fixed-length word metric space
+
 ## Backlinks
 
 - [Finite block code (Hamming profile)](BlockCode.md) — `requiresConcept`
@@ -275,7 +277,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Fin n→A words and Nat count of unequal coordinates, with decidable symbol equality. Instantiate n≥1 and finite alphabet of size at least two.",
     "leanModelLimitations": "Hamming balls and metric-law witnesses omitted. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For words x,y∈A^n, d_H(x,y)=|{i∈Fin(n) | x_i≠y_i}|. No field operations are needed; coordinate equality is decidable in the Lean evaluator, and n=0 is allowed."
+    "mathematicalFormulation": "For words x,y∈A^n, d_H(x,y)=|{i∈Fin(n) | x_i≠y_i}|. No field operations are needed; coordinate equality is decidable in the Lean evaluator, and n=0 is allowed.",
+    "synonyms": [
+      "Fixed-length word metric space"
+    ]
   },
   {
     "id": "urn:csabs:operation/HammingSpace-distance",

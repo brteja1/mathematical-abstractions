@@ -14,6 +14,8 @@ A reflexive, antisymmetric, transitive relation.
 
 **Specializes:** [Preorder](Preorder.md)
 
+**Synonyms:** Poset order relation
+
 ## Backlinks
 
 - [Single-inheritance class table and dynamic dispatch](ClassTable.md) — `relatedConcept`
@@ -276,7 +278,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib PartialOrder; antisymmetry uses Lean equality.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A partial order is a preorder (A,≤) satisfying ∀a,b,a≤b∧b≤a⇒a=b. The empty carrier is permitted."
+    "mathematicalFormulation": "A partial order is a preorder (A,≤) satisfying ∀a,b,a≤b∧b≤a⇒a=b. The empty carrier is permitted.",
+    "synonyms": [
+      "Poset order relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/PartialOrder-basis-le",

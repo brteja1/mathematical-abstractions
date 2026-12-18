@@ -10,6 +10,8 @@ The set of ordered pairs whose first and second components come from the respect
 
 **Kind:** Mathematical construction
 
+**Synonyms:** Set-theoretic product
+
 ## Backlinks
 
 - [Total function](Function.md) — `relatedConcept`
@@ -258,7 +260,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A × B with pair equality and projections; factors may be empty.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A×B={(a,b) | a∈A,b∈B}; π₁(a,b)=a and π₂(a,b)=b. (a,b)=(a′,b′) ⇔ a=a′∧b=b′. Either empty factor makes the product empty."
+    "mathematicalFormulation": "A×B={(a,b) | a∈A,b∈B}; π₁(a,b)=a and π₂(a,b)=b. (a,b)=(a′,b′) ⇔ a=a′∧b=b′. Either empty factor makes the product empty.",
+    "synonyms": [
+      "Set-theoretic product"
+    ]
   },
   {
     "id": "urn:csabs:operation/product-projection-first",

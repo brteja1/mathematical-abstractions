@@ -12,6 +12,8 @@ Divergence of a joint law from the product of its marginals.
 
 **Prerequisites:** [Relative entropy (finite Kullback–Leibler divergence)](RelativeEntropy.md), [Conditional entropy (finite discrete profile)](ConditionalEntropy.md)
 
+**Synonyms:** Shannon mutual information
+
 ## Backlinks
 
 - [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md) — `requiresConcept`
@@ -251,7 +253,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Finite joint law and marginal-product log ratio in bits.",
     "leanModelLimitations": "Conditional mutual information operation and data processing theorem are not formalized. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For finite joint p with marginals p_A,p_B, I(A;B)=Σ_{a,b}p(a,b)log₂(p(a,b)/(p_A(a)p_B(b))). Zero joint masses contribute 0; the unit is bits."
+    "mathematicalFormulation": "For finite joint p with marginals p_A,p_B, I(A;B)=Σ_{a,b}p(a,b)log₂(p(a,b)/(p_A(a)p_B(b))). Zero joint masses contribute 0; the unit is bits.",
+    "synonyms": [
+      "Shannon mutual information"
+    ]
   },
   {
     "id": "urn:csabs:operation/MutualInformation-mutual-information",

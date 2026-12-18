@@ -12,6 +12,8 @@ Equivalence classes of values under a fixed equivalence relation, with eliminati
 
 **Prerequisites:** [Equivalence relation](EquivalenceRelation.md)
 
+**Synonyms:** Equivalence-class type
+
 ## Mathematical formulation
 
 For an equivalence relation ≈ on A, A/≈ has classes [a] with [a]=[b] iff a≈b. A map f:A→B descends to the quotient only if a≈b⇒f(a)=f(b).
@@ -295,7 +297,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Quotient r for a Setoid r on A; Quotient.mk/lift require invariant maps. A/≈; [a]∈A/≈. ≈ must be reflexive, symmetric and transitive. No canonical representative or computable equality is promised. Equality is class equality, not equality of representatives.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For an equivalence relation ≈ on A, A/≈ has classes [a] with [a]=[b] iff a≈b. A map f:A→B descends to the quotient only if a≈b⇒f(a)=f(b)."
+    "mathematicalFormulation": "For an equivalence relation ≈ on A, A/≈ has classes [a] with [a]=[b] iff a≈b. A map f:A→B descends to the quotient only if a≈b⇒f(a)=f(b).",
+    "synonyms": [
+      "Equivalence-class type"
+    ]
   },
   {
     "id": "urn:csabs:operation/QuotientType-class",

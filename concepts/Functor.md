@@ -14,6 +14,8 @@ A functor sends objects and arrows of C to objects and arrows of D, preserving t
 
 **Related concepts:** [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Covariant mapping of categories
+
 ## Backlinks
 
 - [Natural transformation](NaturalTransformation.md) — `requiresConcept`

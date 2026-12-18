@@ -14,6 +14,8 @@ Finite-field codebook that is not a vector subspace under the specified symbol i
 
 **Specializes:** [Finite block code (Hamming profile)](BlockCode.md)
 
+**Synonyms:** Nonlinear code over a finite field
+
 ## Mathematical formulation
 
 For finite field F and n>0, the selected nonlinear code is a nonempty finite C⊆F^n with ¬∃S≤F^n,carrier(S)=C. This excludes every linear subspace, rather than merely omitting a supplied linear structure.
@@ -311,7 +313,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Nonempty finite field codebook together with failure to coincide with any submodule, with pointwise word equality.",
     "leanModelLimitations": "No chosen nonlinearity witness or decoding operations; finite-field alphabet identification must be supplied. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For finite field F and n>0, the selected nonlinear code is a nonempty finite C⊆F^n with ¬∃S≤F^n,carrier(S)=C. This excludes every linear subspace, rather than merely omitting a supplied linear structure."
+    "mathematicalFormulation": "For finite field F and n>0, the selected nonlinear code is a nonempty finite C⊆F^n with ¬∃S≤F^n,carrier(S)=C. This excludes every linear subspace, rather than merely omitting a supplied linear structure.",
+    "synonyms": [
+      "Nonlinear code over a finite field"
+    ]
   },
   {
     "id": "urn:csabs:operation/NonlinearBlockCode-nonlinearity-witness",

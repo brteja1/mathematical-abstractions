@@ -14,6 +14,8 @@ The search problem of selecting a nonzero lattice vector of minimum Euclidean le
 
 **Related concepts:** [Closest vector problem (Euclidean search relation)](CVP.md), [Short integer solution problem (Euclidean norm profile)](SIS.md)
 
+**Synonyms:** Euclidean shortest lattice vector problem
+
 ## Backlinks
 
 - [Closest vector problem (Euclidean search relation)](CVP.md) — `relatedConcept`
@@ -297,7 +299,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Positive-rank EuclideanLattice and gamma>=1; admissible is membership, nonzeroness and the squared Euclidean bound against every nonzero competitor.",
     "leanModelLimitations": "No lambda_1 construction, minimizer existence or relation-equivalence witness, solver, finite bit encoding or complexity bound. The all-competitor relation corresponds to the catalog minimum relation using its editorial attainment result, which is not compiled here.",
-    "mathematicalFormulation": "For positive-rank L⊆ℝ^d and γ≥1, admissible(v) ⇔ v∈L∖{0} ∧ ∀w∈L∖{0},‖v‖²≤γ²‖w‖². γ=1 gives the exact shortest-vector relation; existence and algorithms are separate obligations."
+    "mathematicalFormulation": "For positive-rank L⊆ℝ^d and γ≥1, admissible(v) ⇔ v∈L∖{0} ∧ ∀w∈L∖{0},‖v‖²≤γ²‖w‖². γ=1 gives the exact shortest-vector relation; existence and algorithms are separate obligations.",
+    "synonyms": [
+      "Euclidean shortest lattice vector problem"
+    ]
   },
   {
     "id": "urn:csabs:operation/SVP-minimum",

@@ -16,6 +16,8 @@ States evolve through an arbitrary relation labelled by actions; a chosen initia
 
 **Related concepts:** [Strong finite partial-trace equivalence](TraceEquivalence.md), [Nondeterministic finite automaton without epsilon moves](NFA.md), [Simulation](Simulation.md), [Bisimulation](Bisimulation.md)
 
+**Synonyms:** Labeled transition system; LTS
+
 ## Backlinks
 
 - [Asymmetric coroutine with explicit resume/yield lifecycle](AsymmetricCoroutine.md) — `requiresConcept`
@@ -638,7 +640,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Initial states and S -> Act -> S -> Prop; finite paths include empty path.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "An LTS is (S,Act,I,→) with I⊆S and →⊆S×Act×S. Finite traces from s are words a₁…a_n labeling a path from s; the empty word is admitted by the reflexive path. Utility profile: enabled(s,a) iff ∃t,s —a→ t; enabledAny(s) iff ∃a,t,s —a→ t.; No outgoing labelled transition: ¬∃a,t,s —a→ t; internal labels count unless explicitly hidden by a separate model.; Membership in a designated goal set, independent of termination.; No outgoing labelled step and not in the designated goal set; no implicit stutter.; For a valid finite state path (initial state included), every Q-state has a strictly earlier P-state. State predicate, not a predicate on label words alone; empty and Q-free lists satisfy it vacuously."
+    "mathematicalFormulation": "An LTS is (S,Act,I,→) with I⊆S and →⊆S×Act×S. Finite traces from s are words a₁…a_n labeling a path from s; the empty word is admitted by the reflexive path. Utility profile: enabled(s,a) iff ∃t,s —a→ t; enabledAny(s) iff ∃a,t,s —a→ t.; No outgoing labelled transition: ¬∃a,t,s —a→ t; internal labels count unless explicitly hidden by a separate model.; Membership in a designated goal set, independent of termination.; No outgoing labelled step and not in the designated goal set; no implicit stutter.; For a valid finite state path (initial state included), every Q-state has a strictly earlier P-state. State predicate, not a predicate on label words alone; empty and Q-free lists satisfy it vacuously.",
+    "synonyms": [
+      "Labeled transition system",
+      "LTS"
+    ]
   },
   {
     "id": "urn:csabs:operation/LabelledTransitionSystem-postAction",

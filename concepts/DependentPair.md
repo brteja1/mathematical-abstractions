@@ -12,6 +12,8 @@ A pair whose second component lies in a carrier selected by its first component.
 
 **Prerequisites:** [Product Type](ProductType.md)
 
+**Synonyms:** Sigma type; Dependent sum type
+
 ## Backlinks
 
 - [Product Type](ProductType.md) — `specializationOf`
@@ -379,7 +381,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Sigma B, with dependent second projection and equality transport. Σa:A. B(a). B:A→Type is a family of set-like carriers. Equality of second components across equal indices uses transport. A and fibers may be empty; no decidable equality assumed.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "Σ_{a:A}B(a) consists of pairs (a,b) with b:B(a). fst(a,b)=a; snd(a,b)=b:B(a); every p equals (fst(p),snd(p)). Equality uses transport between dependent fibers."
+    "mathematicalFormulation": "Σ_{a:A}B(a) consists of pairs (a,b) with b:B(a). fst(a,b)=a; snd(a,b)=b:B(a); every p equals (fst(p),snd(p)). Equality uses transport between dependent fibers.",
+    "synonyms": [
+      "Sigma type",
+      "Dependent sum type"
+    ]
   },
   {
     "id": "urn:csabs:operation/DependentPair-pair",

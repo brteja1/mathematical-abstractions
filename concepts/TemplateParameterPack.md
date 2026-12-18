@@ -16,6 +16,8 @@ Finite kind-indexed argument sequences with pointwise pack expansion, equal-leng
 
 **Related concepts:** [Kinded partial template metafunction](TemplateMetafunction.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md)
 
+**Synonyms:** Variadic template parameter sequence
+
 ## Mathematical formulation
 
 Pack(A)=List(A). expand(f,[a₁,…,a\_n])=[f(a₁),…,f(a\_n)]; zipExpand(f,xs,ys) is defined exactly when |xs|=|ys| and then pairs corresponding positions. Fold expressions retain the specified left/right parenthesization.
@@ -344,7 +346,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "List of canonical same-kind arguments; map expansion, length-checked zip expansion and explicit left/right binary fold trees.",
     "leanModelLimitations": "Kind compatibility and actual pattern validity must be established before using the pure pattern functions. Unary empty-fold typing and language grammar are stated in the catalog but not separate Lean wrappers; no evaluation-order or universal compiler equivalence claim.",
-    "mathematicalFormulation": "Pack(A)=List(A). expand(f,[a₁,…,a_n])=[f(a₁),…,f(a_n)]; zipExpand(f,xs,ys) is defined exactly when |xs|=|ys| and then pairs corresponding positions. Fold expressions retain the specified left/right parenthesization."
+    "mathematicalFormulation": "Pack(A)=List(A). expand(f,[a₁,…,a_n])=[f(a₁),…,f(a_n)]; zipExpand(f,xs,ys) is defined exactly when |xs|=|ys| and then pairs corresponding positions. Fold expressions retain the specified left/right parenthesization.",
+    "synonyms": [
+      "Variadic template parameter sequence"
+    ]
   },
   {
     "id": "urn:csabs:operation/TemplateParameterPack-expand",

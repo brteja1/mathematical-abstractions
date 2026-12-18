@@ -12,6 +12,8 @@ A graph whose edges are ordered vertex pairs; loops are allowed unless excluded 
 
 **Prerequisites:** [Binary relation](Relation.md)
 
+**Synonyms:** Digraph
+
 ## Backlinks
 
 - [Control-flow graph (single entry, single exit)](ControlFlowGraph.md) — `requiresConcept`
@@ -213,7 +215,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "V -> V -> Prop, allowing loops; no finiteness or determinism inferred.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A directed graph on V is an arbitrary relation E⊆V×V. This selected carrier allows loops and collapses repeated endpoint pairs; it does not itself require V to be finite."
+    "mathematicalFormulation": "A directed graph on V is an arbitrary relation E⊆V×V. This selected carrier allows loops and collapses repeated endpoint pairs; it does not itself require V to be finite.",
+    "synonyms": [
+      "Digraph"
+    ]
   },
   {
     "id": "urn:csabs:operation/DirectedGraph-successors",

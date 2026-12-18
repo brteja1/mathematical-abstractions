@@ -14,6 +14,8 @@ A type whose values contain one value from each component type.
 
 **Specializes:** [Dependent pair (Sigma type)](DependentPair.md)
 
+**Synonyms:** Pair type
+
 ## Backlinks
 
 - [Exact complex number](ComplexNumber.md) — `requiresConcept`
@@ -330,7 +332,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Prod A B with constructor, projections, beta and eta.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A×B has constructor pair:A→B→A×B and projections π₁,π₂. π₁(pair(a,b))=a; π₂(pair(a,b))=b; pair(π₁(p),π₂(p))=p."
+    "mathematicalFormulation": "A×B has constructor pair:A→B→A×B and projections π₁,π₂. π₁(pair(a,b))=a; π₂(pair(a,b))=b; pair(π₁(p),π₂(p))=p.",
+    "synonyms": [
+      "Pair type"
+    ]
   },
   {
     "id": "urn:csabs:operation/ProductType-first",

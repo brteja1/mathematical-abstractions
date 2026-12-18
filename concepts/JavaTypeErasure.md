@@ -14,6 +14,8 @@ A type translation removing generic arguments, erasing type variables through th
 
 **Related concepts:** [Java wildcard capture with fresh bounded variables](JavaWildcardCapture.md), [Single-inheritance class table and dynamic dispatch](ClassTable.md)
 
+**Synonyms:** Java generic erasure model
+
 ## Backlinks
 
 - [Java bounded parameterized types and nominal subtyping](JavaParameterizedType.md) — `relatedConcept`
@@ -314,7 +316,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Named/parameterized/array/variable type core, plus an unbounded wildcard marker used only inside arguments; fuel-bounded erasure discards argument lists and follows the supplied leftmost variable bound.",
     "leanModelLimitations": "Nested-owner typing, reifiability and signature translation are not encoded; adequate fuel and terminating well-formed bound chains require justification. Fuel exhaustion does not establish invalidity. No JVM translation or erasure theorem witness.",
-    "mathematicalFormulation": "The selected owner-free syntax has named C, C<args>, array(T), variable(X) and unbounded wildcard. With positive fuel, erase(C)=C; erase(C<args>)=C; erase(array(T))=array(erase(T)); erase(X)=erase(leftmostBound(X)). Recursive steps consume fuel, fuel 0 returns none and an unbounded wildcard returns none."
+    "mathematicalFormulation": "The selected owner-free syntax has named C, C<args>, array(T), variable(X) and unbounded wildcard. With positive fuel, erase(C)=C; erase(C<args>)=C; erase(array(T))=array(erase(T)); erase(X)=erase(leftmostBound(X)). Recursive steps consume fuel, fuel 0 returns none and an unbounded wildcard returns none.",
+    "synonyms": [
+      "Java generic erasure model"
+    ]
   },
   {
     "id": "urn:csabs:operation/JavaTypeErasure-erase",

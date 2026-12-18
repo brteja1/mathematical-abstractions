@@ -16,6 +16,8 @@ A field with finitely many elements, also called a Galois field.
 
 **Related concepts:** [Group](Group.md), [Modular Integer](ModularInteger.md)
 
+**Synonyms:** Galois field
+
 ## Backlinks
 
 - [Advanced Encryption Standard (AES)](AES.md) — `requiresConcept`
@@ -710,7 +712,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Field A with an explicit Finite A witness, equality of elements, and unchanged exact operations. Catalog inverse/division restrict Mathlib total operations to nonzero inputs.",
     "leanModelLimitations": "No chosen size, polynomial basis or encoding. No proof witnesses for the new finite-field classification or Frobenius results.",
-    "mathematicalFormulation": "A finite field is a field F with finite carrier: 0≠1, commutative ring operations and inverses for nonzero elements, together with |F|<∞. No concrete residue encoding is selected by this model."
+    "mathematicalFormulation": "A finite field is a field F with finite carrier: 0≠1, commutative ring operations and inverses for nonzero elements, together with |F|<∞. No concrete residue encoding is selected by this model.",
+    "synonyms": [
+      "Galois field"
+    ]
   },
   {
     "id": "urn:csabs:operation/finite-field-addition",

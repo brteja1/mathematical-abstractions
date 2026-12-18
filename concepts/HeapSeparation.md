@@ -14,6 +14,8 @@ Predicates over finite heap fragments with exact empty/singleton assertions and 
 
 **Related concepts:** [Sequential object heap with reference identity](ObjectHeap.md), [Relational method contract with write effects](MethodContract.md), [Monoid](Monoid.md)
 
+**Synonyms:** Separating heap predicates
+
 ## Backlinks
 
 - [Byte-addressed memory with typed access obligations](ByteMemory.md) — `relatedConcept`
@@ -423,7 +425,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Extensional HeapStore(V) predicates; disjoint domains, relational graph of partial merge, exact emp/singleton and existential star splitting. Model equality of predicates by pointwise logical equivalence.",
     "leanModelLimitations": "Selected mathematical interface, with merge given relationally. No general frame rule, local operational semantics, fractional permissions, concurrent rule or automatically proved separation laws is registered.",
-    "mathematicalFormulation": "Heap assertions are P:Heap→Prop. emp(h) ⇔ dom(h)=∅; (a↦v)(h) ⇔ h is exactly the singleton map a↦v; (P∗Q)(h) ⇔ ∃h₁,h₂,dom(h₁)∩dom(h₂)=∅ ∧ h=h₁⊎h₂ ∧ P(h₁)∧Q(h₂). Even equal values at overlapping addresses forbid merge."
+    "mathematicalFormulation": "Heap assertions are P:Heap→Prop. emp(h) ⇔ dom(h)=∅; (a↦v)(h) ⇔ h is exactly the singleton map a↦v; (P∗Q)(h) ⇔ ∃h₁,h₂,dom(h₁)∩dom(h₂)=∅ ∧ h=h₁⊎h₂ ∧ P(h₁)∧Q(h₂). Even equal values at overlapping addresses forbid merge.",
+    "synonyms": [
+      "Separating heap predicates"
+    ]
   },
   {
     "id": "urn:csabs:operation/HeapSeparation-disjoint",

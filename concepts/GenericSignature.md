@@ -14,6 +14,8 @@ An ordered finite interface of distinctly named parameters, each carrying an arg
 
 **Related concepts:** [Kinded partial template metafunction](TemplateMetafunction.md), [Resolved generic argument binding with ordered defaults](GenericArgumentBinding.md), [Java bounded parameterized types and nominal subtyping](JavaParameterizedType.md), [VHDL generic interfaces and whole-formal association](VHDLGenericInterface.md)
 
+**Synonyms:** Kinded generic parameter interface
+
 ## Backlinks
 
 - [Resolved generic argument binding with ordered defaults](GenericArgumentBinding.md) — `requiresConcept`
@@ -300,7 +302,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite ordered name/kind pairs with distinct names; kindOf supplies canonical argument tags. kindCorrect uses pointwise Forall₂, including exact length.",
     "leanModelLimitations": "Language-specific kind compatibility, bounds, defaults and pack flattening are separate; no universal generic type system or theorem witness.",
-    "mathematicalFormulation": "A signature is a list [(n₁,k₁),…,(n_m,k_m)] of distinct parameter names together with kindOf:Arg→Kind. kindCorrect(args) ⇔ |args|=m ∧ ∀i,kindOf(args_i)=k_i. Parameter order is observable."
+    "mathematicalFormulation": "A signature is a list [(n₁,k₁),…,(n_m,k_m)] of distinct parameter names together with kindOf:Arg→Kind. kindCorrect(args) ⇔ |args|=m ∧ ∀i,kindOf(args_i)=k_i. Parameter order is observable.",
+    "synonyms": [
+      "Kinded generic parameter interface"
+    ]
   },
   {
     "id": "urn:csabs:operation/GenericSignature-arity",

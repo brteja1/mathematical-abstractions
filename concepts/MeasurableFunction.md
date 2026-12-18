@@ -14,6 +14,8 @@ A total function between measurable spaces whose inverse images of measurable ta
 
 **Specializes:** [Total function](Function.md)
 
+**Synonyms:** Measurable map
+
 ## Backlinks
 
 - [Random variable (measurable random element)](RandomVariable.md) — `requiresConcept`
@@ -221,7 +223,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Total function subtype satisfying Mathlib Measurable on specified source/target sigma-algebras.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For measurable spaces (A,Σ_A),(B,Σ_B), f:A→B is measurable iff ∀U∈Σ_B,f⁻¹(U)∈Σ_A. Equality is pointwise equality of underlying total functions."
+    "mathematicalFormulation": "For measurable spaces (A,Σ_A),(B,Σ_B), f:A→B is measurable iff ∀U∈Σ_B,f⁻¹(U)∈Σ_A. Equality is pointwise equality of underlying total functions.",
+    "synonyms": [
+      "Measurable map"
+    ]
   },
   {
     "id": "urn:csabs:operation/MeasurableFunction-preimage",

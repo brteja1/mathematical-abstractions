@@ -14,6 +14,8 @@ A staged constraint/bound interface for unknown generic argument types, separati
 
 **Related concepts:** [Contextual parametric declaration instantiation](ParametricInstantiation.md), [Normalized template constraints with atomic identity](TemplateConstraint.md)
 
+**Synonyms:** Java generic constraint inference
+
 ## Backlinks
 
 - [Java bounded parameterized types and nominal subtyping](JavaParameterizedType.md) — `relatedConcept`
@@ -349,7 +351,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Assignments to proper in-scope types, supplied interpreted constraints and an explicitly sound partial resolver; solutions is the all-obligations predicate.",
     "leanModelLimitations": "Actual JLS reduction, incorporation, applicability/target stages, capture/boxing/lambda rules and resolution algorithms are not implemented. Soundness is an explicit structure hypothesis, not proof about javac or arbitrary resolver code.",
-    "mathematicalFormulation": "For constraints C and assignment θ:Var→Ty, Solution(C,θ) ⇔ (∀v,proper(θ(v))∧inScope(θ(v)))∧∀c∈C,satisfies(θ,c). A supplied resolver must satisfy resolve(C)=some(θ)⇒Solution(C,θ). Completeness or a JLS Chapter 18 algorithm is not encoded."
+    "mathematicalFormulation": "For constraints C and assignment θ:Var→Ty, Solution(C,θ) ⇔ (∀v,proper(θ(v))∧inScope(θ(v)))∧∀c∈C,satisfies(θ,c). A supplied resolver must satisfy resolve(C)=some(θ)⇒Solution(C,θ). Completeness or a JLS Chapter 18 algorithm is not encoded.",
+    "synonyms": [
+      "Java generic constraint inference"
+    ]
   },
   {
     "id": "urn:csabs:operation/JavaTypeInference-solutions",

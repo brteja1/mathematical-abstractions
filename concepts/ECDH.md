@@ -14,6 +14,8 @@ Diffie–Hellman key agreement instantiated in the prime-order subgroup of the s
 
 **Specializes:** [Diffie–Hellman key exchange (prime-order cyclic-group core)](DiffieHellman.md)
 
+**Synonyms:** Elliptic-curve DH key agreement (full point)
+
 ## Mathematical formulation
 
 For the partial abstract point-group interface, sharedPoint(a,Q)=aQ. The carrier supplies a base-point interface but no peer-validation predicate, secret-range guard or key-derivation function.
@@ -257,7 +259,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "ECCInterface Point under AddCommGroup; sharedPoint uses natural scalar multiplication of a supplied peer point.",
     "leanModelLimitations": "No validation, prime-order or nonzero-scalar restrictions, full-point encoding, agreement witness, KDF or authentication. A supplied abstract group is not a verified curve implementation.",
-    "mathematicalFormulation": "For the partial abstract point-group interface, sharedPoint(a,Q)=aQ. The carrier supplies a base-point interface but no peer-validation predicate, secret-range guard or key-derivation function."
+    "mathematicalFormulation": "For the partial abstract point-group interface, sharedPoint(a,Q)=aQ. The carrier supplies a base-point interface but no peer-validation predicate, secret-range guard or key-derivation function.",
+    "synonyms": [
+      "Elliptic-curve DH key agreement (full point)"
+    ]
   },
   {
     "id": "urn:csabs:operation/ECDH-public",

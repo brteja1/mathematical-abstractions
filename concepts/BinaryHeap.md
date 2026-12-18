@@ -14,6 +14,8 @@ A finite level-order sequence with complete binary-tree shape and parent priorit
 
 **Related concepts:** [Finite ordered binary tree with node labels](BinaryTree.md)
 
+**Synonyms:** Binary min-heap
+
 ## Mathematical formulation
 
 A min-heap is a finite sequence xs with ∀i,0<i<|xs|⇒p(xs[⌊(i−1)/2⌋])≤p(xs[i]), where p:A→K and K is linearly ordered. Array indices impose complete binary shape; equal priorities are allowed.
@@ -380,7 +382,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "H_p(A)={xs∈Seq(A) | ∀0<i<|xs|, p(xs[⌊(i-1)/2⌋])≤p(xs[i])}. Fixed p:A→K into a linear order. Empty allowed, duplicate values/priorities allowed, ties unspecified. Equality retains level-order sequence. No capacity/overflow bound, stable tie order, or algorithm complexity promised.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A min-heap is a finite sequence xs with ∀i,0<i<|xs|⇒p(xs[⌊(i−1)/2⌋])≤p(xs[i]), where p:A→K and K is linearly ordered. Array indices impose complete binary shape; equal priorities are allowed."
+    "mathematicalFormulation": "A min-heap is a finite sequence xs with ∀i,0<i<|xs|⇒p(xs[⌊(i−1)/2⌋])≤p(xs[i]), where p:A→K and K is linearly ordered. Array indices impose complete binary shape; equal priorities are allowed.",
+    "synonyms": [
+      "Binary min-heap"
+    ]
   },
   {
     "id": "urn:csabs:operation/BinaryHeap-items",

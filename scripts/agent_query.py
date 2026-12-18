@@ -5,15 +5,13 @@ import json
 from collections import deque
 from markdown_graph import load_graph, SECTIONS, RELATIONS
 from retrieval_views import VIEWS, record_view
+from concept_names import resolve_concept
 
 
 def resolve(index, query):
     if query in index:
         return query
-    matches = [n['id'] for n in index.values() if n.get('shortForm') == query]
-    if len(matches) != 1:
-        raise ValueError('Unknown or ambiguous ID: ' + query)
-    return matches[0]
+    return resolve_concept([n for n in index.values() if n.get('type') == 'Concept'], query)['id']
 
 
 def traverse(index, seed, predicates, depth=1, limit=40, incoming=False):

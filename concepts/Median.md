@@ -16,6 +16,8 @@ The central value of the sorted finite real sample, using the arithmetic midpoin
 
 **Related concepts:** [Arithmetic mean of a finite real sample](ArithmeticMean.md), [Empirical mode set (all observed frequency maximizers)](Mode.md)
 
+**Synonyms:** sample median; 50th percentile (selected sample convention); midpoint median; Midpoint sample median
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `relatedConcept`
@@ -322,7 +324,8 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "synonyms": [
       "sample median",
       "50th percentile (selected sample convention)",
-      "midpoint median"
+      "midpoint median",
+      "Midpoint sample median"
     ],
     "category": [
       "urn:csabs:category/descriptive-statistics"

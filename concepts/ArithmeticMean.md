@@ -16,6 +16,8 @@ The exact unweighted arithmetic mean of a nonempty finite multiset of real obser
 
 **Related concepts:** [Numeric sample median (midpoint convention)](Median.md), [Empirical mode set (all observed frequency maximizers)](Mode.md), [Finitely supported probability distribution](FiniteDistribution.md)
 
+**Synonyms:** mean; average; unweighted sample mean; Sample average
+
 ## Backlinks
 
 - [Finitely supported probability distribution](FiniteDistribution.md) — `relatedConcept`
@@ -279,7 +281,8 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "synonyms": [
       "mean",
       "average",
-      "unweighted sample mean"
+      "unweighted sample mean",
+      "Sample average"
     ],
     "category": [
       "urn:csabs:category/descriptive-statistics"

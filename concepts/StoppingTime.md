@@ -12,6 +12,8 @@ A random time τ:Ω→ℕ∪{∞} relative to a filtration, for which whether st
 
 **Prerequisites:** [Filtration (increasing sub-sigma-algebras)](Filtration.md)
 
+**Synonyms:** Extended-natural stopping time; Discrete stopping rule
+
 ## Mathematical formulation
 
 τ:Ω→ℕ∪{∞}; {τ≤n}∈𝓕ₙ for every n∈ℕ. For each finite n, the decision event {ω:τ(ω)≤n} is 𝓕ₙ-measurable. Discrete nonnegative integer times with an explicit infinity value. No almost-sure finiteness, boundedness or finite expectation assumption. Equality is pointwise in all supplied arguments; almost-sure equality and equality in distribution are distinct.

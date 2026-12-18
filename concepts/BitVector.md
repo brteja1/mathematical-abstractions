@@ -12,6 +12,8 @@ A sequence of exactly w bits, with bitwise operations and optional signed or uns
 
 **Related concepts:** [Fixed-width unsigned integer](FixedWidthUnsignedInteger.md), [Fixed-width signed integer](FixedWidthSignedInteger.md)
 
+**Synonyms:** Bit string of fixed width
+
 ## Backlinks
 
 - [Keyed block cipher](BlockCipher.md) — `requiresConcept`
@@ -279,7 +281,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean BitVec width; exactly width bits; zero width allowed.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "BV(w)={0,1}^{Fin(w)}, identified with {0,…,2^w−1}. Modular arithmetic reduces modulo 2^w; w=0 is allowed and has one bit-vector value."
+    "mathematicalFormulation": "BV(w)={0,1}^{Fin(w)}, identified with {0,…,2^w−1}. Modular arithmetic reduces modulo 2^w; w=0 is allowed and has one bit-vector value.",
+    "synonyms": [
+      "Bit string of fixed width"
+    ]
   },
   {
     "id": "urn:csabs:operation/bitvector-and",

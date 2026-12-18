@@ -12,6 +12,8 @@ A total natural-indexed family of values with pointwise observations and product
 
 **Prerequisites:** [Total function](Function.md), [Natural Number](NaturalNumber.md), [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Infinite sequence
+
 ## Mathematical formulation
 
 Stream(A)=ℕ→A; head(s)=s(0), tail(s)(n)=s(n+1), map(f,s)(n)=f(s(n)). Equality is pointwise across all n; streams are infinite, with no end marker.
@@ -373,7 +375,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Stream(A)=ℕ→A. Infinite streams only; there is no end marker. Equality is pointwise at all natural indices. No effects, time-of-arrival, fairness or termination of arbitrary filters is assumed. Stream(∅) is empty.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "Stream(A)=ℕ→A; head(s)=s(0), tail(s)(n)=s(n+1), map(f,s)(n)=f(s(n)). Equality is pointwise across all n; streams are infinite, with no end marker."
+    "mathematicalFormulation": "Stream(A)=ℕ→A; head(s)=s(0), tail(s)(n)=s(n+1), map(f,s)(n)=f(s(n)). Equality is pointwise across all n; streams are infinite, with no end marker.",
+    "synonyms": [
+      "Infinite sequence"
+    ]
   },
   {
     "id": "urn:csabs:operation/Stream-cons",

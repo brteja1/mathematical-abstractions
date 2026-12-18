@@ -14,6 +14,8 @@ An exactly normalized nonnegative mass function with finite support on a value c
 
 **Related concepts:** [Arithmetic mean of a finite real sample](ArithmeticMean.md), [Empirical mode set (all observed frequency maximizers)](Mode.md)
 
+**Synonyms:** Discrete probability law with finite support
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `relatedConcept`
@@ -344,7 +346,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A→₀NNReal plus an exact normalization proof. NNReal is the nonnegative real carrier, not the field parameter of SparseVector. Dist_fin(A)={p:A→ℝ≥0 | supp(p) finite, Σa p(a)=1}. Ambient A may be infinite. No distribution exists on empty A. Exact real probabilities; no random generator, floating-point error or independent sampling assumption. Equality is pointwise mass equality.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A finite law on A is p:A→ℝ≥0 with finite support and Σ_{a∈supp(p)}p(a)=1. The ambient A need not be finite, but normalization excludes empty support."
+    "mathematicalFormulation": "A finite law on A is p:A→ℝ≥0 with finite support and Σ_{a∈supp(p)}p(a)=1. The ambient A need not be finite, but normalization excludes empty support.",
+    "synonyms": [
+      "Discrete probability law with finite support"
+    ]
   },
   {
     "id": "urn:csabs:operation/FiniteDistribution-mass",

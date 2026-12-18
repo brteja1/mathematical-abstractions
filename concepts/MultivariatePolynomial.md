@@ -16,6 +16,8 @@ A finitely supported coefficient map on finitely supported natural multi-indices
 
 **Related concepts:** [Formal univariate polynomial over a commutative ring](Polynomial.md), [Multinomial coefficient of a labelled count vector](MultinomialCoefficient.md)
 
+**Synonyms:** Multivariable formal polynomial; Polynomial ring in a variable family; Multinomial (polynomial usage)
+
 ## Backlinks
 
 - [Multinomial coefficient of a labelled count vector](MultinomialCoefficient.md) — `relatedConcept`

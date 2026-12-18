@@ -16,6 +16,8 @@ A topological manifold equipped with a maximal atlas whose overlapping coordinat
 
 **Related concepts:** [Tensor of specified valence on a finite-dimensional vector space](Tensor.md)
 
+**Synonyms:** Infinitely differentiable manifold without boundary
+
 ## Backlinks
 
 - [Topological manifold (fixed dimension, without boundary)](Manifold.md) — `relatedConcept`
@@ -240,7 +242,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Boundaryless Euclidean charts with Mathlib IsManifold at smooth (not analytic) regularity, plus Hausdorff/second countability.",
     "leanModelLimitations": "Atlas smooth compatibility is formalized; the maximal compatible atlas is not explicitly constructed by the wrapper.",
-    "mathematicalFormulation": "A smooth n-manifold is the selected topological n-manifold with covering charts whose overlap maps φ_j∘φ_i⁻¹ are C^∞ on their domains. The wrapper records compatibility of a supplied atlas; it does not construct its maximal extension."
+    "mathematicalFormulation": "A smooth n-manifold is the selected topological n-manifold with covering charts whose overlap maps φ_j∘φ_i⁻¹ are C^∞ on their domains. The wrapper records compatibility of a supplied atlas; it does not construct its maximal extension.",
+    "synonyms": [
+      "Infinitely differentiable manifold without boundary"
+    ]
   },
   {
     "id": "urn:csabs:operation/SmoothManifold-smooth-transition",

@@ -12,6 +12,8 @@ An integer value with no fixed mathematical width; implementations may exhaust r
 
 **Prerequisites:** [Mathematical integers](Integer.md)
 
+**Synonyms:** Big integer; Bignum
+
 ## Backlinks
 
 - [Exact rational number](RationalNumber.md) — `requiresConcept`
@@ -207,7 +209,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lean Int for exact unbounded values; runtime resource failures are outside this value model.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The mathematical value carrier is ℤ, with exact unbounded +,−,×. Finite-memory exhaustion and implementation resource limits are outside this interpretation."
+    "mathematicalFormulation": "The mathematical value carrier is ℤ, with exact unbounded +,−,×. Finite-memory exhaustion and implementation resource limits are outside this interpretation.",
+    "synonyms": [
+      "Big integer",
+      "Bignum"
+    ]
   },
   {
     "id": "urn:csabs:operation/ArbitraryPrecisionInteger-add",

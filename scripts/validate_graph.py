@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 from datetime import date
+from concept_names import normalize_name
 
 LINK_TYPES = {
     'category': {'Category'}, 'kind': {'ConceptKind'},
@@ -55,6 +56,11 @@ def validate(doc, *, read_text=None):
                     errors.append(f'{ident}: wrong target type for {key}: {ref}')
         fields=[]
         if kind=='Concept':
+            synonyms = n.get('synonyms')
+            if not isinstance(synonyms, list) or not synonyms or any(not isinstance(s, str) or s != s.strip() or not normalize_name(s) for s in synonyms):
+                errors.append(f'{ident}: synonyms must be a nonempty array of nonblank trimmed names')
+            elif len({normalize_name(s) for s in synonyms}) != len(synonyms):
+                errors.append(f'{ident}: duplicate normalized synonyms')
             fields=['shortForm','fullName','category','kind','definition','notation','axiomBasis','basisKind','basisScope','coverageStatus']
             name=n.get('shortForm')
             if isinstance(name,str):

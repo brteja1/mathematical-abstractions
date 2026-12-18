@@ -16,6 +16,8 @@ The complete lattice of order-convex subsets of the mathematical integers, inclu
 
 **Related concepts:** [Nonempty bounded closed interval](ClosedInterval.md), [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md), [Monotone dataflow framework (forward join profile)](MonotoneDataflow.md)
 
+**Synonyms:** Integer interval lattice with bottom
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `relatedConcept`

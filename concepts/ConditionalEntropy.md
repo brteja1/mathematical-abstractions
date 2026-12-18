@@ -12,6 +12,8 @@ Average entropy of conditional laws under a joint distribution.
 
 **Prerequisites:** [Shannon entropy (finite discrete profile)](ShannonEntropy.md), [Conditional probability given a positive-probability event](ConditionalProbability.md)
 
+**Synonyms:** Conditional Shannon entropy
+
 ## Backlinks
 
 - [Mutual information (finite discrete profile)](MutualInformation.md) — `requiresConcept`
@@ -278,7 +280,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Finite normalized joint Law; conditional entropy is a joint-mass weighted log ratio using the Y marginal. Null joint masses vanish.",
     "leanModelLimitations": "Conditional laws and chain-rule correspondence unproved. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For a finite joint law p on A×B and p_B(b)=Σ_a p(a,b), H(A|B)=−Σ_{a,b}p(a,b)log₂(p(a,b)/p_B(b)). Terms of zero joint mass contribute 0, including zero marginal cases."
+    "mathematicalFormulation": "For a finite joint law p on A×B and p_B(b)=Σ_a p(a,b), H(A|B)=−Σ_{a,b}p(a,b)log₂(p(a,b)/p_B(b)). Terms of zero joint mass contribute 0, including zero marginal cases.",
+    "synonyms": [
+      "Conditional Shannon entropy"
+    ]
   },
   {
     "id": "urn:csabs:operation/ConditionalEntropy-conditional-entropy",

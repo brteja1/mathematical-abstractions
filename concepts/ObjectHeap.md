@@ -16,6 +16,8 @@ A finite allocated heap whose cells contain class tags and finite field maps; re
 
 **Related concepts:** [Single-inheritance class table and dynamic dispatch](ClassTable.md), [Exclusive finite-heap separation predicates](HeapSeparation.md)
 
+**Synonyms:** Reference-identity object store
+
 ## Backlinks
 
 - [Single-inheritance class table and dynamic dispatch](ClassTable.md) — `relatedConcept`
@@ -405,7 +407,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "HeapStore instantiated with class tags and finite qualified-field maps; primitive/reference sum, null Option, partial field access/update, identity and allocated aliasing are explicit.",
     "leanModelLimitations": "Inherited raw heap operations remain available. No typing, encapsulation, lifetime, GC, concurrency or implementation refinement is established.",
-    "mathematicalFormulation": "Let Ref=1+ℕ_{>0}, Value=Primitive+Ref and Object=Class×FiniteMap(Field,Value). A heap is a finite partial map ℕ_{>0}⇀Object. References alias when they denote the same allocated address; null and missing fields/objects make the corresponding accesses undefined."
+    "mathematicalFormulation": "Let Ref=1+ℕ_{>0}, Value=Primitive+Ref and Object=Class×FiniteMap(Field,Value). A heap is a finite partial map ℕ_{>0}⇀Object. References alias when they denote the same allocated address; null and missing fields/objects make the corresponding accesses undefined.",
+    "synonyms": [
+      "Reference-identity object store"
+    ]
   },
   {
     "id": "urn:csabs:operation/ObjectHeap-class-of",

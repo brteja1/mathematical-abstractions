@@ -14,6 +14,8 @@ Selection from matching class-template partial specializations using deduction, 
 
 **Related concepts:** [Kinded partial template metafunction](TemplateMetafunction.md), [Normalized template constraints with atomic identity](TemplateConstraint.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md)
 
+**Synonyms:** Partial class-template specialization resolution
+
 ## Backlinks
 
 - [Normalized template constraints with atomic identity](TemplateConstraint.md) — `relatedConcept`
@@ -348,7 +350,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite matching set, explicit irreflexive/transitive more-specialized relation, winner predicate and Primary/Chosen/Ambiguous selection.",
     "leanModelLimitations": "Deduction, associated constraints, standard C++ partial ordering and visibility are supplied adapters, not inferred from match-set inclusion. No general compiler or chosen-body correctness theorem is registered.",
-    "mathematicalFormulation": "For arguments a, matching specializations form finite M(a); moreSpecialized is irreflexive and transitive. winner(a,s) ⇔ s∈M(a)∧∀t∈M(a)∖{s},s≺t. Selection gives primary when M(a)=∅, the winner if one exists, and ambiguous otherwise."
+    "mathematicalFormulation": "For arguments a, matching specializations form finite M(a); moreSpecialized is irreflexive and transitive. winner(a,s) ⇔ s∈M(a)∧∀t∈M(a)∖{s},s≺t. Selection gives primary when M(a)=∅, the winner if one exists, and ambiguous otherwise.",
+    "synonyms": [
+      "Partial class-template specialization resolution"
+    ]
   },
   {
     "id": "urn:csabs:operation/TemplateSpecialization-matches",

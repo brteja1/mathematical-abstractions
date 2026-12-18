@@ -14,6 +14,8 @@ Orthogonal complement under the ordinary bilinear dot product.
 
 **Related concepts:** [Parity-check matrix of a linear block code (row convention)](ParityCheckMatrix.md)
 
+**Synonyms:** Orthogonal complement code over a finite field
+
 ## Backlinks
 
 - [Parity-check matrix of a linear block code (row convention)](ParityCheckMatrix.md) — `relatedConcept`
@@ -239,7 +241,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Submodule constructed by the ordinary bilinear dot-product orthogonality predicate. The compiled bridge to Mathlib orthogonal complements proves dimension and double-dual claims over any finite field, including characteristic two.",
     "leanModelLimitations": "No Hermitian dual or decoding algorithm. Apply to the submodule of a positive-length LinearCode.",
-    "mathematicalFormulation": "For finite-field linear C≤F^n, C^⊥={v∈F^n | ∀x∈C,Σ_i v_i x_i=0}. Orthogonality uses the bilinear dot product, without complex conjugation."
+    "mathematicalFormulation": "For finite-field linear C≤F^n, C^⊥={v∈F^n | ∀x∈C,Σ_i v_i x_i=0}. Orthogonality uses the bilinear dot product, without complex conjugation.",
+    "synonyms": [
+      "Orthogonal complement code over a finite field"
+    ]
   },
   {
     "id": "urn:csabs:operation/DualCode-dual",

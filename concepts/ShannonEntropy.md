@@ -14,6 +14,8 @@ Expected self-information of a finite distribution.
 
 **Related concepts:** [Relative entropy (finite Kullback–Leibler divergence)](RelativeEntropy.md)
 
+**Synonyms:** Discrete information entropy
+
 ## Backlinks
 
 - [Conditional entropy (finite discrete profile)](ConditionalEntropy.md) — `requiresConcept`
@@ -230,7 +232,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Exact normalized real Law on a finite alphabet; entropy is the negative sum of mass times log base 2.",
     "leanModelLimitations": "No entropy inequalities or source coding theorem witness. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For a finite normalized law p:A→ℝ≥0, H(p)=−Σ_a p(a)log₂p(a), using 0·log₂0=0. Values are exact reals and the unit is bits."
+    "mathematicalFormulation": "For a finite normalized law p:A→ℝ≥0, H(p)=−Σ_a p(a)log₂p(a), using 0·log₂0=0. Values are exact reals and the unit is bits.",
+    "synonyms": [
+      "Discrete information entropy"
+    ]
   },
   {
     "id": "urn:csabs:operation/ShannonEntropy-entropy",

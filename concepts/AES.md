@@ -14,6 +14,8 @@ The three standardized Rijndael permutations with 128-bit blocks and 128-, 192- 
 
 **Specializes:** [Keyed block cipher](BlockCipher.md)
 
+**Synonyms:** Rijndael with 128-bit blocks
+
 ## Backlinks
 
 - [AES-GCM (96-bit nonce, 128-bit tag profile)](AESGCM.md) — `requiresConcept`
@@ -238,7 +240,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Supported key width 128/192/256 and a parameterized permutation on 128-bit blocks.",
     "leanModelLimitations": "No FIPS round computation, key expansion, field representation or correspondence proof; the supplied permutation is not asserted to be AES.",
-    "mathematicalFormulation": "The partial interface is Σ_{k∈ℕ, k∈{128,192,256}} BlockCipher({0,1}^k,128). It selects AES-shaped key/block carriers and a permutation family, without encoding AES round transformations or key expansion."
+    "mathematicalFormulation": "The partial interface is Σ_{k∈ℕ, k∈{128,192,256}} BlockCipher({0,1}^k,128). It selects AES-shaped key/block carriers and a permutation family, without encoding AES round transformations or key expansion.",
+    "synonyms": [
+      "Rijndael with 128-bit blocks"
+    ]
   },
   {
     "id": "urn:csabs:operation/AES-encrypt",

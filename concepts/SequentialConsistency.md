@@ -12,6 +12,8 @@ A completed well-formed concurrent history is sequentially consistent when a leg
 
 **Prerequisites:** [Binary relation](Relation.md)
 
+**Synonyms:** Sequentially consistent execution order
+
 ## Backlinks
 
 - [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md) — `relatedConcept`
@@ -188,7 +190,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Completed well-formed history admitting a legal sequential witness with equivalent process projections.",
     "leanModelLimitations": "Process projection and legality predicates are abstract client parameters, not an event-level history construction.",
-    "mathematicalFormulation": "For an instantiated history model, SC(h) ⇔ wellFormed(h)∧completed(h)∧∃s,legal(s)∧equivalent(h,s)∧processOrderPreserved(h,s). Legality, projection equality and process order are supplied predicates."
+    "mathematicalFormulation": "For an instantiated history model, SC(h) ⇔ wellFormed(h)∧completed(h)∧∃s,legal(s)∧equivalent(h,s)∧processOrderPreserved(h,s). Legality, projection equality and process order are supplied predicates.",
+    "synonyms": [
+      "Sequentially consistent execution order"
+    ]
   },
   {
     "id": "urn:csabs:operation/SequentialConsistency-basis-isSequentiallyConsistent",

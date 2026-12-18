@@ -14,6 +14,8 @@ The type of total functions from A to B, with application and abstraction and ex
 
 **Specializes:** [Dependent function (Pi type)](DependentFunction.md)
 
+**Synonyms:** Arrow type
+
 ## Backlinks
 
 - [Dependent function (Pi type)](DependentFunction.md) — `requiresConcept`
@@ -241,7 +243,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Total pure A -> B; no bottom, effects or divergence; extensional comparison uses funext.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A→B is the carrier of total functions. Application is ev(f,a)=f(a); λ-abstraction satisfies (λa.t)(x)=t[x/a] and (λa.f(a))=f, with extensional equality."
+    "mathematicalFormulation": "A→B is the carrier of total functions. Application is ev(f,a)=f(a); λ-abstraction satisfies (λa.t)(x)=t[x/a] and (λa.f(a))=f, with extensional equality.",
+    "synonyms": [
+      "Arrow type"
+    ]
   },
   {
     "id": "urn:csabs:operation/function-abstraction",

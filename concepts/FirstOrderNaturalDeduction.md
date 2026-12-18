@@ -12,6 +12,8 @@ Classical natural deduction on first-order formulas with equality, adding quanti
 
 **Prerequisites:** [First-order formula syntax with named variables](FirstOrderFormula.md), [Predicate Logic](PredicateLogic.md), [Classical propositional natural deduction](PropositionalNaturalDeduction.md)
 
+**Synonyms:** Classical predicate natural deduction with equality
+
 ## Backlinks
 
 - [Predicate Logic](PredicateLogic.md) — `relatedConcept`
@@ -351,7 +353,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Inductive named-variable derivability on set contexts, with all explicit propositional rules, universal introduction guarded by context freshness, elimination guarded by freeFor, and equality reflexivity/substitution. Existentials and other connectives are macros. Restrict symbol families to the countable signature for the catalog metatheorems.",
     "leanModelLimitations": "Compiled carrier and selected interface only. No new graph law or metatheorem is registered as a proof witness. In particular substitution-support, semantic correspondence, soundness, completeness, compactness and normal-form existence are editorial claims here; grammar/rule declarations do not prove them.",
-    "mathematicalFormulation": "Γ⊢φ extends classical propositional derivability with equality reflexivity, guarded equality substitution, ∀ introduction and elimination. [Γ⊢φ ∧ x∉FV(Γ)]⇒Γ⊢∀x.φ; [Γ⊢∀x.φ ∧ FreeFor(t,x,φ)]⇒Γ⊢φ[t/x]. The full inductive rule set and equality guards are displayed in the Lean formulation."
+    "mathematicalFormulation": "Γ⊢φ extends classical propositional derivability with equality reflexivity, guarded equality substitution, ∀ introduction and elimination. [Γ⊢φ ∧ x∉FV(Γ)]⇒Γ⊢∀x.φ; [Γ⊢∀x.φ ∧ FreeFor(t,x,φ)]⇒Γ⊢φ[t/x]. The full inductive rule set and equality guards are displayed in the Lean formulation.",
+    "synonyms": [
+      "Classical predicate natural deduction with equality"
+    ]
   },
   {
     "id": "urn:csabs:operation/FirstOrderNaturalDeduction-derivable",

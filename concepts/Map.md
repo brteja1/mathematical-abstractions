@@ -16,6 +16,8 @@ A finite partial function associating each present key with exactly one value; a
 
 **Related concepts:** [Named relational schema with attribute domains](RelationalSchema.md)
 
+**Synonyms:** Finite partial map; Associative array; Dictionary
+
 ## Backlinks
 
 - [Candidate key relative to functional dependencies](CandidateKey.md) — `relatedConcept`
@@ -553,7 +555,12 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Lookup K -> Option V plus proof that the defined-key set is finite; record proof fields are propositionally irrelevant.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Map(K,V)={f:K→Option(V) | {k | f(k)≠none} is finite}. lookup(f,k)=f(k); setting k to v replaces f(k) with some(v); erasing k replaces it with none. Equality is extensional on lookup. Utility profile: Right-biased override: lookup(m▷n,k)=lookup(n,k) when present, otherwise lookup(m,k). Finite domain is the domain union; a missing value in n does not delete m.; All keys where Option-valued lookups differ, including addition, deletion and replacement; value identity equality and absent/present distinction are explicit."
+    "mathematicalFormulation": "Map(K,V)={f:K→Option(V) | {k | f(k)≠none} is finite}. lookup(f,k)=f(k); setting k to v replaces f(k) with some(v); erasing k replaces it with none. Equality is extensional on lookup. Utility profile: Right-biased override: lookup(m▷n,k)=lookup(n,k) when present, otherwise lookup(m,k). Finite domain is the domain union; a missing value in n does not delete m.; All keys where Option-valued lookups differ, including addition, deletion and replacement; value identity equality and absent/present distinction are explicit.",
+    "synonyms": [
+      "Finite partial map",
+      "Associative array",
+      "Dictionary"
+    ]
   },
   {
     "id": "urn:csabs:operation/Map-lookup",

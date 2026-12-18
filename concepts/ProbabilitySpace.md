@@ -14,6 +14,8 @@ A measure space whose entire sample space has measure one; measurable subsets ar
 
 **Specializes:** [Measure space (nonnegative countably additive measure)](MeasureSpace.md)
 
+**Synonyms:** Normalized measure space
+
 ## Backlinks
 
 - [Bayesian network (finite discrete variables)](BayesianNetwork.md) — `requiresConcept`
@@ -239,7 +241,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib ProbabilityMeasure, carrying a measure and normalization proof on the supplied measurable carrier.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a measurable Ω, a probability measure P satisfies P(Ω)=1 and the measure axioms. The Lean binding is the probability-measure carrier on the supplied measurable space; normalization excludes an empty Ω."
+    "mathematicalFormulation": "For a measurable Ω, a probability measure P satisfies P(Ω)=1 and the measure axioms. The Lean binding is the probability-measure carrier on the supplied measurable space; normalization excludes an empty Ω.",
+    "synonyms": [
+      "Normalized measure space"
+    ]
   },
   {
     "id": "urn:csabs:operation/ProbabilitySpace-probability",

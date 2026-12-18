@@ -14,6 +14,8 @@ A staged candidate-set model for dependent unqualified function calls, keeping o
 
 **Related concepts:** [Single-inheritance class table and dynamic dispatch](ClassTable.md), [Kinded partial template metafunction](TemplateMetafunction.md), [Ordered substitution with immediate-context failure](TemplateSubstitution.md)
 
+**Synonyms:** Two-phase dependent-call lookup
+
 ## Mathematical formulation
 
 For prevalidated finite candidate sets O\_def,ADL\_def,ADL\_inst, candidates=O\_def∪ADL\_def∪ADL\_inst if argument-dependent lookup is enabled, otherwise candidates=O\_def. The model combines already resolved candidates; it does not implement the language lookup frontend.
@@ -291,7 +293,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite ordinary-definition, ADL-definition and ADL-instantiation candidate sets with an explicit ADL-enable guard; candidates uses the guarded union.",
     "leanModelLimitations": "Classification of dependent names, admissible ADL sets/guard and visibility are supplied frontend facts. Qualified/member lookup, modules, cross-TU consistency and overload ranking are excluded; no complete name resolver is claimed.",
-    "mathematicalFormulation": "For prevalidated finite candidate sets O_def,ADL_def,ADL_inst, candidates=O_def∪ADL_def∪ADL_inst if argument-dependent lookup is enabled, otherwise candidates=O_def. The model combines already resolved candidates; it does not implement the language lookup frontend."
+    "mathematicalFormulation": "For prevalidated finite candidate sets O_def,ADL_def,ADL_inst, candidates=O_def∪ADL_def∪ADL_inst if argument-dependent lookup is enabled, otherwise candidates=O_def. The model combines already resolved candidates; it does not implement the language lookup frontend.",
+    "synonyms": [
+      "Two-phase dependent-call lookup"
+    ]
   },
   {
     "id": "urn:csabs:operation/DependentNameLookup-bind-nondependent",

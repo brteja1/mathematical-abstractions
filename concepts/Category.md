@@ -12,6 +12,8 @@ Objects have a hom-set for each ordered pair, an identity at each object, and as
 
 **Related concepts:** [Total function](Function.md), [Monoid](Monoid.md)
 
+**Synonyms:** Ordinary category; Category with typed arrows
+
 ## Backlinks
 
 - [Covariant functor](Functor.md) — `requiresConcept`

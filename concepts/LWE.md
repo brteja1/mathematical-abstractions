@@ -14,6 +14,8 @@ A family of noisy modular linear sample distributions, with search and decision 
 
 **Related concepts:** [q-ary kernel lattice](QaryLattice.md), [Closest vector problem (Euclidean search relation)](CVP.md), [Short integer solution problem (Euclidean norm profile)](SIS.md)
 
+**Synonyms:** Learning-with-errors distribution
+
 ## Mathematical formulation
 
 For n>0,q≥2, secret s and input a in (ℤ/qℤ)^n, and error e∈ℤ/qℤ, encode(s,a,e)=Σ\_i a\_i s\_i+e. The interface stores a normalized finite error law; uniform independent sampling and the fixed-secret experiment remain separate.
@@ -318,7 +320,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Positive dimension, modulus q>=2, normalized FiniteDistribution on ZMod q; encode computes the exact modular dot product plus supplied error.",
     "leanModelLimitations": "Uniform input sampling, independent errors, one reused secret, joint sample distributions, search/decision experiments and probability/security witnesses are not constructed.",
-    "mathematicalFormulation": "For n>0,q≥2, secret s and input a in (ℤ/qℤ)^n, and error e∈ℤ/qℤ, encode(s,a,e)=Σ_i a_i s_i+e. The interface stores a normalized finite error law; uniform independent sampling and the fixed-secret experiment remain separate."
+    "mathematicalFormulation": "For n>0,q≥2, secret s and input a in (ℤ/qℤ)^n, and error e∈ℤ/qℤ, encode(s,a,e)=Σ_i a_i s_i+e. The interface stores a normalized finite error law; uniform independent sampling and the fixed-secret experiment remain separate.",
+    "synonyms": [
+      "Learning-with-errors distribution"
+    ]
   },
   {
     "id": "urn:csabs:operation/LWE-sample-law",

@@ -16,6 +16,8 @@ A finite tuple of exact integer expressions over separately bound dimensions and
 
 **Related concepts:** [Finite rectangular matrix over a field](Matrix.md), [Memory dependence and legal loop rescheduling](LoopDependence.md), [Modular Integer](ModularInteger.md)
 
+**Synonyms:** Quasi-affine integer index transformation
+
 ## Backlinks
 
 - [Target-indexed storage and ABI layout](DataLayout.md) — `relatedConcept`
@@ -277,7 +279,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.IntegerAffineMap",
     "formulationScope": "partial",
     "leanModelMapping": "Finite tuple of positive-divisor expression syntax over Fin(dimensions+symbols); function interpretation needs an evaluator.",
-    "leanModelLimitations": "Lean encodes syntax and divisor positivity only; evaluation/composition, symbol validity, Presburger solving and index-to-machine arithmetic correspondence are not implemented."
+    "leanModelLimitations": "Lean encodes syntax and divisor positivity only; evaluation/composition, symbol validity, Presburger solving and index-to-machine arithmetic correspondence are not implemented.",
+    "synonyms": [
+      "Quasi-affine integer index transformation"
+    ]
   },
   {
     "id": "urn:csabs:operation/IntegerAffineMap-evaluate",

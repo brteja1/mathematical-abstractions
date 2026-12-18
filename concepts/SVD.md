@@ -16,6 +16,8 @@ An exact real/complex matrix factorization A=UΣVᴴ with full unitary factors a
 
 **Related concepts:** [Full QR decomposition (real or complex, rectangular)](QRDecomposition.md), [Eigendecomposition by a complete eigenbasis (diagonalization)](EigenDecomposition.md)
 
+**Synonyms:** Full singular value factorization
+
 ## Backlinks
 
 - [Eigendecomposition by a complete eigenbasis (diagonalization)](EigenDecomposition.md) — `relatedConcept`
@@ -322,7 +324,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.SVD",
     "formulationScope": "model",
     "leanModelMapping": "RCLike scalar F, full left and right unitary matrices, Fin(min m n)-indexed real singular values with nonnegativity/order proofs, rectangularSingularDiagonal and exact reconstruction. Adjoint is Matrix.conjTranspose, never plain transpose in the complex case.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Full singular value factorization"
+    ]
   },
   {
     "id": "urn:csabs:operation/SVD-factors",

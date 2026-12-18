@@ -16,6 +16,8 @@ A node d dominates a reachable node n when every finite entry-to-n path contains
 
 **Related concepts:** [Typed static single assignment with scoped uses](SSAForm.md), [Control-flow graph (single entry, single exit)](ControlFlowGraph.md)
 
+**Synonyms:** Control-flow dominance relation
+
 ## Backlinks
 
 - [Analysis validity across IR mutation](AnalysisPreservation.md) — `relatedConcept`
@@ -253,7 +255,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.Dominance",
     "formulationScope": "partial",
     "leanModelMapping": "Relation on vertices using a supplied finite-path oracle; endpoints included and existence required.",
-    "leanModelLimitations": "Path oracle adequacy to the CFG is a client obligation; no dominator algorithm, instruction-order model, postdominance or hierarchical-region implementation."
+    "leanModelLimitations": "Path oracle adequacy to the CFG is a client obligation; no dominator algorithm, instruction-order model, postdominance or hierarchical-region implementation.",
+    "synonyms": [
+      "Control-flow dominance relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/Dominance-dominates",

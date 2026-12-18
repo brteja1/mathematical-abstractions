@@ -14,6 +14,8 @@ A 128-bit IEEE binary interchange format with 113 binary significand digits for 
 
 **Specializes:** [Floating-point type](FloatingPointType.md)
 
+**Synonyms:** Quadruple-precision binary floating point
+
 ## Mathematical formulation
 
 The partial format instance has (width,radix,precision,e\_min,e\_max)=(128,2,113,−16382,16383), with subnormals enabled. Finite nonzero magnitudes are m·2^{e−112}, 0<m<2^{113}, −16382≤e≤16383, and m≥2^{112} unless e=−16382. This instantiates the unconstrained FloatingPointType interface, without an arithmetic-correctness claim.
@@ -289,7 +291,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "FloatingPointType instance: 128 bits, radix 2, precision 113, exponents [-16382,16383], gradual underflow enabled.",
     "leanModelLimitations": "No correctly-rounded arithmetic or exception/NaN payload specification has been proved; run and round are unconstrained client parameters. Not a complete IEEE model.",
-    "mathematicalFormulation": "The partial format instance has (width,radix,precision,e_min,e_max)=(128,2,113,−16382,16383), with subnormals enabled. Finite nonzero magnitudes are m·2^{e−112}, 0<m<2^{113}, −16382≤e≤16383, and m≥2^{112} unless e=−16382. This instantiates the unconstrained FloatingPointType interface, without an arithmetic-correctness claim."
+    "mathematicalFormulation": "The partial format instance has (width,radix,precision,e_min,e_max)=(128,2,113,−16382,16383), with subnormals enabled. Finite nonzero magnitudes are m·2^{e−112}, 0<m<2^{113}, −16382≤e≤16383, and m≥2^{112} unless e=−16382. This instantiates the unconstrained FloatingPointType interface, without an arithmetic-correctness claim.",
+    "synonyms": [
+      "Quadruple-precision binary floating point"
+    ]
   },
   {
     "id": "urn:csabs:operation/Binary128-add",

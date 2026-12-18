@@ -12,6 +12,8 @@ Nonnegative reconstruction cost, without metric axioms.
 
 **Prerequisites:** [Finitely supported probability distribution](FiniteDistribution.md)
 
+**Synonyms:** Single-letter distortion cost
+
 ## Backlinks
 
 - [Rate–distortion function (finite iid source, average cost)](RateDistortion.md) — `requiresConcept`
@@ -223,7 +225,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Exact real cost A→B→Real with nonnegativity, instantiated on finite nonempty alphabets.",
     "leanModelLimitations": "Normalized block averaging and expectation operation omitted. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "A single-letter distortion is d:A×B→ℝ with ∀a,b,d(a,b)≥0. No symmetry or triangle inequality is imposed. For positive n, block distortion is d_n(x,y)=(1/n)Σ_{i∈Fin(n)}d(x_i,y_i)."
+    "mathematicalFormulation": "A single-letter distortion is d:A×B→ℝ with ∀a,b,d(a,b)≥0. No symmetry or triangle inequality is imposed. For positive n, block distortion is d_n(x,y)=(1/n)Σ_{i∈Fin(n)}d(x_i,y_i).",
+    "synonyms": [
+      "Single-letter distortion cost"
+    ]
   },
   {
     "id": "urn:csabs:operation/DistortionMeasure-block-distortion",

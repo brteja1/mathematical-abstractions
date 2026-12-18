@@ -14,6 +14,8 @@ The full-rank integer lattice cut out by a homogeneous modular linear system, em
 
 **Specializes:** [Euclidean lattice (discrete integer-span lattice)](EuclideanLattice.md)
 
+**Synonyms:** Modular kernel lattice
+
 ## Backlinks
 
 - [Learning with errors (finite modular distribution profile)](LWE.md) — `relatedConcept`
@@ -271,7 +273,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Modular matrix with positive n,m, q>=2 and kernel membership for integer column vectors through ZMod q arithmetic; composite moduli allowed.",
     "leanModelLimitations": "No extracted integer/real lattice basis, index theorem, distribution of matrices or registered full-rank witness.",
-    "mathematicalFormulation": "For A∈(ℤ/qℤ)^{n×m}, n,m>0,q≥2, Λ_q^⊥(A)={z∈ℤ^m | Az=0 mod q}. The Lean carrier is a modular-kernel presentation; no independent real basis is constructed."
+    "mathematicalFormulation": "For A∈(ℤ/qℤ)^{n×m}, n,m>0,q≥2, Λ_q^⊥(A)={z∈ℤ^m | Az=0 mod q}. The Lean carrier is a modular-kernel presentation; no independent real basis is constructed.",
+    "synonyms": [
+      "Modular kernel lattice"
+    ]
   },
   {
     "id": "urn:csabs:operation/QaryLattice-syndrome",

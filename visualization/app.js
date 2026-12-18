@@ -128,6 +128,10 @@ function inCategory(concept, id) {
 }
 
 // Selection and search
+function normalizeConceptName(text) {
+  return text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+}
+
 
 function pick(id) {
   pinned = id;
@@ -153,7 +157,9 @@ function options() {
   const q = $('search').value.toLowerCase().trim();
   const select = $('concept-select');
   select.replaceChildren(new Option('Select a concept', ''));
-  concepts.filter(n => (n.shortForm + ' ' + n.fullName).toLowerCase().includes(q)).sort((a, b) => a.fullName.localeCompare(b.fullName)).forEach(n => select.add(new Option(n.fullName, n.id)));
+  concepts.filter(n => [n.shortForm, n.fullName, ...(n.synonyms || [])].some(name =>
+    name.toLowerCase().includes(q) || (normalizeConceptName(q) && normalizeConceptName(name).includes(normalizeConceptName(q)))
+  )).sort((a, b) => a.fullName.localeCompare(b.fullName)).forEach(n => select.add(new Option(n.fullName, n.id)));
   if (pinned && [...select.options].some(o => o.value === pinned)) select.value = pinned;
 }
 
@@ -654,6 +660,7 @@ function renderDetails(id, activeEdges) {
   const page = html('a', 'Open Markdown concept page');
   page.href = (location.hostname === 'brteja1.github.io' ? 'https://github.com/brteja1/mathematical-abstractions/blob/main/concepts/' : '../concepts/') + encodeURIComponent(n.shortForm) + '.md';
   panel.append(page);
+  if (n.synonyms?.length) panel.append(html('p', 'Also known as: ' + n.synonyms.join('; ')));
   n.category.forEach(c => {
     const badge = html('span', categoryPath(c).map(id => all.get(id).label).join(' → '), 'badge');
     badge.style.borderColor = colors.get(c);

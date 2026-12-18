@@ -14,6 +14,8 @@ A relation between transition systems matching each step of the first with a ste
 
 **Specializes:** [Binary relation](Relation.md)
 
+**Synonyms:** Forward transition simulation
+
 ## Backlinks
 
 - [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `relatedConcept`
@@ -206,7 +208,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Strong same-label forward step matching for an explicit relation; no silent actions or observation map.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For two LTSs with common action carrier, R⊆S×T is a simulation iff ∀x,y,a,x′, R(x,y)∧x─a→x′ ⇒ ∃y′,y─a→y′∧R(x′,y′). This is a step relation; initial-state and observation matching are separate obligations."
+    "mathematicalFormulation": "For two LTSs with common action carrier, R⊆S×T is a simulation iff ∀x,y,a,x′, R(x,y)∧x─a→x′ ⇒ ∃y′,y─a→y′∧R(x′,y′). This is a step relation; initial-state and observation matching are separate obligations.",
+    "synonyms": [
+      "Forward transition simulation"
+    ]
   },
   {
     "id": "urn:csabs:operation/Simulation-basis-matches",

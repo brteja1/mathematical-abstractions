@@ -16,6 +16,8 @@ An exact factorization of a real or complex rectangular matrix into a square ort
 
 **Related concepts:** [Full singular value decomposition (rectangular real or complex SVD)](SVD.md)
 
+**Synonyms:** Full QR factorization
+
 ## Backlinks
 
 - [Full singular value decomposition (rectangular real or complex SVD)](SVD.md) — `relatedConcept`
@@ -316,7 +318,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.QRDecomposition",
     "formulationScope": "model",
     "leanModelMapping": "RCLike scalar F with full square orthogonal field Q, both unitary equations, rectangular upper factor and upper-trapezoidal predicate, and exact A=Q*R. RCLike is instantiated by real or complex scalars.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Full QR factorization"
+    ]
   },
   {
     "id": "urn:csabs:operation/QRDecomposition-factors",

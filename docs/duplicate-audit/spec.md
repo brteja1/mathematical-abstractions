@@ -113,7 +113,7 @@ are used for scoring; the larger D(x) is for review context and invalidation.
 
 | Channel | Concepts | Claims | Concept/claim weight |
 | --- | --- | --- | --- |
-| name | shortForm, fullName and external aliases | name | 20 / 10 |
+| name | shortForm, fullName, authoritative synonyms and external aliases | name | 20 / 10 |
 | description | definition, mathematicalFormulation | statement, description | 20 / 35 |
 | interface | directly linked operation name, signature, precondition, totality, outcome, postcondition | empty | 25 / 0 |
 | basis | axiomBasis, basisKind, basisScope and directly linked axiom formalStatement, assumptions, ruleRole | formalStatement, assumptions, ruleRole | 25 / 40 |
@@ -127,7 +127,7 @@ weight; a zero union has value 0/1. Compute the final floor only once.
 
 **DA-10 — Candidate relation.** T is an integer threshold in [0,10000], default
 3000. Define exact-name evidence when the sets of nonempty normalized names
-(shortForm/fullName/aliases for concepts; name for claims) intersect. Define
+(shortForm/fullName/synonyms/aliases for concepts; name for claims) intersect. Define
 exact-statement evidence only for claims with equal nonempty normalized
 formalStatement. A pair qualifies iff score≥T OR exact-name OR exact-statement.
 Threshold 0 intentionally admits every inspected pair, including zero evidence.
@@ -154,7 +154,9 @@ aliases:{conceptID:[string,…]}}`. IDs must denote current Concepts; reject
 unknown/claim IDs, non-string/empty-normalized aliases and duplicate JSON keys.
 Normalize/deduplicate aliases for comparison, retaining their normalized sorted
 list for fingerprints. No alias file means the empty map. This external input
-tests synonym support without adding a new authoritative graph field.
+supplements the authoritative Concept `synonyms` arrays. Those arrays participate
+in exact-name triggers and name features even without an external alias file;
+they are already part of the catalog records frozen by the evidence fingerprint.
 
 **DA-13 — Optional registry.** `--registry PATH` reads `{schemaVersion:1,
 entries:[receipt,…]}`. Each receipt has `pair`, `fingerprints` (two hashes aligned

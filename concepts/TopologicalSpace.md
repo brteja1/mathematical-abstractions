@@ -14,6 +14,8 @@ A set X with a family τ of open subsets containing X and closed under arbitrary
 
 **Related concepts:** [Measurable space (sigma-algebra on a carrier)](MeasurableSpace.md), [Closure Operator](ClosureOperator.md)
 
+**Synonyms:** Set equipped with a topology
+
 ## Backlinks
 
 - [Topological manifold (fixed dimension, without boundary)](Manifold.md) — `requiresConcept`
@@ -298,7 +300,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib TopologicalSpace with arbitrary-union and finite-intersection open-set axioms.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A topology τ⊆℘(M) contains ∅ and M, is closed under arbitrary unions and finite intersections. Equality compares the collections of open sets; no separation or countability axiom is implicit."
+    "mathematicalFormulation": "A topology τ⊆℘(M) contains ∅ and M, is closed under arbitrary unions and finite intersections. Equality compares the collections of open sets; no separation or countability axiom is implicit.",
+    "synonyms": [
+      "Set equipped with a topology"
+    ]
   },
   {
     "id": "urn:csabs:operation/TopologicalSpace-interior",

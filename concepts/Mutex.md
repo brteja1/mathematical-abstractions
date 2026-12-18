@@ -16,6 +16,8 @@ An exclusive lock whose state records either no owner or exactly one owning proc
 
 **Related concepts:** [Safety Property](SafetyProperty.md), [Liveness Property](LivenessProperty.md)
 
+**Synonyms:** Non-reentrant mutual-exclusion lock
+
 ## Backlinks
 
 - [Lamport bakery lock protocol](LamportBakery.md) — `requiresConcept`
@@ -387,7 +389,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Option P with none unowned and some p owned. acquires/releases are guarded state relations; tryAcquire has exact non-spurious Boolean results. Equality is Option equality and process identity.",
     "leanModelLimitations": "No blocking-call histories, fairness, recursive acquisition, crash recovery or memory fences. No compiled witnesses for the new graph claims.",
-    "mathematicalFormulation": "The selected non-reentrant mutex carrier is Option(P). Acquire(o,p,o′) ⇔ o=none∧o′=some(p); Release(o,p,o′) ⇔ o=some(p)∧o′=none. Only the owner may release; no scheduling policy is represented."
+    "mathematicalFormulation": "The selected non-reentrant mutex carrier is Option(P). Acquire(o,p,o′) ⇔ o=none∧o′=some(p); Release(o,p,o′) ⇔ o=some(p)∧o′=none. Only the owner may release; no scheduling policy is represented.",
+    "synonyms": [
+      "Non-reentrant mutual-exclusion lock"
+    ]
   },
   {
     "id": "urn:csabs:operation/Mutex-initial",

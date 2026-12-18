@@ -14,6 +14,8 @@ Classical temporal formulas evaluated along an infinite sequence of propositiona
 
 **Related concepts:** [Safety Property](SafetyProperty.md), [Liveness Property](LivenessProperty.md), [Classical propositional modal logic K](ModalLogic.md)
 
+**Synonyms:** LTL over infinite discrete traces
+
 ## Backlinks
 
 - [Finite serial Kripke structure for model checking](KripkeStructure.md) — `relatedConcept`
@@ -422,7 +424,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Infinite discrete trace semantics; next advances once and strong until has a finite future witness.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For trace α:ℕ→(AP→Prop), α,i⊨Xφ ⇔ α,i+1⊨φ, and α,i⊨φ U ψ ⇔ ∃j≥i,[α,j⊨ψ ∧ ∀k,i≤k<j⇒α,k⊨φ]. Atoms use α(i); Boolean connectives have classical semantics. Until is strong and time is discrete infinite ℕ."
+    "mathematicalFormulation": "For trace α:ℕ→(AP→Prop), α,i⊨Xφ ⇔ α,i+1⊨φ, and α,i⊨φ U ψ ⇔ ∃j≥i,[α,j⊨ψ ∧ ∀k,i≤k<j⇒α,k⊨φ]. Atoms use α(i); Boolean connectives have classical semantics. Until is strong and time is discrete infinite ℕ.",
+    "synonyms": [
+      "LTL over infinite discrete traces"
+    ]
   },
   {
     "id": "urn:csabs:operation/LinearTemporalLogic-satisfies",

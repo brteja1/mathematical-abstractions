@@ -14,6 +14,8 @@ The exact natural coefficient giving the multiplicity of a monomial in a power o
 
 **Related concepts:** [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md), [Multinomial count distribution](MultinomialDistribution.md)
 
+**Synonyms:** Multinomial combinatorial coefficient; Factorial-ratio multinomial coefficient
+
 ## Backlinks
 
 - [Multinomial count distribution](MultinomialDistribution.md) — `requiresConcept`

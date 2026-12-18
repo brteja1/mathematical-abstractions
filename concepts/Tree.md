@@ -16,6 +16,8 @@ A nonempty finite connected acyclic simple undirected graph.
 
 **Related concepts:** [Finite ordered binary tree with node labels](BinaryTree.md)
 
+**Synonyms:** Connected acyclic undirected graph
+
 ## Backlinks
 
 - [Finite ordered binary tree with node labels](BinaryTree.md) — `relatedConcept`
@@ -251,7 +253,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite nonempty SimpleGraph with Mathlib IsTree (connected and acyclic). Nonempty BinaryTree values are related by their parent-child occurrence graphs after forgetting labels, root and child order; no direct specialization or axiom inheritance is asserted.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A tree is a simple undirected graph on finite nonempty V with connected, acyclic adjacency. This graph-theoretic carrier is distinct from the inductive binary-tree datatype."
+    "mathematicalFormulation": "A tree is a simple undirected graph on finite nonempty V with connected, acyclic adjacency. This graph-theoretic carrier is distinct from the inductive binary-tree datatype.",
+    "synonyms": [
+      "Connected acyclic undirected graph"
+    ]
   },
   {
     "id": "urn:csabs:operation/Tree-basis-neighbors",

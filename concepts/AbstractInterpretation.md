@@ -14,6 +14,8 @@ A concrete-to-abstract analysis interface whose abstract transfer overapproximat
 
 **Related concepts:** [Complete Lattice](CompleteLattice.md), [Fixed Point](FixedPoint.md), [Analysis validity across IR mutation](AnalysisPreservation.md), [Monotone dataflow framework (forward join profile)](MonotoneDataflow.md), [Integer interval abstract domain (empty and unbounded intervals)](IntervalDomain.md)
 
+**Synonyms:** Sound abstract interpretation
+
 ## Backlinks
 
 - [Conservative alias and Mod/Ref query contract](AliasAnalysis.md) — `requiresConcept`
@@ -303,7 +305,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.AbstractInterpretation",
     "formulationScope": "partial",
     "leanModelMapping": "Concretization, concrete step and abstract transfer with a one-step soundness field.",
-    "leanModelLimitations": "Partial sound-transfer interface: no abstract order, join, fixpoint solver, widening or reachability induction implementation. Does not certify an LLVM/MLIR analysis implementation."
+    "leanModelLimitations": "Partial sound-transfer interface: no abstract order, join, fixpoint solver, widening or reachability induction implementation. Does not certify an LLVM/MLIR analysis implementation.",
+    "synonyms": [
+      "Sound abstract interpretation"
+    ]
   },
   {
     "id": "urn:csabs:operation/AbstractInterpretation-transfer",

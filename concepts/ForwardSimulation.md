@@ -16,6 +16,8 @@ A source-step simulation with initial-state coverage and related final observati
 
 **Related concepts:** [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md), [Simulation](Simulation.md), [CFG refinement with path correspondence and progress](ControlFlowRefinement.md), [Observable state representation relation](StateRepresentation.md)
 
+**Synonyms:** Source-step translation simulation; Strong forward translation simulation
+
 ## Mathematical formulation
 
 A source-step simulation with initial-state coverage and related final observations; its finite-outcome projection specializes forward TranslationRefinement. Initial: ∀i,s,InitS(i,s)⇒∃t,InitT(i,t)∧R(s,t). Step: R(s,t)∧s→S s′⇒∃t′,t→T t′∧R(s′,t′). Final: R(s,t)∧FinalS(s,os)⇒∃ot,FinalT(t,ot)∧Q(os,ot). I is a common admissible input carrier (encode paired input representations in I when needed); source and target observation carriers may differ. Q : OS×OT→Prop always has source first. No totality, functionality or equivalence of Q is assumed. Behavior sets are supplied; empty sets are literal absence of modeled behavior and must not silently represent UB, unsupported syntax or timeout. Parent coverage is meaningful for any supplied behavior universe; the simulation profiles and adequacy theorems below specialize it to finite final outcomes. A final predicate is designated independently of terminality; no implicit progress or terminal-state axiom. Nondeterminism is allowed.

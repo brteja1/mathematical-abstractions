@@ -14,6 +14,8 @@ A versioned scalar value profile distinguishing concrete values, per-use undef c
 
 **Related concepts:** [Floating-point type](FloatingPointType.md), [Typed static single assignment with scoped uses](SSAForm.md), [Defined terminating silent speculation](SpeculationSafety.md), [LLVM fixed-width integer operations and flags](LLVMIntegerSemantics.md), [LLVM floating-point environment and rewrite permissions](LLVMFloatingPointSemantics.md), [Lane-indexed vector execution and inactive-lane policy](PredicatedVectorSemantics.md), [Allocation-associated pointer provenance and lifetime](PointerProvenance.md)
 
+**Synonyms:** LLVM poison and freeze model
+
 ## Backlinks
 
 - [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md) — `relatedConcept`
@@ -309,7 +311,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.LLVMPoisonSemantics",
     "formulationScope": "partial",
     "leanModelMapping": "Concrete/undef/poison tagged scalar carrier; freezeResult relation is supplied in the same module.",
-    "leanModelLimitations": "No immediate-UB evaluator, instruction semantics, branch implementation, choice store, vectors, pointers or LLVM memory model. The raw carrier alone is not a complete poison semantics."
+    "leanModelLimitations": "No immediate-UB evaluator, instruction semantics, branch implementation, choice store, vectors, pointers or LLVM memory model. The raw carrier alone is not a complete poison semantics.",
+    "synonyms": [
+      "LLVM poison and freeze model"
+    ]
   },
   {
     "id": "urn:csabs:operation/LLVMPoisonSemantics-freeze",

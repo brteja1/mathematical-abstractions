@@ -14,6 +14,8 @@ Java class/interface parameterizations checked for arity and capture-adjusted bo
 
 **Related concepts:** [Java wildcard capture with fresh bounded variables](JavaWildcardCapture.md), [Java type erasure and selected reifiability rules](JavaTypeErasure.md), [Java generic inference constraints and resolution obligations](JavaTypeInference.md), [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md)
 
+**Synonyms:** Java generic nominal type
+
 ## Backlinks
 
 - [Finite kinded generic parameter signature](GenericSignature.md) — `relatedConcept`
@@ -356,7 +358,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Well-formed declaration, arity, reference/wildcard forms, capture-adjusted bounds, member substitution and reflexive-transitive closure of a supplied nominal direct-supertype relation.",
     "leanModelLimitations": "Faithful Java declaration checks, capture, full member accessibility and JLS direct-supertype/containment rules remain adapters; this is not a subtype checker or universal behavioral guarantee.",
-    "mathematicalFormulation": "WF(d,args) ⇔ declarationValid(d)∧|args|=arity(d)∧(∀a∈args,referenceOrWildcard(a))∧∃captured,capture(d,args,captured)∧|captured|=arity(d)∧boundsHold(d,captured). Member types use supplied substitution on captured arguments; subtyping is the reflexive-transitive closure of supplied directSupertype."
+    "mathematicalFormulation": "WF(d,args) ⇔ declarationValid(d)∧|args|=arity(d)∧(∀a∈args,referenceOrWildcard(a))∧∃captured,capture(d,args,captured)∧|captured|=arity(d)∧boundsHold(d,captured). Member types use supplied substitution on captured arguments; subtyping is the reflexive-transitive closure of supplied directSupertype.",
+    "synonyms": [
+      "Java generic nominal type"
+    ]
   },
   {
     "id": "urn:csabs:operation/JavaParameterizedType-well-formed",

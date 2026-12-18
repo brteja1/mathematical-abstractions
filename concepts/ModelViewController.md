@@ -12,6 +12,8 @@ Roles separate model state, input interpretation and model observation. A contro
 
 **Related concepts:** [Model–view–presenter (passive-view profile)](ModelViewPresenter.md), [Model–view–viewmodel (one-way binding profile)](ModelViewViewModel.md), [Pure model–view–update UI kernel](ModelViewUpdate.md)
 
+**Synonyms:** MVC UI architecture; Model view controller pattern
+
 ## Backlinks
 
 - [Model–view–presenter (passive-view profile)](ModelViewPresenter.md) — `relatedConcept`

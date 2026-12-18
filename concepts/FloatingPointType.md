@@ -12,6 +12,8 @@ A finite numeric format with rounded operations and format-dependent exceptional
 
 **Related concepts:** [Mathematical integers](Integer.md)
 
+**Synonyms:** Floating-point number format
+
 ## Backlinks
 
 - [IEEE 754 binary128](Binary128.md) — `requiresConcept`
@@ -961,7 +963,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Explicit format, representable finite values, signed zero, infinities, NaNs, rounding modes and result/flag execution interface.",
     "leanModelLimitations": "No correctly-rounded arithmetic or exception/NaN payload specification has been proved; run and round are unconstrained client parameters. Not a complete IEEE model. Goldberg error metrics, guarded evaluation, sticky-flag union rule and numerical results are catalog-only; this model supplies no witnesses for them or the square-root interface.",
-    "mathematicalFormulation": "For a supplied format f, the interface consists of rounding mode r, round:Mode×ℝ→Value(f)×Flags and run:Mode×Op×List(Value(f))→Value(f)×Flags. Value(f) distinguishes signed zeros, representable nonzero finite reals, signed infinities and NaN payloads. No correct-rounding or exception law constrains the supplied round/run functions yet."
+    "mathematicalFormulation": "For a supplied format f, the interface consists of rounding mode r, round:Mode×ℝ→Value(f)×Flags and run:Mode×Op×List(Value(f))→Value(f)×Flags. Value(f) distinguishes signed zeros, representable nonzero finite reals, signed infinities and NaN payloads. No correct-rounding or exception law constrains the supplied round/run functions yet.",
+    "synonyms": [
+      "Floating-point number format"
+    ]
   },
   {
     "id": "urn:csabs:operation/fp-add",

@@ -14,6 +14,8 @@ An ordered endpoint pair representing the closed interval between its endpoints 
 
 **Related concepts:** [Integer interval abstract domain (empty and unbounded intervals)](IntervalDomain.md)
 
+**Synonyms:** Bounded closed interval with nonempty carrier
+
 ## Backlinks
 
 - [Integer interval abstract domain (empty and unbounded intervals)](IntervalDomain.md) — `relatedConcept`
@@ -359,7 +361,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "[l,u], l≤u. A has a linear order. Singleton intervals allowed. No empty, open, unbounded or NaN endpoints in the carrier. Intersection returns Option to represent disjointness. Equality is endpoint equality.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For a linear order A, interval values are pairs (l,u) with l≤u; x∈[l,u] ⇔ l≤x≤u. Intersection returns [max(l,l′),min(u,u′)] if these endpoints are ordered, and none otherwise."
+    "mathematicalFormulation": "For a linear order A, interval values are pairs (l,u) with l≤u; x∈[l,u] ⇔ l≤x≤u. Intersection returns [max(l,l′),min(u,u′)] if these endpoints are ordered, and none otherwise.",
+    "synonyms": [
+      "Bounded closed interval with nonempty carrier"
+    ]
   },
   {
     "id": "urn:csabs:operation/ClosedInterval-construct",

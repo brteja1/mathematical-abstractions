@@ -78,6 +78,8 @@ def render(nodes, index):
     for field, title in RELATIONS.items():
         if c.get(field):
             lines += [f"**{title}:** " + ', '.join(link(x, index) for x in c[field]), '']
+    if c.get('synonyms'):
+        lines += ['**Synonyms:** ' + '; '.join(c['synonyms']), '']
     incoming = [(n, field) for n in index.values() if n.get('type') == 'Concept'
                 for field in RELATIONS if c['id'] in n.get(field, [])]
     if incoming:
@@ -177,14 +179,14 @@ def outputs(doc):
     for category in categories:
         if not category.get('parentCategory'):
             subject(category['id'])
-    overview += ['', '## Alphabetical index', '', '| Concept | Categories |', '| --- | --- |']
+    overview += ['', '## Alphabetical index', '', '| Concept | Synonyms | Categories |', '| --- | --- | --- |']
     assigned = set()
     for c in concepts:
         refs = list(dict.fromkeys(ref for key in SECTIONS for ref in c[key] if ref not in assigned))
         nodes = [c] + [index[ref] for ref in refs]
         assigned.update(refs)
         result[ROOT / 'concepts' / (c['shortForm'] + '.md')] = render(nodes, index)
-        overview.append(f"| [{c['fullName']}](concepts/{c['shortForm']}.md) | " + ', '.join(' → '.join(index[p]['label'] for p in category_path(index, x)) for x in c['category']) + ' |')
+        overview.append(f"| [{c['fullName']}](concepts/{c['shortForm']}.md) | " + '; '.join(c.get('synonyms', [])) + ' | ' + ', '.join(' → '.join(index[p]['label'] for p in category_path(index, x)) for x in c['category']) + ' |')
     result[ROOT / 'CONCEPTS.md'] = '\n'.join(overview) + '\n'
     return result
 

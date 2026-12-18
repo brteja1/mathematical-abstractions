@@ -12,6 +12,8 @@ A predicate true before a loop and preserved whenever its body executes; termina
 
 **Prerequisites:** [Hoare Triple](HoareTriple.md)
 
+**Synonyms:** Inductive loop assertion
+
 ## Backlinks
 
 - [Visible-state object invariant protocol](ObjectInvariant.md) — `relatedConcept`
@@ -209,7 +211,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Initial implication and preservation by every enabled normally terminating body execution.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For precondition P, guard g and body relation C⊆S×S, I is an invariant when ∀s,P(s)⇒I(s) and ∀s,t,I(s)∧g(s)∧C(s,t)⇒I(t). Termination is a separate obligation."
+    "mathematicalFormulation": "For precondition P, guard g and body relation C⊆S×S, I is an invariant when ∀s,P(s)⇒I(s) and ∀s,t,I(s)∧g(s)∧C(s,t)⇒I(t). Termination is a separate obligation.",
+    "synonyms": [
+      "Inductive loop assertion"
+    ]
   },
   {
     "id": "urn:csabs:operation/LoopInvariant-basis-preserves",

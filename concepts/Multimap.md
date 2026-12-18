@@ -12,6 +12,8 @@ A finite relation of key/value pairs with a set of associated values at each key
 
 **Prerequisites:** [Finite set collection](FiniteSet.md), [Map](Map.md), [Binary relation](Relation.md)
 
+**Synonyms:** Set-valued finite map
+
 ## Mathematical formulation
 
 The selected carrier is FinSet(K×V). values(M,k)={v | (k,v)∈M}. Duplicate key/value pairs collapse, while distinct values for one key are retained; equality is set equality.
@@ -322,7 +324,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "M⊆fin K×V; values_M(k)={v | (k,v)∈M}. No duplicate pair or ordering. Missing key yields empty set, not None; there are no explicit stored empty buckets. List-valued or bag-valued multimaps are different variants. Equality is pair-set equality.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The selected carrier is FinSet(K×V). values(M,k)={v | (k,v)∈M}. Duplicate key/value pairs collapse, while distinct values for one key are retained; equality is set equality."
+    "mathematicalFormulation": "The selected carrier is FinSet(K×V). values(M,k)={v | (k,v)∈M}. Duplicate key/value pairs collapse, while distinct values for one key are retained; equality is set equality.",
+    "synonyms": [
+      "Set-valued finite map"
+    ]
   },
   {
     "id": "urn:csabs:operation/Multimap-values",

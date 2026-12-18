@@ -16,6 +16,8 @@ A finite vertex carrier with a partial parent function whose upward chains are a
 
 **Related concepts:** [Finite rooted undirected tree](RootedTree.md), [Finite ordered rose tree](RoseTree.md), [Single-inheritance class table and dynamic dispatch](ClassTable.md), [Partial function](PartialFunction.md)
 
+**Synonyms:** Acyclic single-parent forest
+
 ## Backlinks
 
 - [Finite acyclic undirected graph (forest)](AcyclicGraph.md) — `relatedConcept`
@@ -670,7 +672,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Programs.SingleParentForest",
     "formulationScope": "partial",
     "leanModelMapping": "Finite V, Option-valued parent and explicit absence of positive child-to-parent cycles. Equality is vertex equality.",
-    "leanModelLimitations": "No root-following implementation, unique-root proof or update algorithm; no dangling references by typing. No witnesses registered."
+    "leanModelLimitations": "No root-following implementation, unique-root proof or update algorithm; no dangling references by typing. No witnesses registered.",
+    "synonyms": [
+      "Acyclic single-parent forest"
+    ]
   },
   {
     "id": "urn:csabs:operation/SingleParentForest-parent",

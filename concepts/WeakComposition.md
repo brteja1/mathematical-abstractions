@@ -14,6 +14,8 @@ A natural count vector on a finite labelled category set whose coordinates sum t
 
 **Related concepts:** [Multinomial coefficient of a labelled count vector](MultinomialCoefficient.md), [Multinomial count distribution](MultinomialDistribution.md)
 
+**Synonyms:** Fixed-total natural count vector; Labelled weak composition
+
 ## Backlinks
 
 - [Multinomial coefficient of a labelled count vector](MultinomialCoefficient.md) — `requiresConcept`

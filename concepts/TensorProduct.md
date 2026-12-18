@@ -16,6 +16,8 @@ A vector space V⊗_F W with a bilinear pairing that turns each bilinear map V×
 
 **Related concepts:** [Tensor of specified valence on a finite-dimensional vector space](Tensor.md)
 
+**Synonyms:** Vector-space tensor product
+
 ## Backlinks
 
 - [Tensor of specified valence on a finite-dimensional vector space](Tensor.md) — `requiresConcept`
@@ -256,7 +258,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib TensorProduct F V W of explicit F-modules; universal property available in the pinned library.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For F-vector spaces V,W, V⊗_F W is equipped with a bilinear map (v,w)↦v⊗w. For each bilinear b:V×W→U there is a unique F-linear b̄:V⊗_F W→U with b̄(v⊗w)=b(v,w)."
+    "mathematicalFormulation": "For F-vector spaces V,W, V⊗_F W is equipped with a bilinear map (v,w)↦v⊗w. For each bilinear b:V×W→U there is a unique F-linear b̄:V⊗_F W→U with b̄(v⊗w)=b(v,w).",
+    "synonyms": [
+      "Vector-space tensor product"
+    ]
   },
   {
     "id": "urn:csabs:operation/TensorProduct-pure",

@@ -12,6 +12,8 @@ A finite ordered collection allowing repeated values, equivalently the inductive
 
 **Related concepts:** [Ordered collection without duplicates](OrderedSet.md), [Formal language of finite words](FormalLanguage.md)
 
+**Synonyms:** List; Finite ordered sequence
+
 ## Backlinks
 
 - [Nonce-based authenticated encryption with associated data](AEAD.md) — `requiresConcept`
@@ -1725,7 +1727,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "List A, finite ordered values with duplicates allowed; structural list equality.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Seq(A)=∐_{n∈ℕ} A^{Fin(n)}, equivalently the inductive carrier nil | cons(a,s). Equality preserves length, order and repeated values; concatenation is finite list append. Utility profile: take(n,xs) is the first min(n,|xs|) entries.; drop(n,xs) removes the first min(n,|xs|) entries.; isPrefix(xs,ys) iff ∃zs,xs++zs=ys; empty prefix allowed.; isSuffix(xs,ys) iff ∃zs,zs++xs=ys; empty suffix allowed.; Contiguous infix: ∃as,bs,as++xs++bs=ys; empty infix allowed.; Keep precisely true-predicate occurrences in original order, preserving multiplicity.; Retain the first occurrence of each value under identity equality. Model reverse(dedupLast(reverse(xs))); this differs from Mathlib List.dedup, which keeps last occurrences.; First matching value, or none when no value matches; findFirst(p,xs)=head?(filter(p,xs)).; Last matching value: findFirst(p,reverse(xs)); none if no match.; splitAt(n,xs)=(take(n,xs),drop(n,xs)); n≥length returns (xs,[])."
+    "mathematicalFormulation": "Seq(A)=∐_{n∈ℕ} A^{Fin(n)}, equivalently the inductive carrier nil | cons(a,s). Equality preserves length, order and repeated values; concatenation is finite list append. Utility profile: take(n,xs) is the first min(n,|xs|) entries.; drop(n,xs) removes the first min(n,|xs|) entries.; isPrefix(xs,ys) iff ∃zs,xs++zs=ys; empty prefix allowed.; isSuffix(xs,ys) iff ∃zs,zs++xs=ys; empty suffix allowed.; Contiguous infix: ∃as,bs,as++xs++bs=ys; empty infix allowed.; Keep precisely true-predicate occurrences in original order, preserving multiplicity.; Retain the first occurrence of each value under identity equality. Model reverse(dedupLast(reverse(xs))); this differs from Mathlib List.dedup, which keeps last occurrences.; First matching value, or none when no value matches; findFirst(p,xs)=head?(filter(p,xs)).; Last matching value: findFirst(p,reverse(xs)); none if no match.; splitAt(n,xs)=(take(n,xs),drop(n,xs)); n≥length returns (xs,[]).",
+    "synonyms": [
+      "List",
+      "Finite ordered sequence"
+    ]
   },
   {
     "id": "urn:csabs:operation/sequence-concatenation",

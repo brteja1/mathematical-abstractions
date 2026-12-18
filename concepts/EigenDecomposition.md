@@ -16,6 +16,8 @@ An exact similarity to a diagonal matrix, with a complete invertible eigenvector
 
 **Related concepts:** [Full singular value decomposition (rectangular real or complex SVD)](SVD.md)
 
+**Synonyms:** Eigenvalue decomposition; Matrix diagonalization by an eigenbasis
+
 ## Backlinks
 
 - [Full singular value decomposition (rectangular real or complex SVD)](SVD.md) — `relatedConcept`
@@ -314,7 +316,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.EigenDecomposition",
     "formulationScope": "model",
     "leanModelMapping": "Field F, basis matrix vectors, an explicitly supplied two-sided inverse, scalar eigenvalues and exact similarity. No global diagonalizability or eigenvalue-existence axiom is introduced; a defective matrix has no such structure value.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Eigenvalue decomposition",
+      "Matrix diagonalization by an eigenbasis"
+    ]
   },
   {
     "id": "urn:csabs:operation/EigenDecomposition-factors",

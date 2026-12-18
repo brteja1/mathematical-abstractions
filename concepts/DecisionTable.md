@@ -14,6 +14,8 @@ A finite family of identifiable guarded rules, each carrying an outcome, with at
 
 **Related concepts:** [Finite verdict-label coverage](VerdictCoverage.md)
 
+**Synonyms:** Unique-hit decision table; Disjoint guarded rule table; Finite condition-action table (unique-hit)
+
 ## Backlinks
 
 - [Ordered first-hit decision table](FirstHitDecisionTable.md) — `relatedConcept`

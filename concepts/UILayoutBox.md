@@ -12,6 +12,8 @@ An axis-aligned box-size model with independent horizontal and vertical content,
 
 **Related concepts:** [Finite ordered widget composition tree](WidgetTree.md)
 
+**Synonyms:** Nonnegative UI box model; Resolved UI box extents
+
 ## Backlinks
 
 - [Finite ordered widget composition tree](WidgetTree.md) — `relatedConcept`

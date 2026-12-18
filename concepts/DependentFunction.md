@@ -12,6 +12,8 @@ A total function choosing a value in B(a) at each input a.
 
 **Prerequisites:** [Function type](FunctionType.md)
 
+**Synonyms:** Pi type; Dependent product type
+
 ## Backlinks
 
 - [Finite typed entity-relationship instance](EntityRelationshipModel.md) — `requiresConcept`
@@ -307,7 +309,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "The actual Pi carrier (a:A)→B a, with total application. Πa:A. B(a). Extensional equality: f=g iff all typed applications agree. No effects, divergence or partiality. Empty A gives one function; some empty fibers may prevent inhabitants.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "Π_{a:A}B(a) consists of functions f with f(a):B(a). Evaluation satisfies (λa.t)(x)=t[x/a]; f=g iff ∀a,f(a)=g(a) in B(a)."
+    "mathematicalFormulation": "Π_{a:A}B(a) consists of functions f with f(a):B(a). Evaluation satisfies (λa.t)(x)=t[x/a]; f=g iff ∀a,f(a)=g(a) in B(a).",
+    "synonyms": [
+      "Pi type",
+      "Dependent product type"
+    ]
   },
   {
     "id": "urn:csabs:operation/DependentFunction-abstract",

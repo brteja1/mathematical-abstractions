@@ -16,6 +16,8 @@ A finite simple undirected graph with no simple cycle, permitting the empty grap
 
 **Related concepts:** [Directed acyclic graph](DAG.md), [Finite single-parent rooted forest](SingleParentForest.md)
 
+**Synonyms:** Undirected forest; Acyclic undirected graph; Finite graph-theoretic forest
+
 ## Backlinks
 
 - [Tree](Tree.md) — `specializationOf`

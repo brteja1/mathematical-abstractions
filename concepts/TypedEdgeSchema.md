@@ -14,6 +14,8 @@ A schema assigning each edge kind one source vertex type and one target vertex t
 
 **Related concepts:** [Finite labelled property graph (single-valued profile)](PropertyGraph.md), [Finite typed entity-relationship instance](EntityRelationshipModel.md)
 
+**Synonyms:** Edge-type incidence schema; Typed multigraph cardinality schema
+
 ## Mathematical formulation
 
 G=(V,E,src,dst,τV,τE). Endpoint laws: τV(src e)=s(τE e), τV(dst e)=t(τE e). cout(v,k)=|{e∈E | src e=v ∧ τE e=k}|; cin analogously. Conforms iff endpoints agree and applicable counts satisfy bounds. Utility profile: Optional profile: actual endpoint type ≤ declared endpoint type. For every vertex and edge kind, outgoing/incoming incidence bounds apply when actual vertex type ≤ that kind’s corresponding declared endpoint type. Count each edge identity once, including parallel edges. Overlapping type eligibility imposes each applicable constraint. Exact profile is recovered with ≤ defined as equality; no inheritance is silently added to the original conformance predicate.

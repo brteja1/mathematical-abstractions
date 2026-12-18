@@ -10,6 +10,8 @@ A collection supporting first-in, first-out insertion and removal, with empty be
 
 **Kind:** Abstract data type
 
+**Synonyms:** FIFO queue
+
 ## Mathematical formulation
 
 Queue(A)=A\*. empty=[]; enqueue(q,x)=q++[x]; dequeue(x::q)=some(q,x); dequeue([])=none. The head is the front and equality retains order and multiplicity.
@@ -234,7 +236,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "List A with front at head; enqueue appends, dequeue removes head; empty returns none.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Queue(A)=A*. empty=[]; enqueue(q,x)=q++[x]; dequeue(x::q)=some(q,x); dequeue([])=none. The head is the front and equality retains order and multiplicity."
+    "mathematicalFormulation": "Queue(A)=A*. empty=[]; enqueue(q,x)=q++[x]; dequeue(x::q)=some(q,x); dequeue([])=none. The head is the front and equality retains order and multiplicity.",
+    "synonyms": [
+      "FIFO queue"
+    ]
   },
   {
     "id": "urn:csabs:operation/queue-enqueue",

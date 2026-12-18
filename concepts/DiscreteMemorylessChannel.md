@@ -14,6 +14,8 @@ Repeated uses of one finite stochastic kernel with conditional product law.
 
 **Specializes:** [Finite stochastic channel](StochasticChannel.md)
 
+**Synonyms:** DMC (finite stationary profile)
+
 ## Backlinks
 
 - [Channel capacity (finite DMC, vanishing error)](ChannelCapacity.md) — `requiresConcept`
@@ -231,7 +233,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Stationary n-fold product of a normalized finite kernel; blockLaw constructs the resulting law with proved normalization. n=0 uses the empty product; operational codes use n+1.",
     "leanModelLimitations": "No feedback or input-cost constraints. Shannon coding targets remain unproved.",
-    "mathematicalFormulation": "For a stationary channel W and block length n, Wⁿ(y|x)=∏_{i∈Fin(n)}W(y_i|x_i). This describes conditional output independence; it imposes no independence on input coordinates. For n=0 the empty product is 1."
+    "mathematicalFormulation": "For a stationary channel W and block length n, Wⁿ(y|x)=∏_{i∈Fin(n)}W(y_i|x_i). This describes conditional output independence; it imposes no independence on input coordinates. For n=0 the empty product is 1.",
+    "synonyms": [
+      "DMC (finite stationary profile)"
+    ]
   },
   {
     "id": "urn:csabs:operation/DiscreteMemorylessChannel-block-kernel",

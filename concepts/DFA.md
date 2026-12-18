@@ -16,6 +16,8 @@ A finite-state recognizer with exactly one next state for every state and input 
 
 **Related concepts:** [Regular language over a finite alphabet](RegularLanguage.md), [Nondeterministic finite automaton without epsilon moves](NFA.md)
 
+**Synonyms:** Total deterministic finite-state automaton
+
 ## Backlinks
 
 - [Mealy deterministic finite sequential transducer](MealyTransducer.md) — `relatedConcept`
@@ -361,7 +363,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib DFA with explicit finite alphabet/state types and total transition function.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For finite alphabet A and finite states Q, a DFA is (δ,q₀,F) with δ:Q×A→Q total, q₀∈Q and F⊆Q. Extend δ*(q,ε)=q and δ*(q,wa)=δ(δ*(q,w),a); L={w | δ*(q₀,w)∈F}."
+    "mathematicalFormulation": "For finite alphabet A and finite states Q, a DFA is (δ,q₀,F) with δ:Q×A→Q total, q₀∈Q and F⊆Q. Extend δ*(q,ε)=q and δ*(q,wa)=δ(δ*(q,w),a); L={w | δ*(q₀,w)∈F}.",
+    "synonyms": [
+      "Total deterministic finite-state automaton"
+    ]
   },
   {
     "id": "urn:csabs:operation/DFA-run",

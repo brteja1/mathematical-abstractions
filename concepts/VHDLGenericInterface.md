@@ -14,6 +14,8 @@ Finite VHDL generic interfaces with constant/type/subprogram/package formals and
 
 **Related concepts:** [VHDL generic elaboration and static structural generation](VHDLGenericElaboration.md), [Kinded partial template metafunction](TemplateMetafunction.md)
 
+**Synonyms:** VHDL generic association interface
+
 ## Backlinks
 
 - [Resolved generic argument binding with ordered defaults](GenericArgumentBinding.md) — `relatedConcept`
@@ -320,7 +322,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Constant/type/subprogram/package kinds; finite distinct signature, compatibility/default obligations and whole-formal positional-prefix/named association normalizer. Unknown/repeated targets and late positional associations are rejected.",
     "leanModelLimitations": "Selected whole-formal interface only. Subtype/type-category/profile/package matching, default expressions and anonymous generic type associations require language adapters; syntax normalization does not execute elaboration.",
-    "mathematicalFormulation": "A VHDL generic interface is a distinct-name signature with kinds {constant,type,subprogram,package}, compatibility predicates and default permissions. Association normalization maps actuals to formal indices, rejects duplicates/unknown names/out-of-range positions, and forbids positional associations after a named association. Language conformance remains a supplied predicate."
+    "mathematicalFormulation": "A VHDL generic interface is a distinct-name signature with kinds {constant,type,subprogram,package}, compatibility predicates and default permissions. Association normalization maps actuals to formal indices, rejects duplicates/unknown names/out-of-range positions, and forbids positional associations after a named association. Language conformance remains a supplied predicate.",
+    "synonyms": [
+      "VHDL generic association interface"
+    ]
   },
   {
     "id": "urn:csabs:operation/VHDLGenericInterface-normalize",

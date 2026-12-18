@@ -14,6 +14,8 @@ Classical two-valued formulas built from atomic propositions and Boolean connect
 
 **Related concepts:** [Classical propositional modal logic K](ModalLogic.md), [Linear temporal logic on infinite discrete traces](LinearTemporalLogic.md), [Classical propositional natural deduction](PropositionalNaturalDeduction.md)
 
+**Synonyms:** Propositional calculus
+
 ## Backlinks
 
 - [Strong Kleene three-valued logic (K3)](KleeneLogic.md) — `relatedConcept`
@@ -397,7 +399,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite formulas interpreted by Bool valuations and classical Boolean truth functions.",
     "leanModelLimitations": "Selected Bool evaluation on primitive atom/bottom/neg/conj syntax; other connectives expand as graph macros. Semantic-query predicates and normal-form/truth-table algorithms have no wrapper or registered proof witness.",
-    "mathematicalFormulation": "For v:AP→Bool, ⟦atom(p)⟧_v=v(p), ⟦⊥⟧_v=false, ⟦¬φ⟧_v=not(⟦φ⟧_v), and ⟦φ∧ψ⟧_v=⟦φ⟧_v∧⟦ψ⟧_v. The semantics is classical two-valued evaluation of the selected syntax."
+    "mathematicalFormulation": "For v:AP→Bool, ⟦atom(p)⟧_v=v(p), ⟦⊥⟧_v=false, ⟦¬φ⟧_v=not(⟦φ⟧_v), and ⟦φ∧ψ⟧_v=⟦φ⟧_v∧⟦ψ⟧_v. The semantics is classical two-valued evaluation of the selected syntax.",
+    "synonyms": [
+      "Propositional calculus"
+    ]
   },
   {
     "id": "urn:csabs:operation/PropositionalLogic-basis-evaluate",

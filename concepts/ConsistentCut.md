@@ -12,6 +12,8 @@ A downward-closed subset of event occurrences in the strict happens-before order
 
 **Prerequisites:** [Happens Before](HappensBefore.md)
 
+**Synonyms:** Causally closed execution cut
+
 ## Mathematical formulation
 
 C ⊆ E is consistent iff ∀ a,b∈E, a → b ∧ b∈C ⇒ a∈C. Equality is extensional. The empty and full cuts are allowed, including for empty E.

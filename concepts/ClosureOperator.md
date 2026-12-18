@@ -14,6 +14,8 @@ An extensive, monotone, idempotent self-map on a partially ordered set.
 
 **Specializes:** [Monotone Function](MonotoneFunction.md)
 
+**Synonyms:** Extensive monotone idempotent map
+
 ## Backlinks
 
 - [Functional dependency on a relational schema](FunctionalDependency.md) — `relatedConcept`
@@ -238,7 +240,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib ClosureOperator on an explicitly supplied PartialOrder.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a partial order A, c:A→A is a closure operator iff (∀x,x≤c(x)), (∀x,y,x≤y⇒c(x)≤c(y)), and (∀x,c(c(x))=c(x))."
+    "mathematicalFormulation": "For a partial order A, c:A→A is a closure operator iff (∀x,x≤c(x)), (∀x,y,x≤y⇒c(x)≤c(y)), and (∀x,c(c(x))=c(x)).",
+    "synonyms": [
+      "Extensive monotone idempotent map"
+    ]
   },
   {
     "id": "urn:csabs:operation/ClosureOperator-closure",

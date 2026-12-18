@@ -12,6 +12,8 @@ An integer in a specified finite interval whose arithmetic explicitly returns an
 
 **Prerequisites:** [Mathematical integers](Integer.md), [Sum Type](SumType.md)
 
+**Synonyms:** Overflow-checked integer
+
 ## Mathematical formulation
 
 For integers L≤U, I={z∈ℤ | L≤z≤U}. checkedAdd(x,y)=some(x+y) when L≤x+y≤U, and none otherwise. Checks use exact integer arithmetic.
@@ -226,7 +228,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Nonempty bounded Int interval subtype; checkRange and checkedAdd report none exactly when out of range.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For integers L≤U, I={z∈ℤ | L≤z≤U}. checkedAdd(x,y)=some(x+y) when L≤x+y≤U, and none otherwise. Checks use exact integer arithmetic."
+    "mathematicalFormulation": "For integers L≤U, I={z∈ℤ | L≤z≤U}. checkedAdd(x,y)=some(x+y) when L≤x+y≤U, and none otherwise. Checks use exact integer arithmetic.",
+    "synonyms": [
+      "Overflow-checked integer"
+    ]
   },
   {
     "id": "urn:csabs:operation/CheckedInteger-add",

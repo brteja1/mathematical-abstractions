@@ -14,6 +14,8 @@ A monoid in which every element has a two-sided inverse.
 
 **Specializes:** [Monoid](Monoid.md)
 
+**Synonyms:** Invertible monoid
+
 ## Backlinks
 
 - [Diffie–Hellman key exchange (prime-order cyclic-group core)](DiffieHellman.md) — `requiresConcept`
@@ -399,7 +401,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Group; chosen inverse, associativity and two-sided unit/inverse equations. Nonempty follows from one.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A group is (G,·,1,inv) with associative multiplication, two-sided identity and ∀g, inv(g)·g=1=g·inv(g). Commutativity is not assumed; inverses are total."
+    "mathematicalFormulation": "A group is (G,·,1,inv) with associative multiplication, two-sided identity and ∀g, inv(g)·g=1=g·inv(g). Commutativity is not assumed; inverses are total.",
+    "synonyms": [
+      "Invertible monoid"
+    ]
   },
   {
     "id": "urn:csabs:operation/group-product",

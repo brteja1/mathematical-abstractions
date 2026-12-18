@@ -14,6 +14,8 @@ A commutative unital ring with distinct zero and one in which each nonzero eleme
 
 **Specializes:** [Unital ring (convention stated)](Ring.md)
 
+**Synonyms:** Commutative division ring
+
 ## Backlinks
 
 - [Exact complex number](ComplexNumber.md) — `requiresConcept`
@@ -559,7 +561,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Field, commutative and nontrivial; inverse is totalized at zero, but division results require nonzero side conditions.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A field is a commutative unital ring F with 0≠1 and ∀a≠0, a·a⁻¹=1. Lean totalizes inverse with 0⁻¹=0; the catalog's division/inverse operations are restricted to nonzero denominators."
+    "mathematicalFormulation": "A field is a commutative unital ring F with 0≠1 and ∀a≠0, a·a⁻¹=1. Lean totalizes inverse with 0⁻¹=0; the catalog's division/inverse operations are restricted to nonzero denominators.",
+    "synonyms": [
+      "Commutative division ring"
+    ]
   },
   {
     "id": "urn:csabs:operation/field-addition",

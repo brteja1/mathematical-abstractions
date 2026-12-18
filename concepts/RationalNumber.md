@@ -14,6 +14,8 @@ The characteristic-zero field of fractions of the integers.
 
 **Specializes:** [Field](Field.md)
 
+**Synonyms:** Exact fractional number
+
 ## Backlinks
 
 - [Finite JSON document value (interoperable profile)](DocumentValue.md) — `requiresConcept`
@@ -389,7 +391,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Rat field instance; graph division corresponds to Lean / only under nonzero-divisor preconditions. ℚ={m/n | m∈ℤ, n∈ℕ, n>0}. Exact unbounded arithmetic. Canonical fractions have positive coprime denominator. Division is exposed only for nonzero divisor; Lean has a total inverse at zero, used only under this precondition. No rounding or finite resource bounds.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "ℚ={a/b | a∈ℤ,b∈ℤ∖{0}} modulo equality of fractions ad=bc for a/b and c/d. Arithmetic is exact; inverse/division interfaces require the stated nonzero guards."
+    "mathematicalFormulation": "ℚ={a/b | a∈ℤ,b∈ℤ∖{0}} modulo equality of fractions ad=bc for a/b and c/d. Arithmetic is exact; inverse/division interfaces require the stated nonzero guards.",
+    "synonyms": [
+      "Exact fractional number"
+    ]
   },
   {
     "id": "urn:csabs:operation/RationalNumber-fraction",

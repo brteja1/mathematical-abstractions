@@ -12,6 +12,8 @@ An input left unchanged by a self-map; existence is an additional property of th
 
 **Prerequisites:** [Total function](Function.md)
 
+**Synonyms:** Fixed-point equation solution
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `relatedConcept`
@@ -186,7 +188,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Predicate f x = x for a total self-map; no existence claim.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For f:A→A, Fix(f)={x∈A | f(x)=x}. The definition does not assert existence or uniqueness of a fixed point."
+    "mathematicalFormulation": "For f:A→A, Fix(f)={x∈A | f(x)=x}. The definition does not assert existence or uniqueness of a fixed point.",
+    "synonyms": [
+      "Fixed-point equation solution"
+    ]
   },
   {
     "id": "urn:csabs:operation/FixedPoint-basis-fixed",

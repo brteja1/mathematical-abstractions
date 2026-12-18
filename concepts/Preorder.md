@@ -14,6 +14,8 @@ A reflexive and transitive relation on a carrier; distinct values may be mutuall
 
 **Specializes:** [Binary relation](Relation.md)
 
+**Synonyms:** Reflexive transitive relation; Quasiorder
+
 ## Backlinks
 
 - [Equivalence relation](EquivalenceRelation.md) — `specializationOf`
@@ -220,7 +222,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Preorder with reflexivity and transitivity; no antisymmetry assumed.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A preorder is (A,≤) with ∀a,a≤a and ∀a,b,c,a≤b∧b≤c⇒a≤c. Antisymmetry is not imposed, so a≤b∧b≤a need not imply a=b."
+    "mathematicalFormulation": "A preorder is (A,≤) with ∀a,a≤a and ∀a,b,c,a≤b∧b≤c⇒a≤c. Antisymmetry is not imposed, so a≤b∧b≤a need not imply a=b.",
+    "synonyms": [
+      "Reflexive transitive relation",
+      "Quasiorder"
+    ]
   },
   {
     "id": "urn:csabs:operation/Preorder-basis-le",

@@ -14,6 +14,8 @@ A conditional rewrite relation with a match guard, well-formedness obligations a
 
 **Related concepts:** [Free ranked term algebra with variables](TermAlgebra.md), [Termination Variant](TerminationVariant.md), [Typed static single assignment with scoped uses](SSAForm.md), [Conservative resource effect summary](EffectSummary.md), [CFG refinement with path correspondence and progress](ControlFlowRefinement.md), [Scoped LLVM attribute, flag and metadata contract](LLVMAttributeContract.md), [Abstract rewrite system](RewriteSystem.md)
 
+**Synonyms:** Conditional contextual program transformation
+
 ## Backlinks
 
 - [Typed IR legalization with representation relation](DialectConversion.md) — `relatedConcept`
@@ -279,7 +281,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.GuardedRewrite",
     "formulationScope": "partial",
     "leanModelMapping": "Raw guard/rewrite/wellFormed predicates on fragments; contextual semantics must be supplied separately.",
-    "leanModelLimitations": "Lean carrier does not enforce contextual soundness or match transactions. No matching algorithm, capture avoidance, termination or confluence proof."
+    "leanModelLimitations": "Lean carrier does not enforce contextual soundness or match transactions. No matching algorithm, capture avoidance, termination or confluence proof.",
+    "synonyms": [
+      "Conditional contextual program transformation"
+    ]
   },
   {
     "id": "urn:csabs:operation/GuardedRewrite-match",

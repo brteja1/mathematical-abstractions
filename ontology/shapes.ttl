@@ -6,6 +6,7 @@ ca:ConceptShape a sh:NodeShape ; sh:targetClass ca:Concept ;
  sh:nodeKind sh:IRI ;
  sh:property [ sh:path ca:shortForm ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
  sh:property [ sh:path ca:fullName ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path ca:synonyms ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ; sh:pattern "\\S" ] ;
  sh:property [ sh:path ca:definition ; sh:minCount 1 ; sh:datatype xsd:string ] ;
  sh:property [ sh:path ca:notation ; sh:minCount 1 ; sh:datatype xsd:string ] ;
  sh:property [ sh:path ca:axiomBasis ; sh:minCount 1 ] ;

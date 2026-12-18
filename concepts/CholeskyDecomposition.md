@@ -14,6 +14,8 @@ An exact factorization A=LLᴴ of a real symmetric or complex Hermitian positive
 
 **Specializes:** [Exact structured matrix decomposition witness](MatrixDecomposition.md)
 
+**Synonyms:** Cholesky factorization (lower triangular)
+
 ## Mathematical formulation
 
 For F=ℝ or ℂ and A∈F^{n×n}, require Aᴴ=A and Re(xᴴAx)>0 for every nonzero x∈F^n. A lower Cholesky witness is L∈F^{n×n} with L\_ij=0 for i<j, each L\_ii a strictly positive real embedded in F, and A=LLᴴ. The diagonal normalization fixes the factor uniquely. This is a triangular factorization, not the Hermitian principal square root A^{1/2}; positive-semidefinite, pivoted and LDLᴴ variants require separate contracts.
@@ -309,7 +311,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.CholeskyDecomposition",
     "formulationScope": "model",
     "leanModelMapping": "RCLike F, explicit exact Hermitian/quadratic-form positive-definiteness guard, a lower-triangular factor with each diagonal entry equal to a positive real, and exact A=L*L.conjTranspose. Positivity is supplied as a structure hypothesis, not a theorem fabricated by the model.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Cholesky factorization (lower triangular)"
+    ]
   },
   {
     "id": "urn:csabs:operation/CholeskyDecomposition-factor",

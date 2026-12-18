@@ -14,6 +14,8 @@ A finite ordered list of total Boolean guards and outcomes; evaluation returns t
 
 **Related concepts:** [Finite unique-hit decision table](DecisionTable.md)
 
+**Synonyms:** FIRST-hit decision table; First-matching-rule table
+
 ## Mathematical formulation
 
 eval(R,x)=some(vᵢ) for i=min{j<|R| | gⱼ(x)=true}, or none when that set is empty.

@@ -12,6 +12,8 @@ The keyed polynomial accumulation over 128-bit blocks used inside GCM, with a fi
 
 **Prerequisites:** [Finite field (Galois field)](FiniteField.md), [Fixed-width bit vector](BitVector.md), [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** GCM polynomial hash accumulator
+
 ## Backlinks
 
 - [Galois/Counter Mode (96-bit IV, 128-bit tag profile)](GCM.md) — `requiresConcept`
@@ -257,7 +259,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "128-bit subkey, parameterized multiplication, and XOR Horner fold over an explicit head plus tail (nonempty sequence).",
     "leanModelLimitations": "Multiplication has no field-law or polynomial-encoding constraint. No verified NIST multiplication, polynomial theorem or security bound.",
-    "mathematicalFormulation": "The partial interface stores H∈{0,1}^{128} and a supplied multiply:B×B→B. For a nonempty block list X₁,…,X_m, Y₀=0 and Y_i=multiply(Y_{i−1} XOR X_i,H). Correspondence of multiply to the NIST binary-field product is not encoded."
+    "mathematicalFormulation": "The partial interface stores H∈{0,1}^{128} and a supplied multiply:B×B→B. For a nonempty block list X₁,…,X_m, Y₀=0 and Y_i=multiply(Y_{i−1} XOR X_i,H). Correspondence of multiply to the NIST binary-field product is not encoded.",
+    "synonyms": [
+      "GCM polynomial hash accumulator"
+    ]
   },
   {
     "id": "urn:csabs:operation/GHASH-multiply",

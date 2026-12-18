@@ -14,6 +14,8 @@ A finite dictionary keyed by finite words, with an explicit whole-key prefix sel
 
 **Specializes:** [Map](Map.md)
 
+**Synonyms:** Prefix tree; Digital tree
+
 ## Mathematical formulation
 
 The extensional dictionary carrier is a finite partial map A\*⇀V. prefixed(t,p) retains exactly keys k for which ∃s,k=p++s, preserving full keys and their values; no particular node representation is selected.
@@ -364,7 +366,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Trie(A,V)=Map(Seq(A),V). Observable finite-map/prefix interface. Empty word can be a key, and a word can be both stored and a prefix of another. Equality compares key lookups, not radix-node shape or compression; prefix selection retains full keys.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "The extensional dictionary carrier is a finite partial map A*⇀V. prefixed(t,p) retains exactly keys k for which ∃s,k=p++s, preserving full keys and their values; no particular node representation is selected."
+    "mathematicalFormulation": "The extensional dictionary carrier is a finite partial map A*⇀V. prefixed(t,p) retains exactly keys k for which ∃s,k=p++s, preserving full keys and their values; no particular node representation is selected.",
+    "synonyms": [
+      "Prefix tree",
+      "Digital tree"
+    ]
   },
   {
     "id": "urn:csabs:operation/Trie-lookup",

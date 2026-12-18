@@ -12,6 +12,8 @@ A finite bag of items with ordered priorities, returning an item of minimal prio
 
 **Prerequisites:** [Multiset](Multiset.md), [Total Order](TotalOrder.md)
 
+**Synonyms:** Priority-ordered queue ADT
+
 ## Backlinks
 
 - [Finite complete binary min-heap](BinaryHeap.md) — `requiresConcept`
@@ -250,7 +252,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Multiset A with supplied LinearOrder on priorities; extractMin is a relation removing one minimal occurrence, allowing all ties.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "PQ(A)=Multiset(A). Given priority p:A→K into a linear order, extractMin(q,q′,x) ⇔ q={x}⊎q′ ∧ ∀y∈q, p(x)≤p(y). Ties are relationally nondeterministic; an empty q has no extraction."
+    "mathematicalFormulation": "PQ(A)=Multiset(A). Given priority p:A→K into a linear order, extractMin(q,q′,x) ⇔ q={x}⊎q′ ∧ ∀y∈q, p(x)≤p(y). Ties are relationally nondeterministic; an empty q has no extraction.",
+    "synonyms": [
+      "Priority-ordered queue ADT"
+    ]
   },
   {
     "id": "urn:csabs:operation/PriorityQueue-insert",

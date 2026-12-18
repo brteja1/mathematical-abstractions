@@ -16,6 +16,8 @@ A fixed finite family of coroutines shares one execution owner. Dispatch resumes
 
 **Related concepts:** [Asymmetric coroutine with explicit resume/yield lifecycle](AsymmetricCoroutine.md), [Safety Property](SafetyProperty.md), [Liveness Property](LivenessProperty.md)
 
+**Synonyms:** Cooperative task scheduler
+
 ## Backlinks
 
 - [Asymmetric coroutine with explicit resume/yield lifecycle](AsymmetricCoroutine.md) — `relatedConcept`
@@ -523,7 +525,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:concept/LivenessProperty"
     ],
     "mathematicalFormulation": "σ₀=(j↦Created(k₀ⱼ),None,∅). Dispatch(j,i) requires active=None, j∉W and a local Resume(i) step; it updates c(j) and sets active=Some(j). Owner-only Internal preserves ownership; Yield releases it, Wait releases it and inserts j in W, Return/Raise release it and store terminal state. Wake(j) requires j∈W and only removes j from W. These are all steps.",
-    "leanFormulation": "structure CooperativeScheduler (T K I O R E : Type u) [Fintype T] where\n  machine : T → AsymmetricCoroutine K I O R E"
+    "leanFormulation": "structure CooperativeScheduler (T K I O R E : Type u) [Fintype T] where\n  machine : T → AsymmetricCoroutine K I O R E",
+    "synonyms": [
+      "Cooperative task scheduler"
+    ]
   },
   {
     "id": "urn:csabs:operation/CooperativeScheduler-initial",

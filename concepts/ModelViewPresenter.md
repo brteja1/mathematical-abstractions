@@ -12,6 +12,8 @@ A presenter handles input, coordinates the model and explicitly supplies display
 
 **Related concepts:** [Model–view–controller (synchronous observation profile)](ModelViewController.md), [Model–view–viewmodel (one-way binding profile)](ModelViewViewModel.md), [Pure model–view–update UI kernel](ModelViewUpdate.md)
 
+**Synonyms:** MVP passive-view architecture; Passive view presenter pattern
+
 ## Backlinks
 
 - [Model–view–controller (synchronous observation profile)](ModelViewController.md) — `relatedConcept`

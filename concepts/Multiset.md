@@ -14,6 +14,8 @@ A finite collection represented by nonnegative multiplicities, with only finitel
 
 **Related concepts:** [Finite set collection](FiniteSet.md), [Ordered collection without duplicates](OrderedSet.md), [Arithmetic mean of a finite real sample](ArithmeticMean.md), [Numeric sample median (midpoint convention)](Median.md), [Empirical mode set (all observed frequency maximizers)](Mode.md), [Formal multivariate polynomial over a commutative ring](MultivariatePolynomial.md), [Labelled weak composition of a natural total](WeakComposition.md)
 
+**Synonyms:** Bag; Natural multi-index (finite-support multiplicity presentation)
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `requiresConcept`
@@ -356,6 +358,7 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
     "mathematicalFormulation": "Multiset(A)=List(A)/permutation; equivalently a finite-support multiplicity μ:A→ℕ. Equality is pointwise multiplicity equality; union adds multiplicities and the empty multiset has μ=0.",
     "synonyms": [
+      "Bag",
       "Natural multi-index (finite-support multiplicity presentation)"
     ]
   },

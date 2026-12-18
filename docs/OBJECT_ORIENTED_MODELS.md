@@ -51,7 +51,7 @@ python3 scripts/agent_query.py node urn:csabs:theorem/ObjectInvariant-visible-re
 python3 scripts/lean.py get ClassTable
 ```
 
-Use [implementation-mapping](../ai/skills/sdd-design/SKILL.md) to connect clauses and catalog IDs to API symbols, representation relations, equality, effects and boundaries. Use [implementation-conformance](../ai/skills/sdd-review/SKILL.md) to review code against that mapping and [mathematical-tests](../ai/skills/sdd-test/SKILL.md) for executable properties. Retrieve necessary premises and sources; structural checks do not establish semantic correctness.
+Use [sdd-design](../ai/skills/sdd-design/SKILL.md) to connect clauses and catalog IDs to API symbols, representation relations, equality, effects and boundaries. Use [sdd-review](../ai/skills/sdd-review/SKILL.md) to review code against that mapping and [sdd-test](../ai/skills/sdd-test/SKILL.md) for executable properties. Retrieve necessary premises and sources; structural checks do not establish semantic correctness.
 
 ## Lean scope
 

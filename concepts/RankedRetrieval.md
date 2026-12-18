@@ -14,6 +14,8 @@ A finite candidate set scored for a query and returned in descending score order
 
 **Related concepts:** [SQLite FTS5-style BM25 phrase and weighted-column profile](BM25FTS5.md)
 
+**Synonyms:** Score-ranked retrieval; Finite ranked search; Deterministic top-k retrieval
+
 ## Backlinks
 
 - [BM25 score model (positive-IDF, normalized single-field profile)](BM25.md) — `requiresConcept`

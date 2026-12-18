@@ -14,6 +14,8 @@ A finite simple undirected graph consists of vertices and unordered pairs of dis
 
 **Specializes:** [Finite simple undirected hypergraph](Hypergraph.md)
 
+**Synonyms:** Simple undirected graph
+
 ## Backlinks
 
 - [Finite acyclic undirected graph (forest)](AcyclicGraph.md) — `requiresConcept`
@@ -430,7 +432,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib SimpleGraph V with explicit Fintype V; symmetric irreflexive adjacency.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a finite vertex type V, a simple undirected graph is Adj:V→V→Prop with Adj(u,v)↔Adj(v,u) and ¬Adj(v,v). There are no parallel edges; an empty vertex type is permitted. Utility profile: All vertices reachable from v by a finite undirected path, including v; an isolated vertex has singleton component.; {componentOf(v) | v∈V}; for the empty graph the component collection is empty. Components partition V.; Path length at most n, including zero-length paths: B₀(a,b) iff a=b; Bₙ₊₁(a,b) iff a=b or ∃c,E(a,c)∧Bₙ(c,b)."
+    "mathematicalFormulation": "For a finite vertex type V, a simple undirected graph is Adj:V→V→Prop with Adj(u,v)↔Adj(v,u) and ¬Adj(v,v). There are no parallel edges; an empty vertex type is permitted. Utility profile: All vertices reachable from v by a finite undirected path, including v; an isolated vertex has singleton component.; {componentOf(v) | v∈V}; for the empty graph the component collection is empty. Components partition V.; Path length at most n, including zero-length paths: B₀(a,b) iff a=b; Bₙ₊₁(a,b) iff a=b or ∃c,E(a,c)∧Bₙ(c,b).",
+    "synonyms": [
+      "Simple undirected graph"
+    ]
   },
   {
     "id": "urn:csabs:operation/Graph-neighbors",

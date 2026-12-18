@@ -14,6 +14,8 @@ A measurable space with a nonnegative extended-real measure defined on its measu
 
 **Specializes:** [Measurable space (sigma-algebra on a carrier)](MeasurableSpace.md)
 
+**Synonyms:** Countably additive measure space
+
 ## Backlinks
 
 - [Probability space (normalized measure)](ProbabilitySpace.md) — `requiresConcept`
@@ -260,7 +262,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib MeasureSpace bundles sigma-algebra and nonnegative extended-real countably additive measure.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A measure space is (Ω,Σ,μ), where μ:Σ→[0,+∞], μ(∅)=0, and μ(⋃_n A_n)=Σ_n μ(A_n) for pairwise disjoint measurable A_n. Lean represents μ on all sets with measure-theoretic extension conventions."
+    "mathematicalFormulation": "A measure space is (Ω,Σ,μ), where μ:Σ→[0,+∞], μ(∅)=0, and μ(⋃_n A_n)=Σ_n μ(A_n) for pairwise disjoint measurable A_n. Lean represents μ on all sets with measure-theoretic extension conventions.",
+    "synonyms": [
+      "Countably additive measure space"
+    ]
   },
   {
     "id": "urn:csabs:operation/MeasureSpace-measure",

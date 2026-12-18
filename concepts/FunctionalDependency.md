@@ -14,6 +14,8 @@ An attribute agreement constraint requiring agreement on one attribute set to fo
 
 **Related concepts:** [Candidate key relative to functional dependencies](CandidateKey.md), [Total function](Function.md), [Closure Operator](ClosureOperator.md)
 
+**Synonyms:** Relational attribute dependency
+
 ## Backlinks
 
 - [Candidate key relative to functional dependencies](CandidateKey.md) — `requiresConcept`
@@ -398,7 +400,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Agreement on determinant implies agreement on dependent attributes; implication quantifies all finite relation instances.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a finite relation r and attribute sets X,Y, r⊨X→Y ⇔ ∀t,u∈r,[(∀a∈X,t(a)=u(a))⇒(∀b∈Y,t(b)=u(b))]. Null values and SQL comparison semantics are outside this carrier."
+    "mathematicalFormulation": "For a finite relation r and attribute sets X,Y, r⊨X→Y ⇔ ∀t,u∈r,[(∀a∈X,t(a)=u(a))⇒(∀b∈Y,t(b)=u(b))]. Null values and SQL comparison semantics are outside this carrier.",
+    "synonyms": [
+      "Relational attribute dependency"
+    ]
   },
   {
     "id": "urn:csabs:operation/FunctionalDependency-satisfies",

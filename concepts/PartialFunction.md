@@ -14,6 +14,8 @@ A function defined on a specified subset of an ambient input set, with no value 
 
 **Specializes:** [Binary relation](Relation.md)
 
+**Synonyms:** Partial map
+
 ## Backlinks
 
 - [Arithmetic mean of a finite real sample](ArithmeticMean.md) — `requiresConcept`
@@ -270,7 +272,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "A -> Option B; none means undefined, some b means the unique defined value; totalized representation of a partial map.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A⇀B is represented by A→Option(B). dom(f)={a | ∃b, f(a)=some(b)}. Composition returns none if either stage is undefined; otherwise (g∘f)(a)=some(c) when f(a)=some(b) and g(b)=some(c)."
+    "mathematicalFormulation": "A⇀B is represented by A→Option(B). dom(f)={a | ∃b, f(a)=some(b)}. Composition returns none if either stage is undefined; otherwise (g∘f)(a)=some(c) when f(a)=some(b) and g(b)=some(c).",
+    "synonyms": [
+      "Partial map"
+    ]
   },
   {
     "id": "urn:csabs:operation/partial-function-application",

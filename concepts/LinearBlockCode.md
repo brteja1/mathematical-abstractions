@@ -14,6 +14,8 @@ Codebook that is a vector subspace of a fixed finite-field word space.
 
 **Specializes:** [Finite block code (Hamming profile)](BlockCode.md)
 
+**Synonyms:** Finite-field linear code
+
 ## Backlinks
 
 - [Euclidean dual of a finite-field linear code](DualCode.md) — `requiresConcept`
@@ -372,7 +374,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Submodule F (Fin n→F) for a finite field F, with positive n. Equality is submodule extensional equality.",
     "leanModelLimitations": "No weight, dimension, size or minimum-distance witnesses. These are model bindings, not proofs of the catalog theorems.",
-    "mathematicalFormulation": "For a finite field F and n>0, a linear block code is an F-subspace C≤F^n, hence 0∈C and au+bv∈C for all u,v∈C,a,b∈F. The zero subspace is permitted."
+    "mathematicalFormulation": "For a finite field F and n>0, a linear block code is an F-subspace C≤F^n, hence 0∈C and au+bv∈C for all u,v∈C,a,b∈F. The zero subspace is permitted.",
+    "synonyms": [
+      "Finite-field linear code"
+    ]
   },
   {
     "id": "urn:csabs:operation/LinearBlockCode-weight",

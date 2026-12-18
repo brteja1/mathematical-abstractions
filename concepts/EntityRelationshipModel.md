@@ -12,6 +12,8 @@ Finite typed entity sets and positive-arity relationship sets with named roles a
 
 **Prerequisites:** [Finite set collection](FiniteSet.md), [Dependent function (Pi type)](DependentFunction.md), [Named relational schema with attribute domains](RelationalSchema.md)
 
+**Synonyms:** ER instance model
+
 ## Backlinks
 
 - [Typed-edge schema with incidence cardinalities](TypedEdgeSchema.md) — `relatedConcept`
@@ -361,7 +363,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite kind/attribute families, positive relationship arities, entity Finsets over a global ID carrier, role-indexed tuples, integrity proof and typed total entity/relationship attribute functions. E_k⊆fin ID; R_r⊆fin Πi:Fin(arity(r)). E_role(r,i). Fixed finite schema of entity/relationship kinds and attribute names. Entity sets may overlap in global ID. Relations are sets of role tuples, so no duplicate relationship occurrence identity. Attributes total with declared domains; optionality must use an Option domain. No weak entities, inheritance or extra participation/cardinality constraints assumed.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For finite entity/relationship kinds, entities E_k are finite sets of global IDs. A relationship of kind r is a tuple t:Fin(arity(r))→ID with arity(r)>0 and ∀i,t_i∈E_{role(r,i)}. Entity and relationship attributes are total functions into their declared dependent value domains. Additional cardinality/weak-entity constraints require extra predicates."
+    "mathematicalFormulation": "For finite entity/relationship kinds, entities E_k are finite sets of global IDs. A relationship of kind r is a tuple t:Fin(arity(r))→ID with arity(r)>0 and ∀i,t_i∈E_{role(r,i)}. Entity and relationship attributes are total functions into their declared dependent value domains. Additional cardinality/weak-entity constraints require extra predicates.",
+    "synonyms": [
+      "ER instance model"
+    ]
   },
   {
     "id": "urn:csabs:operation/EntityRelationshipModel-entities",

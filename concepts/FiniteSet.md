@@ -16,6 +16,8 @@ An unordered finite subset of a fixed carrier, with extensional equality and no 
 
 **Related concepts:** [Multiset](Multiset.md), [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Finite duplicate-free collection
+
 ## Backlinks
 
 - [BM25 score model (positive-IDF, normalized single-field profile)](BM25.md) — `requiresConcept`
@@ -637,7 +639,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finset A, quotient-based finite sets with extensional equality.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "FinSet(A)={S⊆A | S is finite}; S=T ⇔ ∀x, x∈S↔x∈T. insert(S,x)=S∪{x}; erase(S,x)=S∖{x}. The empty set is included; repeated insertion has no multiplicity. Utility profile: s∪t={x | x∈s ∨ x∈t}; s∩t={x | x∈s ∧ x∈t}; s∖t={x | x∈s ∧ x∉t}; s⊆t iff every member of s belongs to t; empty s is allowed.; filter(p,s)={x∈s | p(x)}; exact predicate semantics.; The number of distinct elements; |∅|=0; arbitrary-precision natural result."
+    "mathematicalFormulation": "FinSet(A)={S⊆A | S is finite}; S=T ⇔ ∀x, x∈S↔x∈T. insert(S,x)=S∪{x}; erase(S,x)=S∖{x}. The empty set is included; repeated insertion has no multiplicity. Utility profile: s∪t={x | x∈s ∨ x∈t}; s∩t={x | x∈s ∧ x∈t}; s∖t={x | x∈s ∧ x∉t}; s⊆t iff every member of s belongs to t; empty s is allowed.; filter(p,s)={x∈s | p(x)}; exact predicate semantics.; The number of distinct elements; |∅|=0; arbitrary-precision natural result.",
+    "synonyms": [
+      "Finite duplicate-free collection"
+    ]
   },
   {
     "id": "urn:csabs:operation/FiniteSet-empty",

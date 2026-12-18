@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from subjects import in_category
 from retrieval_views import VIEWS, record_view
+from concept_names import concept_names, normalize_name, name_collisions, resolve_concept
 
 ROOT = Path(__file__).resolve().parents[1]
 LINKS = {'category','kind','specializationOf','relatedConcept','hasOperation','hasAxiom','hasLaw','hasTheorem','appliesTo','source','concept','requiresConcept','dependsOn'}
@@ -17,6 +18,7 @@ def main():
     ls=sub.add_parser('list'); ls.add_argument('--category', help='Subject ID or suffix; includes all subsubjects'); ls.add_argument('--search',default='')
     get=sub.add_parser('get'); get.add_argument('id'); get.add_argument('--sections',nargs='*',choices=list(SECTIONS),default=[])
     get.add_argument('--view', choices=VIEWS, default='focused')
+    sub.add_parser('name-collisions', help='Find normalized names shared by multiple concepts')
     sub.add_parser('coverage', help='Report recorded claims and whether an axiom basis is documented')
     for name, help_text in [('sources', 'Citation details for any stable node ID or concept name'),
                             ('source-usage', 'Find records citing a Source ID'),
@@ -51,9 +53,12 @@ def main():
         except (ValueError, KeyError) as exc:
             parser.error(str(exc))
     elif args.command=='list':
-        result=[{k:n[k] for k in ['shortForm','fullName','category','kind']} for n in concepts
+        result=[{k:n[k] for k in ['shortForm','fullName','synonyms','category','kind'] if k in n} for n in concepts
                 if (not args.category or in_category(index, n, args.category))
-                and args.search.casefold() in (json.dumps(n,ensure_ascii=False)).casefold()]
+                and (args.search.casefold() in (json.dumps(n,ensure_ascii=False)).casefold()
+                     or (normalize_name(args.search) and any(normalize_name(args.search) in normalize_name(s) for s in concept_names(n))))]
+    elif args.command=='name-collisions':
+        result=name_collisions(concepts)
     elif args.command=='coverage':
         result={'concepts':len(concepts),
                 'withDocumentedAxiomBasis':sum(bool(n.get('axiomBasis')) for n in concepts),
@@ -65,9 +70,8 @@ def main():
                             for n in sorted(concepts,key=lambda n:n['shortForm'])],
                 'interpretation':'Counts describe recorded material, not mathematical completeness. Axioms depend on a chosen presentation; a concept may be defined from others without introducing new axioms.'}
     elif args.command=='get':
-        matches=[n for n in concepts if n['shortForm']==args.id or n['id']==args.id]
-        if not matches: parser.error('Unknown concept: '+args.id)
-        n=matches[0]
+        try: n=resolve_concept(concepts,args.id)
+        except ValueError as exc: parser.error(str(exc))
         result=record_view(n,args.view)
         if args.view != 'full':
             result={k:v for k,v in result.items() if k not in set(SECTIONS.values())}

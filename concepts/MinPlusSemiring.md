@@ -16,6 +16,8 @@ The real min-plus algebra: minimum combines alternative costs and extended ordin
 
 **Related concepts:** [Join semilattice](JoinSemilattice.md)
 
+**Synonyms:** Tropical semiring (min-plus convention)
+
 ## Mathematical formulation
 
 The carrier is ℝ∪{+∞}; a⊕b=min(a,b), a⊗b=a+b with +∞ absorbing for ⊗. Semiring zero is +∞ and semiring one is the real number 0. The canonical semiring order is reverse numerical order.
@@ -427,7 +429,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "MinTropical (WithTop ℝ), exact extended real equality; tropical addition=min, multiplication=extended ordinary addition, zero=+∞, one=real 0. The IdempotentSemiring instance uses Mathlib add_self. canonicalSemiringOrder is reverse numerical order; do not use the transported library ≤ as the canonical order.",
     "leanModelLimitations": "Carrier and interface binding only. No registered witness for the new canonical-order theorems; the graph statements and source correspondence remain editorial.",
-    "mathematicalFormulation": "The carrier is ℝ∪{+∞}; a⊕b=min(a,b), a⊗b=a+b with +∞ absorbing for ⊗. Semiring zero is +∞ and semiring one is the real number 0. The canonical semiring order is reverse numerical order."
+    "mathematicalFormulation": "The carrier is ℝ∪{+∞}; a⊕b=min(a,b), a⊗b=a+b with +∞ absorbing for ⊗. Semiring zero is +∞ and semiring one is the real number 0. The canonical semiring order is reverse numerical order.",
+    "synonyms": [
+      "Tropical semiring (min-plus convention)"
+    ]
   },
   {
     "id": "urn:csabs:operation/MinPlusSemiring-addition",

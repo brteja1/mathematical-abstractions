@@ -14,6 +14,8 @@ An instance checker for a concrete source/target pair against a stated refinemen
 
 **Related concepts:** [Typed IR legalization with representation relation](DialectConversion.md), [Guarded contextual program rewrite](GuardedRewrite.md)
 
+**Synonyms:** Per-compilation transformation validation
+
 ## Mathematical formulation
 
 An instance checker for a concrete source/target pair against a stated refinement obligation, retaining semantic scope, bounds and distinct proved, counterexample and unknown outcomes. check(s,t)∈{proved,counterexample,unknown}; proved⇒Obligation(s,t) The obligation records exact input pair, preconditions, semantic version, target layout, observation mapping and any loop/resource bound. A bounded proof is a proof of its bounded obligation only; a timeout or unsupported construct is unknown. A counterexample needs replay/interpretation under the same semantics and assumptions. Interprocedural transformations are outside the documented Alive2 support scope. No claim that current Alive2 master builds against LLVM 21.1.8 without a compatible revision.
@@ -240,7 +242,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.TranslationValidation",
     "formulationScope": "partial",
     "leanModelMapping": "Three-way verdict and acceptedSound law for a supplied obligation; bounds are part of that obligation.",
-    "leanModelLimitations": "No SMT encoder, solver integration or validation of a concrete pass. Counterexample replay and scope metadata are external. A supplied soundness hypothesis is not proof that Alive2 implements this interface."
+    "leanModelLimitations": "No SMT encoder, solver integration or validation of a concrete pass. Counterexample replay and scope metadata are external. A supplied soundness hypothesis is not proof that Alive2 implements this interface.",
+    "synonyms": [
+      "Per-compilation transformation validation"
+    ]
   },
   {
     "id": "urn:csabs:operation/TranslationValidation-validate",

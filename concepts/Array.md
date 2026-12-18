@@ -12,6 +12,8 @@ A finite indexed collection with one value per valid index; mutable variants are
 
 **Related concepts:** [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Fixed-size indexed collection
+
 ## Backlinks
 
 - [Finite rectangular matrix over a field](Matrix.md) — `relatedConcept`
@@ -371,7 +373,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Fin n -> A; fixed-length total lookup and Function.update store; n = 0 permitted.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For a type A and n∈ℕ, Array(A,n)=A^{Fin(n)}, Fin(n)={i∈ℕ | i<n}. read(a,i)=a(i); store(a,i,x)(j)=x if j=i, and a(j) otherwise. Equality is pointwise; n=0 is permitted."
+    "mathematicalFormulation": "For a type A and n∈ℕ, Array(A,n)=A^{Fin(n)}, Fin(n)={i∈ℕ | i<n}. read(a,i)=a(i); store(a,i,x)(j)=x if j=i, and a(j) otherwise. Equality is pointwise; n=0 is permitted.",
+    "synonyms": [
+      "Fixed-size indexed collection"
+    ]
   },
   {
     "id": "urn:csabs:operation/array-select",

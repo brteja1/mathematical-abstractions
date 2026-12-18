@@ -14,6 +14,8 @@ An execution-graph interface retaining program order, reads-from, per-location m
 
 **Related concepts:** [Sequential Consistency](SequentialConsistency.md), [Byte-addressed memory with typed access obligations](ByteMemory.md), [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md)
 
+**Synonyms:** Atomic memory ordering model
+
 ## Backlinks
 
 - [Byte-addressed memory with typed access obligations](ByteMemory.md) — `relatedConcept`
@@ -276,7 +278,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.AtomicMemoryModel",
     "formulationScope": "partial",
     "leanModelMapping": "Raw execution-edge relations and allowed proposition; atomicHappensBefore computes the stated transitive closure.",
-    "leanModelLimitations": "No complete LLVM/C++ weak-memory axiomatization, read-value constraints, release sequences, scopes, fences, cmpxchg or race/UB model. Raw edges alone do not certify atomic transformations."
+    "leanModelLimitations": "No complete LLVM/C++ weak-memory axiomatization, read-value constraints, release sequences, scopes, fences, cmpxchg or race/UB model. Raw edges alone do not certify atomic transformations.",
+    "synonyms": [
+      "Atomic memory ordering model"
+    ]
   },
   {
     "id": "urn:csabs:operation/AtomicMemoryModel-allowed",

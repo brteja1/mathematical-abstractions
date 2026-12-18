@@ -12,6 +12,8 @@ The free enumeration with exactly two distinct values, false and true, with tota
 
 **Specializes:** [Boolean algebra](BooleanAlgebra.md)
 
+**Synonyms:** Boolean truth-value type
+
 ## Backlinks
 
 - [Finite simple graph with chosen bipartition](BipartiteGraph.md) — `requiresConcept`
@@ -381,7 +383,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Bool = {false,true}. Value equality is tagged equality. These are Boolean values, not arbitrary propositions, three-valued SQL logic or bit vectors.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "Bool={false,true}; neg(false)=true and neg(true)=false. This is a two-constructor value type, with constructor equality, distinct from the universe Prop of propositions."
+    "mathematicalFormulation": "Bool={false,true}; neg(false)=true and neg(true)=false. This is a two-constructor value type, with constructor equality, distinct from the universe Prop of propositions.",
+    "synonyms": [
+      "Boolean truth-value type"
+    ]
   },
   {
     "id": "urn:csabs:operation/BooleanType-false",

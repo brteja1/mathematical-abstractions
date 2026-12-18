@@ -16,6 +16,8 @@ A deterministic finite digest h together with a specified set S of inputs and ex
 
 **Related concepts:** [Pigeonhole Principle](PigeonholePrinciple.md)
 
+**Synonyms:** Set-scoped collision-free hash; Digest injective on a specified set
+
 ## Mathematical formulation
 
 ScopedDigest(A,n,S)={(h,p) | h:A→Fin(n), p:∀x∈S,∀y∈S,h(x)=h(y)⇒x=y}. Evidence is required to instantiate this profile; it is not obtained from cryptographic collision resistance.

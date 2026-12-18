@@ -14,6 +14,8 @@ A valid year/month/day value in the proleptic Gregorian calendar with positive u
 
 **Specializes:** [Total Order](TotalOrder.md)
 
+**Synonyms:** Gregorian civil date (positive-year profile); Year-month-day date (Gregorian)
+
 ## Mathematical formulation
 
 Date={(y,m,d)∈ℕ³ | y≥1 ∧ 1≤m≤12 ∧ 1≤d≤days(y,m)}; leap(y)⇔4|y∧(100∤y∨400|y); a≤b ⇔ (a.y,a.m,a.d)≤lex(b.y,b.m,b.d).

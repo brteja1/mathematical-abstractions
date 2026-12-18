@@ -14,6 +14,8 @@ A relation name, a finite set of attribute names, and a domain for each attribut
 
 **Related concepts:** [Product Type](ProductType.md), [Map](Map.md)
 
+**Synonyms:** Attribute-domain relational schema
+
 ## Backlinks
 
 - [Finite database relation under bag semantics](BagRelation.md) — `requiresConcept`
@@ -403,7 +405,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite named attribute type and dependent domain family; tuples assign every attribute.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A schema is (Attr,D) with finite attribute carrier Attr and domains D:Attr→Type. A tuple is a dependent function t:Π_{a∈Attr}D(a); the empty schema is permitted."
+    "mathematicalFormulation": "A schema is (Attr,D) with finite attribute carrier Attr and domains D:Attr→Type. A tuple is a dependent function t:Π_{a∈Attr}D(a); the empty schema is permitted.",
+    "synonyms": [
+      "Attribute-domain relational schema"
+    ]
   },
   {
     "id": "urn:csabs:operation/RelationalSchema-arity",

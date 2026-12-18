@@ -12,6 +12,8 @@ A structured factor value together with an exact reconstruction equation for a f
 
 **Prerequisites:** [Finite rectangular matrix over a field](Matrix.md)
 
+**Synonyms:** Structured matrix factorization witness
+
 ## Backlinks
 
 - [Cholesky decomposition (Hermitian positive definite, lower profile)](CholeskyDecomposition.md) — `requiresConcept`
@@ -255,7 +257,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.MatrixDecomposition",
     "formulationScope": "model",
     "leanModelMapping": "Dependent witness structure indexed by W, a fixed reconstruction map and target A; factors are data and reconstructs is an equality proof. Equality is equality of factors; proof fields are irrelevant.",
-    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields."
+    "leanModelLimitations": "Exact selected witness/carrier model and factor observations. No factor-finding algorithm, decidable equality on real/complex entries, floating-point error analysis or general numerical implementation refinement. Only individually registered claims have compiled witnesses; existence/uniqueness results are not proved by structure fields.",
+    "synonyms": [
+      "Structured matrix factorization witness"
+    ]
   },
   {
     "id": "urn:csabs:operation/MatrixDecomposition-reconstruct",

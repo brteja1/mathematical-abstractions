@@ -14,6 +14,8 @@ The average-case modular-kernel search problem of finding a short nonzero intege
 
 **Related concepts:** [Shortest vector problem (Euclidean search relation)](SVP.md)
 
+**Synonyms:** Euclidean short integer solution problem
+
 ## Backlinks
 
 - [Learning with errors (finite modular distribution profile)](LWE.md) — `relatedConcept`
@@ -295,7 +297,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "QaryLattice and real bound 0<beta<q; admissible uses a nonzero integer vector, zero syndrome and squared Euclidean bound.",
     "leanModelLimitations": "Uniform average-case matrix sampling, collision/pigeonhole witnesses, solvers, success probabilities and hardness assumptions are not formalized.",
-    "mathematicalFormulation": "For A∈(ℤ/qℤ)^{n×m} with n,m>0,q≥2 and 0<β<q, admissible(z) ⇔ z∈ℤ^m∖{0} ∧ Az=0 mod q ∧ Σ_i z_i²≤β². This is the deterministic witness relation, without a random-instance or hardness claim."
+    "mathematicalFormulation": "For A∈(ℤ/qℤ)^{n×m} with n,m>0,q≥2 and 0<β<q, admissible(z) ⇔ z∈ℤ^m∖{0} ∧ Az=0 mod q ∧ Σ_i z_i²≤β². This is the deterministic witness relation, without a random-instance or hardness claim.",
+    "synonyms": [
+      "Euclidean short integer solution problem"
+    ]
   },
   {
     "id": "urn:csabs:operation/SIS-instance-law",

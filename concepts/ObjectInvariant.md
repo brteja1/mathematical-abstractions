@@ -14,6 +14,8 @@ A predicate on an allocated receiver and whole-object environment, established b
 
 **Related concepts:** [Relational method contract with write effects](MethodContract.md), [Exclusive finite-heap separation predicates](HeapSeparation.md), [Loop Invariant](LoopInvariant.md)
 
+**Synonyms:** Visible-state invariant contract
+
 ## Backlinks
 
 - [Behavioral subtyping with explicit history constraints](BehavioralSubtyping.md) — `requiresConcept`
@@ -320,7 +322,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Whole-object-heap predicate, allocated receiver, constructor poststates and receiver-preserving boundary relation. Establishment and preservation are explicit structure hypotheses; reachable uses finite reflexive-transitive closure.",
     "leanModelLimitations": "Boundary completeness is a client obligation: callbacks and alias interference must be included. No compiled reachable-valid witness or hidden-instruction, liveness or concurrency claim is registered.",
-    "mathematicalFormulation": "For heap/receiver states (h,a), Holds(h,a) ⇔ a∈dom(h)∧Inv(h,a). The protocol requires Init⇒Holds and Holds(h,a)∧Boundary((h,a),(k,b))⇒Holds(k,b), with a=b across boundary transitions. No assertion is imposed at hidden intermediate instructions."
+    "mathematicalFormulation": "For heap/receiver states (h,a), Holds(h,a) ⇔ a∈dom(h)∧Inv(h,a). The protocol requires Init⇒Holds and Holds(h,a)∧Boundary((h,a),(k,b))⇒Holds(k,b), with a=b across boundary transitions. No assertion is imposed at hidden intermediate instructions.",
+    "synonyms": [
+      "Visible-state invariant contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/ObjectInvariant-holds",

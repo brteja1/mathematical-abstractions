@@ -14,6 +14,8 @@ Finite free syntax built from empty language, empty word, literal symbols, union
 
 **Related concepts:** [Regular language over a finite alphabet](RegularLanguage.md)
 
+**Synonyms:** Classical regex syntax; Kleene regular expression
+
 ## Mathematical formulation
 
 Regex(Σ)=μX.(1+1+Σ+X²+X²+X); ⟦0⟧=∅; ⟦1⟧={ε}; ⟦a⟧={[a]}; ⟦r+s⟧=⟦r⟧∪⟦s⟧; ⟦r·s⟧={u++v | u∈⟦r⟧,v∈⟦s⟧}; ⟦r\*⟧={w₁++…++wₖ | k≥0,∀i,wᵢ∈⟦r⟧}.

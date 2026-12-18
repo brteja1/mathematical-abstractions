@@ -14,6 +14,8 @@ A total deterministic function from input values A to a fixed finite digest spac
 
 **Related concepts:** [Pigeonhole Principle](PigeonholePrinciple.md)
 
+**Synonyms:** Finite-output hash function; Deterministic digest map
+
 ## Backlinks
 
 - [Digest with explicit collision freedom on a specified set](CollisionFreeDigest.md) — `requiresConcept`

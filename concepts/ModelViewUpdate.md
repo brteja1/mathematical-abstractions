@@ -14,6 +14,8 @@ A UI state machine with an initial state, a total message-driven update function
 
 **Related concepts:** [Finite ordered widget composition tree](WidgetTree.md)
 
+**Synonyms:** MVU UI kernel; Pure Elm architecture kernel
+
 ## Backlinks
 
 - [Model–view–controller (synchronous observation profile)](ModelViewController.md) — `relatedConcept`

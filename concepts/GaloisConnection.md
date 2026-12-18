@@ -12,6 +12,8 @@ Two maps between partially ordered sets related by an adjunction inequality.
 
 **Prerequisites:** [Partial Order](PartialOrder.md), [Monotone Function](MonotoneFunction.md)
 
+**Synonyms:** Order-theoretic adjunction
+
 ## Mathematical formulation
 
 For partial orders A,B and maps l:A→B,r:B→A, GC(l,r) ⇔ ∀a∈A,b∈B, l(a)≤b ↔ a≤r(b). The order relation on each side is its own carrier's order.
@@ -195,7 +197,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Adjunction equivalence l a <= b iff a <= r b on explicit partial orders.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For partial orders A,B and maps l:A→B,r:B→A, GC(l,r) ⇔ ∀a∈A,b∈B, l(a)≤b ↔ a≤r(b). The order relation on each side is its own carrier's order."
+    "mathematicalFormulation": "For partial orders A,B and maps l:A→B,r:B→A, GC(l,r) ⇔ ∀a∈A,b∈B, l(a)≤b ↔ a≤r(b). The order relation on each side is its own carrier's order.",
+    "synonyms": [
+      "Order-theoretic adjunction"
+    ]
   },
   {
     "id": "urn:csabs:operation/GaloisConnection-abstraction",

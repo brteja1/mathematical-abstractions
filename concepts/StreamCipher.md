@@ -14,6 +14,8 @@ A deterministic key- and nonce-indexed bit keystream combined with a finite plai
 
 **Related concepts:** [Keyed block cipher](BlockCipher.md), [Nonce-based authenticated encryption with associated data](AEAD.md), [Galois/Counter Mode (96-bit IV, 128-bit tag profile)](GCM.md)
 
+**Synonyms:** Synchronous XOR stream cipher; Nonce-indexed keystream cipher
+
 ## Mathematical formulation
 
 G:K×N×Fin(L)→Bool; E(k,ν,o,m)[i]=m[i]⊕G(k,ν,o+i); D=E. Bounded synchronous XOR profile. K and N are nonempty key and nonce carriers with exact equality; L∈ℕ is the available bit capacity per key/nonce stream. B\_n={0,1}^{Fin(n)} has extensional equality, including its unique empty value at n=0. G:K×N×Fin(L)→{0,1} is deterministic and independent of plaintext and ciphertext. Offsets o and lengths n are natural numbers satisfying o+n≤L; operations are total on this admissible domain and undefined outside it, with no modular wraparound or padding. Inputs and outputs have the same bit length. The same key, nonce and offset are required for inversion. Nonce allocation and nonoverlapping stream-position use across encryptions are caller obligations, not enforced by the value model. The profile excludes self-synchronizing ciphers and makes no pseudorandomness, confidentiality, authentication or side-channel assertion.

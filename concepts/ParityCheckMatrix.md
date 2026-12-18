@@ -14,6 +14,8 @@ Full-row-rank matrix whose kernel is the specified code.
 
 **Related concepts:** [Generator matrix of a linear block code (row convention)](GeneratorMatrix.md), [Euclidean dual of a finite-field linear code](DualCode.md)
 
+**Synonyms:** Linear-code parity-check matrix (row vectors)
+
 ## Backlinks
 
 - [Euclidean dual of a finite-field linear code](DualCode.md) — `relatedConcept`
@@ -233,7 +235,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Surjective linear check map with code kernel; parityMatrix materializes the concrete matrix and parity_coordinates proves equality with matrix-vector multiplication. Both directions of full-rank generator/check orthogonality are proved.",
     "leanModelLimitations": "Boolean checker operation is still represented through the zero comparison rather than a separate named Boolean API; no check-matrix construction algorithm.",
-    "mathematicalFormulation": "The selected model is a surjective F-linear h:F^n→F^{n−k}, with k≤n and ker(h)=C. Its coordinate matrix H satisfies h(y)=Hy; independence of the n−k checks is expressed by surjectivity."
+    "mathematicalFormulation": "The selected model is a surjective F-linear h:F^n→F^{n−k}, with k≤n and ker(h)=C. Its coordinate matrix H satisfies h(y)=Hy; independence of the n−k checks is expressed by surjectivity.",
+    "synonyms": [
+      "Linear-code parity-check matrix (row vectors)"
+    ]
   },
   {
     "id": "urn:csabs:operation/ParityCheckMatrix-check",

@@ -14,6 +14,8 @@ An explicit semantic contract for instruction/callsite/function attributes and m
 
 **Related concepts:** [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md), [LLVM fixed-width integer operations and flags](LLVMIntegerSemantics.md), [LLVM floating-point environment and rewrite permissions](LLVMFloatingPointSemantics.md), [Analysis validity across IR mutation](AnalysisPreservation.md)
 
+**Synonyms:** LLVM attribute and metadata obligations
+
 ## Backlinks
 
 - [Call-boundary behavior and effect contract](CallEffectContract.md) — `relatedConcept`
@@ -272,7 +274,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.LLVMAttributeContract",
     "formulationScope": "partial",
     "leanModelMapping": "Admitted-input and guarantee predicates with a justified entailment field.",
-    "leanModelLimitations": "No parser/classification of actual LLVM attributes, flags or metadata, no inference engine, and no ABI/bundle implementation. Client entailment is a hypothesis, not an Attributor proof."
+    "leanModelLimitations": "No parser/classification of actual LLVM attributes, flags or metadata, no inference engine, and no ABI/bundle implementation. Client entailment is a hypothesis, not an Attributor proof.",
+    "synonyms": [
+      "LLVM attribute and metadata obligations"
+    ]
   },
   {
     "id": "urn:csabs:operation/LLVMAttributeContract-entails",

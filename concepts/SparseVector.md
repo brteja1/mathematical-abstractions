@@ -14,6 +14,8 @@ A vector indexed by I whose coordinates in a field F vanish outside a finite set
 
 **Specializes:** [Vector space over a field](VectorSpace.md)
 
+**Synonyms:** Finite-support vector
+
 ## Backlinks
 
 - [Finitely supported probability distribution](FiniteDistribution.md) — `requiresConcept`
@@ -360,7 +362,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "I→₀F with [Field F], using Mathlib finitely supported pointwise module operations. F^{(I)}={v:I→F | supp(v) finite}. I may be infinite, F is a field. Zero is implicit outside support; stored explicit zeros have no distinct mathematical identity. Exact scalar operations; no numerical pruning tolerance.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "Sparse_F(I)={v:I→F | {i | v(i)≠0} is finite}, with pointwise addition and scalar multiplication. I may be infinite and the zero vector has empty support."
+    "mathematicalFormulation": "Sparse_F(I)={v:I→F | {i | v(i)≠0} is finite}, with pointwise addition and scalar multiplication. I may be infinite and the zero vector has empty support.",
+    "synonyms": [
+      "Finite-support vector"
+    ]
   },
   {
     "id": "urn:csabs:operation/SparseVector-coordinate",

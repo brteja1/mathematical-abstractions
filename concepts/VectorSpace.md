@@ -14,6 +14,8 @@ An additive abelian group V equipped with scalar multiplication by a specified f
 
 **Specializes:** [Group](Group.md)
 
+**Synonyms:** Linear space over a field
+
 ## Backlinks
 
 - [Euclidean dual of a finite-field linear code](DualCode.md) — `requiresConcept`
@@ -306,7 +308,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Module F V with Field F and AddCommGroup V explicit; field and additive structure are parameters, not inferred from graph edges.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "Over a field F, V is an abelian additive group with scalar multiplication F×V→V satisfying a(u+v)=au+av, (a+b)v=av+bv, (ab)v=a(bv), and 1v=v. The zero vector space is permitted."
+    "mathematicalFormulation": "Over a field F, V is an abelian additive group with scalar multiplication F×V→V satisfying a(u+v)=au+av, (a+b)v=av+bv, (ab)v=a(bv), and 1v=v. The zero vector space is permitted.",
+    "synonyms": [
+      "Linear space over a field"
+    ]
   },
   {
     "id": "urn:csabs:operation/VectorSpace-add",

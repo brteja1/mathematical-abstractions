@@ -14,6 +14,8 @@ Between parallel functors F and G, a natural transformation assigns a component 
 
 **Related concepts:** [Finite sequence (List datatype)](Sequence.md)
 
+**Synonyms:** Natural family of morphisms
+
 ## Mathematical formulation
 
 Between parallel functors F and G, a natural transformation assigns a component FX → GX to each object X so that every source arrow gives a commuting square. ∀ f:X→Y, η\_Y ∘ F(f) = G(f) ∘ η\_X.

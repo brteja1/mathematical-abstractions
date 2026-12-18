@@ -40,7 +40,7 @@ measure comparative skill efficacy or universal software correctness.
 
 ## Missing abstractions and proofs
 
-Problem-oriented AI skills route required mathematical gaps to [abstraction-acquisition](../ai/skills/sdd-acquire-abstractions/SKILL.md). Search existing concepts and claims first, then reuse the pinned Lean/Mathlib or consult primary sources; construct a model when necessary. Prove that the selected interpretation satisfies its axiom basis and establish the additional claims needed by the problem. An assumed structure, a conditional theorem or one trivial instance alone does not establish required-input coverage or software refinement.
+Problem-oriented AI skills route required mathematical gaps to [sdd-acquire-abstractions](../ai/skills/sdd-acquire-abstractions/SKILL.md). Search existing concepts and claims first, then reuse the pinned Lean/Mathlib or consult primary sources; construct a model when necessary. Prove that the selected interpretation satisfies its axiom basis and establish the additional claims needed by the problem. An assumed structure, a conditional theorem or one trivial instance alone does not establish required-input coverage or software refinement.
 
 Prepare sourced definitions, semantic mappings and compiled, axiom-audited evidence before offering **Promote to catalog (default)** or **Keep with this task**. Wait for that choice unless already specified. Promotion preserves the source policy and existing witness schema: model-satisfaction results are Theorems linked to defining constraints, rather than bindings against Axiom IDs. Task-local artifacts retain their own exact inputs and compiler evidence without claiming catalog verification status. Resume the original task after retention and refresh queries after promotion. Unavailable proofs or sources remain explicit blockers; assumption-based continuation requires the user's choice and yields conditional conclusions.
 
@@ -82,7 +82,7 @@ The implemented Lean project is [`lean/`](../lean/README.md). Its `lean/bindings
 
 Prefer bounded retrieval when designing tests from selected catalog claims.
 
-Use the repository-local [`mathematical-tests` skill](../ai/skills/sdd-test/SKILL.md) for the complete test-design workflow. Its bounded ONTFS helper avoids expanding a full dossier when only a few interface records or selected claims are needed:
+Use the repository-local [`sdd-test` skill](../ai/skills/sdd-test/SKILL.md) for the complete test-design workflow. Its bounded ONTFS helper avoids expanding a full dossier when only a few interface records or selected claims are needed:
 
 ```sh
 .venv/bin/python ai/skills/sdd-test/scripts/query.py search stack --limit 4 --max-chars 4000
@@ -108,7 +108,7 @@ Run the resulting tests against the actual implementation. Cite the claim IDs an
 
 ## Specification consistency
 
-Use the repository-local [specification-consistency skill](../ai/skills/sdd-validate-spec/SKILL.md) to review conflicting requirements and impossible contracts. It guides clause-to-catalog mappings, joint satisfiability, required input coverage and nonvacuity, backend selection, conflict diagnosis and evidence reporting. It includes a runnable exhaustive Boolean example and reuses the existing catalog and bounded ONTFS retrieval tools.
+Use the repository-local [sdd-validate-spec skill](../ai/skills/sdd-validate-spec/SKILL.md) to review conflicting requirements and impossible contracts. It guides clause-to-catalog mappings, joint satisfiability, required input coverage and nonvacuity, backend selection, conflict diagnosis and evidence reporting. It includes a runnable exhaustive Boolean example and reuses the existing catalog and bounded ONTFS retrieval tools.
 
 Invoke it by asking an agent to read that skill and check a named specification, for example: “Use `ai/skills/sdd-validate-spec/SKILL.md` to review `path/to/spec.md`; report conflicting clause IDs, required scenarios, runnable evidence and any unchecked obligations.” The folder alone does not register the skill with every agent host.
 
@@ -116,13 +116,13 @@ Keep specification assumptions distinct from catalog laws and agent-added modeli
 
 ## Implementation mapping and conformance
 
-For code generated from a catalog-based specification, use [implementation-mapping](../ai/skills/sdd-design/SKILL.md) to record clause-to-API obligations before implementing them. Keep the [mapping](../ai/skills/sdd-design/assets/implementation-map.md) beside the target software with source versions, carriers, equality/observations, representation relation/invariants, required domains, errors and unresolved decisions. Mapping-only tasks do not imply code generation; an explicit implementation request authorizes work on resolved obligations without another routine approval step.
+For code generated from a catalog-based specification, use [sdd-design](../ai/skills/sdd-design/SKILL.md) to record clause-to-API obligations before implementing them. Keep the [mapping](../ai/skills/sdd-design/assets/implementation-map.md) beside the target software with source versions, carriers, equality/observations, representation relation/invariants, required domains, errors and unresolved decisions. Mapping-only tasks do not imply code generation; an explicit implementation request authorizes work on resolved obligations without another routine approval step.
 
-Use [implementation-conformance](../ai/skills/sdd-review/SKILL.md) to review the mapping against normative clauses and code against the mapped obligations. Preserve obligation IDs across implementation, tests and findings. Distinguish mapping defects, implementation defects, ambiguities and unchecked obligations; retain commands, results, versions and counterexample traces. Use specification-consistency for requirement conflicts and mathematical-tests for derived tests. The [stack example](../ai/skills/sdd-design/references/stack-example.md) illustrates the complete connection without an ONTFS runtime requirement.
+Use [sdd-review](../ai/skills/sdd-review/SKILL.md) to review the mapping against normative clauses and code against the mapped obligations. Preserve obligation IDs across implementation, tests and findings. Distinguish mapping defects, implementation defects, ambiguities and unchecked obligations; retain commands, results, versions and counterexample traces. Use sdd-validate-spec for requirement conflicts and sdd-test for derived tests. The [stack example](../ai/skills/sdd-design/references/stack-example.md) illustrates the complete connection without an ONTFS runtime requirement.
 
 ## Abstraction discovery
 
-Use the repository-local [abstraction-discovery skill](../ai/skills/sdd-discover-abstractions/SKILL.md) to analyze unannotated code, data structures, or APIs and discover their underlying mathematical abstractions. It guides signature classification (e.g., binary reducers to `Monoid`, comparisons to `TotalOrder`, state reconciliations to `JoinSemilattice`), candidate catalog queries, and algebraic law evaluation.
+Use the repository-local [sdd-discover-abstractions skill](../ai/skills/sdd-discover-abstractions/SKILL.md) to analyze unannotated code, data structures, or APIs and discover their underlying mathematical abstractions. It guides signature classification (e.g., binary reducers to `Monoid`, comparisons to `TotalOrder`, state reconciliations to `JoinSemilattice`), candidate catalog queries, and algebraic law evaluation.
 
 Invoke it by asking: "Use `ai/skills/sdd-discover-abstractions/SKILL.md` to inspect `path/to/code.py`; discover candidate mathematical abstractions, report broken algebraic laws or missing identity/invariants, and propose principled refactorings."
 

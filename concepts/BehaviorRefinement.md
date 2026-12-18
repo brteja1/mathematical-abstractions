@@ -16,6 +16,8 @@ A relation in which every target whole-program behavior is permitted by the sour
 
 **Related concepts:** [Simulation](Simulation.md), [Bisimulation](Bisimulation.md), [Strong finite partial-trace equivalence](TraceEquivalence.md), [LLVM scalar deferred undefinedness and freeze](LLVMPoisonSemantics.md), [Program side-effect algebra (total sequential effect-quantale profile)](EffectAlgebra.md), [Abstract rewrite system](RewriteSystem.md)
 
+**Synonyms:** Observational refinement; Behavior inclusion
+
 ## Backlinks
 
 - [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md) — `relatedConcept`
@@ -325,7 +327,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.Transforms.BehaviorRefinement",
     "formulationScope": "partial",
     "leanModelMapping": "Relation on P given by pointwise inclusion of supplied P → I → Set O; source first.",
-    "leanModelLimitations": "No executable IR semantics, memory model, contextual theorem or termination adequacy proof. The inclusion definition is exact only for the supplied behavior interpretation."
+    "leanModelLimitations": "No executable IR semantics, memory model, contextual theorem or termination adequacy proof. The inclusion definition is exact only for the supplied behavior interpretation.",
+    "synonyms": [
+      "Observational refinement",
+      "Behavior inclusion"
+    ]
   },
   {
     "id": "urn:csabs:operation/BehaviorRefinement-refines",

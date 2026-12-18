@@ -14,6 +14,8 @@ Directional coverage between supplied source and target behavior semantics index
 
 **Related concepts:** [Observable behavior refinement (ObservationalRefinement)](BehaviorRefinement.md), [Simulation](Simulation.md), [CFG refinement with path correspondence and progress](ControlFlowRefinement.md), [Observable state representation relation](StateRepresentation.md)
 
+**Synonyms:** Relational behavior translation; Directional observation coverage
+
 ## Backlinks
 
 - [Backward simulation (strong finite-final-outcome profile)](BackwardSimulation.md) — `requiresConcept`

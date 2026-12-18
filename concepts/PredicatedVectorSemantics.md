@@ -14,6 +14,8 @@ A vector interpretation with runtime lane count, mask and explicit vector length
 
 **Related concepts:** [Guarded loop event-domain correspondence](LoopIterationMapping.md), [Byte-addressed memory with typed access obligations](ByteMemory.md)
 
+**Synonyms:** Masked vector execution semantics
+
 ## Backlinks
 
 - [Control-sensitive communicating thread instances](ConvergentExecution.md) — `relatedConcept`
@@ -301,7 +303,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.PredicatedVectorSemantics",
     "formulationScope": "partial",
     "leanModelMapping": "Runtime width parameter, bounded EVL, Boolean mask and explicit inactive-result sets; activeLane gives the bounded mask condition.",
-    "leanModelLimitations": "No scalable vector runtime, poison-mask semantics, lane evaluator, shuffle/reduction implementation or memory-access proof. Boolean masks represent only the well-defined-mask subprofile."
+    "leanModelLimitations": "No scalable vector runtime, poison-mask semantics, lane evaluator, shuffle/reduction implementation or memory-access proof. Boolean masks represent only the well-defined-mask subprofile.",
+    "synonyms": [
+      "Masked vector execution semantics"
+    ]
   },
   {
     "id": "urn:csabs:operation/PredicatedVectorSemantics-active",

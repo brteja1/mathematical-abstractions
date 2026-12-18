@@ -14,6 +14,8 @@ A measurable function from a probability space to a specified measurable value s
 
 **Specializes:** [Measurable function](MeasurableFunction.md)
 
+**Synonyms:** Measurable random element
+
 ## Backlinks
 
 - [Bayesian network (finite discrete variables)](BayesianNetwork.md) — `requiresConcept`
@@ -210,7 +212,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Measurable function with explicit probability-space parameter; law uses Measure.map.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "On (Ω,Σ,P), a B-valued random variable is a total measurable X:Ω→B. Its law is X_*P(U)=P(X⁻¹(U)) for measurable U. Equality here is pointwise equality, not equality almost surely or equality in distribution."
+    "mathematicalFormulation": "On (Ω,Σ,P), a B-valued random variable is a total measurable X:Ω→B. Its law is X_*P(U)=P(X⁻¹(U)) for measurable U. Equality here is pointwise equality, not equality almost surely or equality in distribution.",
+    "synonyms": [
+      "Measurable random element"
+    ]
   },
   {
     "id": "urn:csabs:operation/RandomVariable-law",

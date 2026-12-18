@@ -14,6 +14,8 @@ A semigroup with a two-sided identity element.
 
 **Specializes:** [Semigroup](Semigroup.md)
 
+**Synonyms:** Unital semigroup
+
 ## Backlinks
 
 - [Category (objects and morphisms)](Category.md) — `relatedConcept`
@@ -320,7 +322,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib Monoid; one gives nonemptiness, mul_assoc and both identity equations.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A monoid is (A,·,1) with associative multiplication and ∀a,1·a=a=a·1. Equality is carrier equality; the singleton carrier is permitted."
+    "mathematicalFormulation": "A monoid is (A,·,1) with associative multiplication and ∀a,1·a=a=a·1. Equality is carrier equality; the singleton carrier is permitted.",
+    "synonyms": [
+      "Unital semigroup"
+    ]
   },
   {
     "id": "urn:csabs:operation/monoid-product",

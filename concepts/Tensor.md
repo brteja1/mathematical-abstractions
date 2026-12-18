@@ -16,6 +16,8 @@ An element of a mixed tensor power of a finite-dimensional vector space V and it
 
 **Related concepts:** [Finite rectangular matrix over a field](Matrix.md), [Smooth manifold (C∞, without boundary)](SmoothManifold.md)
 
+**Synonyms:** Finite-dimensional tensor of fixed valence
+
 ## Backlinks
 
 - [Finite rectangular matrix over a field](Matrix.md) — `relatedConcept`
@@ -283,7 +285,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite indexed tensor powers of V then Dual F V; empty powers interpreted up to canonical linear equivalence with F.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The selected (p,q)-tensor carrier is V^{⊗p}⊗_F(V*)^{⊗q}, where V*=Hom_F(V,F), and p,q∈ℕ. A zero-fold tensor power is canonically isomorphic to F; this is not definitional equality with F in Lean."
+    "mathematicalFormulation": "The selected (p,q)-tensor carrier is V^{⊗p}⊗_F(V*)^{⊗q}, where V*=Hom_F(V,F), and p,q∈ℕ. A zero-fold tensor power is canonically isomorphic to F; this is not definitional equality with F in Lean.",
+    "synonyms": [
+      "Finite-dimensional tensor of fixed valence"
+    ]
   },
   {
     "id": "urn:csabs:operation/Tensor-add",

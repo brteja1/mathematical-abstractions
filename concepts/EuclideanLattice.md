@@ -14,6 +14,8 @@ A discrete additive subgroup of a finite-dimensional real Euclidean space, repre
 
 **Specializes:** [Group](Group.md)
 
+**Synonyms:** Discrete integer-span lattice in Euclidean space
+
 ## Backlinks
 
 - [Closest vector problem (Euclidean search relation)](CVP.md) — `requiresConcept`
@@ -435,7 +437,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Independent finite real columns and an existential integer-combination membership predicate; vector equality is pointwise. Rank zero is allowed.",
     "leanModelLimitations": "No covolume or dual operation, generated Group instance, discreteness proof, basis-change proof or catalog claim witness. A real coordinate function space is used with an explicit squared Euclidean norm, not its default Pi norm.",
-    "mathematicalFormulation": "For linearly independent b₁,…,b_r∈ℝ^d, L(B)={Σ_{j=1}^r z_j b_j | z∈ℤ^r}. The selected norm is squared Euclidean length ‖x‖²=Σ_{i=1}^d x_i²; rank zero gives {0}."
+    "mathematicalFormulation": "For linearly independent b₁,…,b_r∈ℝ^d, L(B)={Σ_{j=1}^r z_j b_j | z∈ℤ^r}. The selected norm is squared Euclidean length ‖x‖²=Σ_{i=1}^d x_i²; rank zero gives {0}.",
+    "synonyms": [
+      "Discrete integer-span lattice in Euclidean space"
+    ]
   },
   {
     "id": "urn:csabs:operation/EuclideanLattice-combine",

@@ -12,6 +12,8 @@ A partial-correctness contract: starting in a state satisfying P, every terminat
 
 **Prerequisites:** [Predicate Logic](PredicateLogic.md), [Binary relation](Relation.md)
 
+**Synonyms:** Hoare logic assertion triple
+
 ## Backlinks
 
 - [Scoped LLVM attribute, flag and metadata contract](LLVMAttributeContract.md) — `requiresConcept`
@@ -266,7 +268,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Partial correctness over every normally terminating relational outcome; no termination assumption.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "For C⊆S×S and predicates P,Q⊆S, {P}C{Q} ⇔ ∀s,t, P(s)∧C(s,t)⇒Q(t). This is partial correctness: absent terminating outcomes satisfy the implication vacuously."
+    "mathematicalFormulation": "For C⊆S×S and predicates P,Q⊆S, {P}C{Q} ⇔ ∀s,t, P(s)∧C(s,t)⇒Q(t). This is partial correctness: absent terminating outcomes satisfy the implication vacuously.",
+    "synonyms": [
+      "Hoare logic assertion triple"
+    ]
   },
   {
     "id": "urn:csabs:operation/HoareTriple-basis-holds",

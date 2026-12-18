@@ -12,6 +12,8 @@ An increasing family of sub-sigma-algebras of a fixed ambient measurable space, 
 
 **Prerequisites:** [Measurable space (sigma-algebra on a carrier)](MeasurableSpace.md), [Preorder](Preorder.md)
 
+**Synonyms:** Information filtration; Increasing family of sub-sigma-algebras
+
 ## Backlinks
 
 - [Adapted stochastic process](AdaptedProcess.md) — `requiresConcept`

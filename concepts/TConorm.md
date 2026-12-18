@@ -16,6 +16,8 @@ An associative, commutative, order-monotone binary operation on the real unit in
 
 **Related concepts:** [Triangular norm (t-norm)](TNorm.md), [Fuzzy set (unit-interval membership, min/max profile)](FuzzySet.md)
 
+**Synonyms:** S-norm; Fuzzy triangular conorm
+
 ## Backlinks
 
 - [Residuated fuzzy truth-value algebra (left-continuous t-norm profile)](ResiduatedFuzzyLogic.md) — `relatedConcept`
@@ -355,7 +357,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.TConorm",
     "formulationScope": "partial",
     "leanModelMapping": "Structure on FuzzyDegree with combine and the four explicit conorm laws; 0 is the identity.",
-    "leanModelLimitations": "Partial interface: combine and defining laws only; the dual construction and sample conorms are not implemented in Lean. No registered witnesses."
+    "leanModelLimitations": "Partial interface: combine and defining laws only; the dual construction and sample conorms are not implemented in Lean. No registered witnesses.",
+    "synonyms": [
+      "S-norm",
+      "Fuzzy triangular conorm"
+    ]
   },
   {
     "id": "urn:csabs:operation/TConorm-combine",

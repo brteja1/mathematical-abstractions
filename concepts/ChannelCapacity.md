@@ -14,6 +14,8 @@ Largest asymptotically achievable bit rate for unconstrained finite memoryless c
 
 **Related concepts:** [Finite block code (Hamming profile)](BlockCode.md), [Rate–distortion function (finite iid source, average cost)](RateDistortion.md)
 
+**Synonyms:** Shannon capacity of a finite DMC
+
 ## Backlinks
 
 - [Finite block code (Hamming profile)](BlockCode.md) — `relatedConcept`
@@ -205,7 +207,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Supremum of nonnegative achievable rates, with explicit ChannelCode sequences, positive message counts, uniform-message average block error, positive block lengths and eventual lower-rate/vanishing-error criteria.",
     "leanModelLimitations": "Shannon equality with the information expression and coding theorems are formulated but unproved.",
-    "mathematicalFormulation": "The selected binding defines operationalCapacity(W)=sup{r∈ℝ | r≥0 ∧ Achievable(W,r)}. Achievable means positive-length channel-code sequences with liminf rate at least r and average decoding error tending to zero. Equality with sup_p I(p,W) is a separate coding-theorem target."
+    "mathematicalFormulation": "The selected binding defines operationalCapacity(W)=sup{r∈ℝ | r≥0 ∧ Achievable(W,r)}. Achievable means positive-length channel-code sequences with liminf rate at least r and average decoding error tending to zero. Equality with sup_p I(p,W) is a separate coding-theorem target.",
+    "synonyms": [
+      "Shannon capacity of a finite DMC"
+    ]
   },
   {
     "id": "urn:csabs:operation/ChannelCapacity-capacity",

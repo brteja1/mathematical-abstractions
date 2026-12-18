@@ -12,6 +12,8 @@ A collection of distinct elements, characterized by which elements belong to it.
 
 **Related concepts:** [Power set](PowerSet.md), [Cartesian product](CartesianProduct.md), [Binary relation](Relation.md), [Finite set collection](FiniteSet.md), [Formal language of finite words](FormalLanguage.md)
 
+**Synonyms:** Extensional collection
+
 ## Backlinks
 
 - [Sound abstract transfer and inductive dataflow facts](AbstractInterpretation.md) — `requiresConcept`
@@ -476,7 +478,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Mathlib ZFSet: universe-indexed well-founded extensional sets; not a proof of the consistency of ZF and not a choice-free metatheory.",
     "leanModelLimitations": "ZFSet is a model in Lean type theory with its foundational axioms, not an implementation of all ZF schemas without choice or a consistency proof.",
-    "mathematicalFormulation": "The selected carrier is Mathlib ZFSet, a universe-indexed model of sets with membership x∈y. Set extensionality is expressed by (∀x,x∈a↔x∈b)⇒a=b. This typed interpretation is not a proof of consistency or a choice-free metatheory for ZF."
+    "mathematicalFormulation": "The selected carrier is Mathlib ZFSet, a universe-indexed model of sets with membership x∈y. Set extensionality is expressed by (∀x,x∈a↔x∈b)⇒a=b. This typed interpretation is not a proof of consistency or a choice-free metatheory for ZF.",
+    "synonyms": [
+      "Extensional collection"
+    ]
   },
   {
     "id": "urn:csabs:operation/set-membership",

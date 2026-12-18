@@ -14,6 +14,8 @@ A partial order in which every two elements are comparable.
 
 **Specializes:** [Partial Order](PartialOrder.md)
 
+**Synonyms:** Linear order
+
 ## Backlinks
 
 - [B-tree (balanced multiway search tree)](BTree.md) — `requiresConcept`
@@ -271,7 +273,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Mathlib LinearOrder; adds decidable comparison data to the catalog total partial order.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A total order is a partial order with ∀a,b,a≤b∨b≤a. The selected Lean LinearOrder also supplies decidable equality and comparisons."
+    "mathematicalFormulation": "A total order is a partial order with ∀a,b,a≤b∨b≤a. The selected Lean LinearOrder also supplies decidable equality and comparisons.",
+    "synonyms": [
+      "Linear order"
+    ]
   },
   {
     "id": "urn:csabs:operation/TotalOrder-basis-le",

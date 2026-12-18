@@ -12,6 +12,8 @@ An immutable finite sequence cursor retaining its original sequence and a positi
 
 **Prerequisites:** [Finite sequence (List datatype)](Sequence.md), [Option Type](OptionType.md), [Natural Number](NaturalNumber.md)
 
+**Synonyms:** Fused finite iterator
+
 ## Backlinks
 
 - [Asymmetric coroutine with explicit resume/yield lifecycle](AsymmetricCoroutine.md) — `relatedConcept`
@@ -357,7 +359,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Iter(A)={(s,p) | s∈Seq(A), 0≤p≤|s|}. State equality retains original s and p, even when remaining suffixes agree. Finite pure fused profile; generic effectful or resumable iterators require another model. None is exhaustion, not a payload.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "A cursor is (xs,p) with xs∈A*,0≤p≤|xs|. next(xs,p)=(some(xs[p]),(xs,p+1)) when p<|xs|, and (none,(xs,p)) otherwise. Equality retains both xs and p."
+    "mathematicalFormulation": "A cursor is (xs,p) with xs∈A*,0≤p≤|xs|. next(xs,p)=(some(xs[p]),(xs,p+1)) when p<|xs|, and (none,(xs,p)) otherwise. Equality retains both xs and p.",
+    "synonyms": [
+      "Fused finite iterator"
+    ]
   },
   {
     "id": "urn:csabs:operation/FiniteIterator-start",

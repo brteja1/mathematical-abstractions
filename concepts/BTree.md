@@ -16,6 +16,8 @@ A finite ordered multiway search tree with distinct keys, bounded node occupancy
 
 **Related concepts:** [Strict binary search tree](BinarySearchTree.md)
 
+**Synonyms:** Balanced multiway search tree
+
 ## Mathematical formulation
 
 The current partial Lean carrier is BTreeShape(A)=RoseTree(List(A)). It stores ordered children and a finite key list per node. No occupancy, search-order or equal-leaf-depth predicate is encoded in this carrier.
@@ -512,7 +514,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "partial",
     "leanModelMapping": "Raw RoseTree (List A): each node carries a finite key list and an ordered finite child list. Empty B-tree shape is RoseTree.node [] []. Structural equality preserves keys and child order.",
     "leanModelLimitations": "Partial raw-shape interpretation only. Minimum degree, occupancy, arity, key ordering, balance, membership, height and updates are not formalized; no B-tree proof witnesses.",
-    "mathematicalFormulation": "The current partial Lean carrier is BTreeShape(A)=RoseTree(List(A)). It stores ordered children and a finite key list per node. No occupancy, search-order or equal-leaf-depth predicate is encoded in this carrier."
+    "mathematicalFormulation": "The current partial Lean carrier is BTreeShape(A)=RoseTree(List(A)). It stores ordered children and a finite key list per node. No occupancy, search-order or equal-leaf-depth predicate is encoded in this carrier.",
+    "synonyms": [
+      "Balanced multiway search tree"
+    ]
   },
   {
     "id": "urn:csabs:operation/BTree-empty",

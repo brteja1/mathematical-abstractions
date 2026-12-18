@@ -14,6 +14,8 @@ A finite sequence with pairwise distinct elements; sequence position is part of 
 
 **Related concepts:** [Multiset](Multiset.md), [Map](Map.md)
 
+**Synonyms:** Ordered duplicate-free collection
+
 ## Backlinks
 
 - [Multiset](Multiset.md) — `relatedConcept`
@@ -396,7 +398,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Subtype of List A satisfying Nodup; equality retains position.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "The selected carrier is {s∈A* | s has no repeated elements}. Equality retains sequence order. This is insertion-order observation, without requiring a linear order on A."
+    "mathematicalFormulation": "The selected carrier is {s∈A* | s has no repeated elements}. Equality retains sequence order. This is insertion-order observation, without requiring a linear order on A.",
+    "synonyms": [
+      "Ordered duplicate-free collection"
+    ]
   },
   {
     "id": "urn:csabs:operation/OrderedSet-empty",

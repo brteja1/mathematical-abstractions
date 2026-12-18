@@ -14,6 +14,8 @@ A homogeneous relation that is reflexive, symmetric, and transitive.
 
 **Related concepts:** [Binary relation](Relation.md), [Partition of a set](Partition.md)
 
+**Synonyms:** Reflexive symmetric transitive relation
+
 ## Backlinks
 
 - [Union Find (disjoint-set union with representatives)](DisjointSet.md) — `requiresConcept`
@@ -263,7 +265,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Setoid A: typed relation with reflexivity, symmetry and transitivity.",
     "leanModelLimitations": "Selected carrier/interface interpretation only. No blanket witness for all recorded operations, axioms, laws or theorems; consult binders and individual witness mappings.",
-    "mathematicalFormulation": "A setoid is (A,≈) with ∀a, a≈a; ∀a b, a≈b⇒b≈a; ∀a b c, a≈b∧b≈c⇒a≈c. Relation equivalence need not coincide with equality of representatives."
+    "mathematicalFormulation": "A setoid is (A,≈) with ∀a, a≈a; ∀a b, a≈b⇒b≈a; ∀a b c, a≈b∧b≈c⇒a≈c. Relation equivalence need not coincide with equality of representatives.",
+    "synonyms": [
+      "Reflexive symmetric transitive relation"
+    ]
   },
   {
     "id": "urn:csabs:operation/EquivalenceRelation-basis-class",

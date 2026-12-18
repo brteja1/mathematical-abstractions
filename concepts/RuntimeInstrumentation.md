@@ -14,6 +14,8 @@ A contract relating an instrumented/lowered program to source behavior by projec
 
 **Related concepts:** [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md), [Scoped atomic execution graph and memory ordering](AtomicMemoryModel.md)
 
+**Synonyms:** Runtime trace instrumentation contract
+
 ## Backlinks
 
 - [Normal, exceptional and nonlocal control outcomes](ExceptionalControlFlow.md) — `relatedConcept`
@@ -274,7 +276,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationLocator": "Catalog.LLVM.RuntimeInstrumentation",
     "formulationScope": "partial",
     "leanModelMapping": "Per-event finite-list erasure and accepted-execution predicate; eraseInstrumentation is list flatMap.",
-    "leanModelLimitations": "No sanitizer/profiler/GC implementation, invalid-input detection proof, helper-runtime safety proof or infinite-trace projection. Semantic transparency requires extra runtime assumptions."
+    "leanModelLimitations": "No sanitizer/profiler/GC implementation, invalid-input detection proof, helper-runtime safety proof or infinite-trace projection. Semantic transparency requires extra runtime assumptions.",
+    "synonyms": [
+      "Runtime trace instrumentation contract"
+    ]
   },
   {
     "id": "urn:csabs:operation/RuntimeInstrumentation-project",

@@ -14,6 +14,8 @@ A finite set of RDF triples with disjoint IRI, blank-node and literal sorts and 
 
 **Related concepts:** [Finite labelled property graph (single-valued profile)](PropertyGraph.md)
 
+**Synonyms:** RDF triple set
+
 ## Backlinks
 
 - [Finite RDF 1.1 dataset](RDFDataset.md) — `requiresConcept`
@@ -407,7 +409,10 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationScope": "model",
     "leanModelMapping": "Finite typed triples over caller-supplied IRI/blank/literal carriers; no parser validates I or L. G⊆fin (I⊎B)×I×(I⊎B⊎L). IRIs are validated absolute IRIs compared by exact string; blank identities have explicit scope. Literals retain lexical form, datatype IRI and language tag where required by RDF 1.1. Term equality, not datatype-value equality. Literal subjects and blank predicates excluded. Graph equality is literal triple-set equality; isomorphism under blank-node renaming is a separate relation. No entailment or IRI normalization. Finite submodel of the standard.",
     "leanModelLimitations": "Compiled carrier and selected interface interpretation. Some catalog operations are specified mathematically rather than wrapped as Lean declarations; no blanket proof of claims, algorithms, parsing, liveness or complexity. See individual witnesses.",
-    "mathematicalFormulation": "For validated IRI carrier I, scoped blank nodes B and literal carrier L, Triple=(I+B)×I×(I+B+L) and Graph=FinSet(Triple). Predicates are IRIs; duplicate triples collapse; equality retains chosen blank-node identities."
+    "mathematicalFormulation": "For validated IRI carrier I, scoped blank nodes B and literal carrier L, Triple=(I+B)×I×(I+B+L) and Graph=FinSet(Triple). Predicates are IRIs; duplicate triples collapse; equality retains chosen blank-node identities.",
+    "synonyms": [
+      "RDF triple set"
+    ]
   },
   {
     "id": "urn:csabs:operation/RDFGraph-triple",
