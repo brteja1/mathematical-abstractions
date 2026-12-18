@@ -13,3 +13,11 @@
 
 New stage prose was reviewed for short sentences and consistent technical terms.
 A complete independent dictionary audit was not performed. No certified compliance is claimed.
+
+| Term | Meaning | Use and source |
+| --- | --- | --- |
+| ontology | Schema for graph terms and relations | Technical noun; docs/ONTOLOGY.md |
+| subproperty | RDF property linked by rdfs:subPropertyOf | Technical noun; ontology/model.ttl |
+| predicate | Property IRI in an RDF triple | Technical noun; RDFGraph catalog interface |
+| literal | RDF value with lexical text and datatype or language | Technical noun; RDFGraph catalog interface |
+| navigator | Local HTML view of task evidence | Technical noun; docs/SKILL_OBSERVABILITY.md |

@@ -10,7 +10,8 @@ from markdown_graph import ROOT, load_graph
 from ontology import CA, backend, input_digest
 from retrieval_views import VIEWS, record_view
 
-PREFIX = 'PREFIX ca: <' + CA + '>\n'
+PREFIX = ('PREFIX ca: <' + CA + '>\n'
+          'PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n')
 SECTIONS = {'operations': 'hasOperation', 'axioms': 'hasAxiom',
             'laws': 'hasLaw', 'theorems': 'hasTheorem'}
 KINDS = {'axiom': 'Axiom', 'law': 'Law', 'theorem': 'Theorem'}
@@ -146,9 +147,9 @@ class TestContext:
             raise ValueError('Supply a nonempty search term or --category')
         body = '?id a ca:Concept . '
         if term:
-            body += ('{ { ?id ?field ?text . VALUES ?field { ca:shortForm ca:fullName ca:definition ca:notation ca:axiomBasis ca:mathematicalFormulation } } '
-                     'UNION { ?id ca:hasOperation ?operation . ?operation ?field ?text . '
-                     'VALUES ?field { ca:name ca:description ca:signature } } } '
+            body += ('{ { ?id ?field ?text . } '
+                     'UNION { ?id ca:hasOperation ?operation . ?operation ?field ?text . } } '
+                     '?field rdfs:subPropertyOf* ca:discoveryText . FILTER(isLiteral(?text)) '
                      'FILTER(CONTAINS(LCASE(STR(?text)), LCASE(' + self.literal(term) + '))) ')
         if category:
             body += ('?id ca:category/ca:parentCategory* ?category . FILTER(STR(?category) = ' + self.literal(category) +

@@ -229,6 +229,9 @@ The [`lean/`](lean/README.md) Lake project provides models or explicitly partial
 
 ## ONTFS ontology backend
 
+Bounded agent search uses ontology declarations to select text fields. See
+[agent text discovery](docs/ONTOLOGY.md#agent-text-discovery) for the policy and extension rules.
+
 [ONTFS](https://github.com/brteja1/ONTFS) is a local ontology knowledge-graph tool for organizing and querying linked records. This repository uses it to expose the catalog through RDF/SPARQL, validate graph constraints with SHACL, and retrieve bounded context for AI test design. Markdown remains the authoritative source. See the [ontology guide](docs/ONTOLOGY.md) for the model and query workflow.
 
 ## SDD workflow and reusable project records

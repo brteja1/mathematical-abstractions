@@ -77,6 +77,36 @@ class OntfsTestContextTests(unittest.TestCase):
         result = self.context.search('dequeue', limit=8)
         self.assertIn('Queue', [n['shortForm'] for n in result['records']])
 
+    def test_ontology_selects_additional_discovery_fields(self):
+        from rdflib import Literal, URIRef, RDFS
+        from ontology import CA
+        graph = self.context.store.graph.graph
+        concept = URIRef('urn:csabs:concept/Queue')
+        operation = next(graph.objects(concept, URIRef(CA + 'hasOperation')))
+        field = URIRef(CA + 'testDiscoveryHint')
+        child = URIRef(CA + 'testSpecificHint')
+        hidden = URIRef(CA + 'testInternalNote')
+        triples = [
+            (field, RDFS.subPropertyOf, URIRef(CA + 'discoveryText')),
+            (child, RDFS.subPropertyOf, field),
+            (concept, child, Literal('unique-concept-discovery-token')),
+            (operation, field, Literal('unique-operation-discovery-token')),
+            (concept, hidden, Literal('unique-hidden-discovery-token')),
+            (operation, hidden, Literal('unique-hidden-discovery-token')),
+            (concept, field, URIRef('urn:unique-resource-discovery-token')),
+        ]
+        try:
+            for triple in triples:
+                graph.add(triple)
+            for term in ('unique-concept-discovery-token', 'unique-operation-discovery-token'):
+                result = self.context.search(term)
+                self.assertEqual([n['shortForm'] for n in result['records']], ['Queue'])
+            for term in ('unique-hidden-discovery-token', 'unique-resource-discovery-token'):
+                self.assertEqual(self.context.search(term)['total'], 0)
+        finally:
+            for triple in triples:
+                graph.remove(triple)
+
     def test_search_finds_readable_formulation_semantics(self):
         # This phrase describes an order convention in the readable formulation,
         # rather than a concept/operation name. Search still returns compact IDs.
@@ -237,7 +267,7 @@ class OntfsTestContextTests(unittest.TestCase):
             self.context.node('not-a-concept')
 
     def test_skill_entrypoint_works_from_another_repository(self):
-        entrypoint = ROOT / 'ai/skills/mathematical-tests/scripts/query.py'
+        entrypoint = ROOT / 'ai/skills/sdd-test/scripts/query.py'
         result = subprocess.run([sys.executable, '-B', str(entrypoint), '--directory', str(self.directory),
                                  'search', 'dequeue', '--limit', '1', '--max-chars', '4000'],
                                 cwd=self.directory, text=True, capture_output=True)
@@ -247,7 +277,7 @@ class OntfsTestContextTests(unittest.TestCase):
         self.assertLessEqual(len(result.stdout), 4000)
 
     def test_cli_signals_atomic_record_budget_failure(self):
-        entrypoint = ROOT / 'ai/skills/mathematical-tests/scripts/query.py'
+        entrypoint = ROOT / 'ai/skills/sdd-test/scripts/query.py'
         result = subprocess.run([sys.executable, '-B', str(entrypoint), '--directory', str(self.directory),
                                  'node', 'SumType', '--view', 'full', '--max-chars', '2048'],
                                 cwd=self.directory, text=True, capture_output=True)
@@ -258,7 +288,7 @@ class OntfsTestContextTests(unittest.TestCase):
         self.assertLessEqual(len(result.stdout), 2048)
 
     def test_cli_retrieves_formulation_sources_from_another_directory(self):
-        entrypoint = ROOT / 'ai/skills/mathematical-tests/scripts/query.py'
+        entrypoint = ROOT / 'ai/skills/sdd-test/scripts/query.py'
         result = subprocess.run([sys.executable, '-B', str(entrypoint), '--directory', str(self.directory),
                                  'sources', 'Stack', '--kind', 'formulation', '--max-chars', '4000'],
                                 cwd=self.directory, text=True, capture_output=True)

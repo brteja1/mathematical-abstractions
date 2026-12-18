@@ -43,6 +43,8 @@ ca:document a owl:ObjectProperty ; rdfs:domain ca:Concept ; rdfs:range ca:Docume
 
 ca:shortForm a owl:DatatypeProperty ; rdfs:range xsd:string .
 ca:fullName a owl:DatatypeProperty ; rdfs:range xsd:string .
+ca:synonyms a owl:DatatypeProperty ; rdfs:domain ca:Concept ; rdfs:range xsd:string ;
+ rdfs:comment "Alternative discovery names, interpreted within the concept's stated profile; not an equivalence or inheritance relation." .
 ca:definition a owl:DatatypeProperty ; rdfs:range xsd:string .
 ca:notation a owl:DatatypeProperty ; rdfs:range xsd:string .
 ca:statement a owl:DatatypeProperty ; rdfs:range xsd:string .
@@ -61,3 +63,18 @@ ca:sourceNote a owl:DatatypeProperty .
 ca:provenanceKind a owl:DatatypeProperty .
 ca:provenanceStatus a owl:DatatypeProperty .
 ca:accessedOn a owl:DatatypeProperty ; rdfs:comment "Imported plain ISO date string; not a fresh source consultation." .
+
+# Explicit text selection policy for bounded agent discovery.
+ca:discoveryText a owl:DatatypeProperty ; rdfs:range xsd:string ;
+  rdfs:label "Agent discovery text" ;
+  rdfs:comment "Literal text eligible for concept discovery, on concepts or their explicitly linked operations. A search policy, not evidence of suitability or axiom inheritance." .
+ca:shortForm rdfs:subPropertyOf ca:discoveryText .
+ca:fullName rdfs:subPropertyOf ca:discoveryText .
+ca:synonyms rdfs:subPropertyOf ca:discoveryText .
+ca:definition rdfs:subPropertyOf ca:discoveryText .
+ca:notation rdfs:subPropertyOf ca:discoveryText .
+ca:axiomBasis rdfs:subPropertyOf ca:discoveryText .
+ca:mathematicalFormulation rdfs:subPropertyOf ca:discoveryText .
+ca:name rdfs:subPropertyOf ca:discoveryText .
+ca:description rdfs:subPropertyOf ca:discoveryText .
+ca:signature rdfs:subPropertyOf ca:discoveryText .

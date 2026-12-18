@@ -3102,6 +3102,420 @@
       ]
     },
     {
+      "artifact": "sdd-docs/requirements/ontology-discovery-sdd-specify.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "5db091d2898c4e77d1053a8f9dabad9af68647912998b987d13aba6dd0b2f70b",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery-sdd-specify.md": "773e1d09c41573220f9fd27766bf03f195788280ac93f3eb2c2b21f1309a47eb",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [],
+      "id": "OD-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "requirement",
+      "next": "Final verification",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Ontology text discovery policy and bounded query mapping",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/ontology-discovery-sdd-validate-spec.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-specify": 1
+      },
+      "dependsOn": [
+        "OD-sdd-specify"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "5db091d2898c4e77d1053a8f9dabad9af68647912998b987d13aba6dd0b2f70b",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "sdd-docs/verification/ontology-discovery-sdd-validate-spec.md": "c4212fc0b49eda36c15ce8870a4157c7af2f55981a0fa36295ced81cbd914864",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [],
+      "id": "OD-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "outcome",
+      "next": "Final verification",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Ontology text discovery policy and bounded query mapping",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/ontology-discovery-sdd-design.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "OD-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/architecture/ontology-discovery-sdd-design.md": "09c8b675b283e46f86b752afd14007cdc85b78d506c49ea6490f2ceff6529d84",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "5db091d2898c4e77d1053a8f9dabad9af68647912998b987d13aba6dd0b2f70b",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [],
+      "id": "OD-sdd-design",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "architecture",
+      "next": "Final verification",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Ontology text discovery policy and bounded query mapping",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/ontology-discovery-sdd-specify.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery-sdd-specify.md": "773e1d09c41573220f9fd27766bf03f195788280ac93f3eb2c2b21f1309a47eb",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "No agent efficacy trial; full STE dictionary review unchecked"
+      ],
+      "id": "OD-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "requirement",
+      "next": "Maintain policy through the task mapping",
+      "revision": 2,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Ontology text discovery policy, mapping and verification",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/ontology-discovery-sdd-validate-spec.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-specify": 2
+      },
+      "dependsOn": [
+        "OD-sdd-specify"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "sdd-docs/verification/ontology-discovery-sdd-validate-spec.md": "c4212fc0b49eda36c15ce8870a4157c7af2f55981a0fa36295ced81cbd914864",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "No agent efficacy trial; full STE dictionary review unchecked"
+      ],
+      "id": "OD-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "outcome",
+      "next": "Maintain policy through the task mapping",
+      "revision": 2,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Ontology text discovery policy, mapping and verification",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/ontology-discovery-sdd-design.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-validate-spec": 2
+      },
+      "dependsOn": [
+        "OD-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/architecture/ontology-discovery-sdd-design.md": "09c8b675b283e46f86b752afd14007cdc85b78d506c49ea6490f2ceff6529d84",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "No agent efficacy trial; full STE dictionary review unchecked"
+      ],
+      "id": "OD-sdd-design",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py"
+      ],
+      "kind": "architecture",
+      "next": "Maintain policy through the task mapping",
+      "revision": 2,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Ontology text discovery policy, mapping and verification",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/ontology-discovery-sdd-test.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-design": 2
+      },
+      "dependsOn": [
+        "OD-sdd-design"
+      ],
+      "evidenceKind": "test",
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/checks.log": "f4ab95b67ce896a9ee73fbba7b409a10e9eeeb87bd3669529af31e491227aa00",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json": "f3ef9627ed707225a1b159e0c1a862ee523cdeb689f7287185a7713dfd6fbf57",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "sdd-docs/tests/ontology-discovery-sdd-test.md": "4ddfa797504a1c893b39d92b52dd2643692954b67337857921bf83521c4d2b68",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "No agent efficacy trial; full STE dictionary review unchecked"
+      ],
+      "id": "OD-sdd-test",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/checks.log"
+      ],
+      "kind": "test",
+      "next": "Maintain policy through the task mapping",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Ontology text discovery policy, mapping and verification",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/ontology-discovery-sdd-review.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-test": 1
+      },
+      "dependsOn": [
+        "OD-sdd-test"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md": "bc9b8fe9c5e888d078d1d184fb0cc3e305b4ea09382ff355cde333176aa6c0ce",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md": "c08fb578e360337e46d71d26877533435db6f434c81fc724b3268dfd62da2c91",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/checks.log": "f4ab95b67ce896a9ee73fbba7b409a10e9eeeb87bd3669529af31e491227aa00",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json": "f3ef9627ed707225a1b159e0c1a862ee523cdeb689f7287185a7713dfd6fbf57",
+        "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5",
+        "sdd-docs/reviews/ontology-discovery-sdd-review.md": "837e0c5c71824b16b506326ff6480be4d1a010f6e837b1cce8a42bf926a8aec7",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "No agent efficacy trial; full STE dictionary review unchecked"
+      ],
+      "id": "OD-sdd-review",
+      "inputs": [
+        "sdd-docs/requirements/ontology-discovery.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/README.md",
+        "sdd-docs/formal-reasoning/ontology-discovery/consistency.md",
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/checks.log"
+      ],
+      "kind": "review",
+      "next": "Maintain policy through the task mapping",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Ontology text discovery policy, mapping and verification",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/ontology-discovery.md",
+      "assumedRequirements": [
+        "OD-1",
+        "OD-2",
+        "OD-3",
+        "OD-4",
+        "OD-5"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "OD-sdd-review": 1
+      },
+      "dependsOn": [
+        "OD-sdd-review"
+      ],
+      "fingerprints": {
+        "ontology/model.ttl": "990deb307676369bf4114e8b91488211e1fedbc05d39aaade9daf9426dafa45e",
+        "scripts/test_context.py": "cecbf081afa0cca2d239187d5f6a5ae0fce0568c78d0e5d6cfc7007ab5bb637b",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json": "f3ef9627ed707225a1b159e0c1a862ee523cdeb689f7287185a7713dfd6fbf57",
+        "sdd-docs/implementation/ontology-discovery.md": "f7af03422c8edbb512d5c2b2175b80630b4082f157e2598c7405a8e266ed0460",
+        "tests/test_test_context.py": "23fd5d22cd01aa5bd4c6327d1f5fa43b2025bf4407a56fb3d2f368069a4dbc75"
+      },
+      "gaps": [
+        "Agent efficacy is not measured; full STE dictionary review unchecked"
+      ],
+      "id": "OD-delivery",
+      "inputs": [
+        "ontology/model.ttl",
+        "scripts/test_context.py",
+        "tests/test_test_context.py",
+        "sdd-docs/formal-reasoning/ontology-discovery/logs/result.json"
+      ],
+      "kind": "implementation",
+      "next": "Maintain through the task mapping",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Delivered ontology-driven text discovery and task evidence",
+      "suppliedRequirements": [
+        "Improve agent abstraction discovery using mymem SDD guidance"
+      ]
+    },
+    {
       "artifact": "sdd-docs/reviews/ontology-discovery-guide.md",
       "assumedRequirements": [
         "OD-1..5 unchanged"

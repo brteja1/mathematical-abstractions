@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/ontology-discovery.md": "d3381119970442ca46f62127fe2b16951d9a0728f55e08ca74b2b245d494b5b5"
+  },
+  "method": "Constructive documentary review of OD-1..5 and required input classes",
+  "evidence": [
+    "sdd-docs/formal-reasoning/ontology-discovery/consistency.md"
+  ],
+  "blockingGaps": []
+}

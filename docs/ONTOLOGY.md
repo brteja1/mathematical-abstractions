@@ -31,7 +31,7 @@ The build loads authoritative Markdown, validates it, expands it to RDF, and use
 
 Use `scripts/ontology.py --directory /tmp/math-ontology build` for a separate scratch graph. Document identifiers are relocatable when pages are inside the graph directory and absolute when outside it, following ONTFS behavior. From the repository graph directory, the installed `ontfs context`, `ontfs query` and `ontfs validate` commands can also access the projection directly.
 
-For test-design agents, [`scripts/test_context.py`](../scripts/test_context.py) adds fixed ONTFS/SPARQL queries with record/character budgets, explicit pagination and premise-depth boundaries. It checks both source-input freshness and projection-file integrity before querying and returns lossless authoritative JSON records selected by ONTFS. The [`mathematical-tests` skill](../ai/skills/sdd-test/SKILL.md) uses this helper through its local `scripts/query.py` entrypoint; `make test-ai` exercises the real backend, budget behavior and stale/edit rejection paths.
+For test-design agents, [`scripts/test_context.py`](../scripts/test_context.py) adds fixed ONTFS/SPARQL queries with record/character budgets, explicit pagination and premise-depth boundaries. It checks both source-input freshness and projection-file integrity before querying and returns lossless authoritative JSON records selected by ONTFS. The [`sdd-test` skill](../ai/skills/sdd-test/SKILL.md) uses this helper through its local `scripts/query.py` entrypoint; `make test-ai` exercises the real backend, budget behavior and stale/edit rejection paths.
 
 ## Editing and agent proposals
 
@@ -40,3 +40,14 @@ Markdown records remain authoritative. Rebuild the ONTFS projection after changi
 ONTFS proposals are useful for experiments in a separate graph. Validate their evidence and assumptions before promoting a change into Markdown, then run the full build and validation suite. A proposal accepted by ONTFS's SHACL checks has not necessarily passed the catalog's provenance, duplicate-meaning or derivation-cycle policy. The exporter refuses to overwrite a modified generated graph, so experimental edits must be preserved separately and reconciled explicitly.
 
 The pinned ONTFS proposal validator compares structured baseline/candidate SHACL violations. It rejects new or worsened violations without treating presentation text differences as new errors. Ontology and SHACL checks establish data structure constraints; Lean/Coq checking remains a separate downstream task.
+
+## Agent text discovery
+
+`ca:discoveryText` defines the text fields used by bounded agent search.
+The current name, definition, notation, axiom basis, readable formulation and
+operation text fields are explicit `rdfs:subPropertyOf` declarations.
+Search follows `rdfs:subPropertyOf*` on the stored graph. It reads literal values
+on concepts and their explicit `ca:hasOperation` targets. No inference engine is
+required. Additional marked text predicates become searchable without a Python
+field-list change. Unmarked annotations and resource values do not match.
+Search results are candidates. Check operations, assumptions and claims before use.
