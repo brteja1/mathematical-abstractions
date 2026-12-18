@@ -150,6 +150,8 @@ The lifecycle entrypoints connect intent to maintained evidence:
 [spec-driven-development orchestrator](ai/skills/spec-driven-development/SKILL.md).
 The orchestrator includes [verification maintenance](ai/skills/spec-driven-development/references/verification-maintenance.md).
 They reuse the existing mapping, consistency, acquisition, model-checking and test workflows.
+The optional [LHL verification guide](ai/skills/spec-driven-development/references/lhl-verification.md) includes an [external array-fill pilot](examples/lhl/README.md).
+See the [invocation prompt and ledger loop](ai/skills/spec-driven-development/references/invocation.md) for task inputs and practical usage.
 
 The [shared ledger guide](ai/skills/spec-driven-development/references/assurance.md)
 documents executable admission and freshness checks. The

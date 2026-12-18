@@ -21,6 +21,10 @@ Before delivery, use implementation-conformance in assurance review mode to chal
 
 Deliver the specification/mapping, implementation, ledger, runnable evidence, remaining decisions and precise trust boundary. Do not promise correctness relative to unstated human intent or uncontrolled deployment environments. This orchestrator coordinates existing tools; it does not supply a universal verification backend.
 
+For a reusable task prompt, scenario inputs and the practical ledger command loop, read [invocation guidance](references/invocation.md). Use it when starting or resuming a task; preserve the scope and gates above.
+
+When the task selects Leanified Hoare Logic for imperative models, read the [LHL verification guide](references/lhl-verification.md) for semantic mapping, proof handoffs and external-evidence limits.
+
 ## Optional skill observability
 
 At task entry, explicitly ask whether the user wants [skill observability](../../../docs/SKILL_OBSERVABILITY.md), unless their existing explicit request already answers this for the current task. For example: “Would you like optional skill observability for this task, such as a navigator/mapping and skill/check-attempt logging?” Clarify the selected parts when needed; consent to a static navigator does not authorize event or attempt logging.

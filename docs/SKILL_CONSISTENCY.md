@@ -105,3 +105,22 @@ selection preserves mandatory validation; optional observability remains opt-in.
 No skill handoff, finite policy formula or proof-admission rule changes. Only
 the reviewed AGENTS source hash is refreshed. This is documentary same-agent
 review, not independent review or measured whole-agent token efficacy.
+
+## Invocation guidance review (2026-12-17)
+
+The orchestrator links a reusable prompt, scenario inputs and an impact/run/check
+loop checked against its current scope and the shared ledger guide. Existing
+authorization, acquisition, consent and admission clauses and handoffs remain
+unchanged. Same-agent documentary review supports the entrypoint and new reference
+hashes only; finite policy formulas are unchanged. No behavioral efficacy result
+is claimed.
+
+## LHL backend guidance review (2026-12-18)
+
+Same-agent review covers the optional orchestrator route and shared LHL guide.
+The existing handoffs, finite policy rules, acquisition and admission guards
+remain unchanged. External compilation remains external evidence: no new
+runner proof profile, catalog witness or dependency pin is introduced.
+Reviewed hashes cover only the changed entrypoint and new reference.
+The array-fill pilot reuses an upstream proof and explicitly exposes its
+semantic consequence; this is not a skill-efficacy evaluation.

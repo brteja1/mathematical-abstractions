@@ -41,13 +41,15 @@
     "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
     "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
     "ai/skills/requirements-formalization/SKILL.md": "454c59fd5372b77ddb852de2a1f9f22a38a0c17ca448e3199aebc9532eee6e5c",
-    "ai/skills/spec-driven-development/SKILL.md": "3260d661648722f3b07a98adb00196f3e60ddade6341b1729e612eb9bad4443d",
+    "ai/skills/spec-driven-development/SKILL.md": "5be3b49cf828a6b0bcbdd2a6e744cb361ffb9ab10994a129eb1a34eeea014f77",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
     "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
     "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
     "ai/skills/specification-consistency/SKILL.md": "87115682922a17c8c6457c2a077929e28939f98446fb4cf3b135e1af4bbbe13f",
     "ai/skills/specification-consistency/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
-    "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23"
+    "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23",
+    "ai/skills/spec-driven-development/references/invocation.md": "3146dd51916e1e0f535d2c174bde5b729535a0e1bdec47e1e48d5af8ad7e296c",
+    "ai/skills/spec-driven-development/references/lhl-verification.md": "fb0c3814643924a298d2c899b9fc14944444cbbc2100e45353531397bbf3e262"
   },
   "clauses": {
     "GAP": {
