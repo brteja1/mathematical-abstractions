@@ -72,3 +72,5 @@ public import Catalog.PolynomialUI
 
 public import Catalog.UIDesignPatterns
 public import Catalog.Multinomial
+
+public import Catalog.IntervalDomain

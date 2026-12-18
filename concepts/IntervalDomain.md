@@ -37,9 +37,9 @@ def IntervalDomain :=
 
 **Scope:** partial
 
-**Interpretation:** Subtype of Set Int satisfying integer order-convexity; equality is extensional set equality. Empty, singleton and unbounded sets are representable.
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
 
-**Limits:** No Lean lattice instance, hull, abstract arithmetic or widening implementation; carrier model only. No proof witnesses registered.
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
 
 Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
 
@@ -315,7 +315,7 @@ Read with the linked module’s imports, namespaces, universes and section varia
 
 **proofSketch:** The forward implication uses S⊆α(S). Conversely I is among the intervals containing S, so their intersection α(S) is contained in I.
 
-**reviewStatus:** Editorial derivation; no registered Lean proof witness.
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
 
 **notationLanguage:** informal mathematical Unicode
 
@@ -326,6 +326,35 @@ Read with the linked module’s imports, namespaces, universes and section varia
 **sourceNote:** Derived from the linked premises by the supplied editorial proof sketch.
 
 **provenanceKind:** derived
+
+#### Mathematical formulation
+
+α(S)⊑I ⇔ S⊆γ(I).
+
+**Lean formulation** (in its source module context):
+
+```lean
+∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i
+```
+
+**Source:** [`IntervalProofs.hull_adjunction`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
 
 <a id="node-urn-csabs-law-IntervalDomain-addition-sound"></a>
 
@@ -345,7 +374,7 @@ Read with the linked module’s imports, namespaces, universes and section varia
 
 **proofSketch:** Apply the hull upper-bound rule to the concrete result set and unfold the definition of +♯.
 
-**reviewStatus:** Editorial derivation; no registered Lean proof witness.
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
 
 **notationLanguage:** informal mathematical Unicode
 
@@ -357,9 +386,277 @@ Read with the linked module’s imports, namespaces, universes and section varia
 
 **provenanceKind:** derived
 
+#### Mathematical formulation
+
+{x+y | x∈γ(I), y∈γ(J)} ⊆ γ(I+♯J).
+
+**Lean formulation** (in its source module context):
+
+```lean
+∀ (i j : IntervalProofs.Interval) (x y : Int) (_hx : x ∈ IntervalProofs.gamma i)
+    (_hy : y ∈ IntervalProofs.gamma j), x + y ∈ IntervalProofs.gamma (IntervalProofs.add i j)
+```
+
+**Source:** [`IntervalProofs.add_sound`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-abstract-addition": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
+
 ## Theorems
 
-No entries recorded. This does not assert absence of mathematical facts.
+<a id="node-urn-csabs-theorem-IntervalDomain-model-satisfaction"></a>
+
+### model-satisfaction
+
+`urn:csabs:theorem/IntervalDomain-model-satisfaction`
+
+**description:** Selected interval model basis satisfaction
+
+**statement:** For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.
+
+**formalStatement:** For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.
+
+**assumptions:** Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist.
+
+**dependsOn:** [convex-carrier](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-convex-carrier); [hull](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-hull); [lattice-operations](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-lattice-operations); [abstract-addition](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-abstract-addition)
+
+**ruleRole:** derived-result
+
+**proofSketch:** Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.
+
+**source:** [Cousot: Abstract Interpretation, semantic approximation and interval analysis](https://www.di.ens.fr/~cousot/AI/); accessedOn: 2026-12-18; sourceRole: mathematical-reference
+
+**sourceLocator:** Sections 3.4–3.8 and 4.2; derived construction in local Lean module
+
+**sourceNote:** Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.
+
+**provenanceKind:** derived
+
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
+
+#### Mathematical formulation
+
+For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.
+
+**Lean formulation** (in its source module context):
+
+```lean
+(∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i) ∧
+    (∀ (f : Set IntervalProofs.Interval) x, x ∈ IntervalProofs.gamma (IntervalProofs.infimum f) ↔ ∀ i ∈ f, x ∈ IntervalProofs.gamma i) ∧
+    (∀ (f : Set IntervalProofs.Interval) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.supremum f) ⊆ IntervalProofs.gamma i ↔
+      ∀ j ∈ f, IntervalProofs.gamma j ⊆ IntervalProofs.gamma i) ∧
+    (∀ i j, IntervalProofs.gamma (IntervalProofs.add i j) = IntervalProofs.gamma (IntervalProofs.hull {z | ∃ x ∈ IntervalProofs.gamma i, ∃ y ∈ IntervalProofs.gamma j, z = x + y}))
+```
+
+**Source:** [`IntervalProofs.basis_satisfaction`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-abstract-addition": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:axiom/IntervalDomain-lattice-operations": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
+
+<a id="node-urn-csabs-theorem-IntervalDomain-join-spec"></a>
+
+### join-spec
+
+`urn:csabs:theorem/IntervalDomain-join-spec`
+
+**description:** Interval hull join universal property
+
+**statement:** γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).
+
+**formalStatement:** γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).
+
+**assumptions:** Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist.
+
+**dependsOn:** [hull](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-hull); [hull-adjunction](IntervalDomain.md#node-urn-csabs-law-IntervalDomain-hull-adjunction)
+
+**ruleRole:** derived-result
+
+**proofSketch:** Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.
+
+**source:** [Cousot: Abstract Interpretation, semantic approximation and interval analysis](https://www.di.ens.fr/~cousot/AI/); accessedOn: 2026-12-18; sourceRole: mathematical-reference
+
+**sourceLocator:** Sections 3.4–3.8 and 4.2; derived construction in local Lean module
+
+**sourceNote:** Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.
+
+**provenanceKind:** derived
+
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
+
+#### Mathematical formulation
+
+γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).
+
+**Lean formulation** (in its source module context):
+
+```lean
+∀ (i j k : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.join i j) ⊆ IntervalProofs.gamma k ↔ IntervalProofs.gamma i ⊆ IntervalProofs.gamma k ∧ IntervalProofs.gamma j ⊆ IntervalProofs.gamma k
+```
+
+**Source:** [`IntervalProofs.join_spec`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+  "urn:csabs:law/IntervalDomain-hull-adjunction": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
+
+<a id="node-urn-csabs-theorem-IntervalDomain-meet-exact"></a>
+
+### meet-exact
+
+`urn:csabs:theorem/IntervalDomain-meet-exact`
+
+**description:** Interval meet is exact intersection
+
+**statement:** γ(meet(I,J)) = γ(I) ∩ γ(J).
+
+**formalStatement:** γ(meet(I,J)) = γ(I) ∩ γ(J).
+
+**assumptions:** Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist.
+
+**dependsOn:** [lattice-operations](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-lattice-operations)
+
+**ruleRole:** derived-result
+
+**proofSketch:** Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.
+
+**source:** [Cousot: Abstract Interpretation, semantic approximation and interval analysis](https://www.di.ens.fr/~cousot/AI/); accessedOn: 2026-12-18; sourceRole: mathematical-reference
+
+**sourceLocator:** Sections 3.4–3.8 and 4.2; derived construction in local Lean module
+
+**sourceNote:** Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.
+
+**provenanceKind:** derived
+
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
+
+#### Mathematical formulation
+
+γ(meet(I,J)) = γ(I) ∩ γ(J).
+
+**Lean formulation** (in its source module context):
+
+```lean
+∀ (i j : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.meet i j) = IntervalProofs.gamma i ∩ IntervalProofs.gamma j
+```
+
+**Source:** [`IntervalProofs.meet_exact`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-lattice-operations": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
+
+<a id="node-urn-csabs-theorem-IntervalDomain-guard-exact"></a>
+
+### guard-exact
+
+`urn:csabs:theorem/IntervalDomain-guard-exact`
+
+**description:** Integer half-line guard exactness
+
+**statement:** x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).
+
+**formalStatement:** x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).
+
+**assumptions:** Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist.
+
+**dependsOn:** [convex-carrier](IntervalDomain.md#node-urn-csabs-axiom-IntervalDomain-convex-carrier)
+
+**ruleRole:** derived-result
+
+**proofSketch:** Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.
+
+**source:** [Cousot: Abstract Interpretation, semantic approximation and interval analysis](https://www.di.ens.fr/~cousot/AI/); accessedOn: 2026-12-18; sourceRole: mathematical-reference
+
+**sourceLocator:** Sections 3.4–3.8 and 4.2; derived construction in local Lean module
+
+**sourceNote:** Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.
+
+**provenanceKind:** derived
+
+**reviewStatus:** Registered Lean witness with explicit expected type; fresh compiler evidence is required.
+
+#### Mathematical formulation
+
+x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).
+
+**Lean formulation** (in its source module context):
+
+```lean
+∀ (i : IntervalProofs.Interval) (k x : Int) (yes : Bool), x ∈ IntervalProofs.gamma (IntervalProofs.guard i k yes) ↔ x ∈ IntervalProofs.gamma i ∧ (if yes then x ≤ k else k < x)
+```
+
+**Source:** [`IntervalProofs.guard_exact`](../lean/Catalog/IntervalDomain.lean); consulted 2026-12-18.
+
+**Scope:** registered-witness-type
+
+**Interpretation:** Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.
+
+**Limits:** No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.
+
+Read with the linked module’s imports, namespaces, universes and section variables. Proof status requires a fresh Lean verification report; this formulation does not close historical bibliographic source gaps.
+
+**Direct premise mapping:**
+
+```json
+{
+  "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+}
+```
 
 ## Concept provenance
 
@@ -427,7 +724,12 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:law/IntervalDomain-hull-adjunction",
       "urn:csabs:law/IntervalDomain-addition-sound"
     ],
-    "hasTheorem": [],
+    "hasTheorem": [
+      "urn:csabs:theorem/IntervalDomain-model-satisfaction",
+      "urn:csabs:theorem/IntervalDomain-join-spec",
+      "urn:csabs:theorem/IntervalDomain-meet-exact",
+      "urn:csabs:theorem/IntervalDomain-guard-exact"
+    ],
     "source": [
       "urn:csabs:source/moller-schwartzbach-spa-2026"
     ],
@@ -442,8 +744,11 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
     "formulationSource": "urn:csabs:source/local-lean-ProgramStructures",
     "formulationLocator": "Catalog.Programs.IntervalDomain",
     "formulationScope": "partial",
-    "leanModelMapping": "Subtype of Set Int satisfying integer order-convexity; equality is extensional set equality. Empty, singleton and unbounded sets are representable.",
-    "leanModelLimitations": "No Lean lattice instance, hull, abstract arithmetic or widening implementation; carrier model only. No proof witnesses registered."
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "synonyms": [
+      "Integer interval lattice with bottom"
+    ]
   },
   {
     "id": "urn:csabs:operation/IntervalDomain-abstract",
@@ -640,14 +945,22 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:axiom/IntervalDomain-hull"
     ],
     "proofSketch": "The forward implication uses S⊆α(S). Conversely I is among the intervals containing S, so their intersection α(S) is contained in I.",
-    "reviewStatus": "Editorial derivation; no registered Lean proof witness.",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
     "notationLanguage": "informal mathematical Unicode",
     "source": [
       "urn:csabs:source/moller-schwartzbach-spa-2026"
     ],
     "sourceLocator": "§6.1 pp.79–81, lattice, inclusion order, lifted empty value and abstract operator formula; §6.2 for convergence limitations.",
     "sourceNote": "Derived from the linked premises by the supplied editorial proof sketch.",
-    "provenanceKind": "derived"
+    "provenanceKind": "derived",
+    "mathematicalFormulation": "α(S)⊑I ⇔ S⊆γ(I).",
+    "leanFormulation": "∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.hull_adjunction",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-convex-carrier\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:axiom/IntervalDomain-hull\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
   },
   {
     "id": "urn:csabs:law/IntervalDomain-addition-sound",
@@ -667,14 +980,162 @@ Edit this JSON block to change graph facts, then run `make build`. The prose and
       "urn:csabs:axiom/IntervalDomain-abstract-addition"
     ],
     "proofSketch": "Apply the hull upper-bound rule to the concrete result set and unfold the definition of +♯.",
-    "reviewStatus": "Editorial derivation; no registered Lean proof witness.",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
     "notationLanguage": "informal mathematical Unicode",
     "source": [
       "urn:csabs:source/moller-schwartzbach-spa-2026"
     ],
     "sourceLocator": "§6.1 pp.79–81, lattice, inclusion order, lifted empty value and abstract operator formula; §6.2 for convergence limitations.",
     "sourceNote": "Derived from the linked premises by the supplied editorial proof sketch.",
-    "provenanceKind": "derived"
+    "provenanceKind": "derived",
+    "mathematicalFormulation": "{x+y | x∈γ(I), y∈γ(J)} ⊆ γ(I+♯J).",
+    "leanFormulation": "∀ (i j : IntervalProofs.Interval) (x y : Int) (_hx : x ∈ IntervalProofs.gamma i)\n    (_hy : y ∈ IntervalProofs.gamma j), x + y ∈ IntervalProofs.gamma (IntervalProofs.add i j)",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.add_sound",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-abstract-addition\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:axiom/IntervalDomain-hull\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
+  },
+  {
+    "id": "urn:csabs:theorem/IntervalDomain-model-satisfaction",
+    "type": "Theorem",
+    "name": "model-satisfaction",
+    "description": "Selected interval model basis satisfaction",
+    "statement": "For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.",
+    "formalStatement": "For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.",
+    "assumptions": [
+      "Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist."
+    ],
+    "appliesTo": [
+      "urn:csabs:concept/IntervalDomain"
+    ],
+    "dependsOn": [
+      "urn:csabs:axiom/IntervalDomain-convex-carrier",
+      "urn:csabs:axiom/IntervalDomain-hull",
+      "urn:csabs:axiom/IntervalDomain-lattice-operations",
+      "urn:csabs:axiom/IntervalDomain-abstract-addition"
+    ],
+    "ruleRole": "derived-result",
+    "proofSketch": "Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.",
+    "source": [
+      "urn:csabs:source/interval-cousot-context"
+    ],
+    "sourceLocator": "Sections 3.4–3.8 and 4.2; derived construction in local Lean module",
+    "sourceNote": "Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.",
+    "provenanceKind": "derived",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
+    "mathematicalFormulation": "For every integer set S and convex interval I, hull(S) ⊆ I iff S ⊆ I. Arbitrary interval meets are intersections; arbitrary interval joins are hulls of unions with the least-upper-bound property. Lifted addition is the hull of pairwise sums.",
+    "leanFormulation": "(∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i) ∧\n    (∀ (f : Set IntervalProofs.Interval) x, x ∈ IntervalProofs.gamma (IntervalProofs.infimum f) ↔ ∀ i ∈ f, x ∈ IntervalProofs.gamma i) ∧\n    (∀ (f : Set IntervalProofs.Interval) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.supremum f) ⊆ IntervalProofs.gamma i ↔\n      ∀ j ∈ f, IntervalProofs.gamma j ⊆ IntervalProofs.gamma i) ∧\n    (∀ i j, IntervalProofs.gamma (IntervalProofs.add i j) = IntervalProofs.gamma (IntervalProofs.hull {z | ∃ x ∈ IntervalProofs.gamma i, ∃ y ∈ IntervalProofs.gamma j, z = x + y}))",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.basis_satisfaction",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-abstract-addition\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:axiom/IntervalDomain-convex-carrier\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:axiom/IntervalDomain-hull\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:axiom/IntervalDomain-lattice-operations\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
+  },
+  {
+    "id": "urn:csabs:theorem/IntervalDomain-join-spec",
+    "type": "Theorem",
+    "name": "join-spec",
+    "description": "Interval hull join universal property",
+    "statement": "γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).",
+    "formalStatement": "γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).",
+    "assumptions": [
+      "Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist."
+    ],
+    "appliesTo": [
+      "urn:csabs:concept/IntervalDomain"
+    ],
+    "dependsOn": [
+      "urn:csabs:axiom/IntervalDomain-hull",
+      "urn:csabs:law/IntervalDomain-hull-adjunction"
+    ],
+    "ruleRole": "derived-result",
+    "proofSketch": "Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.",
+    "source": [
+      "urn:csabs:source/interval-cousot-context"
+    ],
+    "sourceLocator": "Sections 3.4–3.8 and 4.2; derived construction in local Lean module",
+    "sourceNote": "Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.",
+    "provenanceKind": "derived",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
+    "mathematicalFormulation": "γ(join(I,J)) ⊆ γ(K) iff γ(I) ⊆ γ(K) and γ(J) ⊆ γ(K).",
+    "leanFormulation": "∀ (i j k : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.join i j) ⊆ IntervalProofs.gamma k ↔ IntervalProofs.gamma i ⊆ IntervalProofs.gamma k ∧ IntervalProofs.gamma j ⊆ IntervalProofs.gamma k",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.join_spec",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-hull\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\", \"urn:csabs:law/IntervalDomain-hull-adjunction\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
+  },
+  {
+    "id": "urn:csabs:theorem/IntervalDomain-meet-exact",
+    "type": "Theorem",
+    "name": "meet-exact",
+    "description": "Interval meet is exact intersection",
+    "statement": "γ(meet(I,J)) = γ(I) ∩ γ(J).",
+    "formalStatement": "γ(meet(I,J)) = γ(I) ∩ γ(J).",
+    "assumptions": [
+      "Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist."
+    ],
+    "appliesTo": [
+      "urn:csabs:concept/IntervalDomain"
+    ],
+    "dependsOn": [
+      "urn:csabs:axiom/IntervalDomain-lattice-operations"
+    ],
+    "ruleRole": "derived-result",
+    "proofSketch": "Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.",
+    "source": [
+      "urn:csabs:source/interval-cousot-context"
+    ],
+    "sourceLocator": "Sections 3.4–3.8 and 4.2; derived construction in local Lean module",
+    "sourceNote": "Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.",
+    "provenanceKind": "derived",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
+    "mathematicalFormulation": "γ(meet(I,J)) = γ(I) ∩ γ(J).",
+    "leanFormulation": "∀ (i j : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.meet i j) = IntervalProofs.gamma i ∩ IntervalProofs.gamma j",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.meet_exact",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-lattice-operations\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
+  },
+  {
+    "id": "urn:csabs:theorem/IntervalDomain-guard-exact",
+    "type": "Theorem",
+    "name": "guard-exact",
+    "description": "Integer half-line guard exactness",
+    "statement": "x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).",
+    "formalStatement": "x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).",
+    "assumptions": [
+      "Exact unbounded integers with extensional set equality; infinite endpoints are bounds, not integer values. All empty encodings are the single ⊥; ⊤=ℤ. Singleton and one-sided unbounded intervals are valid. Join is convex hull, not generally set union; meet is intersection. Arithmetic here is mathematical integer addition with no overflow or rounding. Machine wrapping, poison, NaN and floating-point rounding need separate models. This extends rather than specializes ClosedInterval, whose carrier excludes emptiness and unboundedness. Infinite ascending chains exist."
+    ],
+    "appliesTo": [
+      "urn:csabs:concept/IntervalDomain"
+    ],
+    "dependsOn": [
+      "urn:csabs:axiom/IntervalDomain-convex-carrier"
+    ],
+    "ruleRole": "derived-result",
+    "proofSketch": "Use convexity of intersections and the universal property of the intersection of containing intervals; guards are exact intersections. See the compiled declaration and its explicit expected proposition.",
+    "source": [
+      "urn:csabs:source/interval-cousot-context"
+    ],
+    "sourceLocator": "Sections 3.4–3.8 and 4.2; derived construction in local Lean module",
+    "sourceNote": "Derived for the catalog integer-convex-set profile. The cited page supplies semantic approximation and interval context; the exact construction and derivation are supplied here.",
+    "provenanceKind": "derived",
+    "reviewStatus": "Registered Lean witness with explicit expected type; fresh compiler evidence is required.",
+    "mathematicalFormulation": "x ∈ γ(guard(I,k,b)) iff x ∈ γ(I) and (x ≤ k if b is true, k < x otherwise).",
+    "leanFormulation": "∀ (i : IntervalProofs.Interval) (k x : Int) (yes : Bool), x ∈ IntervalProofs.gamma (IntervalProofs.guard i k yes) ↔ x ∈ IntervalProofs.gamma i ∧ (if yes then x ≤ k else k < x)",
+    "formulationSource": "urn:csabs:source/local-lean-IntervalDomain",
+    "formulationLocator": "IntervalProofs.guard_exact",
+    "formulationScope": "registered-witness-type",
+    "leanModelMapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+    "leanModelLimitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+    "leanPremiseMapping": "{\"urn:csabs:axiom/IntervalDomain-convex-carrier\": \"Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.\"}"
   }
 ]
 ```

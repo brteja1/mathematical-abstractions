@@ -2871,6 +2871,22 @@
       "path": "lean/Catalog/Multinomial.lean",
       "accessedOn": "2026-12-04",
       "sourceRole": "local-formulation-and-proof-source"
+    },
+    {
+      "id": "urn:csabs:source/interval-cousot-context",
+      "type": "Source",
+      "label": "Cousot: Abstract Interpretation, semantic approximation and interval analysis",
+      "url": "https://www.di.ens.fr/~cousot/AI/",
+      "accessedOn": "2026-12-18",
+      "sourceRole": "mathematical-reference"
+    },
+    {
+      "id": "urn:csabs:source/local-lean-IntervalDomain",
+      "type": "Source",
+      "label": "Local Lean interval constructions and proofs",
+      "path": "lean/Catalog/IntervalDomain.lean",
+      "accessedOn": "2026-12-18",
+      "sourceRole": "local-formalization"
     }
   ]
 }

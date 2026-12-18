@@ -3742,9 +3742,9 @@
       "symbol": "Catalog.Programs.IntervalDomain",
       "module": "Catalog.ProgramStructures",
       "scope": "partial",
-      "mapping": "Subtype of Set Int satisfying integer order-convexity; equality is extensional set equality. Empty, singleton and unbounded sets are representable.",
-      "limitations": "No Lean lattice instance, hull, abstract arithmetic or widening implementation; carrier model only. No proof witnesses registered.",
-      "catalogHash": "d3d7cce81acf28c9aebe94a8f6f81624d1e44f76aef139d3211878388bd386b2"
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "catalogHash": "cbc7c0dd971c760cc7b62b7d61d7600ba1c5c10b75ae2f613332c95a65ac640a"
     },
     "urn:csabs:concept/RewriteSystem": {
       "kind": "model",
@@ -6889,6 +6889,114 @@
         "Quot.sound",
         "Classical.choice"
       ]
+    },
+    "urn:csabs:law/IntervalDomain-hull-adjunction": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.hull_adjunction",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "488dc3839d8f2c4f58c95ff80f239e963336705a42175906d7978cf376cc79fe"
+    },
+    "urn:csabs:law/IntervalDomain-addition-sound": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.add_sound",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "∀ (i j : IntervalProofs.Interval) (x y : Int) (_hx : x ∈ IntervalProofs.gamma i)\n    (_hy : y ∈ IntervalProofs.gamma j), x + y ∈ IntervalProofs.gamma (IntervalProofs.add i j)",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:axiom/IntervalDomain-abstract-addition": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "cf8852fa61f7c998e5005fdbd92af2ab8397579cdd2732d65c43bfa14c6766cb"
+    },
+    "urn:csabs:theorem/IntervalDomain-model-satisfaction": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.basis_satisfaction",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "(∀ (s : Set Int) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.hull s) ⊆ IntervalProofs.gamma i ↔ s ⊆ IntervalProofs.gamma i) ∧\n    (∀ (f : Set IntervalProofs.Interval) x, x ∈ IntervalProofs.gamma (IntervalProofs.infimum f) ↔ ∀ i ∈ f, x ∈ IntervalProofs.gamma i) ∧\n    (∀ (f : Set IntervalProofs.Interval) (i : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.supremum f) ⊆ IntervalProofs.gamma i ↔\n      ∀ j ∈ f, IntervalProofs.gamma j ⊆ IntervalProofs.gamma i) ∧\n    (∀ i j, IntervalProofs.gamma (IntervalProofs.add i j) = IntervalProofs.gamma (IntervalProofs.hull {z | ∃ x ∈ IntervalProofs.gamma i, ∃ y ∈ IntervalProofs.gamma j, z = x + y}))",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:axiom/IntervalDomain-lattice-operations": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:axiom/IntervalDomain-abstract-addition": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "e4e2d4f3c0f3e9a9f2d54e8bdc199fe48e272898452c757780d8c80a15d0d2e3"
+    },
+    "urn:csabs:theorem/IntervalDomain-join-spec": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.join_spec",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "∀ (i j k : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.join i j) ⊆ IntervalProofs.gamma k ↔ IntervalProofs.gamma i ⊆ IntervalProofs.gamma k ∧ IntervalProofs.gamma j ⊆ IntervalProofs.gamma k",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-hull": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom.",
+        "urn:csabs:law/IntervalDomain-hull-adjunction": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "4b99f4310258344450815015161d59f50e45390f87135c68faa3ab529507a945"
+    },
+    "urn:csabs:theorem/IntervalDomain-meet-exact": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.meet_exact",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "∀ (i j : IntervalProofs.Interval), IntervalProofs.gamma (IntervalProofs.meet i j) = IntervalProofs.gamma i ∩ IntervalProofs.gamma j",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-lattice-operations": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "d810bf50105c3347773849d013435bb89ed027dc9d8709643cc45bb5733bb3bb"
+    },
+    "urn:csabs:theorem/IntervalDomain-guard-exact": {
+      "kind": "witness",
+      "symbol": "IntervalProofs.guard_exact",
+      "module": "Catalog.IntervalDomain",
+      "expectedType": "∀ (i : IntervalProofs.Interval) (k x : Int) (yes : Bool), x ∈ IntervalProofs.gamma (IntervalProofs.guard i k yes) ↔ x ∈ IntervalProofs.gamma i ∧ (if yes then x ≤ k else k < x)",
+      "mapping": "Order-convex subsets of Int with extensional equality; gamma is identity, hull intersects all containing intervals, join is hull of union, meet is intersection, addition is hull of pairwise sums, and guards intersect integer half-lines.",
+      "premiseMapping": {
+        "urn:csabs:axiom/IntervalDomain-convex-carrier": "Constructed in the concrete convex-subset model; the cited defining condition is proved by the local definitions and convexity, not introduced as a global Lean axiom."
+      },
+      "limitations": "No CompleteLattice typeclass instance, executable endpoint hull, widening, verified solver, termination or Python refinement. Semantic hull and lifted addition are set constructions.",
+      "allowedAxioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "catalogHash": "81c4c7deee71e50cc8aacbe56bf5e6bb3bb36d409fb8d3a70159ad3292767d41"
     }
   }
 }

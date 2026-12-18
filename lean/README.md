@@ -168,3 +168,5 @@ Other models also have declared instantiation conventions: semigroups are nonemp
 - `EuclideanLattice`, `QaryLattice`, `SVP`, `CVP`, `SIS`, `LWE`: partial geometric-lattice and relation models; see [lattice scope](../docs/GEOMETRIC_LATTICES.md). No new registered witnesses or hardness proofs.
 
 - Compiler transformation concepts have partial interfaces only; see [compiler scope](../docs/COMPILER_TRANSFORMS.md). No concrete LLVM/MLIR pass proofs or new registered witnesses.
+
+[Catalog/IntervalDomain.lean](Catalog/IntervalDomain.lean) supplies set-based integer interval hull, join, meet, addition and guard constructions. Six registered witnesses cover two existing laws and four separate Theorems. Fresh compiler evidence determines their status. There is no widening, solver proof, executable endpoint hull or Python refinement.
