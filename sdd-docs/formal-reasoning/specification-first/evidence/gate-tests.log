@@ -1,0 +1,129 @@
+test_changed_evidence_blocks_and_gate_history_cannot_be_overwritten (test_sdd_store.RequirementGateTests.test_changed_evidence_blocks_and_gate_history_cannot_be_overwritten) ... ok
+test_code_and_other_document_changes_before_specification_block (test_sdd_store.RequirementGateTests.test_code_and_other_document_changes_before_specification_block) ... ok
+test_consistency_required_and_unsuccessful_results_block (test_sdd_store.RequirementGateTests.test_consistency_required_and_unsuccessful_results_block) ... ok
+test_design_or_code_before_validation_blocks (test_sdd_store.RequirementGateTests.test_design_or_code_before_validation_blocks) ... ok
+test_preexisting_unrelated_changes_are_retained (test_sdd_store.RequirementGateTests.test_preexisting_unrelated_changes_are_retained) ... ok
+test_sdd_document_changes_and_deletions_are_not_excluded (test_sdd_store.RequirementGateTests.test_sdd_document_changes_and_deletions_are_not_excluded) ... ok
+test_unchanged_specification_blocks (test_sdd_store.RequirementGateTests.test_unchanged_specification_blocks) ... ok
+test_validated_specification_permits_work_but_revision_blocks (test_sdd_store.RequirementGateTests.test_validated_specification_permits_work_but_revision_blocks) ... ok
+test_added_and_removed_files_with_incomplete_coverage (test_sdd_store.StoreTests.test_added_and_removed_files_with_incomplete_coverage) ... ok
+test_artifact_and_checker_changes_stale_evidence (test_sdd_store.StoreTests.test_artifact_and_checker_changes_stale_evidence) ... ok
+test_baseline_cannot_refresh_invalidated_evidence (test_sdd_store.StoreTests.test_baseline_cannot_refresh_invalidated_evidence) ... ok
+test_cli_round_trip_preserves_history (test_sdd_store.StoreTests.test_cli_round_trip_preserves_history) ... ok
+test_missing_artifacts_unknown_edges_cycles_and_escape_rejected (test_sdd_store.StoreTests.test_missing_artifacts_unknown_edges_cycles_and_escape_rejected) ... ok
+test_revised_requirement_invalidates_consumer_without_code_change (test_sdd_store.StoreTests.test_revised_requirement_invalidates_consumer_without_code_change) ... ok
+test_symlink_and_missing_inventory_root (test_sdd_store.StoreTests.test_symlink_and_missing_inventory_root) ... ok
+test_unchanged_then_modified_input_and_transitive_consumers (test_sdd_store.StoreTests.test_unchanged_then_modified_input_and_transitive_consumers) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.206s
+
+OK
+{"baseline": "C", "evidenceRefreshed": false}
+{"database": "/tmp/tmpf1nznal7/sdd-docs/database/project.json", "scope": ["src"]}
+{
+  "id": "R",
+  "kind": "outcome",
+  "stage": "sdd-test",
+  "artifact": "sdd-docs/tests/result.md",
+  "inputs": [
+    "src/a.py"
+  ],
+  "dependsOn": [],
+  "dependencyComplete": true,
+  "status": "complete",
+  "summary": "The check passed.",
+  "assumedRequirements": [],
+  "suppliedRequirements": [],
+  "gaps": [],
+  "next": "sdd-review",
+  "revision": 1,
+  "fingerprints": {
+    "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+    "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+  },
+  "dependencyRevisions": {}
+}
+{
+  "drift": [],
+  "stale": [],
+  "reasons": {},
+  "scope": [
+    "src"
+  ],
+  "baseline": "initial",
+  "limit": "Declared inputs only. Freshness does not establish semantic correctness."
+}
+{
+  "record": {
+    "artifact": "sdd-docs/tests/result.md",
+    "assumedRequirements": [],
+    "dependencyComplete": true,
+    "dependencyRevisions": {},
+    "dependsOn": [],
+    "fingerprints": {
+      "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+      "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+    },
+    "gaps": [],
+    "id": "R",
+    "inputs": [
+      "src/a.py"
+    ],
+    "kind": "outcome",
+    "next": "sdd-review",
+    "revision": 1,
+    "stage": "sdd-test",
+    "status": "complete",
+    "summary": "The check passed.",
+    "suppliedRequirements": []
+  },
+  "dependents": [],
+  "history": [
+    {
+      "artifact": "sdd-docs/tests/result.md",
+      "assumedRequirements": [],
+      "dependencyComplete": true,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+        "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+      },
+      "gaps": [],
+      "id": "R",
+      "inputs": [
+        "src/a.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "The check passed.",
+      "suppliedRequirements": []
+    }
+  ]
+}
+{
+  "drift": [
+    "src/a.py"
+  ],
+  "stale": [
+    "R"
+  ],
+  "reasons": {
+    "R": {
+      "changedInputs": [
+        "src/a.py"
+      ],
+      "changedDependencies": [],
+      "incompleteDependencyCoverage": false
+    }
+  },
+  "scope": [
+    "src"
+  ],
+  "baseline": "initial",
+  "limit": "Declared inputs only. Freshness does not establish semantic correctness."
+}

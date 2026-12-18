@@ -21,3 +21,14 @@ Keep derivations, lookup logs, proof sources, counterexamples, and check logs in
 Required evidence is separate from optional observability. Carry task-scoped consent across handoffs.
 
 Read the orchestrator's [catalog and evidence discipline](../spec-driven-development/SKILL.md#catalog-and-evidence-discipline) before catalog-backed work. Read the relevant method skill before executing it. Report missing mathematics and invoke acquisition before dependent work. For LHL, ask for explicit task-scoped consent before setup, modeling, execution, or proofs. Pending or declined means no LHL use.
+
+## Requirement change gate
+
+For every requirement change, update the authoritative specification before code or any other document.
+Read-only inspection is allowed. Gate metadata is the only earlier write exception.
+Then check the complete revised requirement set for consistency, including retained clauses, required inputs, and nonvacuity.
+Do not start design or implementation with failed, missing, stale, blocked, or inconclusive consistency evidence.
+Use the [specification-first gate](../spec-driven-development/references/requirement-change.md#specification-first-gate).
+Run its check before dependent edits, after handoff or resume, and before delivery.
+If a new change appears during work, stop dependent edits and start a new gate.
+This rule applies to standalone stages, repairs, extensions, and documentation changes.

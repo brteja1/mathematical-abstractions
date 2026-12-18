@@ -120,3 +120,14 @@ This skill lives in the requested `ai/skills/` location. Agents can read it expl
 ## Lifecycle evidence integration
 
 For an authorized end-to-end assurance task, use [spec-driven-development](../spec-driven-development/SKILL.md) and its [shared ledger guide](../spec-driven-development/references/assurance.md). Preserve requirement/obligation IDs, exact inputs and evidence kinds. A model proof, finite test, review receipt and actual-source refinement prove different things; required missing or stale evidence blocks admission. This integration does not expand the user's requested scope.
+
+## Requirement change gate
+
+For every requirement change, update the authoritative specification before code or any other document.
+Read-only inspection is allowed. Gate metadata is the only earlier write exception.
+Then check the complete revised requirement set for consistency, including retained clauses, required inputs, and nonvacuity.
+Do not start design or implementation with failed, missing, stale, blocked, or inconclusive consistency evidence.
+Use the [specification-first gate](../spec-driven-development/references/requirement-change.md#specification-first-gate).
+Run its check before dependent edits, after handoff or resume, and before delivery.
+If a new change appears during work, stop dependent edits and start a new gate.
+This rule applies to standalone stages, repairs, extensions, and documentation changes.

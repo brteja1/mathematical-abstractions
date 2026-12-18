@@ -1,0 +1,275 @@
+{
+  "ok": true,
+  "errors": [],
+  "skills": 22,
+  "sourceFiles": 51,
+  "handoffs": 31,
+  "inputContexts": 1024,
+  "valuations": 32768,
+  "satisfyingValuations": 1400,
+  "scenarios": 12
+}
+test_bounded_mutex_example_checks_safety_and_finds_mutant (test_skill_consistency.SkillConsistencyTests.test_bounded_mutex_example_checks_safety_and_finds_mutant) ... ok
+test_broken_link_and_missing_skill_are_rejected (test_skill_consistency.SkillConsistencyTests.test_broken_link_and_missing_skill_are_rejected) ... ok
+test_disconnected_handoff_is_rejected (test_skill_consistency.SkillConsistencyTests.test_disconnected_handoff_is_rejected) ... ok
+test_no_proofs_ever_is_not_accepted_vacuously (test_skill_consistency.SkillConsistencyTests.test_no_proofs_ever_is_not_accepted_vacuously) ... ok
+test_removed_proof_guard_fails_negative_scenarios (test_skill_consistency.SkillConsistencyTests.test_removed_proof_guard_fails_negative_scenarios) ... ok
+test_reviewed_repository (test_skill_consistency.SkillConsistencyTests.test_reviewed_repository) ... ok
+test_source_changes_need_review (test_skill_consistency.SkillConsistencyTests.test_source_changes_need_review) ... ok
+test_unconditional_ledger_conflicts_with_standalone_scope (test_skill_consistency.SkillConsistencyTests.test_unconditional_ledger_conflicts_with_standalone_scope) ... ok
+test_unconditional_writes_conflict_with_authorization (test_skill_consistency.SkillConsistencyTests.test_unconditional_writes_conflict_with_authorization) ... ok
+test_unknown_atoms_and_malformed_formulas_are_rejected (test_skill_consistency.SkillConsistencyTests.test_unknown_atoms_and_malformed_formulas_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.230s
+
+OK
+/linuxdev/github/mathematical-abstractions/.venv/lib/python3.13/site-packages/rdflib/plugins/parsers/jsonld.py:159: DeprecationWarning: ConjunctiveGraph is deprecated, use Dataset instead.
+  conj_sink = ConjunctiveGraph(store=sink.store, identifier=sink.identifier)
+test_category_filter (test_test_context.OntfsTestContextTests.test_category_filter) ... ok
+test_citations_are_direct_not_inherited (test_test_context.OntfsTestContextTests.test_citations_are_direct_not_inherited) ... ok
+test_cli_retrieves_formulation_sources_from_another_directory (test_test_context.OntfsTestContextTests.test_cli_retrieves_formulation_sources_from_another_directory) ... ok
+test_cli_signals_atomic_record_budget_failure (test_test_context.OntfsTestContextTests.test_cli_signals_atomic_record_budget_failure) ... ok
+test_default_interface_loads_only_operations_without_proof_payload (test_test_context.OntfsTestContextTests.test_default_interface_loads_only_operations_without_proof_payload) ... ok
+test_focused_claim_keeps_conditions_and_omits_lean_and_proof_text (test_test_context.OntfsTestContextTests.test_focused_claim_keeps_conditions_and_omits_lean_and_proof_text) ... ok
+test_interface_keeps_root_first_and_does_not_inherit_axioms (test_test_context.OntfsTestContextTests.test_interface_keeps_root_first_and_does_not_inherit_axioms) ... ok
+test_local_formulation_source_does_not_close_a_citation_gap (test_test_context.OntfsTestContextTests.test_local_formulation_source_does_not_close_a_citation_gap) ... ok
+test_multistep_depth_boundary_matches_explicit_dependencies (test_test_context.OntfsTestContextTests.test_multistep_depth_boundary_matches_explicit_dependencies) ... ok
+test_nested_category_search_includes_descendants (test_test_context.OntfsTestContextTests.test_nested_category_search_includes_descendants) ... ok
+test_node_preserves_all_authoritative_conditions_and_provenance (test_test_context.OntfsTestContextTests.test_node_preserves_all_authoritative_conditions_and_provenance) ... ok
+test_partial_scope_and_witness_premises_survive_atomic_retrieval (test_test_context.OntfsTestContextTests.test_partial_scope_and_witness_premises_survive_atomic_retrieval) ... ok
+test_queries_leave_projection_unchanged (test_test_context.OntfsTestContextTests.test_queries_leave_projection_unchanged) ... ok
+test_rejects_an_unpinned_preloaded_backend (test_test_context.OntfsTestContextTests.test_rejects_an_unpinned_preloaded_backend) ... ok
+test_rejects_changed_source_inputs (test_test_context.OntfsTestContextTests.test_rejects_changed_source_inputs) ... ok
+test_rejects_locally_edited_projection_without_overwriting (test_test_context.OntfsTestContextTests.test_rejects_locally_edited_projection_without_overwriting) ... ok
+test_search_finds_readable_formulation_semantics (test_test_context.OntfsTestContextTests.test_search_finds_readable_formulation_semantics) ... ok
+test_search_includes_operation_behavior (test_test_context.OntfsTestContextTests.test_search_includes_operation_behavior) ... ok
+test_search_paginates_real_ontfs_results (test_test_context.OntfsTestContextTests.test_search_paginates_real_ontfs_results) ... ok
+test_skill_entrypoint_works_from_another_repository (test_test_context.OntfsTestContextTests.test_skill_entrypoint_works_from_another_repository) ... ok
+test_sparql_text_is_literal_not_query_injection (test_test_context.OntfsTestContextTests.test_sparql_text_is_literal_not_query_injection) ... ok
+test_synonyms_are_searchable_resolvable_and_visible (test_test_context.OntfsTestContextTests.test_synonyms_are_searchable_resolvable_and_visible) ... ok
+test_theorems_are_retrieved_only_when_selected (test_test_context.OntfsTestContextTests.test_theorems_are_retrieved_only_when_selected) ... ok
+test_unsafe_bounds_and_unknown_ids_fail (test_test_context.OntfsTestContextTests.test_unsafe_bounds_and_unknown_ids_fail) ... ok
+test_zero_depth_discloses_unexpanded_premises (test_test_context.OntfsTestContextTests.test_zero_depth_discloses_unexpanded_premises) ... ok
+test_depth_truncation_survives_end_of_page (test_test_context.OutputBudgetTests.test_depth_truncation_survives_end_of_page) ... ok
+test_oversized_record_is_explicit_without_partial_statement (test_test_context.OutputBudgetTests.test_oversized_record_is_explicit_without_partial_statement) ... ok
+test_unicode_records_page_without_clipping_assumptions (test_test_context.OutputBudgetTests.test_unicode_records_page_without_clipping_assumptions) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 128.423s
+
+OK
+test_actual_source_proof_mutants_and_full_pilot (test_assurance.ActualSourceProofTests.test_actual_source_proof_mutants_and_full_pilot) ... skipped 'requires pinned Lean runtime'
+test_changed_inputs_during_run_are_failure (test_assurance.LedgerTests.test_changed_inputs_during_run_are_failure) ... ok
+test_changed_ledger_during_run_is_failure (test_assurance.LedgerTests.test_changed_ledger_during_run_is_failure) ... ok
+test_contract_catalog_helpers_environment_and_new_files_invalidate (test_assurance.LedgerTests.test_contract_catalog_helpers_environment_and_new_files_invalidate) ... ok
+test_contradiction_and_missing_outcomes_need_semantic_checks (test_assurance.LedgerTests.test_contradiction_and_missing_outcomes_need_semantic_checks) ... ok
+test_dependency_closure_and_conservative_fallback (test_assurance.LedgerTests.test_dependency_closure_and_conservative_fallback) ... ok
+test_malformed_evidence_fails_closed (test_assurance.LedgerTests.test_malformed_evidence_fails_closed) ... ok
+test_missing_pass_failure_overwrites_and_source_staleness (test_assurance.LedgerTests.test_missing_pass_failure_overwrites_and_source_staleness) ... ok
+test_paths_symlinks_and_timeout (test_assurance.LedgerTests.test_paths_symlinks_and_timeout) ... ok
+test_pending_decisions_and_orphan_requirements_block (test_assurance.LedgerTests.test_pending_decisions_and_orphan_requirements_block) ... ok
+test_schema_rejects_cycles_unmapped_artifacts_and_fake_proof (test_assurance.LedgerTests.test_schema_rejects_cycles_unmapped_artifacts_and_fake_proof) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 10.631s
+
+OK (skipped=1)
+test_cases_cover_all_skills_with_real_prompts (test_skill_evaluations.SkillEvaluationTests.test_cases_cover_all_skills_with_real_prompts) ... ok
+test_generic_runner_and_collector_without_vendor_transcripts (test_skill_evaluations.SkillEvaluationTests.test_generic_runner_and_collector_without_vendor_transcripts) ... ok
+test_prepared_pair_has_identical_common_inputs_and_no_answer_keys (test_skill_evaluations.SkillEvaluationTests.test_prepared_pair_has_identical_common_inputs_and_no_answer_keys) ... ok
+test_runner_requires_explicit_execution_and_valid_configuration (test_skill_evaluations.SkillEvaluationTests.test_runner_requires_explicit_execution_and_valid_configuration) ... ok
+test_snapshot_preserves_projection_metadata_and_shapes (test_skill_evaluations.SkillEvaluationTests.test_snapshot_preserves_projection_metadata_and_shapes) ... ok
+test_unknown_case_and_source_tree_destination_are_rejected (test_skill_evaluations.SkillEvaluationTests.test_unknown_case_and_source_tree_destination_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.783s
+
+OK
+test_archive_failure_interruption_and_symlink_boundaries (test_skill_observability.ObservabilityTests.test_archive_failure_interruption_and_symlink_boundaries)
+OBS06/08: archive failures stay telemetry errors; interrupted starts remain honest. ... ok
+test_atomic_pagination_cursor_and_budget (test_skill_observability.ObservabilityTests.test_atomic_pagination_cursor_and_budget)
+TF02/Sequence: concatenate pages to original order, no clipped records. ... ok
+test_authoring_ledger_free_and_legacy_consumers (test_skill_observability.ObservabilityTests.test_authoring_ledger_free_and_legacy_consumers)
+AU independent requirements and version-1 optional extension compatibility. ... ok
+test_authoring_malformed_paths_and_conflicts_preserve_admission (test_skill_observability.ObservabilityTests.test_authoring_malformed_paths_and_conflicts_preserve_admission)
+AU malformed declarations cannot change runner authority or escape declared roots. ... ok
+test_authoring_parallel_links_broken_endpoints_and_catalog_failure (test_skill_observability.ObservabilityTests.test_authoring_parallel_links_broken_endpoints_and_catalog_failure)
+DirectedMultigraph: preserve parallel identities; invalid references are explicit gaps. ... ok
+test_authoring_ranges_and_root_validation (test_skill_observability.ObservabilityTests.test_authoring_ranges_and_root_validation)
+AU language-neutral ranges: defined bounds and explicit root, with no code execution. ... ok
+test_authoring_stale_missing_unpinned_and_ambiguous_symbols (test_skill_observability.ObservabilityTests.test_authoring_stale_missing_unpinned_and_ambiguous_symbols)
+AU freshness is byte/location evidence, never proof of concept consultation. ... ok
+test_authoring_typed_links_and_no_inherited_test_requirements (test_skill_observability.ObservabilityTests.test_authoring_typed_links_and_no_inherited_test_requirements)
+AU01..04 / DirectedMultigraph endpoints: test mappings are independent of function mappings. ... ok
+test_declared_nested_partial_and_malformed_events (test_skill_observability.ObservabilityTests.test_declared_nested_partial_and_malformed_events)
+OBS05/07; Sequence concatenation: preserve entered order, repeats and unknown duration. ... ok
+test_expected_multigraph_and_drift (test_skill_observability.ObservabilityTests.test_expected_multigraph_and_drift)
+OBS02; DirectedMultigraph identities, parallel endpoints and total source/target. ... ok
+test_no_ledger_missing_malformed_blocked_and_tooling_error (test_skill_observability.ObservabilityTests.test_no_ledger_missing_malformed_blocked_and_tooling_error)
+OBS01: distinguish absent/missing/invalid/gate/tooling states. ... ok
+test_optional_renderer_failure_retains_diagnostics (test_skill_observability.ObservabilityTests.test_optional_renderer_failure_retains_diagnostics)
+OBS10: unavailable renderer does not change core; CLI failures retain sidecar logs. ... ok
+test_pass_fail_pass_archive_and_latest_authority (test_skill_observability.ObservabilityTests.test_pass_fail_pass_archive_and_latest_authority)
+OBS06/08: actual runner receipts, retry identities and supersession retain order. ... ok
+test_schema_output_paths_and_offline_navigator (test_skill_observability.ObservabilityTests.test_schema_output_paths_and_offline_navigator)
+OBS01/03/10: no renderer needed; embedded source text cannot inject script markup. ... ok
+test_snapshot_read_only_status_equality_and_repeat (test_skill_observability.ObservabilityTests.test_snapshot_read_only_status_equality_and_repeat)
+OBS01/03: collect never executes; raw authority/status/kind/scope preserved. ... ok
+test_structured_staleness_and_conservative_inputs (test_skill_observability.ObservabilityTests.test_structured_staleness_and_conservative_inputs)
+OBS04: contract, environment, inventory, source, executable diagnostics; no gate weakening. ... ok
+test_summary_cli_compatibility_and_error_codes (test_skill_observability.ObservabilityTests.test_summary_cli_compatibility_and_error_codes)
+TF04: presentation cannot alter legacy JSON, gate codes or receipt output. ... ok
+test_telemetry_failure_preserves_check_outcome_and_large_log_summary (test_skill_observability.ObservabilityTests.test_telemetry_failure_preserves_check_outcome_and_large_log_summary)
+OBS06/TF01/03: failed telemetry cannot convert a check result; output retained once. ... ok
+test_traceability_and_review_limits (test_skill_observability.ObservabilityTests.test_traceability_and_review_limits)
+OBS09: broken refs/orphans are questions; validation and identity copied, not upgraded. ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 11.440s
+
+OK
+test_changed_evidence_blocks_and_gate_history_cannot_be_overwritten (test_sdd_store.RequirementGateTests.test_changed_evidence_blocks_and_gate_history_cannot_be_overwritten) ... ok
+test_code_and_other_document_changes_before_specification_block (test_sdd_store.RequirementGateTests.test_code_and_other_document_changes_before_specification_block) ... ok
+test_consistency_required_and_unsuccessful_results_block (test_sdd_store.RequirementGateTests.test_consistency_required_and_unsuccessful_results_block) ... ok
+test_design_or_code_before_validation_blocks (test_sdd_store.RequirementGateTests.test_design_or_code_before_validation_blocks) ... ok
+test_preexisting_unrelated_changes_are_retained (test_sdd_store.RequirementGateTests.test_preexisting_unrelated_changes_are_retained) ... ok
+test_sdd_document_changes_and_deletions_are_not_excluded (test_sdd_store.RequirementGateTests.test_sdd_document_changes_and_deletions_are_not_excluded) ... ok
+test_unchanged_specification_blocks (test_sdd_store.RequirementGateTests.test_unchanged_specification_blocks) ... ok
+test_validated_specification_permits_work_but_revision_blocks (test_sdd_store.RequirementGateTests.test_validated_specification_permits_work_but_revision_blocks) ... ok
+test_added_and_removed_files_with_incomplete_coverage (test_sdd_store.StoreTests.test_added_and_removed_files_with_incomplete_coverage) ... ok
+test_artifact_and_checker_changes_stale_evidence (test_sdd_store.StoreTests.test_artifact_and_checker_changes_stale_evidence) ... ok
+test_baseline_cannot_refresh_invalidated_evidence (test_sdd_store.StoreTests.test_baseline_cannot_refresh_invalidated_evidence) ... ok
+test_cli_round_trip_preserves_history (test_sdd_store.StoreTests.test_cli_round_trip_preserves_history) ... ok
+test_missing_artifacts_unknown_edges_cycles_and_escape_rejected (test_sdd_store.StoreTests.test_missing_artifacts_unknown_edges_cycles_and_escape_rejected) ... ok
+test_revised_requirement_invalidates_consumer_without_code_change (test_sdd_store.StoreTests.test_revised_requirement_invalidates_consumer_without_code_change) ... ok
+test_symlink_and_missing_inventory_root (test_sdd_store.StoreTests.test_symlink_and_missing_inventory_root) ... ok
+test_unchanged_then_modified_input_and_transitive_consumers (test_sdd_store.StoreTests.test_unchanged_then_modified_input_and_transitive_consumers) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.230s
+
+OK
+{"baseline": "C", "evidenceRefreshed": false}
+{"database": "/tmp/tmp9xsfq0n3/sdd-docs/database/project.json", "scope": ["src"]}
+{
+  "id": "R",
+  "kind": "outcome",
+  "stage": "sdd-test",
+  "artifact": "sdd-docs/tests/result.md",
+  "inputs": [
+    "src/a.py"
+  ],
+  "dependsOn": [],
+  "dependencyComplete": true,
+  "status": "complete",
+  "summary": "The check passed.",
+  "assumedRequirements": [],
+  "suppliedRequirements": [],
+  "gaps": [],
+  "next": "sdd-review",
+  "revision": 1,
+  "fingerprints": {
+    "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+    "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+  },
+  "dependencyRevisions": {}
+}
+{
+  "drift": [],
+  "stale": [],
+  "reasons": {},
+  "scope": [
+    "src"
+  ],
+  "baseline": "initial",
+  "limit": "Declared inputs only. Freshness does not establish semantic correctness."
+}
+{
+  "record": {
+    "artifact": "sdd-docs/tests/result.md",
+    "assumedRequirements": [],
+    "dependencyComplete": true,
+    "dependencyRevisions": {},
+    "dependsOn": [],
+    "fingerprints": {
+      "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+      "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+    },
+    "gaps": [],
+    "id": "R",
+    "inputs": [
+      "src/a.py"
+    ],
+    "kind": "outcome",
+    "next": "sdd-review",
+    "revision": 1,
+    "stage": "sdd-test",
+    "status": "complete",
+    "summary": "The check passed.",
+    "suppliedRequirements": []
+  },
+  "dependents": [],
+  "history": [
+    {
+      "artifact": "sdd-docs/tests/result.md",
+      "assumedRequirements": [],
+      "dependencyComplete": true,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/tests/result.md": "a17088d7ec3ce22c8d386a5fe6b6070430722be6d2376c83199ea2b1b4f9fc93",
+        "src/a.py": "9e26bf369911c45c243c684147b23fc9e1dcfcf257d299a1c632016a6fcd33f4"
+      },
+      "gaps": [],
+      "id": "R",
+      "inputs": [
+        "src/a.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "The check passed.",
+      "suppliedRequirements": []
+    }
+  ]
+}
+{
+  "drift": [
+    "src/a.py"
+  ],
+  "stale": [
+    "R"
+  ],
+  "reasons": {
+    "R": {
+      "changedInputs": [
+        "src/a.py"
+      ],
+      "changedDependencies": [],
+      "incompleteDependencyCoverage": false
+    }
+  },
+  "scope": [
+    "src"
+  ],
+  "baseline": "initial",
+  "limit": "Declared inputs only. Freshness does not establish semantic correctness."
+}
+test_adapter_rejects_unmapped_bottom_and_multiple_variables (test_abstract_interpretation.AdapterTests.test_adapter_rejects_unmapped_bottom_and_multiple_variables) ... ok
+test_adapter_validates_numeric_encoding (test_abstract_interpretation.AdapterTests.test_adapter_validates_numeric_encoding) ... ok
+test_mutations_have_distinct_expected_decisions (test_abstract_interpretation.AdapterTests.test_mutations_have_distinct_expected_decisions) ... ok
+test_certificate_shapes (test_abstract_interpretation.PilotTests.test_certificate_shapes) ... ok
+test_join_and_transfer_bounded_oracle (test_abstract_interpretation.PilotTests.test_join_and_transfer_bounded_oracle) ... ok
+test_reject_forged_certificate (test_abstract_interpretation.PilotTests.test_reject_forged_certificate) ... ok
+test_safe_and_counterexample (test_abstract_interpretation.PilotTests.test_safe_and_counterexample) ... ok
+test_unbounded_certificate_and_limit (test_abstract_interpretation.PilotTests.test_unbounded_certificate_and_limit) ... ok
+test_unreachable_and_empty_inputs (test_abstract_interpretation.PilotTests.test_unreachable_and_empty_inputs) ... ok
+test_unsupported_semantics (test_abstract_interpretation.PilotTests.test_unsupported_semantics) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.019s
+
+OK

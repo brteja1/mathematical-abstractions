@@ -119,3 +119,11 @@ Repair live links and keep a compatibility link or a relocation map for historic
 Treat path-sensitive receipts as historical until their checker is rerun at the new path.
 Do not relabel old checks as new executions.
 Import older ledgers by reference. Do not invent evidence for missing records.
+
+## Mandatory specification-first order
+
+Use the [requirement change gate](requirement-change.md#specification-first-gate) for every requirement revision.
+It runs without a project database and retains gate metadata separately.
+Specification files must change first. Whole-set consistency must pass before design or implementation.
+Run the gate check before dependent edits, on resume, and before delivery.
+Ordinary record, status, and baseline commands do not replace this gate.

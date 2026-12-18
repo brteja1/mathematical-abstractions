@@ -162,3 +162,12 @@ tip changes. Apply this route to local merges as well as pull requests.
 ## SDD project outcomes
 
 Use the workflow stages in ai/skills/spec-driven-development/SKILL.md for new development, repairs, extensions, and requirement changes. Skill users must declare requirement changes. Verify independent code changes with fingerprints before reuse. Each invoked stage emits its defined outcome under sdd-docs/ and appends a versioned database record. Follow ai/skills/spec-driven-development/references/project-store.md. Keep supplied and assumed requirements separate. Write new human-readable outputs in ASD-STE100 English. Keep technical vocabulary in sdd-docs/database/technical-vocabulary.md. Keep all reasoning artifacts under sdd-docs/formal-reasoning/; preserve historical receipts and their evidence kinds. The earlier root reasoning path is a compatibility link only.
+
+## Specification-first requirement changes
+
+For every requirement revision, update the authoritative specification before code or other documents.
+Use the mandatory gate in ai/skills/spec-driven-development/references/requirement-change.md.
+Read-only inspection and gate metadata are the only earlier actions.
+Validate the complete revised requirement set for consistency before design or implementation.
+Missing, failed, stale, blocked, or inconclusive validation blocks dependent work.
+Carry gate identity across handoffs. Run check before dependent edits and delivery.

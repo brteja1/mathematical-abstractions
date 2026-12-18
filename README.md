@@ -238,3 +238,6 @@ Use [spec-driven-development](ai/skills/spec-driven-development/SKILL.md) for ne
 Each stage writes its outcome under `sdd-docs/`. The [project store contract](ai/skills/spec-driven-development/references/project-store.md) defines the JSON database, stable IDs, dependency links, fingerprint checks, and migration rules. Use `python3 scripts/sdd_store.py --help` for commands. The database checks declared-input freshness; the existing assurance runner still owns proof admission. See the [migration table](docs/SDD_MIGRATION.md) for earlier skill names.
 
 The [language-neutral abstract interpretation method](ai/skills/sdd-verify/references/abstract-interpretation.md) defines semantic contracts, backend evidence and evaluation rules. The [integer pilot](examples/abstract-interpretation/README.md) tests one Python/Lean backend profile; it does not measure LLM skill efficacy.
+
+Requirement changes use the [specification-first gate](ai/skills/spec-driven-development/references/requirement-change.md#specification-first-gate).
+Update the specification first. Check the complete revised requirements for consistency before design or implementation.

@@ -95,3 +95,89 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(store.main(args + ['query', 'R']), 0)
         (self.root / 'src/a.py').write_text('changed')
         self.assertEqual(store.main(args + ['status']), 1)
+
+
+class RequirementGateTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        store.subprocess.run(['git', 'init', '-q', str(self.root)], check=True)
+        (self.root / 'spec.md').write_text('Old requirements')
+        (self.root / 'code.py').write_text('old code')
+        (self.root / 'other.md').write_text('old document')
+        store.requirement_gate(self.root, 'begin', 'C', ['spec.md'])
+
+    def specify(self):
+        (self.root / 'spec.md').write_text('Revised requirements')
+        store.requirement_gate(self.root, 'spec-ready', 'C')
+
+    def validate(self, **changes):
+        (self.root / 'evidence.md').write_text('Explicit whole-set argument with required inputs.')
+        receipt = dict(result='consistent', scope='complete-revised-set',
+                       specHashes={'spec.md': store.digest(self.root / 'spec.md')},
+                       method='Documentary argument', evidence=['evidence.md'], blockingGaps=[])
+        receipt.update(changes)
+        (self.root / 'receipt.json').write_text(json.dumps(receipt))
+        return store.requirement_gate(self.root, 'validate', 'C', receipt='receipt.json')
+
+    def test_unchanged_specification_blocks(self):
+        with self.assertRaises(ValueError):
+            store.requirement_gate(self.root, 'spec-ready', 'C')
+
+    def test_code_and_other_document_changes_before_specification_block(self):
+        for name in ['code.py', 'other.md', 'new.md']:
+            with self.subTest(name=name):
+                p = self.root / name
+                old = p.read_text() if p.exists() else None
+                p.write_text('premature change')
+                (self.root / 'spec.md').write_text('Revised requirements')
+                with self.assertRaises(ValueError):
+                    store.requirement_gate(self.root, 'spec-ready', 'C')
+                if old is None: p.unlink()
+                else: p.write_text(old)
+
+    def test_consistency_required_and_unsuccessful_results_block(self):
+        self.specify()
+        with self.assertRaises(ValueError): store.requirement_gate(self.root, 'check', 'C')
+        for result in ['inconclusive', 'failed', 'blocked']:
+            with self.subTest(result=result), self.assertRaises(ValueError):
+                self.validate(result=result)
+        with self.assertRaises(ValueError): self.validate(blockingGaps=['unresolved clause'])
+        with self.assertRaises(ValueError): self.validate(scope='changed-clauses-only')
+        with self.assertRaises(ValueError): self.validate(evidence=['missing'])
+
+    def test_validated_specification_permits_work_but_revision_blocks(self):
+        self.specify(); self.validate()
+        (self.root / 'code.py').write_text('new code')
+        self.assertEqual(store.requirement_gate(self.root, 'check', 'C')['state'], 'validated')
+        (self.root / 'spec.md').write_text('Another requirement revision')
+        with self.assertRaises(ValueError): store.requirement_gate(self.root, 'check', 'C')
+
+    def test_changed_evidence_blocks_and_gate_history_cannot_be_overwritten(self):
+        self.specify(); self.validate()
+        (self.root / 'evidence.md').write_text('changed argument')
+        with self.assertRaises(ValueError): store.requirement_gate(self.root, 'check', 'C')
+        with self.assertRaises(ValueError):
+            store.requirement_gate(self.root, 'begin', 'C', ['spec.md'])
+
+    def test_preexisting_unrelated_changes_are_retained(self):
+        (self.root / 'code.py').write_text('unrelated edit')
+        store.requirement_gate(self.root, 'begin', 'D', ['spec.md'])
+        (self.root / 'spec.md').write_text('Revised requirements')
+        self.assertEqual(store.requirement_gate(self.root, 'spec-ready', 'D')['state'], 'specified')
+
+    def test_sdd_document_changes_and_deletions_are_not_excluded(self):
+        (self.root / 'sdd-docs/plans').mkdir(parents=True)
+        (self.root / 'sdd-docs/plans/task.md').write_text('premature plan')
+        (self.root / 'spec.md').write_text('Revised requirements')
+        with self.assertRaises(ValueError): store.requirement_gate(self.root, 'spec-ready', 'C')
+        (self.root / 'sdd-docs/plans/task.md').unlink()
+        (self.root / 'other.md').unlink()
+        with self.assertRaises(ValueError): store.requirement_gate(self.root, 'spec-ready', 'C')
+
+
+    def test_design_or_code_before_validation_blocks(self):
+        self.specify()
+        (self.root / 'code.py').write_text('premature implementation')
+        with self.assertRaises(ValueError): self.validate()

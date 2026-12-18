@@ -168,3 +168,12 @@ a binary-operation gate. The integer pilot remains optional. Existing catalog
 retrieval, acquisition, consent and proof-admission policies remain applicable.
 The finite policy model is unchanged. Source hashes cover the reviewed routes,
 not future adapter soundness or LLM efficacy. This is a same-agent review.
+
+## Specification-first review (2026-12-18)
+
+Same-agent review covers every skill entrypoint and the shared project-store and requirement-change routes.
+The order is specification update, whole-set consistency, then dependent design and implementation.
+Gate metadata is the sole earlier write exception. Handoffs carry gate identity and input hashes.
+The executable checkpoints reject premature edits and stale specification or evidence inputs.
+Existing provenance, consent, acquisition, and proof admission rules remain applicable.
+The finite Boolean policy model is unchanged. This is not an agent efficacy result or an editor write hook.

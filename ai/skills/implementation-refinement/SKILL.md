@@ -42,3 +42,14 @@ Retrieve mathematical facts only through `python3 <catalog>/scripts/catalog.py l
 A catalog miss is an acquisition trigger, not a reason to drop an in-scope obligation or its intended conclusion. Preserve it as pending and unsupported, report the gap, then read and invoke [sdd-acquire-abstractions](../sdd-acquire-abstractions/SKILL.md) without waiting for a separate request to use that skill. Carry its obligation ID and required evidence through acquisition and resume the original workflow after resolution. If acquisition is blocked, retain the obligation and report partial or blocked delivery; do not call the task complete by omitting it. This does not establish the intended conclusion or bypass verification, retention choices or task authorization.
 
 Report required mathematical gaps before acquisition or dependent steps, including searched queries, candidates, mismatch and blocked work. Follow [catalog-use](../sdd-test/references/catalog-use.md) and [sdd-acquire-abstractions](../sdd-acquire-abstractions/SKILL.md). A retrieval/backend failure is a tooling blocker: resolve setup first and use a fallback only when the active skill permits it; do not treat it as absent mathematics. Do not silently continue on unsupported assumptions. Preserve provenance and pinned dependencies. Read the [formulation guide](../sdd-test/references/formulations.md) only when typed correspondence or witness evidence is needed.
+
+## Requirement change gate
+
+For every requirement change, update the authoritative specification before code or any other document.
+Read-only inspection is allowed. Gate metadata is the only earlier write exception.
+Then check the complete revised requirement set for consistency, including retained clauses, required inputs, and nonvacuity.
+Do not start design or implementation with failed, missing, stale, blocked, or inconclusive consistency evidence.
+Use the [specification-first gate](../spec-driven-development/references/requirement-change.md#specification-first-gate).
+Run its check before dependent edits, after handoff or resume, and before delivery.
+If a new change appears during work, stop dependent edits and start a new gate.
+This rule applies to standalone stages, repairs, extensions, and documentation changes.

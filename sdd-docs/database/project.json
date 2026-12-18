@@ -2931,6 +2931,175 @@
         "AI-LA-EVAL",
         "AI-LA-PILOT"
       ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/specification-first/README.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/sdd_store.py": "aa4f1af01fefa109ec87ff93a48efd9c009c6f5177f0b22fba2a36185589cf8f",
+        "sdd-docs/formal-reasoning/specification-first/README.md": "82447794c010eb6a36bfb202fa2e2bfab7ebddd1d6e5b231278890bc7931f4c6",
+        "sdd-docs/requirements/specification-first.md": "d8337ee142818e7ef7cbba04e93da6fd590ec8eae387c16ee3a158ea962e2195",
+        "tests/test_sdd_store.py": "2156ad4572e31032c730ca639957c0a7aab9590797917403420428d3b5151c80"
+      },
+      "gaps": [
+        "Documentary consistency review; no editor interception or adversarial receipt verification."
+      ],
+      "id": "specification-first-spec-driven-development",
+      "inputs": [
+        "sdd-docs/requirements/specification-first.md",
+        "scripts/sdd_store.py",
+        "tests/test_sdd_store.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Specification-first workflow and whole-set consistency checks were added.",
+      "suppliedRequirements": [
+        "SF-1",
+        "SF-2",
+        "SF-3",
+        "SF-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/specification-first.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/sdd_store.py": "aa4f1af01fefa109ec87ff93a48efd9c009c6f5177f0b22fba2a36185589cf8f",
+        "sdd-docs/requirements/specification-first.md": "d8337ee142818e7ef7cbba04e93da6fd590ec8eae387c16ee3a158ea962e2195",
+        "tests/test_sdd_store.py": "2156ad4572e31032c730ca639957c0a7aab9590797917403420428d3b5151c80"
+      },
+      "gaps": [
+        "Documentary consistency review; no editor interception or adversarial receipt verification."
+      ],
+      "id": "specification-first-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/specification-first.md",
+        "scripts/sdd_store.py",
+        "tests/test_sdd_store.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Specification-first workflow and whole-set consistency checks were added.",
+      "suppliedRequirements": [
+        "SF-1",
+        "SF-2",
+        "SF-3",
+        "SF-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/specification-first/consistency.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/sdd_store.py": "aa4f1af01fefa109ec87ff93a48efd9c009c6f5177f0b22fba2a36185589cf8f",
+        "sdd-docs/formal-reasoning/specification-first/consistency.md": "abd5323082cb519e4b4e74b98d1aae46789a7fa0c15b84c7ce918404635de409",
+        "sdd-docs/requirements/specification-first.md": "d8337ee142818e7ef7cbba04e93da6fd590ec8eae387c16ee3a158ea962e2195",
+        "tests/test_sdd_store.py": "2156ad4572e31032c730ca639957c0a7aab9590797917403420428d3b5151c80"
+      },
+      "gaps": [
+        "Documentary consistency review; no editor interception or adversarial receipt verification."
+      ],
+      "id": "specification-first-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/requirements/specification-first.md",
+        "scripts/sdd_store.py",
+        "tests/test_sdd_store.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Specification-first workflow and whole-set consistency checks were added.",
+      "suppliedRequirements": [
+        "SF-1",
+        "SF-2",
+        "SF-3",
+        "SF-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/specification-first/tests.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/sdd_store.py": "aa4f1af01fefa109ec87ff93a48efd9c009c6f5177f0b22fba2a36185589cf8f",
+        "sdd-docs/formal-reasoning/specification-first/tests.md": "36967c0d9ebdac198d99075e1343c716ebfaa7993c57a79f6895388fe954462b",
+        "sdd-docs/requirements/specification-first.md": "d8337ee142818e7ef7cbba04e93da6fd590ec8eae387c16ee3a158ea962e2195",
+        "tests/test_sdd_store.py": "2156ad4572e31032c730ca639957c0a7aab9590797917403420428d3b5151c80"
+      },
+      "gaps": [
+        "Documentary consistency review; no editor interception or adversarial receipt verification."
+      ],
+      "id": "specification-first-sdd-maintain",
+      "inputs": [
+        "sdd-docs/requirements/specification-first.md",
+        "scripts/sdd_store.py",
+        "tests/test_sdd_store.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 1,
+      "stage": "sdd-maintain",
+      "status": "complete",
+      "summary": "Specification-first workflow and whole-set consistency checks were added.",
+      "suppliedRequirements": [
+        "SF-1",
+        "SF-2",
+        "SF-3",
+        "SF-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/specification-first/README.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/sdd_store.py": "aa4f1af01fefa109ec87ff93a48efd9c009c6f5177f0b22fba2a36185589cf8f",
+        "sdd-docs/formal-reasoning/specification-first/README.md": "b5afcaf7a1e9150e5fbe2610dffeea60ad2f0677881df43e59c205185db0ea97",
+        "sdd-docs/requirements/specification-first.md": "d8337ee142818e7ef7cbba04e93da6fd590ec8eae387c16ee3a158ea962e2195",
+        "tests/test_sdd_store.py": "2156ad4572e31032c730ca639957c0a7aab9590797917403420428d3b5151c80"
+      },
+      "gaps": [
+        "Documentary consistency review; no editor interception or adversarial receipt verification."
+      ],
+      "id": "specification-first-spec-driven-development",
+      "inputs": [
+        "sdd-docs/requirements/specification-first.md",
+        "scripts/sdd_store.py",
+        "tests/test_sdd_store.py"
+      ],
+      "kind": "outcome",
+      "next": "sdd-review",
+      "revision": 2,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Specification-first workflow and whole-set consistency checks were added.",
+      "suppliedRequirements": [
+        "SF-1",
+        "SF-2",
+        "SF-3",
+        "SF-4"
+      ]
     }
   ],
   "schemaVersion": 1,

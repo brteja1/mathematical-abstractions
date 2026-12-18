@@ -14,3 +14,68 @@ Use a direct derivation or complete enumeration when the model is small enough t
 With SMT, keep a replayable input such as SMT-LIB and run the installed backend, for example `z3 -smt2 change-check.smt2`. Check the background and required scenarios first, then check each guarantee violation. Use fresh solver contexts or `push`/`pop` to isolate old and new premises and each query. Preserve the mapping from named assertions to stable clause IDs. After `sat`, request and replay the model. After `unsat`, request a core if helpful and if enabled, and recheck it with the fixed background. A core can identify a sufficient conflicting set. Minimality requires separate checks. Record `unknown`, timeouts, unavailable tools and unsupported encodings as inconclusive. See [Programming Z3](https://z3prover.github.io/papers/programmingz3) for incremental checks, models and cores.
 
 Retain the old and new inputs or hashes, clause and catalog mappings, tool version, command, options, scope, results and replay evidence. Keep unsupported obligations visible and attach the findings to the existing impact record or ledger. Use the evidence type and trust limits of the actual check when reviewing admission.
+
+## Specification-first gate
+
+This order is mandatory for every changed requirement, including wording-only changes.
+Before editing project files, read the specification and inspect the existing worktree.
+Keep unrelated edits as the starting state. Do not reset them.
+Declare all authoritative specification files. Do not label design notes or code as specifications.
+Use the catalog's current `scripts/sdd_store.py` against the target project:
+
+```sh
+python3 <catalog>/scripts/sdd_store.py --project <target> requirement-gate begin --id CHANGE-001 --spec sdd-docs/requirements/task.md
+```
+
+Update only the declared specification files. Keep old revisions and clause IDs in the specification.
+Record the user's change, retained requirements, assumptions, and unresolved decisions there.
+Do not update plans, task indexes, memory notes, tests, generated files, or other documents yet.
+Gate metadata is the only earlier bookkeeping exception.
+Then run:
+
+```sh
+python3 <catalog>/scripts/sdd_store.py --project <target> requirement-gate spec-ready --id CHANGE-001
+```
+
+This checkpoint rejects changes outside the specification, including added or deleted files.
+It compares the starting files, so unrelated edits already present do not fail the checkpoint.
+A failed checkpoint blocks continuation. Report premature edits. Do not reset the snapshot to hide them.
+The gate requires Git. It includes tracked files, unignored untracked files, and all SDD documents.
+Ignored files outside SDD and external inputs require explicit review and remain a coverage limit.
+
+After this checkpoint, write consistency evidence through sdd-validate-spec.
+Check the complete revised requirements, retained clauses, assumptions, required inputs, and nonvacuity.
+Resolve conflicts and blocking ambiguities before design or implementation.
+Use the comparison procedure above for affected guarantees. Preserve its findings and trust limits.
+Create a JSON receipt with these fields:
+
+```json
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {"sdd-docs/requirements/task.md": "SHA256_OF_CURRENT_SPEC"},
+  "method": "Actual method and justified scope",
+  "evidence": ["sdd-docs/formal-reasoning/task/consistency.md"],
+  "blockingGaps": []
+}
+```
+
+The hashes must cover every declared specification file.
+Record actual checks and their limits. A receipt is not a consistency proof.
+An inconclusive or bounded result cannot support an unqualified whole-set result.
+Then run:
+
+```sh
+python3 <catalog>/scripts/sdd_store.py --project <target> requirement-gate validate --id CHANGE-001 --receipt sdd-docs/changes/consistency.json
+python3 <catalog>/scripts/sdd_store.py --project <target> requirement-gate check --id CHANGE-001
+```
+
+Only a successful check permits dependent document, design, and code edits.
+Carry the gate ID, specifications, hashes, evidence, and gaps across handoffs.
+Run check before dependent edits, after resume, and before delivery.
+Any further requirement revision requires a new gate and renewed whole-set consistency validation.
+Do not overwrite old gate files or rewrite old evidence.
+
+The commands enforce checkpoints. They cannot intercept arbitrary editor writes or infer undeclared human intent.
+Changes restored between checkpoints are not detected. Receipts require honest semantic review.
+No host write hook is installed. Persistent skill instructions require use of the gate.

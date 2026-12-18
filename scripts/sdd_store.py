@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import subprocess
 
 KINDS = {'requirement', 'assumption', 'mapping', 'architecture', 'plan', 'implementation',
          'test', 'proof', 'review', 'change', 'outcome', 'gap', 'decision'}
@@ -129,6 +130,90 @@ def add(root, db, record):
     return rec
 
 
+
+def gate_snapshot(root):
+    """Include Git files and the ignored SDD document store, except gate receipts."""
+    result = subprocess.run(['git', 'ls-files', '--cached', '--others', '--exclude-standard', '-z'],
+                            cwd=root, check=True, capture_output=True)
+    names = set(result.stdout.decode().split('\0')) - {''}
+    docs = root / 'sdd-docs'
+    if docs.exists():
+        names.update(p.relative_to(root).as_posix() for p in docs.rglob('*') if p.is_file())
+    files = {}
+    for name in sorted(names):
+        if name.startswith('sdd-docs/database/requirement-gates/'):
+            continue
+        p = root / name
+        if p.is_symlink():
+            files[name] = 'symlink:' + os.readlink(p)
+        elif p.is_file():
+            files[name] = digest(p)
+    return files
+
+
+def requirement_gate(root, action, gate_id, specs=(), receipt=None):
+    if not gate_id or any(c not in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_' for c in gate_id):
+        raise ValueError('invalid gate ID')
+    path = root / 'sdd-docs/database/requirement-gates' / (gate_id + '.json')
+    if action == 'begin':
+        if path.exists():
+            raise ValueError('gate ID already exists; retain historical receipts')
+        if not specs:
+            raise ValueError('declare authoritative specification paths')
+        for name in specs:
+            local(root, name)
+            if name.startswith('sdd-docs/database/'):
+                raise ValueError('gate metadata is not a specification')
+        data = dict(state='pending', specifications=list(specs), before=gate_snapshot(root))
+    else:
+        data = json.loads(path.read_text())
+        if action == 'spec-ready':
+            if data['state'] != 'pending':
+                raise ValueError('specification checkpoint already recorded')
+            now = gate_snapshot(root)
+            changed = {p for p in data['before'].keys() | now.keys() if data['before'].get(p) != now.get(p)}
+            if not changed or not changed <= set(data['specifications']):
+                raise ValueError('update specifications first; other files changed or specification unchanged')
+            if any(not local(root, p).is_file() for p in data['specifications']):
+                raise ValueError('revised specification is missing')
+            data['specHashes'] = {p: digest(local(root, p)) for p in data['specifications']}
+            data['readyFiles'] = now
+            data['state'] = 'specified'
+        else:
+            if data['state'] not in {'specified', 'validated'}:
+                raise ValueError('specification checkpoint is required')
+            if any(not local(root, p).is_file() or digest(local(root, p)) != h
+                   for p, h in data['specHashes'].items()):
+                raise ValueError('specification changed; start a new gate')
+            if action == 'validate':
+                if data['state'] != 'specified':
+                    raise ValueError('validation already recorded; retain historical evidence')
+                report = json.loads(local(root, receipt).read_text())
+                if (report.get('result') != 'consistent' or report.get('scope') != 'complete-revised-set'
+                        or report.get('blockingGaps') != [] or report.get('specHashes') != data['specHashes']
+                        or not report.get('method') or not report.get('evidence')):
+                    raise ValueError('successful whole-set consistency evidence is required')
+                inputs = [receipt, *report['evidence']]
+                if any(not local(root, p).is_file() for p in inputs):
+                    raise ValueError('consistency evidence is missing')
+                now = gate_snapshot(root)
+                changed = {p for p in data['readyFiles'].keys() | now.keys()
+                           if data['readyFiles'].get(p) != now.get(p)}
+                if not changed <= set(inputs):
+                    raise ValueError('only consistency evidence may change before validation')
+                data['validationHashes'] = {p: digest(local(root, p)) for p in inputs}
+                data['state'] = 'validated'
+            elif action == 'check':
+                if data['state'] != 'validated':
+                    raise ValueError('consistency validation is required before dependent work')
+                if any(not local(root, p).is_file() or digest(local(root, p)) != h
+                       for p, h in data['validationHashes'].items()):
+                    raise ValueError('consistency evidence changed; validation is stale')
+    if action != 'check':
+        save(path, data)
+    return {'gate': gate_id, 'state': data['state'], 'specifications': data['specifications']}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--project', type=Path, default=Path.cwd())
@@ -138,10 +223,18 @@ def main(argv=None):
     sub.add_parser('status')
     query = sub.add_parser('query'); query.add_argument('id', nargs='?')
     baseline = sub.add_parser('baseline'); baseline.add_argument('--change', required=True)
+    gate = sub.add_parser('requirement-gate')
+    gate.add_argument('action', choices=['begin', 'spec-ready', 'validate', 'check'])
+    gate.add_argument('--id', required=True)
+    gate.add_argument('--spec', action='append', default=[])
+    gate.add_argument('--receipt')
     args = parser.parse_args(argv)
     root = args.project.resolve()
     path = root / 'sdd-docs/database/project.json'
     try:
+        if args.command == 'requirement-gate':
+            print(json.dumps(requirement_gate(root, args.action, args.id, args.spec, args.receipt)))
+            return 0
         if args.command == 'init':
             if path.exists():
                 raise ValueError('database already exists')
@@ -181,7 +274,7 @@ def main(argv=None):
             report = inspect(root, db); print(json.dumps(report, indent=2))
             return int(bool(report['drift'] or report['stale']))
         return 0
-    except (OSError, ValueError, KeyError, TypeError) as exc:
+    except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
         parser.exit(2, f'SDD store error: {exc}\n')
 
 
