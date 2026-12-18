@@ -136,3 +136,14 @@ external-proof/admission, partial-correctness and source-correspondence limits.
 Only affected source hashes are refreshed; unrelated AGENTS baseline drift is
 not approved. These prose handoffs are reviewed here, not newly encoded as a
 complete consent state machine in the finite Boolean contract.
+
+## AGENTS source review repair (2026-12-18)
+
+Same-agent review of the current AGENTS instructions, including the added
+synonym rule: discovery labels remain scoped to the existing definition;
+ambiguous names require candidate review and stable-ID disambiguation.
+Synonyms confer no axioms or proof evidence. Existing mandatory retrieval,
+provenance, acquisition, consent and evidence handoffs remain compatible.
+Refresh only the AGENTS source fingerprint after this review; no finite
+policy formulas or handoff endpoints change. This is documentary review,
+not an empirical efficacy result or a mathematical completeness claim.
