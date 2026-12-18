@@ -54,7 +54,7 @@ Further variants include open/unbounded intervals, lazy/effectful iterators, arb
 python3 scripts/catalog.py list --category data-modelling
 python3 scripts/catalog.py get BinaryHeap --sections operations axioms laws theorems sources
 python3 scripts/agent_query.py dossier RDFDataset --purpose tests --limit 40
-python3 ai/skills/mathematical-tests/scripts/query.py search 'prefix'
+python3 ai/skills/sdd-test/scripts/query.py search 'prefix'
 ```
 
 Inspect `truncated` and budget/depth boundaries before using a dossier. Shared rules have explicit `appliesTo` links and instantiation notes; neither prerequisites nor specializations imply axiom inheritance. New concept records have direct consulted-source provenance. Reused historical claims can still carry explicitly marked citation gaps; this expansion does not erase those gaps.

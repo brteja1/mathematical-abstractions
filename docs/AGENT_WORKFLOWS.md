@@ -1,6 +1,6 @@
 # Agent workflows
 
-All repository skills require catalog abstractions retrieved through the query tools, with stable IDs and explicit semantic mappings. Do not open or search catalog storage or generated exports to retrieve facts. Report missing mathematics and blocked work before acquisition or dependent steps; see the [catalog-use policy](../ai/skills/mathematical-tests/references/catalog-use.md) for required report contents and explicit acquisition exceptions.
+All repository skills require catalog abstractions retrieved through the query tools, with stable IDs and explicit semantic mappings. Do not open or search catalog storage or generated exports to retrieve facts. Report missing mathematics and blocked work before acquisition or dependent steps; see the [catalog-use policy](../ai/skills/sdd-test/references/catalog-use.md) for required report contents and explicit acquisition exceptions.
 
 Use the graph as a retrieved specification and dependency map. Keep assumptions and source quality visible in the resulting work.
 
@@ -10,17 +10,17 @@ Hard cases additionally assess generated specification precision, code/test main
 
 ## Durable reasoning deliverables
 
-Keep task artifacts in the target project's `mathematical-abstractions-formal-reasoning/<task-id>/`, following the [shared packaging and continued-use policy](../ai/skills/mathematical-tests/references/catalog-lookup-log.md#deliverable-folder-and-continued-use). Deliver explicit derivations and consistency arguments alongside decisions, catalog lookups and test evidence. The [project memory note](../mathematical-abstractions-formal-reasoning/PROJECT_MEMORY.md) explains artifact roles and indexes current work. Project agent context requires relevant skill invocation and evidence-impact review before later modifications; update the affected task index and memory after each change. Use justified not-applicable entries for untouched evidence kinds.
+Keep task artifacts in the target project's `sdd-docs/formal-reasoning/<task-id>/`, following the [shared packaging and continued-use policy](../ai/skills/sdd-test/references/catalog-lookup-log.md#deliverable-folder-and-continued-use). Deliver explicit derivations and consistency arguments alongside decisions, catalog lookups and test evidence. The [project memory note](../sdd-docs/formal-reasoning/PROJECT_MEMORY.md) explains artifact roles and indexes current work. Project agent context requires relevant skill invocation and evidence-impact review before later modifications; update the affected task index and memory after each change. Use justified not-applicable entries for untouched evidence kinds.
 
 ## Specification-driven lifecycle and evidence admission
 
 Use [spec-driven-development](../ai/skills/spec-driven-development/SKILL.md) to
 coordinate an authorized lifecycle task. Its skills and supporting workflows cover
-[requirements](../ai/skills/requirements-formalization/SKILL.md),
+[requirements](../ai/skills/sdd-specify/SKILL.md),
 [composition](../ai/skills/compositional-verification/SKILL.md),
 [actual-source refinement](../ai/skills/implementation-refinement/SKILL.md),
 [change impact](../ai/skills/spec-driven-development/references/verification-maintenance.md) and
-[assurance review](../ai/skills/implementation-conformance/references/assurance-review.md).
+[assurance review](../ai/skills/sdd-review/references/assurance-review.md).
 Keep task artifacts outside authoritative graph records and preserve source-to-clause-to-API links.
 
 The [shared ledger guide](../ai/skills/spec-driven-development/references/assurance.md)
@@ -40,17 +40,17 @@ measure comparative skill efficacy or universal software correctness.
 
 ## Missing abstractions and proofs
 
-Problem-oriented AI skills route required mathematical gaps to [abstraction-acquisition](../ai/skills/abstraction-acquisition/SKILL.md). Search existing concepts and claims first, then reuse the pinned Lean/Mathlib or consult primary sources; construct a model when necessary. Prove that the selected interpretation satisfies its axiom basis and establish the additional claims needed by the problem. An assumed structure, a conditional theorem or one trivial instance alone does not establish required-input coverage or software refinement.
+Problem-oriented AI skills route required mathematical gaps to [abstraction-acquisition](../ai/skills/sdd-acquire-abstractions/SKILL.md). Search existing concepts and claims first, then reuse the pinned Lean/Mathlib or consult primary sources; construct a model when necessary. Prove that the selected interpretation satisfies its axiom basis and establish the additional claims needed by the problem. An assumed structure, a conditional theorem or one trivial instance alone does not establish required-input coverage or software refinement.
 
 Prepare sourced definitions, semantic mappings and compiled, axiom-audited evidence before offering **Promote to catalog (default)** or **Keep with this task**. Wait for that choice unless already specified. Promotion preserves the source policy and existing witness schema: model-satisfaction results are Theorems linked to defining constraints, rather than bindings against Axiom IDs. Task-local artifacts retain their own exact inputs and compiler evidence without claiming catalog verification status. Resume the original task after retention and refresh queries after promotion. Unavailable proofs or sources remain explicit blockers; assumption-based continuation requires the user's choice and yields conditional conclusions.
 
-The [acquisition guide](../ai/skills/abstraction-acquisition/references/acquisition.md) details sourcing, construction, persistence and recovery. The [watermark example](../ai/skills/abstraction-acquisition/references/watermark-example.md) provides a runnable Lean model-satisfaction proof and a downstream application, reusing an existing concept.
+The [acquisition guide](../ai/skills/sdd-acquire-abstractions/references/acquisition.md) details sourcing, construction, persistence and recovery. The [watermark example](../ai/skills/sdd-acquire-abstractions/references/watermark-example.md) provides a runnable Lean model-satisfaction proof and a downstream application, reusing an existing concept.
 
 ## Mathematical formulations and evidence
 
-Concept records now expose readable `mathematicalFormulation`, selected `leanFormulation`, `formulationScope`, `leanModelMapping`/`leanModelLimitations`, and local `formulationSource`/`formulationLocator`. Registered witnesses expose their expected proposition and JSON-encoded `leanPremiseMapping`. The AI skills use the shared [formulation and Lean-evidence guide](../ai/skills/mathematical-tests/references/formulations.md) for these fields, source retrieval, module context and domain-specific omissions. Start with focused concept/operation records and match carriers, equality, guards and observations to the normative contract. Fetch axioms/laws for the current obligation and theorems only when their result or proof is needed; do not preload proof material or all linked claims.
+Concept records now expose readable `mathematicalFormulation`, selected `leanFormulation`, `formulationScope`, `leanModelMapping`/`leanModelLimitations`, and local `formulationSource`/`formulationLocator`. Registered witnesses expose their expected proposition and JSON-encoded `leanPremiseMapping`. The AI skills use the shared [formulation and Lean-evidence guide](../ai/skills/sdd-test/references/formulations.md) for these fields, source retrieval, module context and domain-specific omissions. Start with focused concept/operation records and match carriers, equality, guards and observations to the normative contract. Fetch axioms/laws for the current obligation and theorems only when their result or proof is needed; do not preload proof material or all linked claims.
 
-The bounded helper's `sources ID` keeps mathematical citations as its default; `sources ID --kind formulation` retrieves the separate local Lean sources. Interfaces default to operations only; `node` and `interface` default to focused fields. Use `--view lean` for a needed typed interpretation, and `--view full` for every fetched claim or a complete-record audit. Read claims completely, never pipe claim/concept fetches through `head`, `tail` or `cut`, and recover query or display truncation before reliance; see the [complete-fetch policy](../ai/skills/mathematical-tests/references/catalog-use.md#complete-fetches-and-full-claim-reads). Retained assumptions and partial-model limits are not shortened. Search includes readable mathematical formulations. Check budget and pagination flags when the additional formulas make records larger. A stated proposition or a model binding is distinct from a verified witness; inspect current `scripts/lean.py get ID` output before relying on compiled evidence. Local sources and compiled proofs do not repair independent citation gaps.
+The bounded helper's `sources ID` keeps mathematical citations as its default; `sources ID --kind formulation` retrieves the separate local Lean sources. Interfaces default to operations only; `node` and `interface` default to focused fields. Use `--view lean` for a needed typed interpretation, and `--view full` for every fetched claim or a complete-record audit. Read claims completely, never pipe claim/concept fetches through `head`, `tail` or `cut`, and recover query or display truncation before reliance; see the [complete-fetch policy](../ai/skills/sdd-test/references/catalog-use.md#complete-fetches-and-full-claim-reads). Retained assumptions and partial-model limits are not shortened. Search includes readable mathematical formulations. Check budget and pagination flags when the additional formulas make records larger. A stated proposition or a model binding is distinct from a verified witness; inspect current `scripts/lean.py get ID` output before relying on compiled evidence. Local sources and compiled proofs do not repair independent citation gaps.
 
 ## Proof construction with Lean or Coq
 
@@ -82,11 +82,11 @@ The implemented Lean project is [`lean/`](../lean/README.md). Its `lean/bindings
 
 Prefer bounded retrieval when designing tests from selected catalog claims.
 
-Use the repository-local [`mathematical-tests` skill](../ai/skills/mathematical-tests/SKILL.md) for the complete test-design workflow. Its bounded ONTFS helper avoids expanding a full dossier when only a few interface records or selected claims are needed:
+Use the repository-local [`mathematical-tests` skill](../ai/skills/sdd-test/SKILL.md) for the complete test-design workflow. Its bounded ONTFS helper avoids expanding a full dossier when only a few interface records or selected claims are needed:
 
 ```sh
-.venv/bin/python ai/skills/mathematical-tests/scripts/query.py search stack --limit 4 --max-chars 4000
-.venv/bin/python ai/skills/mathematical-tests/scripts/query.py interface Stack --sections operations --limit 6 --max-chars 8000
+.venv/bin/python ai/skills/sdd-test/scripts/query.py search stack --limit 4 --max-chars 4000
+.venv/bin/python ai/skills/sdd-test/scripts/query.py interface Stack --sections operations --limit 6 --max-chars 8000
 ```
 
 For a push/pop test property, retrieve `node urn:csabs:law/stack-push-pop` after selecting that obligation. Fetch a theorem only when the rationale needs its result; a scoped claim search is for discovery of a needed property, not a routine preload. Fetch Lean evidence only when relying on a formal interpretation or proof.
@@ -108,25 +108,25 @@ Run the resulting tests against the actual implementation. Cite the claim IDs an
 
 ## Specification consistency
 
-Use the repository-local [specification-consistency skill](../ai/skills/specification-consistency/SKILL.md) to review conflicting requirements and impossible contracts. It guides clause-to-catalog mappings, joint satisfiability, required input coverage and nonvacuity, backend selection, conflict diagnosis and evidence reporting. It includes a runnable exhaustive Boolean example and reuses the existing catalog and bounded ONTFS retrieval tools.
+Use the repository-local [specification-consistency skill](../ai/skills/sdd-validate-spec/SKILL.md) to review conflicting requirements and impossible contracts. It guides clause-to-catalog mappings, joint satisfiability, required input coverage and nonvacuity, backend selection, conflict diagnosis and evidence reporting. It includes a runnable exhaustive Boolean example and reuses the existing catalog and bounded ONTFS retrieval tools.
 
-Invoke it by asking an agent to read that skill and check a named specification, for example: “Use `ai/skills/specification-consistency/SKILL.md` to review `path/to/spec.md`; report conflicting clause IDs, required scenarios, runnable evidence and any unchecked obligations.” The folder alone does not register the skill with every agent host.
+Invoke it by asking an agent to read that skill and check a named specification, for example: “Use `ai/skills/sdd-validate-spec/SKILL.md` to review `path/to/spec.md`; report conflicting clause IDs, required scenarios, runnable evidence and any unchecked obligations.” The folder alone does not register the skill with every agent host.
 
 Keep specification assumptions distinct from catalog laws and agent-added modeling assumptions. Structural validation does not establish satisfiability. A satisfying instance does not ensure every required input has an outcome, and a counterexample to one implementation does not establish specification unrealizability. Report the check's precise scope and preserve normative documents unless edits are requested.
 
 ## Implementation mapping and conformance
 
-For code generated from a catalog-based specification, use [implementation-mapping](../ai/skills/implementation-mapping/SKILL.md) to record clause-to-API obligations before implementing them. Keep the [mapping](../ai/skills/implementation-mapping/assets/implementation-map.md) beside the target software with source versions, carriers, equality/observations, representation relation/invariants, required domains, errors and unresolved decisions. Mapping-only tasks do not imply code generation; an explicit implementation request authorizes work on resolved obligations without another routine approval step.
+For code generated from a catalog-based specification, use [implementation-mapping](../ai/skills/sdd-design/SKILL.md) to record clause-to-API obligations before implementing them. Keep the [mapping](../ai/skills/sdd-design/assets/implementation-map.md) beside the target software with source versions, carriers, equality/observations, representation relation/invariants, required domains, errors and unresolved decisions. Mapping-only tasks do not imply code generation; an explicit implementation request authorizes work on resolved obligations without another routine approval step.
 
-Use [implementation-conformance](../ai/skills/implementation-conformance/SKILL.md) to review the mapping against normative clauses and code against the mapped obligations. Preserve obligation IDs across implementation, tests and findings. Distinguish mapping defects, implementation defects, ambiguities and unchecked obligations; retain commands, results, versions and counterexample traces. Use specification-consistency for requirement conflicts and mathematical-tests for derived tests. The [stack example](../ai/skills/implementation-mapping/references/stack-example.md) illustrates the complete connection without an ONTFS runtime requirement.
+Use [implementation-conformance](../ai/skills/sdd-review/SKILL.md) to review the mapping against normative clauses and code against the mapped obligations. Preserve obligation IDs across implementation, tests and findings. Distinguish mapping defects, implementation defects, ambiguities and unchecked obligations; retain commands, results, versions and counterexample traces. Use specification-consistency for requirement conflicts and mathematical-tests for derived tests. The [stack example](../ai/skills/sdd-design/references/stack-example.md) illustrates the complete connection without an ONTFS runtime requirement.
 
 ## Abstraction discovery
 
-Use the repository-local [abstraction-discovery skill](../ai/skills/abstraction-discovery/SKILL.md) to analyze unannotated code, data structures, or APIs and discover their underlying mathematical abstractions. It guides signature classification (e.g., binary reducers to `Monoid`, comparisons to `TotalOrder`, state reconciliations to `JoinSemilattice`), candidate catalog queries, and algebraic law evaluation.
+Use the repository-local [abstraction-discovery skill](../ai/skills/sdd-discover-abstractions/SKILL.md) to analyze unannotated code, data structures, or APIs and discover their underlying mathematical abstractions. It guides signature classification (e.g., binary reducers to `Monoid`, comparisons to `TotalOrder`, state reconciliations to `JoinSemilattice`), candidate catalog queries, and algebraic law evaluation.
 
-Invoke it by asking: "Use `ai/skills/abstraction-discovery/SKILL.md` to inspect `path/to/code.py`; discover candidate mathematical abstractions, report broken algebraic laws or missing identity/invariants, and propose principled refactorings."
+Invoke it by asking: "Use `ai/skills/sdd-discover-abstractions/SKILL.md` to inspect `path/to/code.py`; discover candidate mathematical abstractions, report broken algebraic laws or missing identity/invariants, and propose principled refactorings."
 
-The [discovery guide](../ai/skills/abstraction-discovery/references/discovery-guide.md) outlines common code anti-patterns (such as non-associative parallel reductions, missing neutral elements, and non-transitive comparators). The [metrics aggregator example](../ai/skills/abstraction-discovery/references/metrics-example.md) demonstrates how testing monoid laws reveals subtle aggregation bugs and guides refactoring to a sound algebraic structure.
+The [discovery guide](../ai/skills/sdd-discover-abstractions/references/discovery-guide.md) outlines common code anti-patterns (such as non-associative parallel reductions, missing neutral elements, and non-transitive comparators). The [metrics aggregator example](../ai/skills/sdd-discover-abstractions/references/metrics-example.md) demonstrates how testing monoid laws reveals subtle aggregation bugs and guides refactoring to a sound algebraic structure.
 
 ## Formal model checking
 

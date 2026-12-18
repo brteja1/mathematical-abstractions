@@ -52,7 +52,7 @@ python3 scripts/agent_query.py node urn:csabs:law/TemplateSubstitution-hard-erro
 python3 scripts/lean.py get TemplateConstraint
 ```
 
-Use [implementation-mapping](../ai/skills/implementation-mapping/SKILL.md) to connect intended compile-time behavior to template parameters, selected result members, candidate sets, atomic origins, numeric ranges and failure policy. Use [implementation-conformance](../ai/skills/implementation-conformance/SKILL.md) and [mathematical-tests](../ai/skills/mathematical-tests/SKILL.md) for code review and executable examples. Keep source gaps and required frontend assumptions visible; no graph-wide dump or runtime catalog dependency is needed.
+Use [implementation-mapping](../ai/skills/sdd-design/SKILL.md) to connect intended compile-time behavior to template parameters, selected result members, candidate sets, atomic origins, numeric ranges and failure policy. Use [implementation-conformance](../ai/skills/sdd-review/SKILL.md) and [mathematical-tests](../ai/skills/sdd-test/SKILL.md) for code review and executable examples. Keep source gaps and required frontend assumptions visible; no graph-wide dump or runtime catalog dependency is needed.
 
 ## Lean scope
 

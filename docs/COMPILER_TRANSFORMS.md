@@ -85,7 +85,7 @@ and related concepts transfer no axioms.
 ## Verification contract and retrieval
 
 Keep the pass-specific contract beside the implementation using the
-[implementation mapping skill](../ai/skills/implementation-mapping/SKILL.md).
+[implementation mapping skill](../ai/skills/sdd-design/SKILL.md).
 Map normative clauses and catalog IDs to concrete APIs, carriers, equality,
 representation and definedness before making a conformance claim. Retrieve small
 interfaces first:

@@ -48,7 +48,7 @@ and log path. For example, run from the repository root, substituting the curren
 task folder and a new filename for each run:
 
 ```sh
-log=mathematical-abstractions-formal-reasoning/TASK/evidence/test-ai-RUN.log
+log=sdd-docs/formal-reasoning/TASK/evidence/test-ai-RUN.log
 mkdir -p "$(dirname "$log")"
 if make -s test-ai >"$log" 2>&1; then
     status=0

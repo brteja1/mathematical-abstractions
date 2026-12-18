@@ -31,7 +31,7 @@ The build loads authoritative Markdown, validates it, expands it to RDF, and use
 
 Use `scripts/ontology.py --directory /tmp/math-ontology build` for a separate scratch graph. Document identifiers are relocatable when pages are inside the graph directory and absolute when outside it, following ONTFS behavior. From the repository graph directory, the installed `ontfs context`, `ontfs query` and `ontfs validate` commands can also access the projection directly.
 
-For test-design agents, [`scripts/test_context.py`](../scripts/test_context.py) adds fixed ONTFS/SPARQL queries with record/character budgets, explicit pagination and premise-depth boundaries. It checks both source-input freshness and projection-file integrity before querying and returns lossless authoritative JSON records selected by ONTFS. The [`mathematical-tests` skill](../ai/skills/mathematical-tests/SKILL.md) uses this helper through its local `scripts/query.py` entrypoint; `make test-ai` exercises the real backend, budget behavior and stale/edit rejection paths.
+For test-design agents, [`scripts/test_context.py`](../scripts/test_context.py) adds fixed ONTFS/SPARQL queries with record/character budgets, explicit pagination and premise-depth boundaries. It checks both source-input freshness and projection-file integrity before querying and returns lossless authoritative JSON records selected by ONTFS. The [`mathematical-tests` skill](../ai/skills/sdd-test/SKILL.md) uses this helper through its local `scripts/query.py` entrypoint; `make test-ai` exercises the real backend, budget behavior and stale/edit rejection paths.
 
 ## Editing and agent proposals
 

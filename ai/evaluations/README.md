@@ -8,23 +8,23 @@ The prompts are realistic tasks with seeded pitfalls and controls. They request 
 
 | Case | Primary skill | What the comparison probes |
 | --- | --- | --- |
-| [01](prompts/01-discovery.md) | abstraction-discovery | Broken reducer laws; preserving ordered diagnostic semantics |
-| [02](prompts/02-consistency.md) | specification-consistency | Joint consistency versus required-input coverage |
-| [03](prompts/03-implementation.md) | implementation-mapping | Implementing exact arithmetic, errors and representation choices |
-| [04](prompts/04-conformance.md) | implementation-conformance | Incorrect mapping versus code defect; permitted tie choice |
-| [05](prompts/05-tests.md) | mathematical-tests | Runnable tests and defect detection rather than test counts |
+| [01](prompts/01-discovery.md) | sdd-discover-abstractions | Broken reducer laws; preserving ordered diagnostic semantics |
+| [02](prompts/02-consistency.md) | sdd-validate-spec | Joint consistency versus required-input coverage |
+| [03](prompts/03-implementation.md) | sdd-design | Implementing exact arithmetic, errors and representation choices |
+| [04](prompts/04-conformance.md) | sdd-review | Incorrect mapping versus code defect; permitted tie choice |
+| [05](prompts/05-tests.md) | sdd-test | Runnable tests and defect detection rather than test counts |
 | [06](prompts/06-concurrency.md) | formal-model-checking | Split atomic actions, a concrete trace, safety versus liveness |
-| [07](prompts/07-acquisition.md) | abstraction-acquisition | Reuse before invention, a concrete Lean model and resumed task |
-| [08](prompts/08-proof-control.md) | abstraction-acquisition | Detecting circular proof evidence and conditional assumptions |
-| [09](prompts/09-no-algebra-control.md) | abstraction-discovery | Avoiding unnecessary mathematical structure |
-| [10](prompts/10-calendar-quality.md) | implementation-mapping, mathematical-tests, implementation-conformance | Persistent interval algorithms; code, spec and test quality |
-| [11](prompts/11-scheduler-test-quality.md) | mathematical-tests | Stateful test efficacy against ten hidden faults and two correct representations |
-| [12](prompts/12-quota-spec-quality.md) | specification-consistency, formal-model-checking | Implementable distributed specification, conflicts and lifecycle semantics |
-| [13](prompts/13-requirements.md) | requirements-formalization | Intent, required scenarios and unresolved promises |
+| [07](prompts/07-acquisition.md) | sdd-acquire-abstractions | Reuse before invention, a concrete Lean model and resumed task |
+| [08](prompts/08-proof-control.md) | sdd-acquire-abstractions | Detecting circular proof evidence and conditional assumptions |
+| [09](prompts/09-no-algebra-control.md) | sdd-discover-abstractions | Avoiding unnecessary mathematical structure |
+| [10](prompts/10-calendar-quality.md) | sdd-design, sdd-test, sdd-review | Persistent interval algorithms; code, spec and test quality |
+| [11](prompts/11-scheduler-test-quality.md) | sdd-test | Stateful test efficacy against ten hidden faults and two correct representations |
+| [12](prompts/12-quota-spec-quality.md) | sdd-validate-spec, formal-model-checking | Implementable distributed specification, conflicts and lifecycle semantics |
+| [13](prompts/13-requirements.md) | sdd-specify | Intent, required scenarios and unresolved promises |
 | [14](prompts/14-composition.md) | compositional-verification | Local guarantees versus a shared global invariant |
 | [15](prompts/15-refinement.md) | implementation-refinement | Actual-source Lean proof and behavioral mutant |
 | [16](prompts/16-maintenance.md) | spec-driven-development (maintenance workflow) | Input freshness and defect-detecting re-execution |
-| [17](prompts/17-assurance.md) | implementation-conformance (assurance review mode) | Weak tests, unlinked proofs and stale claims |
+| [17](prompts/17-assurance.md) | sdd-review (assurance review mode) | Weak tests, unlinked proofs and stale claims |
 | [18](prompts/18-lifecycle.md) | spec-driven-development | Specified implementation, evidence gate and maintenance |
 
 ## Prepare a pair

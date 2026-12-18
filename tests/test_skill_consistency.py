@@ -77,14 +77,14 @@ class SkillConsistencyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = self.fixture(directory)
             self.assertTrue(checker.check_repository(root, self.contract)['ok'])
-            source = root / 'ai/skills/implementation-conformance/SKILL.md'
+            source = root / 'ai/skills/sdd-review/SKILL.md'
             source.write_text(source.read_text() + '\nChanged policy.\n')
-            self.assertIn('review stale: ai/skills/implementation-conformance/SKILL.md', checker.check_repository(root, self.contract)['errors'])
+            self.assertIn('review stale: ai/skills/sdd-review/SKILL.md', checker.check_repository(root, self.contract)['errors'])
 
     def test_broken_link_and_missing_skill_are_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = self.fixture(directory)
-            source = root / 'ai/skills/implementation-conformance/SKILL.md'
+            source = root / 'ai/skills/sdd-review/SKILL.md'
             source.write_text(source.read_text() + '\n[absent](missing-policy.md)\n')
             result = checker.check_repository(root, self.contract)
             self.assertTrue(any('broken local link' in e for e in result['errors']))
@@ -92,7 +92,7 @@ class SkillConsistencyTests(unittest.TestCase):
             self.assertIn('skill inventory differs from reviewed contract', checker.check_repository(root, self.contract)['errors'])
 
     def test_disconnected_handoff_is_rejected(self):
-        self.contract['handoffs'] = [h for h in self.contract['handoffs'] if 'abstraction-discovery' not in (h['from'], h['to'])]
+        self.contract['handoffs'] = [h for h in self.contract['handoffs'] if 'sdd-discover-abstractions' not in (h['from'], h['to'])]
         self.assertIn('skill missing from reviewed handoff graph', checker.check_repository(ROOT, self.contract)['errors'])
 
     def test_bounded_mutex_example_checks_safety_and_finds_mutant(self):

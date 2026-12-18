@@ -12,7 +12,7 @@ make check-skills
 
 ## Consolidated entrypoints
 
-Assurance review is a mode of implementation-conformance; verification maintenance is a reference workflow of spec-driven-development. Their traceability, independent-review disclosure, impact/invalidation and rerun requirements remain intact. Maintenance-only requests do not authorize a full lifecycle. Evaluation cases 16 and 17 retain their tasks and criteria and now select these host skills; no efficacy runs are claimed. The handoff graph records skill boundaries; maintenance is an internal orchestrator step.
+Assurance review is a mode of sdd-review; verification maintenance is a reference workflow of spec-driven-development. Their traceability, independent-review disclosure, impact/invalidation and rerun requirements remain intact. Maintenance-only requests do not authorize a full lifecycle. Evaluation cases 16 and 17 retain their tasks and criteria and now select these host skills; no efficacy runs are claimed. The handoff graph records skill boundaries; maintenance is an internal orchestrator step.
 
 ## Findings and repairs
 
@@ -26,13 +26,13 @@ Assurance review is a mode of implementation-conformance; verification maintenan
 | The ticket-lock Python example claimed deadlock/liveness checks but only checks a bounded safety predicate. | Correct prose, docstring and success output; execute both normal and duplicate-ticket mutation cases in regression tests. This does not execute the TLA+ model. |
 | Mapping template requested source hashes without identifying the permitted retrieval path. | Record fingerprints of CLI-returned catalog records; storage browsing remains prohibited. |
 
-The handoff table records compatible artifact transfers: requirements/clauses, catalog-to-API mapping, checked model actions, proof trust boundaries, acquisition verification plus retention choice, evidence impact and review findings. It does not compel every skill to run on every task. Existing mathematical-tests retrieval tests, assurance-runner tests and evaluation-fixture tests remain responsible for their own executable interfaces.
+The handoff table records compatible artifact transfers: requirements/clauses, catalog-to-API mapping, checked model actions, proof trust boundaries, acquisition verification plus retention choice, evidence impact and review findings. It does not compel every skill to run on every task. Existing sdd-test retrieval tests, assurance-runner tests and evaluation-fixture tests remain responsible for their own executable interfaces.
 
 The requirements handoff now includes gaps exposed by reviewing the draft for observable outcomes, relevant failure behavior and measurable promises. The lifecycle skill also reviews the implementation plan against the contract in both directions, using the existing mapping and project constraints. These reviews use the existing clarification, authorization and evidence policies. The finite check below models those policies and leaves checklist adequacy and plan coverage to review. The additions draw on GitHub Spec Kit's [requirements checklist](https://github.com/github/spec-kit/blob/main/templates/commands/checklist.md), [task template](https://github.com/github/spec-kit/blob/main/templates/tasks-template.md), and [cross-artifact analysis](https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md).
 
 ## Catalog lookup logging review (2026-11-27)
 
-All 11 skill entrypoints now require the shared [lookup log](../ai/skills/mathematical-tests/references/catalog-lookup-log.md) before catalog queries. The catalog-use policy and implementation-map template connect it to existing artifacts. Each handoff carries the same log, domain inventory and unresolved entries; standalone tasks retain a log without requiring a lifecycle ledger. This review was performed by the implementing agent.
+All 11 skill entrypoints now require the shared [lookup log](../ai/skills/sdd-test/references/catalog-lookup-log.md) before catalog queries. The catalog-use policy and implementation-map template connect it to existing artifacts. Each handoff carries the same log, domain inventory and unresolved entries; standalone tasks retain a log without requiring a lifecycle ledger. This review was performed by the implementing agent.
 
 The reviewed requirements cover executed commands and their returned stable IDs, candidate/inspected/selected distinctions, concrete target mappings, and unsuccessful queries. Domain coverage follows the actual target semantics, including copied fast-math flags and other propagated attributes; an arithmetic mapping alone does not discharge flag obligations. Misses, incompatible candidates, missing claims/witnesses, incomplete retrieval and tooling failures remain distinct. Existing gap reporting, acquisition/retention choices, progressive retrieval and proof limits still apply.
 
@@ -42,9 +42,9 @@ The logging review also covers an indexed rationale for each substantive decisio
 
 ## Reasoning deliverables and continued-use review (2026-11-27)
 
-The implementing agent reviewed all eleven entrypoints, the shared log/artifact policy, target-agent persistence rule, mapping template and maintenance handoffs. Each entrypoint requires `mathematical-abstractions-formal-reasoning/` deliverables, project memory and persistent routing. The shared policy defines explicit derivations, consistency arguments, test rationale, runnable evidence and artifact roles. Every later modification selects relevant skills and refreshes affected evidence; this is an instruction requirement, not an installed auto-activation hook. Standalone documentation work does not acquire a lifecycle ledger or unrelated mathematical obligations. Existing gap, provenance, retention-choice and proof-admission constraints remain unchanged.
+The implementing agent reviewed all eleven entrypoints, the shared log/artifact policy, target-agent persistence rule, mapping template and maintenance handoffs. Each entrypoint requires `sdd-docs/formal-reasoning/` deliverables, project memory and persistent routing. The shared policy defines explicit derivations, consistency arguments, test rationale, runnable evidence and artifact roles. Every later modification selects relevant skills and refreshes affected evidence; this is an instruction requirement, not an installed auto-activation hook. Standalone documentation work does not acquire a lifecycle ledger or unrelated mathematical obligations. Existing gap, provenance, retention-choice and proof-admission constraints remain unchanged.
 
-Reviewed source hashes and exact clause anchors cover these additions; all handoffs preserve the task folder and memory/routing context. The finite Boolean policy below remains unchanged because artifact packaging and future instruction compliance are not modeled by it. Structural checks validate the anchors and declared handoffs, not future invocation or the truth of delivered arguments. The task's actual evidence and documentary argument are indexed in `mathematical-abstractions-formal-reasoning/2026-11-27-catalog-traceability/README.md`.
+Reviewed source hashes and exact clause anchors cover these additions; all handoffs preserve the task folder and memory/routing context. The finite Boolean policy below remains unchanged because artifact packaging and future instruction compliance are not modeled by it. Structural checks validate the anchors and declared handoffs, not future invocation or the truth of delivered arguments. The task's actual evidence and documentary argument are indexed in `sdd-docs/formal-reasoning/2026-11-27-catalog-traceability/README.md`.
 
 ## Complete-fetch review (2026-11-27)
 
@@ -75,15 +75,15 @@ Regression tests inject contradictory policies, missing permitted outcomes, weak
 
 ## Requirement change review (2026-11-29)
 
-The lifecycle and maintenance routes both require an early [requirement change check](../ai/skills/spec-driven-development/references/requirement-change.md). The check uses the existing specification-consistency handoff for clause and catalog mappings, feasibility, coverage and nonvacuity, then compares affected guarantees and reports regressions before dependent implementation. Standalone assessments retain an impact record. The implementing agent reviewed the affected handoff and source anchors. The finite policy encoding continues to cover its declared authorization and admission decisions. The early reporting step is an instruction.
+The lifecycle and maintenance routes both require an early [requirement change check](../ai/skills/spec-driven-development/references/requirement-change.md). The check uses the existing sdd-validate-spec handoff for clause and catalog mappings, feasibility, coverage and nonvacuity, then compares affected guarantees and reports regressions before dependent implementation. Standalone assessments retain an impact record. The implementing agent reviewed the affected handoff and source anchors. The finite policy encoding continues to cover its declared authorization and admission decisions. The early reporting step is an instruction.
 
 ## Conflict tradeoff review (2026-11-29)
 
-The [specification consistency skill](../ai/skills/specification-consistency/SKILL.md#deliver-evidence-and-preserve-scope) now reports a demonstrated conflict and offers tradeoff analysis. That analysis requires explicit opt-in. The revised requirement route uses the same gate. The reviewed handoff carries the user's decision when known. The source anchor protects the instruction against unreviewed drift. The finite policy encoding does not model this conversation sequence.
+The [specification consistency skill](../ai/skills/sdd-validate-spec/SKILL.md#deliver-evidence-and-preserve-scope) now reports a demonstrated conflict and offers tradeoff analysis. That analysis requires explicit opt-in. The revised requirement route uses the same gate. The reviewed handoff carries the user's decision when known. The source anchor protects the instruction against unreviewed drift. The finite policy encoding does not model this conversation sequence.
 
 ## Abstraction review
 
-The [abstraction review procedure](../ai/skills/implementation-mapping/references/abstraction-review.md) is shared by mapping, model checking, conformance and lifecycle maintenance. Review the routing and handoffs when the mapping inventory, preservation evidence or review status changes. The shared procedure owns the invitation and reuses its recorded status across handoffs for the same mapping version. Human participation requires explicit acceptance. A decline routes to autonomous review. The source anchor and handoff checks cover the declared policy. They do not validate a downstream abstraction or record a human decision.
+The [abstraction review procedure](../ai/skills/sdd-design/references/abstraction-review.md) is shared by mapping, model checking, conformance and lifecycle maintenance. Review the routing and handoffs when the mapping inventory, preservation evidence or review status changes. The shared procedure owns the invitation and reuses its recorded status across handoffs for the same mapping version. Human participation requires explicit acceptance. A decline routes to autonomous review. The source anchor and handoff checks cover the declared policy. They do not validate a downstream abstraction or record a human decision.
 
 ## Acquisition obligation preservation review (2026-12-02)
 
@@ -147,3 +147,24 @@ provenance, acquisition, consent and evidence handoffs remain compatible.
 Refresh only the AGENTS source fingerprint after this review; no finite
 policy formulas or handoff endpoints change. This is documentary review,
 not an empirical efficacy result or a mathematical completeness claim.
+
+## SDD stage and project store review (2026-12-18)
+
+The implementing agent reviewed the stage routes for new development, repair, and changed requirements. This is a same-agent review. Old entrypoints route to their successors. Verification methods remain callable through sdd-verify. Existing acquisition, full-fetch, source provenance, abstraction review, LHL consent, observability consent, and proof-admission limits remain in effect.
+
+Each stage emits an outcome in sdd-docs and records its dependencies. Skill users declare requirement changes. The database checks declared fingerprints and reverse dependencies. A new baseline does not refresh stale evidence. Historical evidence moved without content changes; the old local path remains available. New documents use the ASD-STE100 writing guide. The source hashes cover these reviewed source changes, including the preserved retrieval synonym guidance. The finite Boolean rules retain their original scope. They do not prove stage completeness, language compliance, agent efficacy, or database dependency completeness.
+
+## Abstract interpretation pilot review (2026-12-18)
+
+Same-agent review covers the optional sdd-verify method and reference. Initial coverage, transition closure, and assertion checks remain separate. Bounded tests do not establish universal soundness. A limit is inconclusive; safety does not establish termination or host-source correspondence. Existing acquisition, consent, provenance, and proof-admission rules remain in effect. No finite policy formula or handoff changes. Only the two reviewed method source hashes are updated. The functional cases do not measure agent efficacy.
+
+## Language-neutral analysis review (2026-12-18)
+
+The implementing agent reviewed the abstract interpretation method, backend
+evidence interface, contract template and evaluation protocol. Design supplies
+semantics; verification checks model obligations; testing replays source defects;
+review checks correspondence; discovery can select control-flow analysis without
+a binary-operation gate. The integer pilot remains optional. Existing catalog
+retrieval, acquisition, consent and proof-admission policies remain applicable.
+The finite policy model is unchanged. Source hashes cover the reviewed routes,
+not future adapter soundness or LLM efficacy. This is a same-agent review.

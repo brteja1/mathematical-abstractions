@@ -12,60 +12,88 @@
     "implementation-refinement",
     "mathematical-tests",
     "requirements-formalization",
+    "sdd-acquire-abstractions",
+    "sdd-design",
+    "sdd-discover-abstractions",
+    "sdd-implement",
+    "sdd-maintain",
+    "sdd-plan",
+    "sdd-review",
+    "sdd-specify",
+    "sdd-test",
+    "sdd-validate-spec",
+    "sdd-verify",
     "spec-driven-development",
     "specification-consistency"
   ],
   "sourceHashes": {
-    "AGENTS.md": "adcfc9ce5c98528835aa59790d143b2842af36ab51b5f7a2e72c39acd743509f",
-    "ai/skills/abstraction-acquisition/SKILL.md": "4b0a8229785ff52068b77276b060619c6380f95172da023ef4fe41671c587e22",
-    "ai/skills/abstraction-acquisition/references/acquisition.md": "38436d39f21e7812927d21663d5b5bc130760b70b7e5175729c82db76d7843c0",
-    "ai/skills/abstraction-acquisition/references/watermark-example.md": "b85a125783c308ff0d9f0612e720845dffcb21038932604bc11c6ccb527a881e",
-    "ai/skills/abstraction-discovery/SKILL.md": "bcec1b0ad7299fed6bcfc915e9c4094e2a83fbec969ad4fb940de3df775787a1",
-    "ai/skills/abstraction-discovery/references/discovery-guide.md": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
-    "ai/skills/abstraction-discovery/references/metrics-example.md": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
-    "ai/skills/compositional-verification/SKILL.md": "e52172d634167f52683d3675527e0e23e8e3d1cfd124e865d52fe2f57e6e0d58",
-    "ai/skills/formal-model-checking/SKILL.md": "b2bcabd33048ccdaa20cdb7a10c43db017ac49e61ca65ce770e2d8432434c5d5",
+    "AGENTS.md": "7dd0568d97e910bdeda32d603ed0d8a2031afec381f66af823565ac1e8bcf4c6",
+    "ai/skills/abstraction-acquisition/SKILL.md": "db77948d30b565807c61ca7c1e2a44be549b049859fbb7f67b09751cf99ec82d",
+    "ai/skills/abstraction-discovery/SKILL.md": "2d0f60e429b8afc4803ae560638ebcbe431bc63beb74e841e3ca595e051b779e",
+    "ai/skills/compositional-verification/SKILL.md": "649b3e3335ae8b6a2989b0d85ac2fc392d2499d4e4ffc0c60a6f2871e3f04b86",
+    "ai/skills/formal-model-checking/SKILL.md": "6050d267ebab5b178a7d15c5d12be6625b6ac27eff348a9db5f0539bc23dd003",
     "ai/skills/formal-model-checking/references/backend-selection.md": "758b5bf17430b475ac3e655350ac539f733f6efc367856cc1b6c3d3b8dc9bb99",
     "ai/skills/formal-model-checking/references/mutex-tla-example.md": "b902fe11a759e308c4dc690c32bb92b39f48750e287ebdff9baf347f09d3b8fc",
-    "ai/skills/implementation-conformance/SKILL.md": "0619e704a8bd91c9173d3b3fada02bf44ef33213bf2eab1010e446c366943b1d",
-    "ai/skills/implementation-conformance/references/assurance-review.md": "aab81296abbced156880aa5a7297324b7961b469b51e12b9c37dfc7592521525",
-    "ai/skills/implementation-mapping/SKILL.md": "94ad4eefe218f9c6114aec2848e03a6faed5792b7e4094f169f18daa23101f0d",
-    "ai/skills/implementation-mapping/assets/implementation-map.md": "7c2f5f99797d05fe117f54a50b8dbdc2f6b4c8298eb00512e102799f3a4007ab",
-    "ai/skills/implementation-mapping/references/abstraction-review.md": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
-    "ai/skills/implementation-mapping/references/stack-example.md": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
-    "ai/skills/implementation-refinement/SKILL.md": "ab6f907d501b76347c1c9062d5800478e20cc1ebb2f0969df2c30fc461bb136a",
-    "ai/skills/mathematical-tests/SKILL.md": "5c2c9826f7e72cf4904093e6fe56cf4d52cb7955d4298295c4bccf90e9c32be6",
-    "ai/skills/mathematical-tests/references/catalog-lookup-log.md": "3cb61db38799fabb9bb8ecf3ea3bf731482d9c9dd9f9085c3bcf9e787a99c591",
-    "ai/skills/mathematical-tests/references/catalog-use.md": "86995226fb9464cef706b7d96fdc995ae5563da350e67bad1996b3665ca0a413",
-    "ai/skills/mathematical-tests/references/formulations.md": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
-    "ai/skills/mathematical-tests/references/retrieval.md": "9a19b808cd6240449a094bab2ff78739cbfcbb6a2be235c6133b361fd930d543",
-    "ai/skills/mathematical-tests/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
-    "ai/skills/requirements-formalization/SKILL.md": "18921cebd86f7797d34343d435725159648f14971d65296b539272d5c7807567",
-    "ai/skills/spec-driven-development/SKILL.md": "ddea123cc4ccdf1b36a070f3e7d1e9ebc3ffada500c27e70d7fb4f5a68a20612",
+    "ai/skills/implementation-conformance/SKILL.md": "dac7e800c9acc55932e1db07fcef0c03024a50932aa914bc8ba6a731a2036af8",
+    "ai/skills/implementation-mapping/SKILL.md": "8ac5d2723a6dc9e1c0eb612e27478161fb2f33540180107a45fb44b5a34c980e",
+    "ai/skills/implementation-refinement/SKILL.md": "b908e6535109df9fe8822749d9f02079a4d963371d8f71330ec1378471ecbe25",
+    "ai/skills/mathematical-tests/SKILL.md": "808525987c53a72b0a426d548fe8fc711fd9cbd07f6ddc722bd08e17a3a48fb7",
+    "ai/skills/requirements-formalization/SKILL.md": "39683f69443181e1e7792a0dcd301a93b311535aa87b45dcfddb121a2096b08d",
+    "ai/skills/sdd-acquire-abstractions/SKILL.md": "5069636236c4f69acbeaababdd96fec87cfca627969d27a6f5f55022e1ab977e",
+    "ai/skills/sdd-acquire-abstractions/references/acquisition.md": "f034558e82046978ab1eaec69875440605aaecc66f56e695317da6ffa0a28b40",
+    "ai/skills/sdd-acquire-abstractions/references/watermark-example.md": "209e43d81b63acbcc9c07f4c7a03cd061b7740710ab3594c454a93a056b0c228",
+    "ai/skills/sdd-design/SKILL.md": "09f3cebd641a296d3f5ee38d9fb2e45e50cf555aa820035a59e0d9ee150c6cfb",
+    "ai/skills/sdd-design/assets/implementation-map.md": "b38abe1de00156846f6c493be25c8550e0ed6d0c07a4e15bb157c3c8c7452bb7",
+    "ai/skills/sdd-design/references/abstraction-review.md": "e3964e6d79ea28f4903f87e92250627a80ebcbad9671e47fe23129821d026524",
+    "ai/skills/sdd-design/references/stack-example.md": "c67224b932565ba98f7f9a366ec25bf338bd3481a7f14215120b95a2ff5cff7c",
+    "ai/skills/sdd-discover-abstractions/SKILL.md": "7a8d307dd23e795191077b6b09a2946bd53dba58e69640216b6ee56e94aa886e",
+    "ai/skills/sdd-discover-abstractions/references/discovery-guide.md": "9fd6632ff8d76d4c8e6c787cce0ac375bfc014443806c0efb4cb0330fed211c2",
+    "ai/skills/sdd-discover-abstractions/references/metrics-example.md": "3ac114695d22f83cf53f3b84c35b57f6f9b878023a4677f760ffea8c574c390a",
+    "ai/skills/sdd-implement/SKILL.md": "a101f83dce21d432f24005b25a6d556ded524c61822dabb7505cda70a938f630",
+    "ai/skills/sdd-maintain/SKILL.md": "2500355df0aa625d0a0ef157aad992d1fd1d1047540a5aa1c1d9ec4e71c7e09e",
+    "ai/skills/sdd-plan/SKILL.md": "1823fa05fb3d58b23af1d80367b0687255c01e14fceae290361a32cf97beaaad",
+    "ai/skills/sdd-review/SKILL.md": "4fdc0bdc5f9d29c38cb39320ba8a269093037b622459d89a445d0ecf796cb1cb",
+    "ai/skills/sdd-review/references/assurance-review.md": "e3d4480f46983727a72d557b7e84ea0bca9ffbfac763f2e371bef4697292d426",
+    "ai/skills/sdd-specify/SKILL.md": "1700fa3b91fad9120b86aaadf6990cec2d032ad96a8d9b9312e3a2c265b12fff",
+    "ai/skills/sdd-test/SKILL.md": "e2c0584fa06efa76e724bfc6d48d97f44a4624a9298005dbfdbd8c28f12076ec",
+    "ai/skills/sdd-test/references/catalog-lookup-log.md": "c05a6453b0d377558ba1cc9451cb8c2f7c678d69bfb47372d397e52b7b47724e",
+    "ai/skills/sdd-test/references/catalog-use.md": "4770d8e2ef04dd13173021ff29d4c9c4df1f53b536ee4ed142dbdbf6bfd2eb1a",
+    "ai/skills/sdd-test/references/formulations.md": "72e74bb9ca2db3c9c1705a9c6d692d7cc5b5b19d48b6a48cc6f822a3736cd140",
+    "ai/skills/sdd-test/references/retrieval.md": "6a70e02d8e8e348cc83fd29bf91de7d76c8af81b3e66bc2b48cb6b1203851cc4",
+    "ai/skills/sdd-test/references/test-design.md": "006bd53e5c913689e77a7d2dc2741e6ac02b55ea1305e94441c3d095e68e8e5c",
+    "ai/skills/sdd-validate-spec/SKILL.md": "ef4f05e5644a937a0137741220dd3d5ba6ccd1e502008cd69c7bb27b6c4e9114",
+    "ai/skills/sdd-validate-spec/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
+    "ai/skills/sdd-validate-spec/references/checking-and-reporting.md": "e0eb123234ac38f7d60ac96d06a0447cfbe882943a3c1ac7ed28e126074270b5",
+    "ai/skills/sdd-verify/SKILL.md": "b4255333e880fe1becc8246e9c79e1de9046bb6066665518784d56c636286dd1",
+    "ai/skills/spec-driven-development/SKILL.md": "c643cabe9aff1fabf0a3773dbd94c55a600a220d4fdf61fd40073fbb590ba874",
     "ai/skills/spec-driven-development/references/assurance.md": "9b6cc5607048cbf9ba6bf22bce7d572c868c432b5cc031a405b984d66b2503d3",
-    "ai/skills/spec-driven-development/references/requirement-change.md": "86d042ea90338d0b841e31bd8785a85de8f357316337ccef6a9a771db5c0df12",
-    "ai/skills/spec-driven-development/references/verification-maintenance.md": "92e003ee5cebf8e55e2355472b43115917fb6b80e6433c914107757b02b09e47",
-    "ai/skills/specification-consistency/SKILL.md": "ad6fbcf78e72c66b56947c6fc5fe3cfc131cefe749a52d9a99a5aa427e19cf0e",
-    "ai/skills/specification-consistency/references/boolean-example.md": "f06f66489caad85834f9db5b309ec681930b36d0cc1025341a096648fdfe7146",
-    "ai/skills/specification-consistency/references/checking-and-reporting.md": "c0d132aa7b39ba628a34a58bba90c633f34f416bcf3e01861ac00c5d7a9c2d23",
     "ai/skills/spec-driven-development/references/invocation.md": "3146dd51916e1e0f535d2c174bde5b729535a0e1bdec47e1e48d5af8ad7e296c",
-    "ai/skills/spec-driven-development/references/lhl-verification.md": "0bb27339c359670e79997719bc8b5fdd12ca1faa6690aa5e9e20f0d47f85835b"
+    "ai/skills/spec-driven-development/references/lhl-verification.md": "0bb27339c359670e79997719bc8b5fdd12ca1faa6690aa5e9e20f0d47f85835b",
+    "ai/skills/spec-driven-development/references/project-store.md": "cb33c7a97c041c47800e3b002a490170fa83d6d5e79f43a4252c35e9a9c74fd1",
+    "ai/skills/spec-driven-development/references/requirement-change.md": "bee3307587547067e0e3be355aa65cc0f8451fbb3e31b932c23f92cf8015cc78",
+    "ai/skills/spec-driven-development/references/ste-writing.md": "72fa48bb5efde707140bce88a48131942026fe95981ee40bf7e06d9f73cfedc7",
+    "ai/skills/spec-driven-development/references/verification-maintenance.md": "1d1c60d446fd25e46dc11794f6ecdf2cdbd34ed7abbd1a2c692c9c83ff0e66f8",
+    "ai/skills/specification-consistency/SKILL.md": "988905d1a44e66d5b2b83e305616bbe900430edb33e25f98bfcfc9840cf25810",
+    "ai/skills/sdd-verify/references/abstract-interpretation.md": "53a602d6cd482af2ccb952e3cf994d1b8a064bb6f06df593e4f95f05b700384a",
+    "ai/skills/sdd-verify/references/abstract-interpretation-backends.md": "e62bcf38c77dac071ed2ed29001b582cb73334a6e742ee6136f57164c8564639",
+    "ai/skills/sdd-verify/references/abstract-interpretation-evaluation.md": "7cc22a881e5bddad44754104e03ae90d629720bdb4574755a619a63edc8a567d",
+    "ai/skills/sdd-verify/assets/analysis-contract.md": "648e812b55690e9227507b523e74dfacf56b8552273c7b29145b80e2ccac67fa"
   },
   "clauses": {
     "GAP": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "Keep the original task's dependent work stopped until a suitable catalog entry is retrieved, or the acquisition workflow's verification and explicit retention choice have completed."
     },
     "CONDITIONAL": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "Conditional continuation with unverified assumptions also requires an explicit user choice and conditional labeling."
     },
     "TOOLING": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "Otherwise resolve setup or report the blocker."
     },
     "RETENTION": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "Catalog promotion is the default recommendation; task-local retention requires the user's explicit choice and must stay visibly separate from catalog entries."
     },
     "SCOPE": {
@@ -73,7 +101,7 @@
       "quote": "Implementation is authorized only within the user's requested scope and resolved contract."
     },
     "LEDGER": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
+      "source": "ai/skills/sdd-specify/SKILL.md",
       "quote": "For an authorized lifecycle task, record these in the shared obligation ledger; a standalone requirements task may retain them in its specification without creating a lifecycle ledger."
     },
     "PROOF": {
@@ -84,25 +112,25 @@
       "source": "ai/skills/spec-driven-development/SKILL.md",
       "quote": "Admit only when every declared required check has fresh successful evidence, requirements have honest validation receipts and blocking decisions are resolved."
     },
-    "H-requirements-formalization": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
-      "quote": "Use specification-consistency for joint satisfiability, input/output coverage and nonvacuity."
+    "H-sdd-specify": {
+      "source": "ai/skills/sdd-specify/SKILL.md",
+      "quote": "Use sdd-validate-spec for joint satisfiability, input/output coverage and nonvacuity."
     },
     "H-spec-driven-development": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
-      "quote": "Route intent to requirements-formalization, conflicts to specification-consistency, representation/API decisions to implementation-mapping, and required mathematical gaps to abstraction-acquisition after reporting them."
+      "quote": "Route intent to sdd-specify, conflicts to sdd-validate-spec, representation/API decisions to sdd-design, and required mathematical gaps to sdd-acquire-abstractions after reporting them."
     },
-    "H-implementation-mapping": {
-      "source": "ai/skills/implementation-mapping/SKILL.md",
-      "quote": "Use [mathematical-tests](../mathematical-tests/SKILL.md) for derived tests and [implementation-conformance](../implementation-conformance/SKILL.md) for comparison against the mapping."
+    "H-sdd-design": {
+      "source": "ai/skills/sdd-design/SKILL.md",
+      "quote": "Use [sdd-test](../sdd-test/SKILL.md) for derived tests and [sdd-review](../sdd-review/SKILL.md) for comparison against the mapping."
     },
-    "H-implementation-conformance": {
-      "source": "ai/skills/implementation-conformance/SKILL.md",
+    "H-sdd-review": {
+      "source": "ai/skills/sdd-review/SKILL.md",
       "quote": "use the acquisition workflow for catalog edits and proof promotion when a required mathematical gap is found."
     },
-    "H-abstraction-discovery": {
-      "source": "ai/skills/abstraction-discovery/SKILL.md",
-      "quote": "Use [implementation-mapping](../implementation-mapping/SKILL.md) to formalize the updated API contract."
+    "H-sdd-discover-abstractions": {
+      "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
+      "quote": "Use [sdd-design](../sdd-design/SKILL.md) to formalize the updated API contract."
     },
     "H-compositional-verification": {
       "source": "ai/skills/compositional-verification/SKILL.md",
@@ -110,14 +138,14 @@
     },
     "H-implementation-refinement": {
       "source": "ai/skills/implementation-refinement/SKILL.md",
-      "quote": "Use mathematical-tests for API tests and implementation-conformance to challenge the mapping;"
+      "quote": "Use sdd-test for API tests and sdd-review to challenge the mapping;"
     },
     "H-formal-model-checking": {
       "source": "ai/skills/formal-model-checking/SKILL.md",
-      "quote": "Use [implementation-mapping](../implementation-mapping/SKILL.md) to formalize the checked atomic actions into concrete code methods."
+      "quote": "Use [sdd-design](../sdd-design/SKILL.md) to formalize the checked atomic actions into concrete code methods."
     },
-    "H-abstraction-acquisition": {
-      "source": "ai/skills/abstraction-acquisition/SKILL.md",
+    "H-sdd-acquire-abstractions": {
+      "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
       "quote": "Resume the original skill and task using a versioned mapping from the acquired operations and proved propositions to its inputs, API or specification."
     },
     "H-verification-maintenance": {
@@ -125,27 +153,27 @@
       "quote": "Rerun affected checks using the run command, then check admission."
     },
     "H-assurance-review": {
-      "source": "ai/skills/implementation-conformance/references/assurance-review.md",
+      "source": "ai/skills/sdd-review/references/assurance-review.md",
       "quote": "Deliver findings with clause/obligation IDs, source locators, reproduction commands and consequence."
     },
     "LIFECYCLE": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
-      "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, mathematical-tests for behavior tests and formal-model-checking for concurrent models."
+      "quote": "Use compositional-verification for component connections, implementation-refinement for actual source correspondence, sdd-test for behavior tests and formal-model-checking for concurrent models."
     },
     "REVIEW": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
-      "quote": "Before delivery, use implementation-conformance in assurance review mode to challenge the contract and result."
+      "quote": "Before delivery, use sdd-review in assurance review mode to challenge the contract and result."
     },
     "LOOKUP-LOG": {
-      "source": "ai/skills/mathematical-tests/references/catalog-lookup-log.md",
+      "source": "ai/skills/sdd-test/references/catalog-lookup-log.md",
       "quote": "Every repository skill that queries the catalog must maintain a durable task-local lookup log."
     },
-    "LOOKUP-abstraction-acquisition": {
-      "source": "ai/skills/abstraction-acquisition/SKILL.md",
+    "LOOKUP-sdd-acquire-abstractions": {
+      "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-abstraction-discovery": {
-      "source": "ai/skills/abstraction-discovery/SKILL.md",
+    "LOOKUP-sdd-discover-abstractions": {
+      "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
     "LOOKUP-compositional-verification": {
@@ -156,40 +184,40 @@
       "source": "ai/skills/formal-model-checking/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-implementation-conformance": {
-      "source": "ai/skills/implementation-conformance/SKILL.md",
+    "LOOKUP-sdd-review": {
+      "source": "ai/skills/sdd-review/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-implementation-mapping": {
-      "source": "ai/skills/implementation-mapping/SKILL.md",
+    "LOOKUP-sdd-design": {
+      "source": "ai/skills/sdd-design/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
     "LOOKUP-implementation-refinement": {
       "source": "ai/skills/implementation-refinement/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-mathematical-tests": {
-      "source": "ai/skills/mathematical-tests/SKILL.md",
+    "LOOKUP-sdd-test": {
+      "source": "ai/skills/sdd-test/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-requirements-formalization": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
+    "LOOKUP-sdd-specify": {
+      "source": "ai/skills/sdd-specify/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
     "LOOKUP-spec-driven-development": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "LOOKUP-specification-consistency": {
-      "source": "ai/skills/specification-consistency/SKILL.md",
+    "LOOKUP-sdd-validate-spec": {
+      "source": "ai/skills/sdd-validate-spec/SKILL.md",
       "quote": "Record actual commands, retrieved IDs, target mappings and misses; cover every semantic domain touched, including preserved or copied flags/attributes."
     },
-    "RATIONALE-abstraction-acquisition": {
-      "source": "ai/skills/abstraction-acquisition/SKILL.md",
+    "RATIONALE-sdd-acquire-abstractions": {
+      "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-abstraction-discovery": {
-      "source": "ai/skills/abstraction-discovery/SKILL.md",
+    "RATIONALE-sdd-discover-abstractions": {
+      "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
     "RATIONALE-compositional-verification": {
@@ -200,88 +228,88 @@
       "source": "ai/skills/formal-model-checking/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-implementation-conformance": {
-      "source": "ai/skills/implementation-conformance/SKILL.md",
+    "RATIONALE-sdd-review": {
+      "source": "ai/skills/sdd-review/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-implementation-mapping": {
-      "source": "ai/skills/implementation-mapping/SKILL.md",
+    "RATIONALE-sdd-design": {
+      "source": "ai/skills/sdd-design/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
     "RATIONALE-implementation-refinement": {
       "source": "ai/skills/implementation-refinement/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-mathematical-tests": {
-      "source": "ai/skills/mathematical-tests/SKILL.md",
+    "RATIONALE-sdd-test": {
+      "source": "ai/skills/sdd-test/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-requirements-formalization": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
+    "RATIONALE-sdd-specify": {
+      "source": "ai/skills/sdd-specify/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
     "RATIONALE-spec-driven-development": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "RATIONALE-specification-consistency": {
-      "source": "ai/skills/specification-consistency/SKILL.md",
+    "RATIONALE-sdd-validate-spec": {
+      "source": "ai/skills/sdd-validate-spec/SKILL.md",
       "quote": "Keep indexed rationales for substantive decisions, consistency arguments and tests, linked to requirements, lookups and validation evidence."
     },
-    "ARTIFACTS-abstraction-acquisition": {
-      "source": "ai/skills/abstraction-acquisition/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-acquire-abstractions": {
+      "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-abstraction-discovery": {
-      "source": "ai/skills/abstraction-discovery/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-discover-abstractions": {
+      "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
     "ARTIFACTS-compositional-verification": {
       "source": "ai/skills/compositional-verification/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
     "ARTIFACTS-formal-model-checking": {
       "source": "ai/skills/formal-model-checking/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-implementation-conformance": {
-      "source": "ai/skills/implementation-conformance/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-review": {
+      "source": "ai/skills/sdd-review/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-implementation-mapping": {
-      "source": "ai/skills/implementation-mapping/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-design": {
+      "source": "ai/skills/sdd-design/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
     "ARTIFACTS-implementation-refinement": {
       "source": "ai/skills/implementation-refinement/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-mathematical-tests": {
-      "source": "ai/skills/mathematical-tests/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-test": {
+      "source": "ai/skills/sdd-test/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-requirements-formalization": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-specify": {
+      "source": "ai/skills/sdd-specify/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
     "ARTIFACTS-spec-driven-development": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
-    "ARTIFACTS-specification-consistency": {
-      "source": "ai/skills/specification-consistency/SKILL.md",
-      "quote": "Deliver derivations, consistency arguments and linked evidence under `mathematical-abstractions-formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
+    "ARTIFACTS-sdd-validate-spec": {
+      "source": "ai/skills/sdd-validate-spec/SKILL.md",
+      "quote": "Deliver derivations, consistency arguments and linked evidence under `sdd-docs/formal-reasoning/`; maintain its project memory note and persistent agent-context routing for subsequent modifications."
     },
     "REUSE-CONTEXT": {
       "source": "AGENTS.md",
-      "quote": "Before every modification, read `mathematical-abstractions-formal-reasoning/PROJECT_MEMORY.md` and the affected task index; select and read the relevant `ai/skills/*/SKILL.md` workflows before editing, recording the selection and actual skill paths."
+      "quote": "Before every modification, read `sdd-docs/formal-reasoning/PROJECT_MEMORY.md` and the affected task index; select and read the relevant `ai/skills/*/SKILL.md` workflows before editing, recording the selection and actual skill paths."
     },
-    "COMPLETE-abstraction-acquisition": {
-      "source": "ai/skills/abstraction-acquisition/SKILL.md",
+    "COMPLETE-sdd-acquire-abstractions": {
+      "source": "ai/skills/sdd-acquire-abstractions/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-abstraction-discovery": {
-      "source": "ai/skills/abstraction-discovery/SKILL.md",
+    "COMPLETE-sdd-discover-abstractions": {
+      "source": "ai/skills/sdd-discover-abstractions/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
     "COMPLETE-compositional-verification": {
@@ -292,36 +320,36 @@
       "source": "ai/skills/formal-model-checking/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-implementation-conformance": {
-      "source": "ai/skills/implementation-conformance/SKILL.md",
+    "COMPLETE-sdd-review": {
+      "source": "ai/skills/sdd-review/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-implementation-mapping": {
-      "source": "ai/skills/implementation-mapping/SKILL.md",
+    "COMPLETE-sdd-design": {
+      "source": "ai/skills/sdd-design/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
     "COMPLETE-implementation-refinement": {
       "source": "ai/skills/implementation-refinement/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-mathematical-tests": {
-      "source": "ai/skills/mathematical-tests/SKILL.md",
+    "COMPLETE-sdd-test": {
+      "source": "ai/skills/sdd-test/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-requirements-formalization": {
-      "source": "ai/skills/requirements-formalization/SKILL.md",
+    "COMPLETE-sdd-specify": {
+      "source": "ai/skills/sdd-specify/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
     "COMPLETE-spec-driven-development": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
-    "COMPLETE-specification-consistency": {
-      "source": "ai/skills/specification-consistency/SKILL.md",
+    "COMPLETE-sdd-validate-spec": {
+      "source": "ai/skills/sdd-validate-spec/SKILL.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
     "COMPLETE-FETCH": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "Read every fetched claim in full using `--view full`; resolve all fetch truncation before relying on results. Never pipe a claim or concept fetch through `head`, `tail` or `cut`."
     },
     "REQUIREMENT-CHANGE": {
@@ -329,58 +357,102 @@
       "quote": "Surface material findings as soon as established."
     },
     "CONFLICT-TRADEOFF-OPT-IN": {
-      "source": "ai/skills/specification-consistency/SKILL.md",
+      "source": "ai/skills/sdd-validate-spec/SKILL.md",
       "quote": "Run tradeoff analysis only after the user explicitly requests or accepts it."
     },
     "ABSTRACTION-REVIEW-INVITATION": {
-      "source": "ai/skills/implementation-mapping/references/abstraction-review.md",
+      "source": "ai/skills/sdd-design/references/abstraction-review.md",
       "quote": "Use one invitation record per mapping version across all callers of this procedure."
     },
     "ABSTRACTION-REVIEW": {
-      "source": "ai/skills/implementation-mapping/references/abstraction-review.md",
+      "source": "ai/skills/sdd-design/references/abstraction-review.md",
       "quote": "Conduct the human walkthrough only after explicit acceptance."
     },
     "GAP-PRESERVE": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
       "quote": "A catalog miss does not remove an in-scope obligation."
     },
     "GAP-INVOKE": {
-      "source": "ai/skills/mathematical-tests/references/catalog-use.md",
-      "quote": "After reporting a confirmed gap, read and invoke abstraction-acquisition as the next dependent workflow step."
+      "source": "ai/skills/sdd-test/references/catalog-use.md",
+      "quote": "After reporting a confirmed gap, read and invoke sdd-acquire-abstractions as the next dependent workflow step."
     },
     "OBSERVABILITY-CONSENT": {
       "source": "ai/skills/spec-driven-development/SKILL.md",
       "quote": "Only create or update observability maps, snapshots, navigators, event logs or attempt archives within the user's explicit opt-in scope."
+    },
+    "STAGE-sdd-plan": {
+      "source": "ai/skills/sdd-plan/SKILL.md",
+      "quote": "Check the database baseline and affected records."
+    },
+    "STAGE-sdd-implement": {
+      "source": "ai/skills/sdd-implement/SKILL.md",
+      "quote": "Check the database baseline and affected records."
+    },
+    "STAGE-sdd-verify": {
+      "source": "ai/skills/sdd-verify/SKILL.md",
+      "quote": "Check the database baseline and affected records."
+    },
+    "STAGE-sdd-maintain": {
+      "source": "ai/skills/sdd-maintain/SKILL.md",
+      "quote": "Check the database baseline and affected records."
+    },
+    "STAGE-requirements-formalization": {
+      "source": "ai/skills/requirements-formalization/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-specification-consistency": {
+      "source": "ai/skills/specification-consistency/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-implementation-mapping": {
+      "source": "ai/skills/implementation-mapping/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-mathematical-tests": {
+      "source": "ai/skills/mathematical-tests/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-implementation-conformance": {
+      "source": "ai/skills/implementation-conformance/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-abstraction-discovery": {
+      "source": "ai/skills/abstraction-discovery/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
+    },
+    "STAGE-abstraction-acquisition": {
+      "source": "ai/skills/abstraction-acquisition/SKILL.md",
+      "quote": "Use the same sdd-docs database and task records."
     }
   },
   "handoffs": [
     {
-      "from": "requirements-formalization",
-      "to": "specification-consistency",
+      "from": "sdd-specify",
+      "to": "sdd-validate-spec",
       "artifact": "Numbered clauses, origin mapping, required scenarios and relevant unresolved requirements gaps or choices; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; user opt-in for conflict tradeoff analysis, when known; applicable clause-to-model mapping and review status",
-      "clause": "H-requirements-formalization"
+      "clause": "H-sdd-specify"
     },
     {
       "from": "spec-driven-development",
-      "to": "requirements-formalization",
+      "to": "sdd-specify",
       "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
-      "to": "specification-consistency",
+      "to": "sdd-validate-spec",
       "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; affected guarantee IDs, versioned assumptions and before/after findings for revised contracts; user opt-in for conflict tradeoff analysis, when known; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
-      "to": "implementation-mapping",
+      "to": "sdd-design",
       "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
     {
       "from": "spec-driven-development",
-      "to": "abstraction-acquisition",
+      "to": "sdd-acquire-abstractions",
       "artifact": "Task scope, normative clauses and unresolved obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-spec-driven-development"
     },
@@ -398,7 +470,7 @@
     },
     {
       "from": "spec-driven-development",
-      "to": "mathematical-tests",
+      "to": "sdd-test",
       "artifact": "Versioned implementation mapping and required evidence obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "LIFECYCLE"
     },
@@ -410,33 +482,33 @@
     },
     {
       "from": "spec-driven-development",
-      "to": "implementation-conformance",
+      "to": "sdd-review",
       "artifact": "Ledger, source versions, evidence and change set; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "REVIEW"
     },
     {
-      "from": "implementation-mapping",
-      "to": "mathematical-tests",
+      "from": "sdd-design",
+      "to": "sdd-test",
       "artifact": "Clause/catalog-to-API mapping with preconditions and numeric semantics; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
-      "clause": "H-implementation-mapping"
+      "clause": "H-sdd-design"
     },
     {
-      "from": "implementation-mapping",
-      "to": "implementation-conformance",
+      "from": "sdd-design",
+      "to": "sdd-review",
       "artifact": "Normative clauses, versioned mapping and code; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
-      "clause": "H-implementation-mapping"
+      "clause": "H-sdd-design"
     },
     {
-      "from": "implementation-conformance",
-      "to": "abstraction-acquisition",
+      "from": "sdd-review",
+      "to": "sdd-acquire-abstractions",
       "artifact": "Reported mathematical gap, searched candidates and blocked obligations; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
-      "clause": "H-implementation-conformance"
+      "clause": "H-sdd-review"
     },
     {
-      "from": "abstraction-discovery",
-      "to": "implementation-mapping",
+      "from": "sdd-discover-abstractions",
+      "to": "sdd-design",
       "artifact": "Concrete operations, candidate concepts, law evidence and counterexamples; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
-      "clause": "H-abstraction-discovery"
+      "clause": "H-sdd-discover-abstractions"
     },
     {
       "from": "compositional-verification",
@@ -446,33 +518,99 @@
     },
     {
       "from": "implementation-refinement",
-      "to": "mathematical-tests",
+      "to": "sdd-test",
       "artifact": "Actual-source mapping, inputs/outcomes and proof trust boundary; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers",
       "clause": "H-implementation-refinement"
     },
     {
       "from": "formal-model-checking",
-      "to": "implementation-mapping",
+      "to": "sdd-design",
       "artifact": "Checked model actions, bounds and justified code correspondence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status",
       "clause": "H-formal-model-checking"
     },
     {
-      "from": "abstraction-acquisition",
+      "from": "sdd-acquire-abstractions",
       "to": "spec-driven-development",
       "artifact": "Verified model/task claims, explicit retention choice and semantic mapping; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; optional observability choice and explicit scope, pending/declined disabled",
-      "clause": "H-abstraction-acquisition"
+      "clause": "H-sdd-acquire-abstractions"
     },
     {
       "from": "spec-driven-development",
-      "to": "implementation-conformance",
+      "to": "sdd-review",
       "artifact": "Impact/invalidation report and fresh rerun evidence; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-verification-maintenance"
     },
     {
-      "from": "implementation-conformance",
+      "from": "sdd-review",
       "to": "spec-driven-development",
       "artifact": "Findings, remaining blockers and supported assurance scope; catalog lookup log with semantic-domain coverage, target mappings and unresolved misses; indexed decision/argument/test rationales with requirement, lookup and validation links; formal reasoning task folder/index, project memory and persistent agent-context routing; full-claim read and fetch-completion receipts, unresolved/abandoned truncation blockers; applicable abstraction mapping, preservation obligations and review route and status; optional observability choice and explicit scope, pending/declined disabled",
       "clause": "H-assurance-review"
+    },
+    {
+      "from": "sdd-plan",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-plan"
+    },
+    {
+      "from": "sdd-implement",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-implement"
+    },
+    {
+      "from": "sdd-verify",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-verify"
+    },
+    {
+      "from": "sdd-maintain",
+      "to": "spec-driven-development",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-sdd-maintain"
+    },
+    {
+      "from": "requirements-formalization",
+      "to": "sdd-specify",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-requirements-formalization"
+    },
+    {
+      "from": "specification-consistency",
+      "to": "sdd-validate-spec",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-specification-consistency"
+    },
+    {
+      "from": "implementation-mapping",
+      "to": "sdd-design",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-implementation-mapping"
+    },
+    {
+      "from": "mathematical-tests",
+      "to": "sdd-test",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-mathematical-tests"
+    },
+    {
+      "from": "implementation-conformance",
+      "to": "sdd-review",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-implementation-conformance"
+    },
+    {
+      "from": "abstraction-discovery",
+      "to": "sdd-discover-abstractions",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-abstraction-discovery"
+    },
+    {
+      "from": "abstraction-acquisition",
+      "to": "sdd-acquire-abstractions",
+      "artifact": "Versioned stage outcome, dependency records, fingerprints, assumptions, gaps, and scoped consent.",
+      "clause": "STAGE-abstraction-acquisition"
     }
   ],
   "inputs": [
@@ -838,5 +976,14 @@
         "admitSourceProof": true
       }
     }
-  ]
+  ],
+  "compatibility": {
+    "requirements-formalization": "sdd-specify",
+    "specification-consistency": "sdd-validate-spec",
+    "implementation-mapping": "sdd-design",
+    "mathematical-tests": "sdd-test",
+    "implementation-conformance": "sdd-review",
+    "abstraction-discovery": "sdd-discover-abstractions",
+    "abstraction-acquisition": "sdd-acquire-abstractions"
+  }
 }

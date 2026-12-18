@@ -30,7 +30,7 @@ class SkillEvaluationTests(unittest.TestCase):
                 self.assertTrue((ROOT / 'ai/skills' / skill / 'SKILL.md').is_file())
                 skills.add(skill)
         self.assertEqual(skills, {p.name for p in (ROOT / 'ai/skills').iterdir()
-                                 if (p / 'SKILL.md').is_file()})
+                                 if (p / 'SKILL.md').is_file() and p.name not in json.loads((ROOT / 'ai/skill-consistency/contract.json').read_text()).get('compatibility', {})})
 
     def test_prepared_pair_has_identical_common_inputs_and_no_answer_keys(self):
         # A tiny snapshot verifies isolation mechanics without copying runtimes.
@@ -47,7 +47,7 @@ class SkillEvaluationTests(unittest.TestCase):
                 for arm in (baseline, treatment):
                     self.assertEqual(PREPARE.hashes(arm)[relative], digest)
             self.assertFalse((baseline / 'catalog/ai/skills').exists())
-            self.assertTrue((treatment / 'catalog/ai/skills/abstraction-discovery/SKILL.md').exists())
+            self.assertTrue((treatment / 'catalog/ai/skills/sdd-discover-abstractions/SKILL.md').exists())
             for arm in (baseline, treatment):
                 self.assertFalse((arm / 'grader.md').exists())
                 self.assertFalse((arm / 'quality-rubric.md').exists())

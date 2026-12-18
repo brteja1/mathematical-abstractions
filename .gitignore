@@ -17,3 +17,9 @@ lean/verification.json
 /CONCEPTS.md
 /COVERAGE.md
 /visualization/index.html
+
+# Retain local historical reasoning evidence without publishing it.
+/sdd-docs/formal-reasoning/
+
+# Local compatibility symlink for historical evidence paths.
+/mathematical-abstractions-formal-reasoning

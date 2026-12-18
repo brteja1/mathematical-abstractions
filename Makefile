@@ -57,6 +57,8 @@ test-ai: check-skills
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_assurance.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_skill_evaluations.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_skill_observability.py' -v
+	$(PYTHON) -B -m unittest discover -s tests -p 'test_sdd_store.py' -v
+	$(PYTHON) -B -m unittest discover -s tests -p 'test_abstract_interpretation.py' -v
 
 test-assurance:
 	CATALOG_TEST_ASSURANCE=1 $(PYTHON) -B -m unittest discover -s tests -p 'test_assurance.py' -v

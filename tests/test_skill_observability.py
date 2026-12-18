@@ -21,7 +21,7 @@ import skill_observability as O
 import skill_observability_capture as C
 import skill_observability_archify as R
 
-SKILL = 'ai/skills/mathematical-tests/SKILL.md'
+SKILL = 'ai/skills/sdd-test/SKILL.md'
 
 
 class ObservabilityTests(unittest.TestCase):
@@ -258,7 +258,7 @@ class ObservabilityTests(unittest.TestCase):
                   run_id=child['runId'], span_id=child['spanId'], parent=parent['spanId'])
         d = O.collect(self.task)
         self.assertEqual([s['status'] for s in d['spans']], ['incomplete', 'skipped'])
-        self.assertTrue(all(s['expectedSkill'] == 'mathematical-tests' for s in d['spans']))
+        self.assertTrue(all(s['expectedSkill'] == 'sdd-test' for s in d['spans']))
         self.assertTrue(all(s['expectedHandoffs'] for s in d['spans']))
         self.assertTrue(all(s['durationSeconds'] is None and s['origin'] == 'agent-declared' for s in d['spans']))
         self.assertEqual([e['id'] for e in d['events'][:2]], [parent['event'], child['event']])

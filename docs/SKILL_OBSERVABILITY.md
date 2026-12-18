@@ -19,10 +19,10 @@ Existing assurance commands retain their default JSON, receipt content and exit 
 ## Explicit capture
 
 ```sh
-python3 scripts/skill_observability_capture.py declare TASK enter --skill ai/skills/mathematical-tests/SKILL.md
+python3 scripts/skill_observability_capture.py declare TASK enter --skill ai/skills/sdd-test/SKILL.md
 # Use the returned runId and spanId. Retain --parent for nested spans.
-python3 scripts/skill_observability_capture.py declare TASK exit --skill ai/skills/mathematical-tests/SKILL.md --run RUN --span SPAN --outcome completed
-python3 scripts/skill_observability_capture.py declare TASK note --skill ai/skills/mathematical-tests/SKILL.md --outcome skipped --reason 'No software tests needed for this prose edit'
+python3 scripts/skill_observability_capture.py declare TASK exit --skill ai/skills/sdd-test/SKILL.md --run RUN --span SPAN --outcome completed
+python3 scripts/skill_observability_capture.py declare TASK note --skill ai/skills/sdd-test/SKILL.md --outcome skipped --reason 'No software tests needed for this prose edit'
 # This command actually executes precisely the selected assurance check:
 python3 scripts/skill_observability_capture.py run TASK/ledger.json O1 examples
 ```
@@ -67,7 +67,7 @@ This separate adapter consumes a frozen snapshot, uses the explicitly selected c
 Add an optional `observability-map.json` directly within the task (or select another local filename with `snapshot --mapping PATH`). It declares specific symbols and their source locations, concepts used in implementation or test design, direct requirement links, and which functions each test targets. Existing obligation-level mappings remain available. No symbol-level authoring history is inferred from them, function names, imports or a passing check.
 
 ```sh
-python3 scripts/skill_observability.py snapshot mathematical-abstractions-formal-reasoning/skill-observability --out /tmp/authorship.json
+python3 scripts/skill_observability.py snapshot sdd-docs/formal-reasoning/skill-observability --out /tmp/authorship.json
 python3 scripts/skill_observability.py query /tmp/authorship.json functions --id core.routing
 python3 scripts/skill_observability.py query /tmp/authorship.json authoringLinks --related functions:core.routing
 python3 scripts/skill_observability.py query /tmp/authorship.json authoringLinks --related requirements:OBS-02
@@ -85,7 +85,7 @@ Each entity contains:
 - Independent `requirements`, optional `testsFunctions` (test entities only), and optional `checks` (existing `OBLIGATION/CHECK` IDs). A check association does not establish that an individual test ran or passed.
 - Optional `catalog` bindings: stable Concept `id`, pinned record `sha256` (canonical digest used by assurance), `rationale` and a `mapping` object with `carrier`, `equality`, `operations`, `assumptions`, `scope` and `limitations`. Consult and pin relevant records through the catalog CLI; distinguish historical authoring records from later reconstructions. Empty catalog lists mean no use recorded; they do not assert that mathematics is absent.
 
-The repository example is [observability-map.json](../mathematical-abstractions-formal-reasoning/skill-observability/observability-map.json). Its builder records a reviewed inventory, labels earlier work reconstructed, and leaves ordinary engineering helpers without invented concept provenance. The builder is an example-specific reconstruction tool; it does not discover concept use automatically. Do not refresh pins until the changed mapping is reviewed.
+The repository example is [observability-map.json](../sdd-docs/formal-reasoning/skill-observability/observability-map.json). Its builder records a reviewed inventory, labels earlier work reconstructed, and leaves ordinary engineering helpers without invented concept provenance. The builder is an example-specific reconstruction tool; it does not discover concept use automatically. Do not refresh pins until the changed mapping is reviewed.
 
 Snapshot version 1 has optional additive sections `functions`, `tests`, `concepts`, `authoringLinks` and metadata `authoring`. Earlier version-1 snapshots remain readable and expose empty symbol sections. `concepts` stores retrieved catalog records/fingerprints or explicit retrieval errors. `authoringLinks` is a typed multigraph: each edge has unique `id`, `fromSection`, `from`, `toSection`, `to`, `relation`, `origin`, source `status`, and rationale; concept links also retain the semantic use and independent `catalogStatus`. Broken endpoints become gaps. `--related SECTION:ID` filters either endpoint of this edge section with the existing bounded pagination/cursor guarantees. An ID can occur in different sections; section tags distinguish it.
 

@@ -229,7 +229,7 @@ def archive_unlocked(root, report, attempt_id, run_id, span_id):
     return row
 
 
-def execute(ledger, obligation, check_id, skill='ai/skills/mathematical-tests/SKILL.md', timeout=120, run_id=None, parent=None):
+def execute(ledger, obligation, check_id, skill='ai/skills/sdd-test/SKILL.md', timeout=120, run_id=None, parent=None):
     """Execute only an explicitly selected assurance check; preserve its gate semantics."""
     if timeout <= 0:
         raise ValueError('timeout must be positive')
@@ -292,7 +292,7 @@ def main():
     d.add_argument('--outcome', choices=sorted(OUTCOMES - {'started'})); d.add_argument('--reason')
     d.add_argument('--obligation', action='append', default=[])
     r = sub.add_parser('run'); r.add_argument('ledger', type=Path); r.add_argument('obligation'); r.add_argument('check_id')
-    r.add_argument('--skill', default='ai/skills/mathematical-tests/SKILL.md'); r.add_argument('--timeout', type=int, default=120)
+    r.add_argument('--skill', default='ai/skills/sdd-test/SKILL.md'); r.add_argument('--timeout', type=int, default=120)
     r.add_argument('--run'); r.add_argument('--parent')
     args = p.parse_args()
     try:
