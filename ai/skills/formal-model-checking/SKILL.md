@@ -5,6 +5,8 @@ description: Formulate and verify stateful, concurrent, or distributed system sp
 
 # Formal model checking from mathematical abstractions
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Model and verify concurrent protocols, state machines, and distributed algorithms using formal model checkers. Ground models in the mathematical abstractions catalog to exhaustively check safety, liveness, and structural invariants before writing or approving code.
 
 ## Mandatory catalog use

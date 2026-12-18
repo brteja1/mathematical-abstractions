@@ -1,12 +1,28 @@
 # External LHL array-fill pilot
 
-Run `make -s -C examples/lhl check LHL_ROOT=/path/to/leanified-hoare-logic`
-from the repository root. Requires Lake and Lean 4.35.0 already installed,
-and a clean LHL checkout at `1cd8c69c00f9295cbe2bd82861cafbd2684ea480`.
-The runner refuses other revisions and local edits. It copies sources into a
-temporary directory, builds the two imported modules, compiles `Pilot.lean`,
-and prints its transitive axioms. Build caches in the original checkout are
-not reused. No dependency is added to the catalog's Lake project.
+This pilot is opt-in. Skills must ask before using LHL unless the user has
+already explicitly selected it for the task. Running the following command
+explicitly selects this pilot:
+
+```sh
+make -s -C examples/lhl check
+```
+
+Requires Git, Lake and Lean 4.35.0 already installed, plus network access on
+first use. This directory is an independent Lake project: `lakefile.toml`
+pins the public LHL Git dependency to
+`1cd8c69c00f9295cbe2bd82861cafbd2684ea480`; `lake-manifest.json` retains
+the resolved dependency. Lake fetches it into ignored `.lake/packages/LHL`.
+No separately maintained LHL checkout is needed. The runner checks the manifest,
+resolved commit and clean dependency sources, builds `Pilot.lean`, then compiles
+it explicitly to print its transitive axioms. Later runs reuse Lake's cache.
+The catalog's own Lake project and dependency pins are separate.
+
+To use LHL in another Lean project, copy the `[[require]]` entry into that
+project's Lake TOML configuration, use a compatible pinned toolchain, and run
+`lake --keep-toolchain update LHL` to generate its manifest. Import the required
+LHL modules in your sources. Dependency updates require deliberate revision
+review and fresh checks; do not replace the commit with a moving branch.
 
 The upstream `LHL/WP/Example.lean` fills array `a` of length `n` with `v`,
 then guards the last-cell assertion with `0 < n`. Its spec admits `n >= 0`
@@ -24,4 +40,4 @@ experiments remain future work and are not claimed as executed here.
 
 See the [shared skill guide](../../ai/skills/spec-driven-development/references/lhl-verification.md)
 for semantic mapping and admission limits. LHL source/license attribution stays
-in the external checkout; no upstream proof text is vendored here.
+in Lake’s managed checkout; no upstream proof text is vendored here.

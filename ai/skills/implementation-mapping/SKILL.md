@@ -5,6 +5,8 @@ description: Map specifications modeled with the mathematical abstractions catal
 
 # Map a model to software
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Produce a versioned implementation mapping beside the target software. The mapping connects normative specification clauses and selected catalog records to concrete behavior; it is not a replacement specification or a proof. Generate code only when requested by the task, using the resolved mapping.
 
 ## Mandatory catalog use

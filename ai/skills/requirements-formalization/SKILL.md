@@ -5,6 +5,8 @@ description: Turn stakeholder intent into traceable, explicit mathematical softw
 
 # Requirements Formalization
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Preserve the supplied intent and source locators. Assign stable requirement IDs and label origins as human, external, derived or proposal. Extract required scenarios, admissible inputs, observable outputs/errors, state changes, progress, resource and environment promises. A suggested policy is not an accepted stakeholder requirement.
 
 For substantial changes, review the draft requirements before mapping them to mathematical abstractions. Check that each required scenario specifies its starting conditions, trigger and observable outcome, including relevant failures and recovery. Check that stated performance and resource promises have measurable targets and operating conditions. Record gaps by requirement ID and source locator in the existing specification or review notes. Route material ambiguities through the clarification and validation process below. Record suggested thresholds or defaults as proposals.

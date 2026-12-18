@@ -124,3 +124,15 @@ runner proof profile, catalog witness or dependency pin is introduced.
 Reviewed hashes cover only the changed entrypoint and new reference.
 The array-fill pilot reuses an upstream proof and explicitly exposes its
 semantic consequence; this is not a skill-efficacy evaluation.
+
+## LHL opt-in and packaging review (2026-12-18)
+
+Same-agent review: all eleven skill entrypoints route LHL candidates through
+explicit task-scoped consent, defaulting to no LHL while pending/declined.
+Consent travels across handoffs; acquisition and required evidence gates remain.
+The shared guide distinguishes packaging preference from future-task consent.
+The standalone pilot uses a commit-pinned Lake Git dependency and preserves
+external-proof/admission, partial-correctness and source-correspondence limits.
+Only affected source hashes are refreshed; unrelated AGENTS baseline drift is
+not approved. These prose handoffs are reviewed here, not newly encoded as a
+complete consent state machine in the finite Boolean contract.

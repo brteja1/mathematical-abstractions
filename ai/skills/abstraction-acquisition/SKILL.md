@@ -5,6 +5,8 @@ description: Fill a mathematical abstraction or proof gap encountered during a p
 
 # Acquire and verify a missing abstraction
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Use this workflow when a task needs an abstraction, operation, axiom interpretation or proof that the catalog does not supply. Acquire only the mathematics needed for that task. An existing interface with a missing proof is not a missing concept, and code duplication alone need not represent a mathematical structure.
 
 The catalog root is three levels above this skill directory, including in extracted archives. Read the target project's instructions and retain the original task, required inputs and pending obligations before starting.

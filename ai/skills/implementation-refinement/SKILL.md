@@ -5,6 +5,8 @@ description: Establish explicitly scoped refinement evidence for the actual impl
 
 # Implementation Refinement
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Start from a versioned implementation mapping and normative clause IDs. Retrieve only the catalog interfaces and claims needed for the refinement. Define the representation relation, invariant, equality/observations, input domain and allowed outcomes, including errors and divergence. Constructor establishment, preservation, operation simulation and required progress are separate obligations.
 
 Identify which artifact the verifier actually checks. A theorem about a separate mathematical model does not establish a relation to executable code. For this repository's narrow lean-source-v1 profile, the function and theorem are in the same Lean source and the theorem's expected type names that function. Review the expected proposition and its mapping independently of the proof. The runner compiles it in the pinned Lean project, checks theorem identity and audits transitive axioms. It does not prove generated native code, a Python port, foreign calls or runtime behavior.

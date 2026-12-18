@@ -1,9 +1,24 @@
 # Optional LHL verification backend
 
-Read this when the task selects Leanified Hoare Logic (LHL) for an imperative
-program model. Keep the parent skill's scope, catalog retrieval, acquisition,
-review and evidence policies. LHL is an external proof backend, not an automatic
-requirement for ordinary development. See the runnable
+## Explicit opt-in before use
+
+When LHL could help with the current task, ask: “Would you like an LHL-based
+approach for this task, or should I continue with the existing non-LHL tools?”
+Briefly explain the proposed scope and benefit. Do not ask if an existing explicit
+user instruction already opts into that scope. A preference for pinned Git
+packaging, an installed dependency, or general verification authorization alone
+does not authorize LHL use on future tasks.
+
+Record the choice as pending, accepted or declined, with its task scope and the
+user instruction supporting acceptance. While pending or declined, do not fetch,
+install, model, execute or prove with LHL. Continue independent non-LHL work;
+report any required evidence that cannot be obtained by the selected approach.
+Do not silently lower required evidence. Carry consent through skill handoffs;
+ask again only when the proposed LHL scope extends beyond that consent. An LHL
+failure does not authorize changing backend scope or weakening the contract.
+
+After opt-in, keep the parent skill's catalog retrieval, acquisition, review and
+evidence policies. LHL is an optional external proof backend. See the runnable
 [array-fill pilot](../../../../examples/lhl/README.md).
 
 ## Freeze the interpretation
@@ -11,7 +26,11 @@ requirement for ordinary development. See the runnable
 Record LHL revision, dirty-source fingerprints if permitted by the task,
 Lean toolchain, imported modules and exact expected theorem. Consult that
 revision's `docs/LANGUAGE.md` and selected semantic/proof modules. The pilot
-uses revision `1cd8c69c00f9295cbe2bd82861cafbd2684ea480` and Lean 4.35.0.
+uses a Lake Git dependency at `1cd8c69c00f9295cbe2bd82861cafbd2684ea480`
+and Lean 4.35.0. Pin the Git commit in `lakefile.toml`, retain the generated
+`lake-manifest.json`, and verify the resolved revision; no separate sibling
+checkout is needed. Package sources and their license stay in Lake’s managed
+checkout. Fetch only after opt-in.
 Do not update this repository's Lean/Mathlib pins incidentally.
 
 Map normative clause IDs and retrieved catalog IDs to LHL state, predicates,

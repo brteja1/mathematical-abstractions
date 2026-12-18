@@ -1,0 +1,11 @@
+name = "lhl-pilot"
+version = "0.1.0"
+defaultTargets = ["Pilot"]
+
+[[require]]
+name = "LHL"
+git = "https://github.com/facebookresearch/leanified-hoare-logic.git"
+rev = "1cd8c69c00f9295cbe2bd82861cafbd2684ea480"
+
+[[lean_lib]]
+name = "Pilot"

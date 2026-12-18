@@ -1,5 +1,4 @@
 .PHONY: check
-# Supply a clean checkout at the documented revision; build outside that checkout.
-LHL_ROOT ?= /linuxdev/github/leanified-hoare-logic
+# Explicitly running this target selects the optional LHL pilot.
 check:
-	python3 run.py "$(LHL_ROOT)"
+	python3 run.py

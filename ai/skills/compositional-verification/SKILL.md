@@ -5,6 +5,8 @@ description: Verify that component contracts and their connections imply a syste
 
 # Compositional Verification
 
+When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](../spec-driven-development/references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
+
 Identify the system boundary, components, shared state, call/event interfaces and scheduler/environment. Retrieve relevant catalog interfaces before choosing a composition rule. Component proofs alone do not establish system behavior.
 
 Write each component's assumptions and guarantees and the system obligations. Map actual carriers, equality, observations, initial states, ownership and operation ordering across boundaries. Establish initial feasibility, wiring/type compatibility, invariant preservation, discharge of each component assumption, and absence of circular assume-guarantee reasoning. An obligation cycle is rejected by the ledger; a legitimate cyclic system needs a separately proved induction/fixed-point rule rather than a circular evidence graph.
