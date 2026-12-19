@@ -61,3 +61,51 @@ browser injection text; missing existing evidence; unsupported schema.
 Whole-set consistency is checked by a constructive model in the task consistency
 argument after the specification checkpoint. This is a specification decision,
 not an implementation proof. Implementation and browser evidence remain separate.
+
+## Revision 2 — canvas display (2026-12-19)
+
+Source: user requests a white background, simple colors, a graph of all work,
+context titles, and task details on click. Revision 1 above is retained.
+R1–R8 remain in force. No recording policy changes.
+
+- R9: Use a white page and a light canvas. Use distinct simple colors and visible
+  status text for completed, running, planned, blocked, failed and cancelled work.
+- R10: Place the graph before secondary work lists. Always include every work item
+  in the selected current plan, regardless of the list status filter. Allow scrolling
+  for large plans. Earlier plan revisions remain in audit history (R3). Empty tasks
+  show an explicit empty state; do not invent work.
+- R11: Use the first level-one heading in the selected task README as its context
+  title, with the task folder name as fallback. Work-node titles use plan labels.
+  Treat all titles as plain text. This fallback rule is an agent design assumption.
+- R12: Clicking or keyboard-selecting a node opens readable details: status,
+  dependencies, origin, evidence status, and that item's transitions and handoffs
+  in the current revision, including reasons and times. Keep full JSON available.
+
+Required added scenarios: mixed statuses; filter cannot hide graph nodes; long
+labels; click and keyboard details; title fallback; empty task; narrow viewport.
+These clauses replace the prior visual layout only. They do not change state
+transitions, polling, causal ordering, prefix validation, or assurance authority.
+
+## Revision 3 — busy ports (2026-12-19)
+
+Source: user requests the next available port when multiple project browsers run.
+R1–R12 remain in force. Each service still reads only its selected task folders.
+
+- R13: If binding the requested nonzero port fails with address-in-use, try
+  successive port numbers through 65535. Use the first successful bind. Report
+  the actual URL. Do not stop or reuse another service. Bind directly at each
+  attempt, with no separate availability probe. Keep loopback and Host checks.
+- R14 (agent boundary policy): Port 0 retains OS-selected allocation. Reject
+  ports outside 0–65535. If no candidate binds, report an error. Errors other
+  than address-in-use stop the search and remain visible. No wrap to lower ports.
+
+Required scenarios: free port; one or multiple occupied ports; two isolated
+services; OS-selected port; invalid ports; exhaustion; permission failure.
+
+## Revision 4 — browser name (2026-12-19)
+
+Source: user requests the name “Task observability browser”.
+- R15: Use “Task observability browser” as the default document title and
+  initial heading. After task selection, keep the context heading (R11) and
+  use “CONTEXT · Task observability browser” as the document title.
+R1–R14 remain in force. This wording change does not affect recording or serving.

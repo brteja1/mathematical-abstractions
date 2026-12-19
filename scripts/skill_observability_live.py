@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Explicit work-item capture and a read-only loopback skill browser."""
+import errno
 import argparse
 import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -152,13 +153,23 @@ def snapshot(tasks):
             evidence = O.collect(task)
         except (ValueError, KeyError, TypeError, OSError) as exc:
             evidence = {'error': str(exc)}
-        result.append({'path': str(task), 'name': task.name, 'work': state, 'evidence': evidence})
+        title = task.name
+        try:
+            for line in (task / 'README.md').read_text(encoding='utf-8').splitlines():
+                if line.startswith('# ') and line[2:].strip():
+                    title = line[2:].strip()
+                    break
+        except (OSError, UnicodeError):
+            pass
+        result.append({'path': str(task), 'name': title, 'work': state, 'evidence': evidence})
     payload = {'schemaVersion': 1, 'tasks': result}
     payload['version'] = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
     return payload
 
 
 def server(tasks, port=0):
+    if type(port) is not int or not 0 <= port <= 65535:
+        raise ValueError('Port must be an integer from 0 through 65535')
     tasks = [Path(t).resolve(strict=True) for t in tasks]
     if any(not t.is_dir() for t in tasks):
         raise ValueError('Task must be a directory')
@@ -187,7 +198,14 @@ def server(tasks, port=0):
 
         def log_message(self, *args):
             pass
-    return ThreadingHTTPServer(('127.0.0.1', port), Handler)
+    candidates = range(port, 65536) if port else [0]
+    for candidate in candidates:
+        try:
+            return ThreadingHTTPServer(('127.0.0.1', candidate), Handler)
+        except OSError as exc:
+            if exc.errno != errno.EADDRINUSE or candidate == 65535 or port == 0:
+                raise
+
 
 
 def main(argv=None):
@@ -208,7 +226,7 @@ def main(argv=None):
         else:
             sub.add_argument('--source', required=True); sub.add_argument('--target', required=True)
     sub = subs.add_parser('serve'); sub.add_argument('tasks', nargs='+', type=Path)
-    sub.add_argument('--port', type=int, default=8765)
+    sub.add_argument('--port', type=int, default=8765, help='Starting port; busy ports advance to the next port (0: OS-selected)')
     sub = subs.add_parser('status'); sub.add_argument('task', type=Path)
     args = parser.parse_args(argv)
     try:

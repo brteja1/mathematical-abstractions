@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d"
+  },
+  "method": "Constructive finite startup search composed with retained stream and display models",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/port-consistency.md"
+  ],
+  "blockingGaps": []
+}

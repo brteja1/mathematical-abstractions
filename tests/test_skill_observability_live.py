@@ -1,3 +1,4 @@
+import errno
 import concurrent.futures
 import http.client
 import json
@@ -62,6 +63,47 @@ class LiveTests(unittest.TestCase):
         self.assertEqual(len(state['events']),21)
         self.assertFalse(state['gaps'])
         self.assertEqual(L.load(self.task),state)
+
+    def test_busy_ports_keep_services_isolated(self):
+        other = self.task / 'other'
+        other.mkdir()
+        (self.task / 'README.md').write_text('# First project\n')
+        (other / 'README.md').write_text('# Second project\n')
+        with patch.object(L.O, 'collect', return_value={}):
+            first = L.server([self.task])
+            self.addCleanup(first.server_close)
+            second = L.server([other], first.server_port)
+            self.addCleanup(second.server_close)
+            self.assertGreater(second.server_port, first.server_port)
+            third = L.server([other], first.server_port)
+            self.addCleanup(third.server_close)
+            self.assertGreater(third.server_port, second.server_port)
+            for server, title in [(first, 'First project'), (second, 'Second project')]:
+                thread = threading.Thread(target=server.serve_forever, daemon=True)
+                thread.start()
+                try:
+                    c = http.client.HTTPConnection('127.0.0.1', server.server_port)
+                    c.request('GET', '/api/state')
+                    response = c.getresponse()
+                    payload = json.loads(response.read())
+                    self.assertEqual(response.status, 200)
+                    self.assertEqual([t['name'] for t in payload['tasks']], [title])
+                    c.close()
+                finally:
+                    server.shutdown()
+                    thread.join()
+
+    def test_port_search_boundaries_and_errors(self):
+        for port in [-1, 65536]:
+            with self.assertRaises(ValueError): L.server([self.task], port)
+        busy = OSError(errno.EADDRINUSE, 'busy')
+        with patch.object(L, 'ThreadingHTTPServer', side_effect=[busy, busy, 'bound']) as bind:
+            self.assertEqual(L.server([self.task], 8765), 'bound')
+            self.assertEqual([call.args[0][1] for call in bind.call_args_list], [8765, 8766, 8767])
+        for port, error in [(65535, busy), (0, busy), (8765, PermissionError(errno.EACCES, 'denied'))]:
+            with patch.object(L, 'ThreadingHTTPServer', side_effect=error) as bind:
+                with self.assertRaises(OSError): L.server([self.task], port)
+                self.assertEqual(bind.call_count, 1)
 
     def test_http_read_only_hosts_and_snapshot(self):
         self.plan(); self.step('a','running')

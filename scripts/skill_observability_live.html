@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live skill browser</title>
+<title>Task observability browser</title>
 <style>
-:root{color-scheme:dark;font:16px system-ui;background:#101722;color:#e4ebf5}body{margin:0}header{padding:22px 4vw;background:#182333;position:sticky;top:0;z-index:1;border-bottom:1px solid #405169}h1{margin:0 0 8px;font-size:1.4rem}main{padding:24px 4vw;max-width:1500px;margin:auto}button,select,input{font:inherit;background:#23344a;color:inherit;border:1px solid #657a95;border-radius:5px;padding:8px;margin:4px}button{cursor:pointer}button:hover{background:#365373}small,.muted{color:#b5c4d8}#connection{color:#80d8be}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{background:#1b293b;border:1px solid #42536b;border-radius:8px;padding:16px}.card h3{margin:0 0 12px}.badge{display:inline-block;border:1px solid #8fa8cc;padding:3px 8px;border-radius:12px;margin-right:8px}.running{border-color:#7caeff}.completed{border-color:#72d7a6}.blocked,.failed{border-color:#f7b77c}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:500px;overflow:auto;background:#0c131f;padding:16px}details{margin:12px 0}summary{cursor:pointer}li{margin:10px 0;overflow-wrap:anywhere}.gap{color:#ffd08b}h2{font-size:1.2rem;margin-top:30px}#drawer{border:1px solid #516982;border-radius:8px;padding:14px;margin-top:20px}svg{width:100%;min-width:500px}#graph{overflow:auto}a{color:#9fcaff}@media(max-width:750px){.grid{grid-template-columns:1fr}header{position:static}.cards{grid-template-columns:1fr}}
+:root{color-scheme:light;font:15px system-ui;background:#fff;color:#24332e}*{box-sizing:border-box}body{margin:0}header{padding:24px 4vw;background:#fff;border-bottom:1px solid #e3e8e4}h1{margin:4px 0 16px;font-size:1.8rem;letter-spacing:-.04em}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;color:#68776d}main{padding:20px 4vw;max-width:1700px;margin:auto}button,select,input{font:inherit;background:#fff;color:inherit;border:1px solid #d0d9d2;border-radius:8px;padding:8px 12px;margin:4px}button{cursor:pointer}button:hover{background:#edf5ef}button:focus-visible,select:focus-visible,svg [role=button]:focus-visible{outline:3px solid #357657;outline-offset:3px}small,.muted{color:#66766b}#connection{color:#28704e}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{background:#fff;border:1px solid #dce4de;border-radius:12px;padding:16px}.card h3{margin:0 0 12px}.badge{display:inline-block;background:#f2f5f2;padding:3px 8px;border-radius:12px;margin-right:8px}.running{border-color:#d9ad47}.completed{border-color:#69a785}.blocked,.failed{border-color:#d98779}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:500px;overflow:auto;background:#f6f8f5;padding:16px;border-radius:8px}details{margin:12px 0}summary{cursor:pointer}li{margin:10px 0;overflow-wrap:anywhere}.gap{color:#9b472b}h2{font-size:1.15rem;margin-top:28px}#drawer{position:fixed;right:0;top:0;bottom:0;width:min(510px,100%);z-index:10;overflow:auto;background:white;box-shadow:-8px 0 40px #24332e22;padding:26px;border-left:1px solid #dce4de}#drawer h2{margin-top:14px}#detailSummary p{line-height:1.6;overflow-wrap:anywhere}#graph{overflow:auto;min-height:220px;border:1px solid #e0e7dd;border-radius:16px;background-color:#fafcf8;background-image:radial-gradient(#dbe4d8 .8px,transparent .8px);background-size:20px 20px;padding:24px}#graph svg{display:block;max-width:none}.legend{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0;color:#59695e;font-size:13px}.dot{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:6px}a{color:#28704e}#summary{color:#66766b}#items{margin-top:16px}@media(max-width:750px){.grid{grid-template-columns:1fr}header{padding:20px}main{padding:16px}.cards{grid-template-columns:1fr}h1{font-size:1.5rem}}
 </style>
-<header><h1>Live skill browser</h1><div class="toolbar"><span id="connection" role="status">Connecting…</span><button id="refresh">Refresh</button><label><input id="pause" type="checkbox">Pause updates</label><small id="updated"></small></div></header>
+<header><div class="eyebrow">Live workspace / Task progress</div><h1 id="pageTitle">Task observability browser</h1><div class="toolbar"><span id="connection" role="status">Connecting…</span><button id="refresh">Refresh</button><label><input id="pause" type="checkbox">Pause updates</label><small id="updated"></small></div></header>
 <main>
 <p class="muted">Work status comes from explicit records. A running record does not prove current activity. Check results stay separate.</p>
 <div class="toolbar"><label>Task <select id="task"></select></label><label>Work status <select id="filter"><option value="">All</option><option>planned</option><option>running</option><option>blocked</option><option>completed</option><option>failed</option><option>cancelled</option></select></label></div>
 <p id="summary"></p><div id="gaps" role="alert"></div>
-<h2>Work items</h2><div id="items" class="cards"></div>
-<h2>Prerequisite flow</h2><p class="muted">Arrows point from prerequisites to dependent items. Select a node for its record.</p><div id="graph"></div>
+<h2>Task canvas</h2><p class="muted">Follow the plan from left to right. Select any task to see what happened.</p>
+<div class="legend"><span><i class="dot" style="background:#45916a"></i>Completed</span><span><i class="dot" style="background:#c49a32"></i>Running</span><span><i class="dot" style="background:#9aa89d"></i>Pending</span><span><i class="dot" style="background:#c67759"></i>Blocked / failed</span></div><div id="graph"></div>
+<details><summary>Work item list</summary><div id="items" class="cards"></div></details>
 <div class="grid"><section><h2>Recorded execution flow</h2><ol id="flow"></ol></section><section><h2>Checks and capture</h2><p id="assurance"></p><div id="checks"></div></section></div>
-<section id="drawer" hidden><button id="close">Close details</button><h2 id="detailTitle"></h2><pre id="detail"></pre></section>
+<section id="drawer" hidden><button id="close">Close details</button><h2 id="detailTitle"></h2><div id="detailSummary"></div><details><summary>Full record</summary><pre id="detail"></pre></details></section>
 <h2>Audit history</h2><p class="muted">Recording order is preserved. Timestamps alone do not establish causal order. Earlier plan revisions remain here.</p><label>Search records <input id="search" type="search" placeholder="ID, reason or skill"></label><div id="history"></div>
 <details><summary>Full task evidence</summary><pre id="evidence"></pre></details>
 </main>
@@ -20,10 +21,20 @@
 'use strict';
 const $=id=>document.getElementById(id);let model=null,selected='',busy=false;
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
-function inspect(title,value){$('drawer').hidden=false;$('detailTitle').textContent=title;$('detail').textContent=JSON.stringify(value,null,2);}
+function inspect(title,value){$('drawer').hidden=false;$('detailTitle').textContent=title;$('detail').textContent=JSON.stringify(value,null,2);$('detailSummary').replaceChildren();}
+function inspectItem(item){
+ const task=model.tasks.find(t=>t.path===selected),w=task.work;
+ inspect(item.label,item);const panel=$('detailSummary');
+ for(const text of ['Status: '+item.status,'Evidence: '+item.evidenceStatus,'Origin: '+(item.origin||'agent-declared'),'Requires: '+(item.requires.join(', ')||'none')])panel.append(el('p',text));
+ if(item.skill)panel.append(el('p','Skill: '+item.skill));
+ panel.append(el('h3','What happened'));
+ const events=w.events.filter(e=>e.revision===w.revision&&(e.item===item.id||e.source===item.id||e.target===item.id));
+ if(!events.length)panel.append(el('p','No actions recorded for this item in this plan.'));
+ for(const e of events){const d=el('article',undefined,'card');d.append(el('strong',e.kind==='handoff'?e.source+' → '+e.target:e.status),el('p',e.reason),el('small',e.timestamp));panel.append(d);}
+}
 function button(label,fn){const b=el('button',label);b.onclick=fn;return b;}
 function render(){
- if(!model)return;const task=model.tasks.find(t=>t.path===selected)||model.tasks[0];if(!task)return;selected=task.path;$('task').value=selected;
+ if(!model)return;const task=model.tasks.find(t=>t.path===selected)||model.tasks[0];if(!task)return;selected=task.path;$('task').value=selected;$('pageTitle').textContent=task.name;document.title=task.name+' · Task observability browser';
  const w=task.work,items=Object.values(w.items),filter=$('filter').value;
  $('summary').textContent=`Plan ${w.revision||'not recorded'} · ${items.length} work items · ${w.events.length} records · ${w.revisions.length} plan revisions`;
  $('gaps').replaceChildren(...w.gaps.map(g=>el('p',g,'gap')));$('items').replaceChildren();
@@ -32,7 +43,7 @@ function render(){
   const c=el('article',undefined,'card '+item.status);c.append(el('h3',item.label),el('span',item.status,'badge'),el('small','Evidence: '+item.evidenceStatus));
   c.append(el('p',`ID: ${item.id} · Origin: ${item.origin||'agent-declared plan'}`),el('p','Requires: '+(item.requires.join(', ')||'none')));
   if(item.skill)c.append(el('p','Skill: '+item.skill));
-  c.append(button('Inspect item',()=>inspect('Work item '+item.id,item)));$('items').append(c);
+  c.append(button('Inspect item',()=>inspectItem(item)));$('items').append(c);
  }
  drawGraph(items);
  $('flow').replaceChildren();for(const e of w.events.filter(e=>e.kind!=='plan'&&e.revision===w.revision)){
@@ -49,12 +60,24 @@ function render(){
 }
 function renderHistory(events){const q=$('search').value.toLowerCase();$('history').replaceChildren();for(const e of events){if(q&&!JSON.stringify(e).toLowerCase().includes(q))continue;const d=el('details');d.append(el('summary',`${e.kind} · ${e.item||e.revision} · ${e.status||e.reason} · ${e.timestamp}`),el('pre',JSON.stringify(e,null,2)));$('history').append(d);}}
 function drawGraph(items){
- $('graph').replaceChildren();if(!items.length)return;
- const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 760 ${items.length*65+20}`);svg.setAttribute('role','img');svg.setAttribute('aria-label','Prerequisite graph');
- const make=(tag,attrs,text)=>{const n=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text)n.textContent=text;svg.append(n);return n;};
- const positions=new Map(items.map((i,n)=>[i.id,n*65+25]));
- for(const i of items)for(const d of i.requires){const y1=positions.get(d),y2=positions.get(i.id);make('path',{d:`M 500 ${y1} C 710 ${y1},710 ${y2},500 ${y2}`,fill:'none',stroke:'#7c9dbf'});make('text',{x:510,y:y2-6,fill:'#a3c6e9','font-size':14},'◀');}
- for(const i of items){const y=positions.get(i.id);const r=make('rect',{x:10,y:y-17,width:490,height:40,rx:6,fill:'#23374e',stroke:'#7894b9',tabindex:0,role:'button','aria-label':i.label});r.onclick=()=>inspect('Work item '+i.id,i);r.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();r.onclick();}};make('text',{x:22,y:y+8,fill:'#e4ebf5','pointer-events':'none'},`${i.id}: ${i.label} (${i.status})`);}
+ $('graph').replaceChildren();if(!items.length){$('graph').append(el('p','No plan recorded. Earlier work is unknown.'));return;}
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+ const levels=new Map(),byId=new Map(items.map(i=>[i.id,i]));
+ function level(i){if(levels.has(i.id))return levels.get(i.id);const n=i.requires.length?1+Math.max(...i.requires.map(d=>level(byId.get(d)))):0;levels.set(i.id,n);return n;}
+ const rows=new Map(),positions=new Map();for(const i of items){const l=level(i),r=rows.get(l)||0;rows.set(l,r+1);positions.set(i.id,{x:24+l*310,y:24+r*126});}
+ const width=(Math.max(...levels.values())+1)*310+24,height=Math.max(...rows.values())*126+24;
+ svg.setAttribute('width',width);svg.setAttribute('height',height);svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('aria-label','All tasks and prerequisites');
+ function make(tag,attrs,text,parent=svg){const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;parent.append(n);return n;}
+ const defs=make('defs',{}),marker=make('marker',{id:'arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto'},undefined,defs);make('path',{d:'M 0 0 L 10 5 L 0 10 z',fill:'#a3b2a5'},undefined,marker);
+ for(const i of items)for(const d of i.requires){const a=positions.get(d),b=positions.get(i.id);make('path',{d:`M ${a.x+262} ${a.y+46} C ${a.x+286} ${a.y+46},${b.x-24} ${b.y+46},${b.x} ${b.y+46}`,fill:'none',stroke:'#a3b2a5','stroke-width':1.5,'marker-end':'url(#arrow)'});}
+ const colors={completed:['#edf7ef','#45916a'],running:['#fff8e6','#b28b24'],planned:['#ffffff','#8c9e91'],blocked:['#fff1e8','#bd7750'],failed:['#fff0ee','#bf6459'],cancelled:['#f1f2f1','#909891']};
+ for(const i of items){const{x,y}=positions.get(i.id),[fill,stroke]=colors[i.status]||colors.planned;
+ const g=make('g',{tabindex:0,role:'button','aria-label':i.label+' · '+i.status,style:'cursor:pointer'});make('title',{},i.label,g);
+ make('rect',{x,y,width:262,height:94,rx:12,fill,stroke,'stroke-width':1.3},undefined,g);
+ make('circle',{cx:x+18,cy:y+20,r:4,fill:stroke},undefined,g);make('text',{x:x+30,y:y+24,fill:stroke,'font-size':11,'font-weight':600},i.status.toUpperCase(),g);
+ const words=i.label.match(/.{1,28}(?:\s|$)|.{1,28}/g)||[i.id];for(const [n,line]of words.slice(0,2).entries())make('text',{x:x+16,y:y+48+n*18,fill:'#24332e','font-size':13,'font-weight':600},line.trim()+(n===1&&words.length>2?'…':''),g);
+ g.onclick=()=>inspectItem(i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick();}};
+ }
  $('graph').append(svg);
 }
 async function refresh(){if(busy)return;busy=true;try{const r=await fetch('/api/state',{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);const next=await r.json();if(next.schemaVersion!==1||!Array.isArray(next.tasks))throw Error('Unsupported response');model=next;const old=selected;$('task').replaceChildren(...model.tasks.map(t=>{const o=el('option',t.name);o.value=t.path;return o;}));selected=old;render();$('connection').textContent='Connected';$('updated').textContent='Updated '+new Date().toLocaleTimeString();}catch(e){$('connection').textContent='Disconnected · '+e.message+' · last good data retained';}finally{busy=false;}}

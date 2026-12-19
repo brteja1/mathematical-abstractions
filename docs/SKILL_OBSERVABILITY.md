@@ -136,3 +136,8 @@ does not prove that a process is still active. Late opening cannot recover work
 that was never recorded. Full snapshots can grow with task history; there is no
 latency guarantee. The server exposes only its page and state endpoint on local
 loopback; the page cannot change work state or run checks.
+
+The live service treats `--port` as the starting port (default 8765). If it is
+busy, the service tries successive ports through 65535 and prints the actual URL.
+Each service keeps its own selected task folders. Port 0 lets the OS choose.
+Other binding errors stop startup. Existing services remain running.

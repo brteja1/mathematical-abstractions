@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45"
+  },
+  "method": "Constructive total-view extension of retained stream model; documentary review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/ui-consistency.md"
+  ],
+  "blockingGaps": []
+}

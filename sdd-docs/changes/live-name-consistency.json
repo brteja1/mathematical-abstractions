@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03"
+  },
+  "method": "Whole-set review of name change against retained state, canvas and port models",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/name-consistency.md"
+  ],
+  "blockingGaps": []
+}

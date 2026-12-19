@@ -4356,6 +4356,702 @@
         "R7",
         "R8"
       ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-ui.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "b3a17d8007e6f52aedec8d6eb657af4bef688ac68b28eb6a3ef29768a61c51cc",
+        "scripts/skill_observability_live.py": "bb7ec2ad2423f939cd22be7fc6a00a1bfaef58830da077d625e8c288e1b9cd52",
+        "sdd-docs/architecture/live-observability-ui.md": "79b0391be316b7313d655e82483f1ba6785b8e4eb81f09f4caeedb8a632b380e",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45"
+      },
+      "gaps": [
+        "Finite browser evidence; no independent review or runtime proof."
+      ],
+      "id": "LIVE-UI-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Use a light SVG canvas and a readable selection panel.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-ui.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "b3a17d8007e6f52aedec8d6eb657af4bef688ac68b28eb6a3ef29768a61c51cc",
+        "scripts/skill_observability_live.py": "bb7ec2ad2423f939cd22be7fc6a00a1bfaef58830da077d625e8c288e1b9cd52",
+        "sdd-docs/implementation/live-observability-ui.md": "46451928a2b292e0bfaca33086c4919a96ecd47e5f40a46ff6e45875ca0e6390",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45"
+      },
+      "gaps": [
+        "Finite browser evidence; no independent review or runtime proof."
+      ],
+      "id": "LIVE-UI-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "drawGraph and inspectItem implement R9\u2013R12; snapshot resolves context titles.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-ui.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "b3a17d8007e6f52aedec8d6eb657af4bef688ac68b28eb6a3ef29768a61c51cc",
+        "scripts/skill_observability_live.py": "bb7ec2ad2423f939cd22be7fc6a00a1bfaef58830da077d625e8c288e1b9cd52",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45",
+        "sdd-docs/tests/live-observability-ui.md": "d416a279d1fd65be084208f396885674986bb56797107688127dac712edf64d5"
+      },
+      "gaps": [
+        "Finite browser evidence; no independent review or runtime proof."
+      ],
+      "id": "LIVE-UI-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Chrome checks at 1280 and 600 pixels cover all nodes, filter independence, title, safe text, click and keyboard history.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-ui.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "b3a17d8007e6f52aedec8d6eb657af4bef688ac68b28eb6a3ef29768a61c51cc",
+        "scripts/skill_observability_live.py": "bb7ec2ad2423f939cd22be7fc6a00a1bfaef58830da077d625e8c288e1b9cd52",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45",
+        "sdd-docs/verification/live-observability-ui.md": "7aec8a19846908efecf227095d929a486076df2ab58af6cfac18aa57ea05458e"
+      },
+      "gaps": [
+        "Finite browser evidence; no independent review or runtime proof."
+      ],
+      "id": "LIVE-UI-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Use finite browser checks and the AI regression suite. No compiled proof is claimed.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-ui.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "b3a17d8007e6f52aedec8d6eb657af4bef688ac68b28eb6a3ef29768a61c51cc",
+        "scripts/skill_observability_live.py": "bb7ec2ad2423f939cd22be7fc6a00a1bfaef58830da077d625e8c288e1b9cd52",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45",
+        "sdd-docs/reviews/live-observability-ui.md": "5c715cd28fbc622a51417bc10925153690d0a57f8ebe493f5047bbb70b8283e3"
+      },
+      "gaps": [
+        "Finite browser evidence; no independent review or runtime proof."
+      ],
+      "id": "LIVE-UI-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Same-agent review: state transitions, read-only HTTP, history and assurance authority remain unchanged. No independent review is claimed.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/live-ui-consistency.json": "8ec84ea6e035619d0cf72e9967d8027a3bc8e41f32d4b869f971fa9f373fe62c",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45"
+      },
+      "gaps": [],
+      "id": "LIVE-UI-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/changes/live-ui-consistency.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Revision 2 retains R1\u2013R8 and adds R9\u2013R12; whole-set constructive consistency passed.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/live-ui-consistency.json": "8ec84ea6e035619d0cf72e9967d8027a3bc8e41f32d4b869f971fa9f373fe62c",
+        "sdd-docs/requirements/live-observability.md": "ba810d751767113e9b7a269c9d432284608c33330ebe6ad9bc5d55a347bcee45"
+      },
+      "gaps": [],
+      "id": "LIVE-UI-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/changes/live-ui-consistency.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Revision 2 retains R1\u2013R8 and adds R9\u2013R12; whole-set constructive consistency passed.",
+      "suppliedRequirements": [
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Revision 3 adds R13\u2013R14 with explicit startup boundary policies.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Constructive whole-set review preserves R1\u2013R12; startup cases are consistent.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/architecture/live-observability-port.md": "a03160969ceb5b5108ca3c29b3bed97de3ae9a5a6e523cfeadb7dd7a65703589",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Bind successive candidates directly; retain the successful socket.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/implementation/live-observability-port.md": "00061b99292227d940a44fab80ddfac5d9a0493fdb8bb0dbcde6d6371ad665e7",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "server retries only address-in-use and validates port range.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "sdd-docs/tests/live-observability-port.md": "0047372d351fca1bccd7275c354088e3765eaf988bdaa0f5a1d59666748d310d",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Real service isolation and mocked boundary tests passed.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "sdd-docs/verification/live-observability-port.md": "5a474735b4d819b281107e65d1a055784e47c04592aefae122002827a4fe5692",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [
+        "Full AI regression run pending."
+      ],
+      "id": "LIVE-PORT-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "draft",
+      "summary": "Finite socket tests and full AI regression checks; no compiled proof.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "ed49642555a440fa63e18a3e92628a7b7e9fcbc3fa8dbf59c707766534f4fb8d",
+        "sdd-docs/reviews/live-observability-port.md": "0b83b1045ed04b6292b0308e78307cbee97240a5baab6799c6d3686d166de4ca",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [
+        "Full AI regression run pending."
+      ],
+      "id": "LIVE-PORT-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "draft",
+      "summary": "Same-agent review retains loopback, Host checks and separate task lists.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03",
+        "sdd-docs/verification/live-observability-port.md": "5a474735b4d819b281107e65d1a055784e47c04592aefae122002827a4fe5692",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "107 AI regression tests passed in eight suites; focused isolation and boundary tests passed.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-port.md",
+      "assumedRequirements": [
+        "R14"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.py": "29c9f34e43068c406043447ba64c61c6955d94a4cc5857060703be1561d883fb",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03",
+        "sdd-docs/reviews/live-observability-port.md": "0b83b1045ed04b6292b0308e78307cbee97240a5baab6799c6d3686d166de4ca",
+        "tests/test_skill_observability_live.py": "f354ac813cc94a1bd94efccfdbadb81cfb16978a10a638fa46388cea80ff2244"
+      },
+      "gaps": [],
+      "id": "LIVE-PORT-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "107 AI regression tests passed in eight suites; focused isolation and boundary tests passed.",
+      "suppliedRequirements": [
+        "R13"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-name.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/architecture/live-observability-name.md": "48119723f1552b8bb1a1e8968777ad910a60f50ce792145f21ee6e85ea145c1c",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-name.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/implementation/live-observability-name.md": "48119723f1552b8bb1a1e8968777ad910a60f50ce792145f21ee6e85ea145c1c",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-name.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03",
+        "sdd-docs/tests/live-observability-name.md": "48119723f1552b8bb1a1e8968777ad910a60f50ce792145f21ee6e85ea145c1c"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-name.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03",
+        "sdd-docs/verification/live-observability-name.md": "48119723f1552b8bb1a1e8968777ad910a60f50ce792145f21ee6e85ea145c1c"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-name.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "3a43ce4fa7993c987c18254cf471c4fee70015d64fabbbbb75f1ec83b9d44285",
+        "sdd-docs/requirements/live-observability.md": "bb279d9edfe5d5e74e0736d102031a3883f2314be467ade503df8344edd75e03",
+        "sdd-docs/reviews/live-observability-name.md": "48119723f1552b8bb1a1e8968777ad910a60f50ce792145f21ee6e85ea145c1c"
+      },
+      "gaps": [],
+      "id": "LIVE-NAME-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Requested browser name applied with retained task context; browser checks passed.",
+      "suppliedRequirements": [
+        "R15"
+      ]
     }
   ],
   "schemaVersion": 1,
