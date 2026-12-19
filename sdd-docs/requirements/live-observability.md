@@ -226,3 +226,105 @@ Required scenarios: upfront plan without folders, empty plan, dependencies,
 invalid/cyclic plans, path escape/symlink/alias rejection, revisions, stable ID/path,
 corrupt suffix, concurrent writers, folder/work arriving later, browser plan
 inspection, polling without restart, retained explicit serving and evidence limits.
+
+## Revision 9 — free-form project graph (2026-12-19)
+
+Source: user requests a free-form project overview graph with dependency direction
+visible on edges. R1–R28 remain. Only project overview placement changes.
+- R29: Arrange project tasks in a two-dimensional graph based on connections,
+  rather than a row or grid. Include isolated tasks and preserve node selection,
+  status, live refresh and task details. Keep readable cards and canvas scrolling.
+- R30: Draw arrowheads on project connections. Label dependency direction in a
+  visible legend: prerequisite → dependent. Keep containment visually distinct
+  and directed parent → child. Preserve each edge's stored identity, origin and
+  inspection. Do not infer extra relationships from placement.
+
+Agent choices: deterministic bounded force layout, no new library or network;
+layout may change when tasks or connections change. No optimal crossing count,
+fixed coordinates, drag interaction or physical simulation guarantee. Required
+scenarios: branching and merging dependencies, isolated nodes, cycles in outcome
+connections, parallel edge kinds, empty/singleton graphs, repeated polling,
+desktop/narrow views, pointer and keyboard selection.
+
+## Revision 10 — stable project viewport (2026-12-19)
+
+Source: user reports polling resets browsing position and requests viewport
+updates only on request. R1–R30 remain with this R24/R29 display qualification.
+- R31: Automatic updates preserve the project canvas scroll position and task
+  coordinates. Update statuses for displayed nodes. Hold new or removed nodes
+  and changed connections until the user selects Update graph. Show when graph
+  changes await that action. The selector and underlying data continue to update.
+  Initial page load draws the current graph. Update graph applies current data
+  and may reset the canvas position. Ordinary Refresh reloads data without
+  resetting the canvas. Keep the graph layout across task/overview switches.
+
+Agent choice: retain the displayed topology and positions in page memory;
+reload starts a new view. Removed displayed nodes show unavailable until the
+user updates the graph. No persistent browser storage or automatic pan/zoom.
+Required scenarios: scroll then poll/status update, new task/link during browsing,
+manual graph update, task switch and overview return, removed displayed task.
+
+## Revision 11 — compact lightweight graph (2026-12-19)
+
+Source: user reports inefficient rendering and oversized graph nodes.
+R1–R31 remain. This revision replaces the revision 9 force-layout choice.
+- R32: Use compact project nodes with a task label and status. Keep full task
+  information available by selection. Use a deterministic connection-based layout
+  without iterative force simulation or all-pairs collision passes.
+- R33: Reuse the project SVG during status-only polling. Recompute placement
+  only for the initial view or explicit Update graph. Keep R30 direction and
+  inspection and R31 coordinates, scroll position and held topology.
+
+Agent choices: connected-component traversal and circular placement within each
+component; no external dependency. Compact labels may be shortened, with full
+names in accessible text and inspection. No optimal edge crossing or fixed
+frame-time guarantee. Required inputs include empty/singleton graphs, isolated
+nodes, cycles, parallel edges, branching, and updates during browsing.
+
+## Revision 12 — page-width canvas (2026-12-19)
+
+Source: user requests canvas width equal to page width.
+- R34: Project and task canvas containers span the usable page width, including
+  on narrow screens. Wide drawings scroll inside the canvas without widening
+  the page. Keep surrounding controls readable, and preserve R1–R33 including
+  compact nodes, retained SVG, graph coordinates and viewport on polling.
+Agent choice: remove only the canvas side gutters; do not scale or relayout
+the graph automatically. Usable width excludes the browser scrollbar.
+
+## Revision 13 — bounded viewport and graph navigation (2026-12-19)
+
+Source: user accepts partial graph visibility; requests running-task context,
+selection context, a smaller page-width viewport, fit, zoom and scrolling.
+- R35: Keep project and task canvases at page width with bounded height; do not
+  enlarge the viewport to show the graph. The rest stays available by scrolling.
+- R36: Highlight running nodes and their immediate incoming/outgoing dependency
+  neighbors by default. Selecting a node highlights its immediate predecessors
+  and dependents distinctly, with visible direction and a readable relation list.
+  Keep containment distinct. Selecting a project node shows context; an explicit
+  Open task action opens its work canvas (qualifies prior direct-open behavior).
+- R37: Provide Zoom in, Zoom out and an explicit Fit graph button at the top
+  right of each canvas. Fit scales the entire current drawing into the existing
+  viewport; it does not enlarge it or change graph coordinates.
+- R38: Retain graph DOM, selection, scale and scroll during ordinary polling.
+  Update statuses/highlights in place; do not automatically pan, fit or relayout.
+  Project topology still waits for Update graph. A changed task plan may rebuild
+  its drawing while preserving scale and selection where the ID remains.
+Agent choices: canvas height clamp(260px,42vh,420px), direct neighbors rather
+than transitive ancestry, SVG viewBox scaling and native scrollbars, reset-focus
+action to return to running context. Empty/multiple-running/isolated/cyclic/
+parallel cases remain supported. No fixed frame-time or readability-at-fit promise.
+
+## Revision 14 — left-to-right project layout (2026-12-19)
+Source: user approves trying the proposed left-to-right dependency layout.
+- R39: Replace circular project placement with dependency columns. Across cycle
+  groups, prerequisites appear left of their dependents. Tasks at the same level
+  occupy a column. Separate connected groups occupy separate row bands. Cycles
+  occupy compact marked groups with all original nodes and arrows retained.
+- R40: Keep R34–R38 viewport, navigation, highlighting and polling behavior.
+  Layout changes only at initial drawing or explicit Update graph. No new library.
+Agent choice: iterative two-pass directed traversal groups mutually reachable
+vertices; longest incoming-path levels on the group DAG place columns. Both
+recorded edge kinds affect placement; containment stays distinct and confers no
+dependency semantics. Cycle-internal edges need not point right. Sorting paths
+and linear graph passes replace circular placement choices in R29/R32. This
+retains arbitrary finite graph inputs and makes no crossing-minimum promise.

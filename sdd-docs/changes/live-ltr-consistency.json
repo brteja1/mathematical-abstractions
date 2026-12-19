@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61"
+  },
+  "method": "Direct constructive finite graph grouping and level argument; retained-state comparison",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/ltr-consistency.md"
+  ],
+  "blockingGaps": []
+}

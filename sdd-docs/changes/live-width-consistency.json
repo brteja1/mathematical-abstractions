@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5"
+  },
+  "method": "Direct constructive extension with independent container bounds",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/width-consistency.md"
+  ],
+  "blockingGaps": []
+}

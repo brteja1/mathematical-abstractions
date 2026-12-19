@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "09618073aebbd3a3d84220b8a6088462ad2cbd79b02b0532aeb38d837955ad74"
+  },
+  "method": "Direct constructive specification argument over finite graphs; no implementation proof",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/graph-consistency.md"
+  ],
+  "blockingGaps": []
+}

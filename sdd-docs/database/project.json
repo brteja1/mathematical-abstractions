@@ -6436,6 +6436,1760 @@
         "R27",
         "R28"
       ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability-graph.md": "0eb835e2f5dc05ca8a40c744115fb6ee6aad7457e0f246c654e65a2f3020f41c",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-view-consistency.json",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-specify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/changes/live-view-consistency.json": "e6c8f5951512f137ee670cd7afe4906ba1a5d92d4dfc3a24d0481ea9bbeebb38",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/architecture/live-observability-graph.md": "0eb835e2f5dc05ca8a40c744115fb6ee6aad7457e0f246c654e65a2f3020f41c",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-design"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/implementation/live-observability-graph.md": "0eb835e2f5dc05ca8a40c744115fb6ee6aad7457e0f246c654e65a2f3020f41c",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-implement"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "sdd-docs/tests/live-observability-graph.md": "0eb835e2f5dc05ca8a40c744115fb6ee6aad7457e0f246c654e65a2f3020f41c",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-test"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "sdd-docs/verification/live-observability-graph.md": "d6d38872ec0d8f4f2b710582723bea6e0b2adb768e01fa1d602f86436dcc9f65",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-graph.md",
+      "assumedRequirements": [
+        "Bounded deterministic layout; cached topology; explicit Update graph; live status"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-GRAPH-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-GRAPH-sdd-verify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "6655da0f3c2a7d1df7a80258ee68a100c4d84f9602eaef092f79a33fede69d84",
+        "scripts/skill_observability_live.html": "d3fabe0735c5c7353fad2984b0eca7143e35f19d6b988bdd842cdd9921172f43",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566",
+        "sdd-docs/reviews/live-observability-graph.md": "d6d38872ec0d8f4f2b710582723bea6e0b2adb768e01fa1d602f86436dcc9f65",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped; no optimal layout or compiled refinement proof"
+      ],
+      "id": "LIVE-GRAPH-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "Makefile"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Free-form directed project graph and retained viewport. Mapping, whole-set consistency, implementation and finite checks are linked in the artifact.",
+      "suppliedRequirements": [
+        "R29",
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-compact-consistency.json",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-specify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/changes/live-compact-consistency.json": "90f5e8b7b427515ab1e765f8b8ed1e957b2110a28c2582598a588017224ff9df",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/architecture/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-design"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/implementation/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-implement"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/tests/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-test"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/verification/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-verify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/reviews/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; one pinned Lean runtime skip; virtual clock unsuitable for wall-clock timing"
+      ],
+      "id": "LIVE-COMPACT-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Compact graph without force simulation; status polling reuses SVG. Mapping and finite evidence linked in artifact.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-compact-consistency.json",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-specify": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-specify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/changes/live-compact-consistency.json": "90f5e8b7b427515ab1e765f8b8ed1e957b2110a28c2582598a588017224ff9df",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-validate-spec": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/architecture/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-design": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-design"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/implementation/live-observability-compact.md": "fe4cdfb110449a483607c6ca38b171f4df8f5fa1c4eca9d61752f74ca2497c65",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-implement": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-implement"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/tests/live-observability-compact.md": "7d1bc39260aa0dc897206eb3be6c505432cb3b728b53ad02077e204ceb9af33d",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-test": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-test"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/verification/live-observability-compact.md": "7d1bc39260aa0dc897206eb3be6c505432cb3b728b53ad02077e204ceb9af33d",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 2,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-compact.md",
+      "assumedRequirements": [
+        "Compact 152 by 38 nodes; component traversal; circular placement; cached SVG"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-COMPACT-sdd-verify": 2
+      },
+      "dependsOn": [
+        "LIVE-COMPACT-sdd-verify"
+      ],
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "docs/SKILL_OBSERVABILITY.md": "2b78853c920c27903bbf801e976b236fd99ba05769b0d771f17e428989ea5b69",
+        "scripts/skill_observability_live.html": "e5f61a288dc311eadd0f7811423e540d691446f2b01ab6f45a782a782be54f9e",
+        "scripts/skill_observability_live.py": "547288103521ad0906f328bb3bab6dce358250ae4ebe1ee667e14b109c721850",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json": "aee7120e35cdd7415812b1fb035b73d9cc6f46ab49dd40c4c07ef396074ea7a3",
+        "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6",
+        "sdd-docs/reviews/live-observability-compact.md": "7d1bc39260aa0dc897206eb3be6c505432cb3b728b53ad02077e204ceb9af33d",
+        "tests/test_skill_observability_live.py": "b901b6841c2e359deb24c18556cd6f5848952d6d82967ca26bd2c5f9874d6b5f"
+      },
+      "gaps": [
+        "Finite browser tests and same-agent review; pinned Lean runtime check skipped; layout-only benchmark excludes drawing"
+      ],
+      "id": "LIVE-COMPACT-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "scripts/skill_observability_live.py",
+        "tests/test_skill_observability_live.py",
+        "Makefile",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/compact-revision11/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Compact graph without force simulation. Final AI run exit0:112 tests, one skip; two browser cases pass; status polling retains SVG.",
+      "suppliedRequirements": [
+        "R32",
+        "R33"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-width-consistency.json",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-specify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/changes/live-width-consistency.json": "2220db0c74edaaf9b1c563ee3486085b102ab151971cf015285fdd2c1b1dc7b6",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/architecture/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-design"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/implementation/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-implement"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5",
+        "sdd-docs/tests/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-test"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5",
+        "sdd-docs/verification/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-width.md",
+      "assumedRequirements": [
+        "Cancel canvas gutters; retain internal scrolling and coordinates"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-WIDTH-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-WIDTH-sdd-verify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "ee55cb9da6e24588b20da1407403ffcbed1ea163a28e8d2d5662093aabb94098",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json": "985963d914eef4cb09c166ab038fa0b6f1134217028f8dc5241f2f1fe6528b7f",
+        "sdd-docs/requirements/live-observability.md": "0de08b0164681534890f570c93d889f6a849809aca9ba2943daafd80da61ffb5",
+        "sdd-docs/reviews/live-observability-width.md": "d9b89b0dff262bf68c88c929549460134945093ac7b207626f147b05f200ed3c"
+      },
+      "gaps": [
+        "Finite browser evidence; unchanged AI suite not rerun"
+      ],
+      "id": "LIVE-WIDTH-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/width-revision12/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Page-width project/task canvases. Two fresh Chrome cases pass; CSS-only impact and same-agent review retained.",
+      "suppliedRequirements": [
+        "R34"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability-nav.md": "95a6bd8e466fe4b04c990687d0ce7076651ca3f15950a09f6cc118ae477aea1b",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-nav-consistency.json",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-specify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/changes/live-nav-consistency.json": "6c1e8d0ee2f847b971fc78183aede8bbe09f03808d474b64a99f9c35753ae159",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/architecture/live-observability-nav.md": "9149ea7ab9dcf35b699830a457bcbf146d785d4d5e3b82429073788e35f4094d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-design"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/implementation/live-observability-nav.md": "bccd40ccf481379917f3a9a8ab41a26d3d9906476e9f1cc9ae091ab7b9bbc362",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-implement"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4",
+        "sdd-docs/tests/live-observability-nav.md": "43932c31b06b755db74216b935be88c372251bb3b2454f0cd21d802d7ef88f0e"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-test"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4",
+        "sdd-docs/verification/live-observability-nav.md": "f3e882f5ded9b1b9a658e89d6e633db8cc6c3897b3af070eacc02fc1d9a644f8"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-nav.md",
+      "assumedRequirements": [
+        "Height clamp(260px,42vh,420px); immediate neighbors; Open task action"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-NAV-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-NAV-sdd-verify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "fc494b54de4aff584808274cee69021d5a486c71475f03dd6537bcd9088cf6ea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json": "8b3cea866b5268ebd3264981153d159f8a94658ebb34614581edb1110a783dff",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json": "f49ea52ac3944969dbe7d1ebe9d133c6c02559cde971fbfbe6b9110d70efec82",
+        "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4",
+        "sdd-docs/reviews/live-observability-nav.md": "6c09eec58f680c0d2c5907ab227e4e2af42e577e28ceb6b95da28c46f59b4282"
+      },
+      "gaps": [
+        "Finite browser evidence and same-agent review; pinned Lean check skipped"
+      ],
+      "id": "LIVE-NAV-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/nav-revision13/inputs.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Bounded page-width canvases with fit, zoom, immediate neighbor focus and stable drawings. Two Chrome cases and the final AI suite pass.",
+      "suppliedRequirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-ltr-consistency.json",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-specify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/changes/live-ltr-consistency.json": "e51e1aa948f9096320841cc041ad6e3b9c1a3ffba89e45bb13183343aa1f76c5",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/architecture/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-design"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/implementation/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-implement"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61",
+        "sdd-docs/tests/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-test"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61",
+        "sdd-docs/verification/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-ltr.md",
+      "assumedRequirements": [
+        "Iterative directed grouping; longest incoming-path rank; compact cycle frames"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-LTR-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-LTR-sdd-verify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "d55bb859bfe25227627219ecaebbe2eb863c7f8228908f20159b97aab46b4bda",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json": "94f99038fb4bc51e43168e96c5301862f42080c012834fdecb6f7db5a53f81ec",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json": "c7b428f0a6331ab0f87d3203636e5f54232ebaf966308799e93356cb3fcee042",
+        "sdd-docs/requirements/live-observability.md": "362244272f451515bff63f5ae886e4ecd857429f7503bb97adb5d3b454335a61",
+        "sdd-docs/reviews/live-observability-ltr.md": "e83338d86346ae3037eeee437b7516f07288a78d74ccc6a931803849d713d9b3"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-LTR-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.html",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/ltr-revision14/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Left-to-right dependency columns and marked cycle groups retain viewport/navigation; layout, browser and AI checks pass.",
+      "suppliedRequirements": [
+        "R39",
+        "R40"
+      ]
     }
   ],
   "schemaVersion": 1,

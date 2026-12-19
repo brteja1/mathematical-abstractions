@@ -151,12 +151,17 @@ python3 scripts/skill_observability_live.py serve --project . --port 8765
 Project mode starts with an overview of all task folders with a README or work
 stream below `sdd-docs/formal-reasoning/`, including nested folders. Select a
 node with click, Enter or Space to open its work canvas. Use Overview or the
-top selector to return. New task folders, records and relationships appear on
-updates without restarting. Explicit task paths still work and can be combined
+top selector to return. Data updates without restarting. Status updates keep
+the canvas position and task coordinates. New or removed tasks and changed
+connections wait for **Update graph**; a message shows pending changes.
+**Refresh** reloads data and keeps the current graph view. Returning from a task
+also keeps the overview position. Explicit task paths still work and can be combined
 with project discovery. Symlink directories are excluded.
 
 Connections show folder containment and project database `dependsOn` links.
-Dependency arrows run from prerequisite to dependent. Their details retain
+The compact layout places connected task groups without force simulation.
+Status polling reuses the SVG and its nodes. Select a node for full details. Solid dependency arrows run from
+prerequisite to dependent. Dashed containment arrows run from parent to child. Their details retain
 record IDs and origin. Stage artifacts map to the longest
 matching task folder name, or the containing task folder. Unresolved links are
 gaps. Folder nesting is not a causal dependency. Timestamps do not create links.
@@ -199,3 +204,20 @@ paths are rejected. A damaged suffix is reported; writers refuse further writes.
 Project prerequisites express planned order. They do not block cross-task starts
 or run work automatically. Acceptance conditions remain requirements until
 separate evidence establishes them. Plan registration creates no task work events.
+
+### Canvas navigation
+
+The project and task canvases use page width and a fixed height range. Use
+Zoom in, Zoom out and the top-right Fit graph button to view the drawing.
+Fit scales the graph inside the canvas. Scroll to browse parts outside it.
+Running nodes and their immediate prerequisites and dependents are highlighted.
+Select a node to show its context: purple prerequisites, blue dependents and
+green nodes that are both. The text above the canvas lists these relations.
+Select Running context to return to the current running nodes. Project node
+selection shows details; Open task opens its work canvas. Polling retains scale,
+selection, drawing and scroll. Project topology changes still need Update graph.
+
+Project placement uses left-to-right dependency columns. Separate connected
+groups use separate row bands. Cycles have marked groups; arrows within a cycle
+can point back. Both connection types affect placement, but parent-child links
+remain distinct from prerequisites. Status updates keep positions fixed.

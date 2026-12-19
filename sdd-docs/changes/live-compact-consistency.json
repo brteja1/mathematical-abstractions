@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "21428541c1b9e3b787d982c9e2aac53e8709b5b9aa7cf5b98511059b6d2a82a6"
+  },
+  "method": "Direct constructive extension of retained model with compact cached view",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/compact-consistency.md"
+  ],
+  "blockingGaps": []
+}

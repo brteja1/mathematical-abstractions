@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "259bad2c22eaec05d8db26d39cd61a15a3ec2fc4f832eab07966be45cae216e4"
+  },
+  "method": "Direct constructive retained-state extension with explicit navigation change",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/nav-consistency.md"
+  ],
+  "blockingGaps": []
+}

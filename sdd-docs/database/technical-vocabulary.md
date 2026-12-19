@@ -24,3 +24,7 @@ A complete independent dictionary audit was not performed. No certified complian
 | loopback | Local host network interface | Technical noun; live browser HTTP binding |
 | replay | Apply retained records in order | Technical noun; live work stream |
 | polling | Repeated requests for current state | Technical noun; live browser refresh |
+| viewport | Visible area of the graph canvas | Technical noun; graph navigation R35–R38 |
+| canvas | Scrollable area that contains the graph drawing | Technical noun; graph navigation R35 |
+| zoom | Change the display scale of the drawing | Technical verb and noun; graph navigation R37 |
+| predecessor | Source node of an incoming dependency edge | Technical noun; immediate-neighbor mapping R36 |

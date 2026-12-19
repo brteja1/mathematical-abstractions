@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "85397606d1ac74c55942ac93a4892e097b6aa29a4181fd67516c07e816b3d566"
+  },
+  "method": "Direct constructive argument with separate data and displayed topology",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/view-consistency.md"
+  ],
+  "blockingGaps": []
+}
