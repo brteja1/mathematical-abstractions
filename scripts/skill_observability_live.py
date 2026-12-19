@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import sys
 import uuid
+from urllib.parse import urlsplit, parse_qs
 
 import skill_observability as O
 import skill_observability_capture as C
@@ -142,7 +143,176 @@ def record(task, kind, revision, reason, origin='agent-declared', causes=None, *
     return row
 
 
-def snapshot(tasks):
+def project_items(project, items):
+    result = plan_items(items)
+    root = project / 'sdd-docs/formal-reasoning'
+    seen = set()
+    for ident, item in result.items():
+        text(item.get('goal'))
+        acceptance = item.get('acceptance')
+        if not isinstance(acceptance, list) or not acceptance:
+            raise ValueError('Task requires acceptance conditions')
+        for condition in acceptance:
+            text(condition)
+        raw = item.get('path')
+        if raw is None:
+            if ident in {'.', '..'} or '/' in ident or '\\' in ident:
+                raise ValueError('Default task ID must be a safe path component')
+            raw = 'sdd-docs/formal-reasoning/' + ident
+        path = Path(text(raw))
+        if path.is_absolute() or '..' in path.parts or root not in (project / path).parents:
+            raise ValueError('Task path must be below the reasoning root')
+        full = project / path
+        if any(part.is_symlink() for part in [full, *full.parents] if part != project and project in part.parents):
+            raise ValueError('Task path cannot traverse symlinks')
+        canonical = str(full.relative_to(project))
+        if canonical in seen:
+            raise ValueError('Duplicate task path')
+        seen.add(canonical)
+        item['path'] = canonical
+    return result
+
+
+def apply_project_plan(project, state, row):
+    if not isinstance(row, dict) or row.get('schemaVersion') != 1:
+        raise ValueError('Unsupported project plan schema')
+    revision = text(row.get('revision'))
+    text(row.get('reason')); text(row.get('timestamp'))
+    if row.get('origin') != 'agent-declared':
+        raise ValueError('Invalid project plan origin')
+    if revision in state['revisions']:
+        raise ValueError('Project plan revision already exists')
+    items = project_items(project, row.get('tasks'))
+    bindings = dict(state['bindings'])
+    for ident, item in items.items():
+        path = item['path']
+        if (ident in bindings and bindings[ident] != path) or any(k != ident and v == path for k, v in bindings.items()):
+            raise ValueError('Task ID and path binding must remain stable')
+        bindings[ident] = path
+    state.update(revision=revision, tasks=items, bindings=bindings)
+    state['revisions'].append(revision)
+    state['events'].append(row)
+
+
+def load_project_plan(project):
+    state = {'revision': None, 'revisions': [], 'tasks': {}, 'bindings': {}, 'events': [], 'gaps': []}
+    try:
+        path = C.directory(project) / 'project-plan.jsonl'
+        if path.is_symlink():
+            raise ValueError('Project plan cannot be a symlink')
+        for number, line in enumerate(path.read_bytes().splitlines(keepends=True) if path.exists() else [], 1):
+            try:
+                if not line.endswith(b'\n'):
+                    raise ValueError('Incomplete final record')
+                apply_project_plan(project, state, json.loads(line))
+            except (ValueError, TypeError, KeyError) as exc:
+                state['gaps'].append(f'Project plan line {number}: {exc}; suffix not applied')
+                break
+    except (OSError, ValueError, UnicodeError) as exc:
+        state['gaps'].append('Project plan: ' + str(exc))
+    return state
+
+
+def record_project_plan(project, revision, reason, tasks):
+    project = Path(project).resolve(strict=True)
+    if not project.is_dir():
+        raise ValueError('Project must be a directory')
+    row = {'schemaVersion': 1, 'revision': text(revision), 'reason': text(reason),
+           'timestamp': O.now(), 'origin': 'agent-declared', 'tasks': tasks}
+    # Reject invalid input before creating even the capture folder.
+    project_items(project, tasks)
+    with C.locked(project) as root:
+        state = load_project_plan(project)
+        if state['gaps']:
+            raise ValueError('Damaged project plan; preserve it before recovery')
+        apply_project_plan(project, state, row)
+        with (root / 'project-plan.jsonl').open('a') as stream:
+            stream.write(json.dumps(row, ensure_ascii=False) + '\n')
+            stream.flush(); os.fsync(stream.fileno())
+    return row
+
+
+def discover(project):
+    """Discover task markers without following symlink directories."""
+    root = project / 'sdd-docs/formal-reasoning'
+    found, gaps = [], []
+    if root.is_symlink():
+        return [], ['Reasoning root cannot be a symlink']
+    def error(exc):
+        gaps.append(str(exc))
+    for directory, dirs, files in os.walk(root, followlinks=False, onerror=error):
+        base = Path(directory)
+        dirs[:] = sorted(d for d in dirs if not (base / d).is_symlink() and not d.startswith('.'))
+        marker = base / '.assurance/observability/work.jsonl'
+        if base != root and (('README.md' in files and not (base / 'README.md').is_symlink()) or marker.is_file()):
+            found.append(base.resolve())
+    return sorted(set(found)), gaps
+
+
+def project_graph(project, tasks):
+    """Project edges describe stored containment and outcome dependencies only."""
+    edges, gaps = [], []
+    paths = set(tasks)
+    for task in tasks:
+        parent = next((p for p in task.parents if p in paths), None)
+        if parent:
+            edges.append({'id': 'contains:' + str(task), 'source': str(parent),
+                          'target': str(task), 'kind': 'contains', 'origin': 'folder nesting'})
+    database = project / 'sdd-docs/database/project.json'
+    if not database.exists():
+        return edges, gaps
+    try:
+        data = json.loads(database.read_text())
+        records = data['records']
+        if not isinstance(records, list):
+            raise ValueError('records must be a list')
+        latest = {}
+        for row in records:
+            if not isinstance(row, dict) or not isinstance(row.get('id'), str) or not isinstance(row.get('artifact'), str) or not isinstance(row.get('dependsOn'), list) or any(not isinstance(d, str) for d in row['dependsOn']):
+                raise ValueError('Invalid project outcome record')
+            latest[row['id']] = row
+        def owner(row):
+            artifact = Path(row['artifact'])
+            if artifact.is_absolute() or '..' in artifact.parts:
+                return None
+            full = project / artifact
+            candidates = [t for t in tasks if t in full.parents]
+            if candidates:
+                return max(candidates, key=lambda t: len(t.parts))
+            candidates = [t for t in tasks if artifact.stem == t.name or artifact.stem.startswith(t.name + '-')]
+            if candidates:
+                # Equal-length matches in separate branches are ambiguous.
+                size = max(len(t.name) for t in candidates)
+                best = [t for t in candidates if len(t.name) == size]
+                if len(best) == 1:
+                    return best[0]
+            return None
+        for ident, row in latest.items():
+            target = owner(row)
+            for dependency in row['dependsOn']:
+                prior = latest.get(dependency)
+                source = owner(prior) if prior else None
+                if source is None or target is None:
+                    gaps.append(f'Unresolved task dependency: {dependency} → {ident}')
+                elif source != target:
+                    edges.append({'id': f'depends:{dependency}:{ident}', 'source': str(source),
+                                  'target': str(target), 'kind': 'prerequisite for',
+                                  'origin': 'project database dependsOn',
+                                  'records': [dependency, ident]})
+    except (OSError, UnicodeError, ValueError, KeyError, TypeError) as exc:
+        gaps.append('Project database: ' + str(exc))
+    return edges, gaps
+
+
+def snapshot(tasks, project=None, selected=None):
+    gaps = []
+    plan = None
+    planned = {}
+    if project is not None:
+        plan = load_project_plan(project)
+        planned = {project / t['path']: t for t in plan['tasks'].values()}
+        discovered, gaps = discover(project)
+        tasks = sorted(set(tasks) | set(discovered) | set(planned))
     result = []
     for task in tasks:
         try:
@@ -150,7 +320,7 @@ def snapshot(tasks):
         except (ValueError, OSError) as exc:
             state = {'revision': None, 'revisions': [], 'items': {}, 'events': [], 'gaps': [str(exc)]}
         try:
-            evidence = O.collect(task)
+            evidence = O.collect(task) if project is None or str(task) == selected else {'deferred': True}
         except (ValueError, KeyError, TypeError, OSError) as exc:
             evidence = {'error': str(exc)}
         title = task.name
@@ -161,16 +331,30 @@ def snapshot(tasks):
                     break
         except (OSError, UnicodeError):
             pass
-        result.append({'path': str(task), 'name': title, 'work': state, 'evidence': evidence})
+        result.append({'path': str(task), 'name': planned.get(task, {}).get('label', title), 'work': state, 'evidence': evidence,
+                       'projectPlan': ({**planned[task], 'revision': plan['revision'], 'origin': 'agent-declared'} if task in planned else None)})
     payload = {'schemaVersion': 1, 'tasks': result}
+    if project is not None:
+        edges, link_gaps = project_graph(project, tasks)
+        for ident, item in plan['tasks'].items():
+            for dependency in item['requires']:
+                edges.append({'id': f'plan:{plan["revision"]}:{dependency}:{ident}',
+                              'source': str(project / plan['tasks'][dependency]['path']),
+                              'target': str(project / item['path']), 'kind': 'planned prerequisite for',
+                              'revision': plan['revision'], 'origin': 'agent-declared project plan'})
+        payload['project'] = {'path': str(project), 'name': project.name, 'edges': edges,
+                              'plan': plan, 'gaps': gaps + link_gaps + plan['gaps']}
     payload['version'] = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
     return payload
 
 
-def server(tasks, port=0):
+def server(tasks, port=0, project=None):
     if type(port) is not int or not 0 <= port <= 65535:
         raise ValueError('Port must be an integer from 0 through 65535')
-    tasks = [Path(t).resolve(strict=True) for t in tasks]
+    project = Path(project).resolve(strict=True) if project is not None else None
+    if project is not None and not project.is_dir():
+        raise ValueError('Project must be a directory')
+    tasks = list(dict.fromkeys(Path(t).resolve(strict=True) for t in tasks))
     if any(not t.is_dir() for t in tasks):
         raise ValueError('Task must be a directory')
     class Handler(BaseHTTPRequestHandler):
@@ -183,8 +367,12 @@ def server(tasks, port=0):
             if self.path == '/':
                 body = Path(__file__).with_name('skill_observability_live.html').read_bytes()
                 content_type = 'text/html; charset=utf-8'
-            elif self.path == '/api/state':
-                body = json.dumps(snapshot(tasks), ensure_ascii=False).encode()
+            elif urlsplit(self.path).path == '/api/state':
+                query = parse_qs(urlsplit(self.path).query)
+                if set(query) - {'task'}:
+                    self.send_error(400); return
+                selected = query.get('task', [None])[0]
+                body = json.dumps(snapshot(tasks, project, selected), ensure_ascii=False).encode()
                 content_type = 'application/json; charset=utf-8'
             else:
                 self.send_error(404); return
@@ -225,13 +413,27 @@ def main(argv=None):
             sub.add_argument('--status', choices=list(TRANSITIONS), required=True)
         else:
             sub.add_argument('--source', required=True); sub.add_argument('--target', required=True)
-    sub = subs.add_parser('serve'); sub.add_argument('tasks', nargs='+', type=Path)
+    sub = subs.add_parser('project-plan')
+    sub.add_argument('--project', type=Path, required=True)
+    sub.add_argument('--revision', required=True)
+    sub.add_argument('--reason', required=True)
+    sub.add_argument('--file', type=Path, required=True, help='JSON list of project tasks')
+    sub = subs.add_parser('project-plan-status')
+    sub.add_argument('--project', type=Path, required=True)
+    sub = subs.add_parser('serve'); sub.add_argument('tasks', nargs='*', type=Path)
+    sub.add_argument('--project', type=Path, help='Discover all SDD task folders in this project on each update')
     sub.add_argument('--port', type=int, default=8765, help='Starting port; busy ports advance to the next port (0: OS-selected)')
     sub = subs.add_parser('status'); sub.add_argument('task', type=Path)
     args = parser.parse_args(argv)
     try:
-        if args.command == 'serve':
-            with server(args.tasks, args.port) as http:
+        if args.command == 'project-plan':
+            print(json.dumps(record_project_plan(args.project, args.revision, args.reason, json.loads(args.file.read_text())), ensure_ascii=False))
+        elif args.command == 'project-plan-status':
+            print(json.dumps(load_project_plan(args.project.resolve(strict=True)), ensure_ascii=False))
+        elif args.command == 'serve':
+            if not args.tasks and args.project is None:
+                raise ValueError('Supply task folders or --project')
+            with server(args.tasks, args.port, args.project) as http:
                 print(json.dumps({'url': f'http://127.0.0.1:{http.server_port}/', 'mode': 'read-only'}), flush=True)
                 http.serve_forever()
         elif args.command == 'status':

@@ -113,8 +113,8 @@ python3 scripts/skill_observability_live.py transition /tmp/skill-task --revisio
 python3 scripts/skill_observability_live.py serve /tmp/skill-task --port 8765
 ```
 
-Open `http://127.0.0.1:8765/`. Select a task, filter work status, inspect graph
-nodes, and read full audit records. Supply more task paths to `serve` for multiple
+Open the URL printed by the service. Select a task, inspect graph nodes,
+and read full audit records. All work statuses remain visible. Supply more task paths to `serve` for multiple
 tasks. The browser polls every two seconds. Pause stops automatic polling;
 Refresh requests a new snapshot. A failed connection retains the last good view.
 
@@ -141,3 +141,61 @@ The live service treats `--port` as the starting port (default 8765). If it is
 busy, the service tries successive ports through 65535 and prints the actual URL.
 Each service keeps its own selected task folders. Port 0 lets the OS choose.
 Other binding errors stop startup. Existing services remain running.
+
+### Live project overview
+
+```sh
+python3 scripts/skill_observability_live.py serve --project . --port 8765
+```
+
+Project mode starts with an overview of all task folders with a README or work
+stream below `sdd-docs/formal-reasoning/`, including nested folders. Select a
+node with click, Enter or Space to open its work canvas. Use Overview or the
+top selector to return. New task folders, records and relationships appear on
+updates without restarting. Explicit task paths still work and can be combined
+with project discovery. Symlink directories are excluded.
+
+Connections show folder containment and project database `dependsOn` links.
+Dependency arrows run from prerequisite to dependent. Their details retain
+record IDs and origin. Stage artifacts map to the longest
+matching task folder name, or the containing task folder. Unresolved links are
+gaps. Folder nesting is not a causal dependency. Timestamps do not create links.
+Tasks with no work stream show unknown progress; discovery does not backfill
+history. Detailed check evidence loads when a task is selected. Overview polls
+read work streams without collecting every task's detailed evidence.
+
+### Plan project tasks before execution
+
+Write `project-tasks.json` as a task list. Task IDs stay linked to their paths
+across revisions. Paths default to `sdd-docs/formal-reasoning/ID`.
+
+```json
+[
+  {"id":"design","label":"Design","goal":"Define the interface",
+   "acceptance":["The interface has a review receipt"],"requires":[]},
+  {"id":"build","label":"Build","goal":"Implement the interface",
+   "acceptance":["The required checks pass"],"requires":["design"]}
+]
+```
+
+```sh
+python3 scripts/skill_observability_live.py project-plan --project . --revision p1 --reason 'Initial project plan' --file project-tasks.json
+python3 scripts/skill_observability_live.py project-plan-status --project .
+python3 scripts/skill_observability_live.py serve --project .
+```
+
+The overview shows planned tasks and labeled prerequisite edges before task
+folders exist. Select a task to read its goal, acceptance conditions and required
+tasks. Register work in that task's path with the existing `plan` and `transition`
+commands. The browser links work and check evidence through the same path.
+Polling reads new plans and progress without a restart.
+
+Use a fresh revision name to change a plan. Earlier revisions remain in
+`.assurance/observability/project-plan.jsonl` at the project root. Removing a
+planned task does not delete its work or folder. IDs and paths cannot be reused
+for different tasks. Cycles, missing prerequisites, path escapes and symlink
+paths are rejected. A damaged suffix is reported; writers refuse further writes.
+
+Project prerequisites express planned order. They do not block cross-task starts
+or run work automatically. Acceptance conditions remain requirements until
+separate evidence establishes them. Plan registration creates no task work events.

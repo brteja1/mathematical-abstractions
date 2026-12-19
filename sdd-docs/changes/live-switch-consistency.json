@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "e259be5dbbf25559a20663672a27db3322de7a8029d8ca0251bafd3741281d06"
+  },
+  "method": "Constructive total selector model and retained stream/port models; documentary whole-set argument",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/switch-consistency.md"
+  ],
+  "blockingGaps": []
+}

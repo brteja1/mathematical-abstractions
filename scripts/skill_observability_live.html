@@ -2,28 +2,29 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Task observability browser</title>
 <style>
-:root{color-scheme:light;font:15px system-ui;background:#fff;color:#24332e}*{box-sizing:border-box}body{margin:0}header{padding:24px 4vw;background:#fff;border-bottom:1px solid #e3e8e4}h1{margin:4px 0 16px;font-size:1.8rem;letter-spacing:-.04em}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;color:#68776d}main{padding:20px 4vw;max-width:1700px;margin:auto}button,select,input{font:inherit;background:#fff;color:inherit;border:1px solid #d0d9d2;border-radius:8px;padding:8px 12px;margin:4px}button{cursor:pointer}button:hover{background:#edf5ef}button:focus-visible,select:focus-visible,svg [role=button]:focus-visible{outline:3px solid #357657;outline-offset:3px}small,.muted{color:#66766b}#connection{color:#28704e}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{background:#fff;border:1px solid #dce4de;border-radius:12px;padding:16px}.card h3{margin:0 0 12px}.badge{display:inline-block;background:#f2f5f2;padding:3px 8px;border-radius:12px;margin-right:8px}.running{border-color:#d9ad47}.completed{border-color:#69a785}.blocked,.failed{border-color:#d98779}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:500px;overflow:auto;background:#f6f8f5;padding:16px;border-radius:8px}details{margin:12px 0}summary{cursor:pointer}li{margin:10px 0;overflow-wrap:anywhere}.gap{color:#9b472b}h2{font-size:1.15rem;margin-top:28px}#drawer{position:fixed;right:0;top:0;bottom:0;width:min(510px,100%);z-index:10;overflow:auto;background:white;box-shadow:-8px 0 40px #24332e22;padding:26px;border-left:1px solid #dce4de}#drawer h2{margin-top:14px}#detailSummary p{line-height:1.6;overflow-wrap:anywhere}#graph{overflow:auto;min-height:220px;border:1px solid #e0e7dd;border-radius:16px;background-color:#fafcf8;background-image:radial-gradient(#dbe4d8 .8px,transparent .8px);background-size:20px 20px;padding:24px}#graph svg{display:block;max-width:none}.legend{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0;color:#59695e;font-size:13px}.dot{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:6px}a{color:#28704e}#summary{color:#66766b}#items{margin-top:16px}@media(max-width:750px){.grid{grid-template-columns:1fr}header{padding:20px}main{padding:16px}.cards{grid-template-columns:1fr}h1{font-size:1.5rem}}
+:root{color-scheme:light;font:15px system-ui;background:#fff;color:#24332e}*{box-sizing:border-box}body{margin:0}header{padding:24px 4vw;background:#fff;border-bottom:1px solid #e3e8e4}h1{margin:4px 0 16px;font-size:1.8rem;letter-spacing:-.04em}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;color:#68776d}main{padding:20px 2vw;max-width:none;margin:auto}button,select,input{font:inherit;background:#fff;color:inherit;border:1px solid #d0d9d2;border-radius:8px;padding:8px 12px;margin:4px}button{cursor:pointer}button:hover{background:#edf5ef}button:focus-visible,select:focus-visible,svg [role=button]:focus-visible{outline:3px solid #357657;outline-offset:3px}small,.muted{color:#66766b}#connection{color:#28704e}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{background:#fff;border:1px solid #dce4de;border-radius:12px;padding:16px}.card h3{margin:0 0 12px}.badge{display:inline-block;background:#f2f5f2;padding:3px 8px;border-radius:12px;margin-right:8px}.running{border-color:#d9ad47}.completed{border-color:#69a785}.blocked,.failed{border-color:#d98779}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:500px;overflow:auto;background:#f6f8f5;padding:16px;border-radius:8px}details{margin:12px 0}summary{cursor:pointer}li{margin:10px 0;overflow-wrap:anywhere}.gap{color:#9b472b}h2{font-size:1.15rem;margin-top:28px}#drawer{position:fixed;right:0;top:0;bottom:0;width:min(510px,100%);z-index:10;overflow:auto;background:white;box-shadow:-8px 0 40px #24332e22;padding:26px;border-left:1px solid #dce4de}#drawer h2{margin-top:14px}#detailSummary p{line-height:1.6;overflow-wrap:anywhere}[data-part=graph]{overflow:auto;min-height:max(460px,60vh);border:1px solid #e0e7dd;border-radius:16px;background-color:#fafcf8;background-image:radial-gradient(#dbe4d8 .8px,transparent .8px);background-size:20px 20px;padding:24px}[data-part=graph] svg{display:block;max-width:none}.legend{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0;color:#59695e;font-size:13px}.dot{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:6px}a{color:#28704e}[data-part=summary]{color:#66766b}[data-part=items]{margin-top:16px}@media(max-width:750px){.grid{grid-template-columns:1fr}header{padding:20px}main{padding:16px}.cards{grid-template-columns:1fr}h1{font-size:1.5rem}[data-part=graph]{min-height:max(360px,60vh)}}
 </style>
-<header><div class="eyebrow">Live workspace / Task progress</div><h1 id="pageTitle">Task observability browser</h1><div class="toolbar"><span id="connection" role="status">Connecting…</span><button id="refresh">Refresh</button><label><input id="pause" type="checkbox">Pause updates</label><small id="updated"></small></div></header>
+<header><div class="eyebrow">Live workspace / Task progress</div><h1 id="pageTitle">Task observability browser</h1><div class="toolbar"><label>Task <select id="task"></select></label><button id="overviewButton" hidden>Overview</button><span id="connection" role="status">Connecting…</span><button id="refresh">Refresh</button><label><input id="pause" type="checkbox">Pause updates</label><small id="updated"></small></div></header>
 <main>
-<p class="muted">Work status comes from explicit records. A running record does not prove current activity. Check results stay separate.</p>
-<div class="toolbar"><label>Task <select id="task"></select></label><label>Work status <select id="filter"><option value="">All</option><option>planned</option><option>running</option><option>blocked</option><option>completed</option><option>failed</option><option>cancelled</option></select></label></div>
-<p id="summary"></p><div id="gaps" role="alert"></div>
-<h2>Task canvas</h2><p class="muted">Follow the plan from left to right. Select any task to see what happened.</p>
-<div class="legend"><span><i class="dot" style="background:#45916a"></i>Completed</span><span><i class="dot" style="background:#c49a32"></i>Running</span><span><i class="dot" style="background:#9aa89d"></i>Pending</span><span><i class="dot" style="background:#c67759"></i>Blocked / failed</span></div><div id="graph"></div>
-<details><summary>Work item list</summary><div id="items" class="cards"></div></details>
-<div class="grid"><section><h2>Recorded execution flow</h2><ol id="flow"></ol></section><section><h2>Checks and capture</h2><p id="assurance"></p><div id="checks"></div></section></div>
+<section id="overview" hidden><h2>Project overview</h2><p id="overviewSummary" class="muted"></p><div id="projectGaps" role="alert"></div><div data-part="graph" id="projectGraph"></div><details><summary>Task connections</summary><div id="projectLinks"></div></details></section><div id="tasks"></div>
+<template id="taskTemplate"><section class="task-context"><p data-part="summary"></p><div data-part="gaps" role="alert"></div>
+<div data-part="projectPlan"></div><h2>Task canvas</h2><p class="muted">Follow the plan from left to right. Select any task to see what happened.</p>
+<div class="legend"><span><i class="dot" style="background:#45916a"></i>Completed</span><span><i class="dot" style="background:#c49a32"></i>Running</span><span><i class="dot" style="background:#9aa89d"></i>Pending</span><span><i class="dot" style="background:#c67759"></i>Blocked / failed</span></div><div data-part="graph"></div>
+<details><summary>Work item list</summary><div data-part="items" class="cards"></div></details>
+<div class="grid"><section><details data-panel="flow"><summary>Recorded Execution Flow</summary><ol data-part="flow"></ol></details></section><section><h2>Checks and capture</h2><p data-part="assurance"></p><div data-part="checks"></div></section></div>
+
+<details data-panel="audit"><summary>Audit History</summary><p class="muted">Recording order is preserved. Timestamps alone do not establish causal order. Earlier plan revisions remain here.</p><label>Search records <input data-part="search" type="search" placeholder="ID, reason or skill"></label><div data-part="history"></div></details>
+<details><summary>Full task evidence</summary><pre data-part="evidence"></pre></details>
+</section></template>
 <section id="drawer" hidden><button id="close">Close details</button><h2 id="detailTitle"></h2><div id="detailSummary"></div><details><summary>Full record</summary><pre id="detail"></pre></details></section>
-<h2>Audit history</h2><p class="muted">Recording order is preserved. Timestamps alone do not establish causal order. Earlier plan revisions remain here.</p><label>Search records <input id="search" type="search" placeholder="ID, reason or skill"></label><div id="history"></div>
-<details><summary>Full task evidence</summary><pre id="evidence"></pre></details>
 </main>
 <script>
 'use strict';
-const $=id=>document.getElementById(id);let model=null,selected='',busy=false;
+const $=id=>document.getElementById(id);let model=null,busy=false,selectedTask=null;const panels=new Map();
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function inspect(title,value){$('drawer').hidden=false;$('detailTitle').textContent=title;$('detail').textContent=JSON.stringify(value,null,2);$('detailSummary').replaceChildren();}
-function inspectItem(item){
- const task=model.tasks.find(t=>t.path===selected),w=task.work;
+function inspectItem(item,task){
+ const w=task.work;
  inspect(item.label,item);const panel=$('detailSummary');
  for(const text of ['Status: '+item.status,'Evidence: '+item.evidenceStatus,'Origin: '+(item.origin||'agent-declared'),'Requires: '+(item.requires.join(', ')||'none')])panel.append(el('p',text));
  if(item.skill)panel.append(el('p','Skill: '+item.skill));
@@ -34,32 +35,72 @@ function inspectItem(item){
 }
 function button(label,fn){const b=el('button',label);b.onclick=fn;return b;}
 function render(){
- if(!model)return;const task=model.tasks.find(t=>t.path===selected)||model.tasks[0];if(!task)return;selected=task.path;$('task').value=selected;$('pageTitle').textContent=task.name;document.title=task.name+' · Task observability browser';
- const w=task.work,items=Object.values(w.items),filter=$('filter').value;
+ if(!model)return;
+ if(!model.tasks.some(t=>t.path===selectedTask))selectedTask=model.project?null:(model.tasks[0]?.path??null);
+ const task=model.tasks.find(t=>t.path===selectedTask),title=task?.name||model.project?.name||'Task observability browser';
+ $('pageTitle').textContent=title;document.title=(task||model.project)?title+' · Task observability browser':title;
+ $('task').replaceChildren(...model.tasks.map(t=>{const o=el('option',t.name);o.value=t.path;return o;}));if(model.project){const o=el('option','Project overview');o.value='';$('task').prepend(o);}$('task').value=selectedTask??'';$('task').disabled=!model.tasks.length&&!model.project;
+ $('overviewButton').hidden=!model.project||!selectedTask;$('overview').hidden=!model.project||selectedTask!==null;if(model.project&&selectedTask===null)drawOverview();
+ const paths=new Set(model.tasks.map(t=>t.path));for(const [path,root]of panels)if(!paths.has(path)){root.remove();panels.delete(path);}
+ for(const task of model.tasks){let root=panels.get(task.path);if(!root){root=$('taskTemplate').content.firstElementChild.cloneNode(true);panels.set(task.path,root);$('tasks').append(root);}
+ root.hidden=task.path!==selectedTask;renderTask(task,root);}
+}
+function chooseTask(path){selectedTask=path||null;$('drawer').hidden=true;render();if(model.project)refresh();}
+function drawOverview(){
+ const tasks=model.tasks,project=model.project;
+ $('overviewSummary').textContent=tasks.length+' tasks · '+project.edges.length+' recorded connections · Select a task to open its work canvas';
+ $('projectGaps').replaceChildren(...project.gaps.map(g=>el('p',g,'gap')));
+ $('projectLinks').replaceChildren(...project.edges.map(e=>button(e.kind+': '+(tasks.find(t=>t.path===e.source)?.name||e.source)+' → '+(tasks.find(t=>t.path===e.target)?.name||e.target),()=>inspect('Task connection',e))));
+ const host=$('projectGraph');host.replaceChildren();
+ if(!tasks.length){host.append(el('p','No SDD task folders found. New tasks appear here during updates.'));return;}
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),cols=Math.max(1,Math.floor((host.clientWidth-48)/330)),positions=new Map();
+ tasks.forEach((t,n)=>positions.set(t.path,{x:24+(n%cols)*330,y:24+Math.floor(n/cols)*160}));
+ svg.setAttribute('width',cols*330+24);svg.setAttribute('height',Math.ceil(tasks.length/cols)*160+24);svg.setAttribute('aria-label','All SDD tasks and recorded connections');
+ function make(tag,attrs,text,parent=svg){const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;parent.append(n);return n;}
+ for(const e of project.edges){const a=positions.get(e.source),b=positions.get(e.target);if(!a||!b)continue;const line=make('path',{d:`M ${a.x+140} ${a.y+112} C ${a.x+140} ${a.y+145},${b.x+140} ${b.y-25},${b.x+140} ${b.y}`,fill:'none',stroke:e.kind==='contains'?'#9eb7a8':'#bd9a53','stroke-width':2});make('title',{},e.kind+' · '+e.origin,line);line.style.cursor='pointer';line.onclick=()=>inspect('Task connection',e);}
+ for(const t of tasks){const{x,y}=positions.get(t.path),counts={};for(const i of Object.values(t.work.items))counts[i.status]=(counts[i.status]||0)+1;
+ const status=counts.running?'running':counts.blocked||counts.failed?'blocked':Object.keys(counts).length===1&&counts.completed?'completed':Object.keys(counts).length?'pending':t.projectPlan?'planned':'unknown';
+ const color={running:'#b28b24',blocked:'#bd7750',completed:'#45916a',pending:'#8c9e91',planned:'#8c9e91',unknown:'#8c9e91'}[status];
+ const g=make('g',{role:'button',tabindex:0,'aria-label':t.name+' · '+status,style:'cursor:pointer','data-task':t.path});make('title',{},t.name,g);make('rect',{x,y,width:286,height:118,rx:12,fill:'#fff',stroke:color,'stroke-width':1.5},undefined,g);
+ make('text',{x:x+16,y:y+23,fill:color,'font-size':11},status.toUpperCase(),g);
+ const label=t.name.length>34?t.name.slice(0,33)+'…':t.name;make('text',{x:x+16,y:y+48,fill:'#24332e','font-size':14,'font-weight':600},label,g);
+ const summary=Object.entries(counts).map(([k,v])=>v+' '+k).join(' · ')||'No work records';make('text',{x:x+16,y:y+73,fill:'#66766b','font-size':11},summary.length>44?summary.slice(0,43)+'…':summary,g);make('text',{x:x+16,y:y+97,fill:'#66766b','font-size':11},t.work.events.length+' events · Open task →',g);
+ g.onclick=()=>chooseTask(t.path);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick();}};
+ }
+ host.append(svg);
+}
+function renderTask(task,root){
+ const $=id=>root.querySelector('[data-part="'+id+'"]');
+ const w=task.work,items=Object.values(w.items);
+ const plan=$('projectPlan');plan.replaceChildren();
+ if(task.projectPlan){const p=task.projectPlan;plan.append(el('h2','Project task plan'),el('p','Task '+p.id+' · Revision '+p.revision+' · '+p.origin),el('p',p.goal),el('p','Requires: '+(p.requires.join(', ')||'none')),el('h3','Acceptance conditions'));
+ const list=el('ul');for(const condition of p.acceptance)list.append(el('li',condition));plan.append(list,el('p','Acceptance evidence: unknown. Conditions are planned requirements.'),button('Inspect project task plan',()=>inspect('Project task plan',p)));}
+
  $('summary').textContent=`Plan ${w.revision||'not recorded'} · ${items.length} work items · ${w.events.length} records · ${w.revisions.length} plan revisions`;
  $('gaps').replaceChildren(...w.gaps.map(g=>el('p',g,'gap')));$('items').replaceChildren();
  if(!items.length)$('items').append(el('p','No plan recorded. Earlier work is unknown.'));
- for(const item of items.filter(i=>!filter||i.status===filter)){
+ for(const item of items){
   const c=el('article',undefined,'card '+item.status);c.append(el('h3',item.label),el('span',item.status,'badge'),el('small','Evidence: '+item.evidenceStatus));
   c.append(el('p',`ID: ${item.id} · Origin: ${item.origin||'agent-declared plan'}`),el('p','Requires: '+(item.requires.join(', ')||'none')));
   if(item.skill)c.append(el('p','Skill: '+item.skill));
-  c.append(button('Inspect item',()=>inspectItem(item)));$('items').append(c);
+  c.append(button('Inspect item',()=>inspectItem(item,task)));$('items').append(c);
  }
- drawGraph(items);
+ drawGraph(items,root,task);
  $('flow').replaceChildren();for(const e of w.events.filter(e=>e.kind!=='plan'&&e.revision===w.revision)){
   const label=e.kind==='handoff'?`${e.source} → ${e.target}`:`${e.item} → ${e.status}`;
   const li=el('li');li.append(button(label,()=>inspect('Flow '+e.id,e)),el('span',' '+e.reason));$('flow').append(li);
  }
  if(!$('flow').children.length)$('flow').append(el('li','No execution flow recorded.'));
- const ev=task.evidence;$('assurance').textContent=ev.error?'Evidence unavailable: '+ev.error:'Current assurance: '+JSON.stringify(ev.assurance||'not available');
+ const ev=task.evidence;$('assurance').textContent=ev.deferred?'Select this task to load check evidence.':ev.error?'Evidence unavailable: '+ev.error:'Current assurance: '+JSON.stringify(ev.assurance||'not available');
  $('checks').replaceChildren();for(const c of ev.checks||[])$('checks').append(button(c.id+' · '+c.status,()=>inspect('Check '+c.id,c)));
  for(const s of ev.spans||[])$('checks').append(button('Span '+s.id+' · '+s.status,()=>inspect('Recorded span',s)));
  for(const g of ev.gaps||[])$('checks').append(el('p',g.question||JSON.stringify(g),'gap'));
  if(!(ev.checks||[]).length&&!(ev.spans||[]).length)$('checks').append(el('p','No checks or spans recorded.'));
- $('evidence').textContent=JSON.stringify(ev,null,2);renderHistory(w.events);
+ $('evidence').textContent=JSON.stringify(ev,null,2);renderHistory(w.events,root);$('search').oninput=()=>renderHistory(w.events,root);
 }
-function renderHistory(events){const q=$('search').value.toLowerCase();$('history').replaceChildren();for(const e of events){if(q&&!JSON.stringify(e).toLowerCase().includes(q))continue;const d=el('details');d.append(el('summary',`${e.kind} · ${e.item||e.revision} · ${e.status||e.reason} · ${e.timestamp}`),el('pre',JSON.stringify(e,null,2)));$('history').append(d);}}
-function drawGraph(items){
+function renderHistory(events,root){const $=id=>root.querySelector('[data-part="'+id+'"]');const q=$('search').value.toLowerCase();$('history').replaceChildren();for(const e of events){if(q&&!JSON.stringify(e).toLowerCase().includes(q))continue;const d=el('details');d.append(el('summary',`${e.kind} · ${e.item||e.revision} · ${e.status||e.reason} · ${e.timestamp}`),el('pre',JSON.stringify(e,null,2)));$('history').append(d);}}
+function drawGraph(items,root,task){
+ const $=id=>root.querySelector('[data-part="'+id+'"]');
  $('graph').replaceChildren();if(!items.length){$('graph').append(el('p','No plan recorded. Earlier work is unknown.'));return;}
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
  const levels=new Map(),byId=new Map(items.map(i=>[i.id,i]));
@@ -68,18 +109,18 @@ function drawGraph(items){
  const width=(Math.max(...levels.values())+1)*310+24,height=Math.max(...rows.values())*126+24;
  svg.setAttribute('width',width);svg.setAttribute('height',height);svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('aria-label','All tasks and prerequisites');
  function make(tag,attrs,text,parent=svg){const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;parent.append(n);return n;}
- const defs=make('defs',{}),marker=make('marker',{id:'arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto'},undefined,defs);make('path',{d:'M 0 0 L 10 5 L 0 10 z',fill:'#a3b2a5'},undefined,marker);
- for(const i of items)for(const d of i.requires){const a=positions.get(d),b=positions.get(i.id);make('path',{d:`M ${a.x+262} ${a.y+46} C ${a.x+286} ${a.y+46},${b.x-24} ${b.y+46},${b.x} ${b.y+46}`,fill:'none',stroke:'#a3b2a5','stroke-width':1.5,'marker-end':'url(#arrow)'});}
+ const defs=make('defs',{}),marker=make('marker',{id:'arrow-'+model.tasks.indexOf(task),viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto'},undefined,defs);make('path',{d:'M 0 0 L 10 5 L 0 10 z',fill:'#a3b2a5'},undefined,marker);
+ for(const i of items)for(const d of i.requires){const a=positions.get(d),b=positions.get(i.id);make('path',{d:`M ${a.x+262} ${a.y+46} C ${a.x+286} ${a.y+46},${b.x-24} ${b.y+46},${b.x} ${b.y+46}`,fill:'none',stroke:'#a3b2a5','stroke-width':1.5,'marker-end':'url(#arrow-'+model.tasks.indexOf(task)+')'});}
  const colors={completed:['#edf7ef','#45916a'],running:['#fff8e6','#b28b24'],planned:['#ffffff','#8c9e91'],blocked:['#fff1e8','#bd7750'],failed:['#fff0ee','#bf6459'],cancelled:['#f1f2f1','#909891']};
  for(const i of items){const{x,y}=positions.get(i.id),[fill,stroke]=colors[i.status]||colors.planned;
  const g=make('g',{tabindex:0,role:'button','aria-label':i.label+' · '+i.status,style:'cursor:pointer'});make('title',{},i.label,g);
  make('rect',{x,y,width:262,height:94,rx:12,fill,stroke,'stroke-width':1.3},undefined,g);
  make('circle',{cx:x+18,cy:y+20,r:4,fill:stroke},undefined,g);make('text',{x:x+30,y:y+24,fill:stroke,'font-size':11,'font-weight':600},i.status.toUpperCase(),g);
  const words=i.label.match(/.{1,28}(?:\s|$)|.{1,28}/g)||[i.id];for(const [n,line]of words.slice(0,2).entries())make('text',{x:x+16,y:y+48+n*18,fill:'#24332e','font-size':13,'font-weight':600},line.trim()+(n===1&&words.length>2?'…':''),g);
- g.onclick=()=>inspectItem(i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick();}};
+ g.onclick=()=>inspectItem(i,task);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick();}};
  }
  $('graph').append(svg);
 }
-async function refresh(){if(busy)return;busy=true;try{const r=await fetch('/api/state',{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);const next=await r.json();if(next.schemaVersion!==1||!Array.isArray(next.tasks))throw Error('Unsupported response');model=next;const old=selected;$('task').replaceChildren(...model.tasks.map(t=>{const o=el('option',t.name);o.value=t.path;return o;}));selected=old;render();$('connection').textContent='Connected';$('updated').textContent='Updated '+new Date().toLocaleTimeString();}catch(e){$('connection').textContent='Disconnected · '+e.message+' · last good data retained';}finally{busy=false;}}
-$('task').onchange=()=>{selected=$('task').value;render();};$('filter').onchange=render;$('search').oninput=render;$('refresh').onclick=refresh;$('close').onclick=()=>{$('drawer').hidden=true;};setInterval(()=>{if(!$('pause').checked)refresh();},2000);refresh();
+async function refresh(){if(busy)return;busy=true;try{const r=await fetch('/api/state'+(model?.project&&selectedTask?'?task='+encodeURIComponent(selectedTask):''),{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);const next=await r.json();if(next.schemaVersion!==1||!Array.isArray(next.tasks))throw Error('Unsupported response');model=next;render();$('connection').textContent='Connected';$('updated').textContent='Updated '+new Date().toLocaleTimeString();}catch(e){$('connection').textContent='Disconnected · '+e.message+' · last good data retained';}finally{busy=false;}}
+$('task').onchange=()=>chooseTask($('task').value);$('overviewButton').onclick=()=>chooseTask(null);$('refresh').onclick=refresh;$('close').onclick=()=>{$('drawer').hidden=true;};setInterval(()=>{if(!$('pause').checked)refresh();},2000);refresh();
 </script></html>

@@ -109,3 +109,120 @@ Source: user requests the name “Task observability browser”.
   initial heading. After task selection, keep the context heading (R11) and
   use “CONTEXT · Task observability browser” as the document title.
 R1–R14 remain in force. This wording change does not affect recording or serving.
+
+## Revision 5 — canvas space and secondary panels (2026-12-19)
+
+Source: user removes task and work-status selection, requests a larger canvas,
+and requests minimizable Recorded Execution Flow and Audit History, closed initially.
+- R16: Remove task and work-status selectors. Show all configured task contexts
+  as separate sections, with all current-plan items in each canvas and work list.
+  This replaces R10's reference to a list filter. CLI task scope is retained.
+- R17: Give each canvas the available page width and at least 60vh height, with
+  a 460px minimum on desktop and a 360px minimum on narrow screens. Keep
+  scrolling for large plans and readable node labels. These sizes are agent
+  layout choices for the user's larger-canvas request.
+- R18: Recorded Execution Flow and Audit History have keyboard-accessible
+  expand/collapse controls. Start both closed for each task on page load.
+  Keep the user's open/closed state across polling. Expanded panels retain
+  existing record details, history search and ordering.
+R1–R15 remain in force except for the selector/filter wording above. R11 and
+R15 context titles apply per task; a multi-task page uses the browser name
+as its document title and shows each task's context heading. No capture changes.
+Required scenarios: one and multiple configured tasks, empty plans, all statuses,
+initial closed panels, expand/collapse by keyboard and pointer, refresh while
+open, separate histories, node details, desktop and narrow canvas sizes.
+
+## Revision 6 — top task selector and less repeated text (2026-12-19)
+
+Source: user restores the task selector at the top, removes the explanatory
+work-status paragraph, and removes the repeated task name below that paragraph.
+- R19: Put a labeled task selector at the top. Show the selected task's canvas,
+  work items and secondary panels. Switching changes the context and document
+  title. Keep all configured tasks available in this selector. This replaces
+  R16's removed task selector and simultaneous task-section display. Keep the
+  work-status filter removed and show all current-plan statuses.
+- R20: Remove the paragraph starting “Work status comes from explicit records”
+  and the repeated task heading below it. Keep the selected context once as
+  the page heading, plus its selector option. Recording and evidence semantics
+  (R1, R4, R6) remain unchanged and details stay available.
+R1–R18 remain except the explicit R16 and multi-task-title replacements above.
+R17 canvas size and R18 initially closed panels remain. Agent choices: choose
+the first configured task initially; keep selection, per-task panel state and
+search text during refresh and switches; use an empty selector when no task
+is available. Required scenarios: zero/one/multiple contexts, switch and
+refresh, duplicate work IDs across tasks, empty plan, removed repeated text,
+all statuses, closed initial panels and retained canvas sizes.
+
+## Revision 7 — live project overview (2026-12-19)
+
+Source: user requests all executed tasks, their connections, task selection to
+zoom into work, and new progress without restarting; confirms all SDD tasks in
+this project. R1–R20 remain except the initial selected-task rule in revision 6.
+- R21: Add optional `serve --project ROOT`. On each poll discover SDD task
+  folders below sdd-docs/formal-reasoning with a README.md or work stream.
+  Include nested tasks, deduplicate exact resolved paths, and exclude symlink
+  directories. Retain explicit CLI task serving. Discovery reads existing data;
+  it never creates work history. Folder-only tasks have unknown work state.
+- R22: Start project mode at a project overview canvas with every discovered
+  task, including tasks with no work records. Show work status counts and
+  recorded-event counts. Select a node or top selector to open that task's
+  current work canvas. Provide an Overview control and selector option.
+  Keep selection and per-task panel state across polls. Removed selected tasks
+  return to the overview. Single-task explicit mode retains its existing start.
+- R23: Show connections supported by stored task relationships. Nested task
+  folders have labeled containment edges. Project database dependsOn records
+  have labeled dependency edges when both outcomes map to discovered tasks.
+  Map stage artifact basenames to the longest matching task folder name
+  (exact name or name followed by a hyphen), or use a containing task folder.
+  These grouping rules are agent assumptions, not claims of causal execution.
+  Keep edge record IDs and origin available for inspection. Report unresolved
+  dependency endpoints and invalid database data as gaps. Isolated nodes are
+  valid; do not invent connections from timestamps or execution order.
+- R24: Re-read task discovery, relationships and task streams during polling.
+  New folders, status changes and links appear without a service restart.
+  Keep loopback/Host/read-only, port fallback, prefix validation, last-good
+  display and the two-second polling policy. No atomic project-wide snapshot
+  or fixed response-time guarantee. Finite local project trees are assumed.
+Required scenarios: empty project; nested folders; completed/running/pending and
+unknown tasks; project added after service start; duplicate CLI/discovered paths;
+new event; selected task removed; symlink exclusion; explicit-mode compatibility;
+connected and isolated tasks; missing/malformed relationship data; keyboard zoom
+and overview return. All prior event/evidence/capture limits remain in force.
+
+## Revision 8 — upfront project plan (2026-12-19)
+
+Source: user approves a project plan with task IDs, goals, dependencies and
+acceptance conditions, linked to later work and outcomes. R1–R24 remain.
+- R25: Add project-plan and project-plan-status commands with --project ROOT.
+  Register a finite JSON task list with unique IDs, labels, nonempty goals and
+  nonempty lists of acceptance strings. Each task has requires IDs and a unique
+  project-relative path below sdd-docs/formal-reasoning. Default path is that
+  root plus the task ID; default IDs must be single safe path components.
+  Reject missing prerequisites, cycles, duplicate paths and paths that escape
+  the reasoning root or traverse symlinks. Empty project plans are valid.
+- R26: Store named plan revisions with reason, time and declared origin in a
+  separate project plan stream. Validate before append; serialize writers.
+  Reject reused revision names and moving an existing ID to a different path
+  or assigning its path to another ID, including across removed revisions.
+  Keep all previous revisions. Invalid commands leave the stream unchanged.
+  A damaged suffix gives a visible gap; refuse writes to a damaged stream.
+- R27: Project mode merges current planned tasks with discovered tasks by exact
+  path. Show planned tasks and prerequisite edges before task folders exist.
+  Show plan revision, IDs, goals, acceptance conditions and prerequisite IDs in
+  selected task details. Use planned labels for planned task titles. Re-read
+  plan data each poll. Selection opens its work records and existing evidence.
+  A plan alone displays planned work with unknown evidence and creates no task
+  folder, work event, success result or acceptance receipt. Work without a plan
+  remains supported. Removing a task from a revision does not delete its data.
+- R28: Keep planned prerequisite edges distinct from containment and outcome
+  dependencies, with plan revision and origin. These are scheduling declarations;
+  do not infer causal execution or verified acceptance. Cross-task start gates,
+  automatic execution and automatic capture are outside this extension.
+
+Agent choices: store project plans in the project's existing observability capture
+folder as project-plan.jsonl; use the existing POSIX lock and prefix policy.
+Paths and IDs have exact equality. Single-machine local-file limits still apply.
+Required scenarios: upfront plan without folders, empty plan, dependencies,
+invalid/cyclic plans, path escape/symlink/alias rejection, revisions, stable ID/path,
+corrupt suffix, concurrent writers, folder/work arriving later, browser plan
+inspection, polling without restart, retained explicit serving and evidence limits.

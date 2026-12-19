@@ -1,0 +1,13 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "bff9b4bc72c475ea08738580698de29748bb7a0f9377a0025d60341521ff29fe"
+  },
+  "method": "Constructive whole-set argument with task-keyed panel states and unchanged stream/port models",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/layout-consistency.md",
+    "sdd-docs/formal-reasoning/live-observability/catalog-lookup-log.md"
+  ],
+  "blockingGaps": []
+}

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "4c55b6d3f7cf23708c1e11e0d2740f5d4e4ca7a48813131a6f67369ed2bbb4ef"
+  },
+  "method": "Direct constructive finite-model argument; no compiled proof",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/project-consistency.md"
+  ],
+  "blockingGaps": []
+}

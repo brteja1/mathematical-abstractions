@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "120f922ed536f43cba0e83533755c585312288085ac870958b45b2a97e3aacff"
+  },
+  "method": "Direct constructive argument over finite maps, DAGs and retained stream/view contracts",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/plan-consistency.md"
+  ],
+  "blockingGaps": []
+}
