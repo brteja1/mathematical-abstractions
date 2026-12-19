@@ -221,3 +221,57 @@ Project placement uses left-to-right dependency columns. Separate connected
 groups use separate row bands. Cycles have marked groups; arrows within a cycle
 can point back. Both connection types affect placement, but parent-child links
 remain distinct from prerequisites. Status updates keep positions fixed.
+
+### Read-only task context
+
+A task view has Specification, Needs your review, Implemented and Pending /
+future sections. Context is explicit. Missing context shows unknown. Completed
+work and active/outstanding work also appear as separate work-record summaries.
+Completion does not establish verification or user approval.
+
+Write context from the agent terminal. Supply a JSON object with exactly four
+lists. Each entry needs a unique `id`, `title` and `explanation`; `source` is an
+optional text locator. Review entries need `status: pending` or `resolved`.
+Resolved reviews also need `decision`. For example:
+
+```json
+{
+  "specification": [{"id":"S1","title":"Read-only browser","explanation":"All updates occur in the agent terminal.","source":"requirements/task.md:R1"}],
+  "review": [{"id":"Q1","title":"Review scope","explanation":"Confirm the proposed scope.","status":"pending"}],
+  "implemented": [],
+  "pending": [{"id":"P1","title":"Next increment","explanation":"Implement after the scope decision."}]
+}
+```
+
+```sh
+python3 scripts/skill_observability_live.py context TASK --revision context-v1 --reason 'Record current task context' --file /tmp/context.json
+```
+
+Each command records a complete replacement revision in
+`TASK/.assurance/observability/context.jsonl`, with earlier revisions retained.
+Use a new revision name for every update. Preserve damaged streams; writers
+refuse them. Project discovery includes context-only task folders. Polling loads
+new context without a server restart and preserves section and graph state.
+Source locators are plain text in the explanation drawer. The server does not
+open arbitrary files or offer write/approval routes. Review decisions remain
+agent declarations, including when the agent reports a user's terminal decision.
+This command does not automatically capture old work or parse specification files.
+
+### Task document links
+
+Attach recorded document text from the terminal with the context command:
+
+```sh
+python3 scripts/skill_observability_live.py context TASK --revision docs-1 \
+  --reason "Attach requirements and design" --file context.json \
+  --requirements sdd-docs/requirements/live-observability.md \
+  --design sdd-docs/architecture/live-observability-context.md \
+  --mapping sdd-docs/formal-reasoning/live-observability/context-design.md
+```
+
+The three links in the task view open recorded text, source path, SHA-256 and
+context revision. Missing attachments show unavailable. Each file must be UTF-8
+and at most 512 KiB. Source edits need a new context revision. Supply the complete
+four context lists and all wanted document arguments on each revision; omitted
+document arguments clear the latest attachments. History retains prior text.
+The browser has no file access or edit route. Text renders without active Markdown.

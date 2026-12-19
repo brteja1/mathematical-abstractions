@@ -34,3 +34,6 @@ Use the [specification-first gate](../spec-driven-development/references/require
 Run its check before dependent edits, after handoff or resume, and before delivery.
 If a new change appears during work, stop dependent edits and start a new gate.
 This rule applies to standalone stages, repairs, extensions, and documentation changes.
+
+
+When using the local task observability browser, follow the orchestrator [task browser document guidance](../spec-driven-development/references/task-browser-documents.md). Attach or refresh the current requirements, design, and abstraction mapping snapshots as they become available.

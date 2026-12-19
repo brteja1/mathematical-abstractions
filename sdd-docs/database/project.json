@@ -8190,6 +8190,764 @@
         "R39",
         "R40"
       ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability-context.md": "969e1a788f53761f0692591effd2d04652f11e6e5c79649b9d91b77d7bfc4cc4",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-specify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/changes/live-observability-context.md": "45030d96d9f9f31765b40f1fc69984d9b6892e6e1d144f9ca7f3a7016c9658f0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/architecture/live-observability-context.md": "2264ca0b86cc8f0b6ba8fe329c62b8be14c73d683c81620d3b759c45928bf39a",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/plans/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-design"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/plans/live-observability-context.md": "823a25dab6e9d70c9d9bb764af29b08ec986ec067a3f03579dd34da4ca175156",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-plan",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-plan",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-plan": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-plan"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/implementation/live-observability-context.md": "d5be975cd62c7c8d6b2231a7346a155e948cc7292c1e34c007a68de3ab67ef6b",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-implement"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "sdd-docs/tests/live-observability-context.md": "56f6a37804967dcd4cae21b9c554585920b636c09dad3305638cffd4a6c1c662",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-test"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "sdd-docs/verification/live-observability-context.md": "96cf4278d5e57affbdada683fd01dd645bc4e2bc158f7ec07b5f96652315c9a1",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "next stage",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-context.md",
+      "assumedRequirements": [
+        "Complete explicit JSONL revisions; plain-text source locators; absent context unknown"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-CONTEXT-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-CONTEXT-sdd-verify"
+      ],
+      "fingerprints": {
+        "scripts/skill_observability_live.html": "cdbc6e9f04ac1a060d8df5ca30d1b9dbdaa1252a4089e6ecd1089cc5cd5ad6c9",
+        "scripts/skill_observability_live.py": "b99c7e2d75b97e5a3dc018e7c396a64da2d8ea54d8fe130625b7afdeb1c6e1b0",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md": "36180dc950a48ba191754e4cd8c5a27745c4db0add56962c62e84ea77b14ac8e",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md": "f965f8bac63b10362c036944e64499adc98099973d6217a45b510c7e6a0fed45",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json": "23cb07bb046e067a65547495dec09e791a592525adf7d2c923e45122adeb3360",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json": "e5d606d13b8811f5c75804b72e8dcf0f29154cb699983745809d2f324fb02758",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json": "f7490cac96862da2e16531613911ea84adb133908ac6d7faa3145eb2220aab1f",
+        "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2",
+        "sdd-docs/reviews/live-observability-context.md": "e65cf1b6c85321fdbf3563d448793a1a7c75e85d6851ade0e3ddec50b1a32ba7",
+        "tests/test_skill_observability_live.py": "f0a7c3541c4965681379c75906f5e2032133f5fbd1626ff27d5a1b1912a7c723"
+      },
+      "gaps": [
+        "Finite tests and same-agent review; one pinned Lean runtime check skipped"
+      ],
+      "id": "LIVE-CONTEXT-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/formal-reasoning/live-observability/context-design.md",
+        "sdd-docs/formal-reasoning/live-observability/context-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/result.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/context-revision15/live-context-map.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Read-only task context: specification, explicit review requests, implemented and pending work; terminal updates only. Checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R41",
+        "R42",
+        "R43",
+        "R44"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability-documents.md": "baa871e819b4399a61e8239578e5c36d5eef273ea4a1013276f4ac2f568cc225",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-specify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-specify"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/changes/live-observability-documents.md": "4d0dacbcb1847913d695e7861ddc001968b4e5a4d758a31e7b347ddd97c2d296",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-validate-spec",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-validate-spec"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/architecture/live-observability-documents.md": "a247ec26423fd7c278d91a51eaf3858b9b7299409be5207d71c1fa18afdf832d",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-design",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-design"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/implementation/live-observability-documents.md": "cab87bc510e3c9f4af449878550c36562c93794e61b09f10ef520650cc28bf46",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-implement",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-implement"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "sdd-docs/tests/live-observability-documents.md": "9061328a737a6e1d5cdcae4cfdf040a6ea9b7bf0aeec64c747df0cfd3a12ff3f",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-test",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-test"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "sdd-docs/verification/live-observability-documents.md": "9968a50f4938399a7a45769e8213f5d96070f9e397345df9fa2e421d5cbb7376",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-verify",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability-documents.md",
+      "assumedRequirements": [
+        "Optional three-key snapshot map; 512 KiB limit; explicit terminal refresh"
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-DOCS-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-DOCS-sdd-verify"
+      ],
+      "fingerprints": {
+        "docs/SKILL_OBSERVABILITY.md": "78f782fd9d53ef120c9265e998a9ccf2d2096ad35055ae6d4aa20e59b3981298",
+        "scripts/skill_observability_live.html": "96e4c5d9e3ea7861a75009658f924f7c5da82f39e6a5a7ebedc10e73c5e3453e",
+        "scripts/skill_observability_live.py": "8489a67626b94d851ceb10c4d31d10137d643bd65868eaf0fbf0c863fb61b69b",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md": "8091ca2893ca51b83b956b9ed3621377ce2dd488faca45f5d15451dc30960bfd",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md": "ba3b3b556166c72623a5c3886f2482a943d4dbd9a3c2e5570b07880e54c96474",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json": "4eff5432630c9b5add1ad7dd7e8ecce9e46117a7a825ebe27e162465da4f250d",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json": "d9b9c41c01f0848c5e1b52f16011cb557b8665ac7e4d0ce5bf0256cef7dbb23f",
+        "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80",
+        "sdd-docs/reviews/live-observability-documents.md": "74b2b4ba4e30c28e7f3565092808ac0bc54311e076195ec5f34727d05f725fe2",
+        "tests/test_skill_observability_live.py": "ba0d134ccca272b5300836493e1b83f67d1754dee6d06672f82c7eea9eed6d8c"
+      },
+      "gaps": [
+        "Finite tests; same-agent review; pinned Lean runtime skip"
+      ],
+      "id": "LIVE-DOCS-sdd-review",
+      "inputs": [
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "sdd-docs/requirements/live-observability.md",
+        "docs/SKILL_OBSERVABILITY.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-design.md",
+        "sdd-docs/formal-reasoning/live-observability/documents-consistency.md",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/documents-revision16/result.json"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Task document snapshots and read-only in-browser links; checks pass within stated scope.",
+      "suppliedRequirements": [
+        "R45",
+        "R46"
+      ]
     }
   ],
   "schemaVersion": 1,

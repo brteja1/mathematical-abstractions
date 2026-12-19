@@ -8,7 +8,7 @@
 <main>
 <section id="overview" hidden><h2>Project overview</h2><p id="overviewSummary" class="muted"></p><div class="toolbar"><button id="updateGraph">Update graph</button><span id="graphPending" role="status"></span></div><p class="legend">Solid arrow: prerequisite → dependent · Dashed arrow: parent → child · Select a connection for its source records</p><div id="projectGaps" role="alert"></div><div data-part="graph" id="projectGraph"></div><details><summary>Task connections</summary><div id="projectLinks"></div></details></section><div id="tasks"></div>
 <template id="taskTemplate"><section class="task-context"><p data-part="summary"></p><div data-part="gaps" role="alert"></div>
-<div data-part="projectPlan"></div><h2>Task canvas</h2><p class="muted">Follow the plan from left to right. Select any task to see what happened.</p>
+<div data-part="projectPlan"></div><nav data-part="documents" aria-label="Task documents"></nav><div data-part="context" class="grid"></div><h2>Task canvas</h2><p class="muted">Follow the plan from left to right. Select any task to see what happened.</p>
 <div class="legend"><span><i class="dot" style="background:#45916a"></i>Completed</span><span><i class="dot" style="background:#c49a32"></i>Running</span><span><i class="dot" style="background:#9aa89d"></i>Pending</span><span><i class="dot" style="background:#c67759"></i>Blocked / failed</span></div><div data-part="graph"></div>
 <details><summary>Work item list</summary><div data-part="items" class="cards"></div></details>
 <div class="grid"><section><details data-panel="flow"><summary>Recorded Execution Flow</summary><ol data-part="flow"></ol></details></section><section><h2>Checks and capture</h2><p data-part="assurance"></p><div data-part="checks"></div></section></div>
@@ -164,9 +164,46 @@ function drawOverview(){
  projectView.svg=svg;
  host.append(svg);attachGraph(host,svg,projectView.nodes,project.edges);host.scrollLeft=scroll.x;host.scrollTop=scroll.y;
 }
+function openDocument(label,document,revision){
+ inspect(label,{});$('detail').textContent=document.text;
+ $('detailSummary').append(el('p','Recorded document · Context '+revision),el('p',document.path),el('p','SHA-256: '+document.sha256),el('p','Source edits require a new terminal context revision.'));
+}
+function renderDocuments(task,root){
+ const host=root.querySelector('[data-part="documents"]'),context=task.context||{},documents=context.documents||{};
+ const signature=JSON.stringify([context.revision,documents]);if(host.documentSignature===signature)return;host.documentSignature=signature;host.replaceChildren();
+ for(const [key,label] of [['requirements','Requirements'],['design','Design'],['mapping','Abstraction mapping']]){
+  const document=documents[key];if(!document){host.append(el('span',label+': unavailable','badge'));continue;}
+  const link=el('a',label);link.href='#document-'+key;link.style.marginRight='20px';link.onclick=event=>{event.preventDefault();openDocument(label,document,context.revision);};host.append(link);
+ }
+}
+function renderContext(task,root){
+ renderDocuments(task,root);
+ const host=root.querySelector('[data-part="context"]');
+ const context=task.context||{revision:null,sections:null,history:[],gaps:[]};
+ const items=Object.values(task.work.items);
+ const signature=JSON.stringify([context,items]);if(host.contextSignature===signature)return;host.contextSignature=signature;
+ const open=new Map([...host.querySelectorAll('details[data-section]')].map(d=>[d.dataset.section,d.open]));host.replaceChildren();
+ for(const [key,title] of [['specification','Specification'],['review','Needs your review'],['implemented','Implemented'],['pending','Pending / future']]){
+  const d=el('details');d.dataset.section=key;d.open=open.get(key)??true;d.append(el('summary',title));
+  d.append(el('p',context.revision?'Context '+context.revision+' · agent-declared':'Context: unknown','muted'));
+  const entries=context.sections?.[key];
+  if(!entries)d.append(el('p','Unknown. No context recorded.'));else if(!entries.length)d.append(el('p','No entries declared.'));
+  for(const entry of entries||[]){const c=el('article',undefined,'card');c.append(el('h3',entry.title));
+   if(key==='review')c.append(el('p',entry.status==='pending'?'Decision requested':'Resolved · agent-reported decision'));
+   c.append(el('p',entry.explanation),button('Open explanation',()=>inspect(title,{...entry,revision:context.revision,origin:'agent-declared'})));d.append(c);}
+  if(key==='implemented'||key==='pending'){
+   const matching=items.filter(i=>key==='implemented'?i.status==='completed':['planned','running','blocked','failed'].includes(i.status));
+   d.append(el('p',key==='implemented'?'Completed work records · verification and approval remain separate':'Current work records · includes active and blocked work','muted'));
+   for(const item of matching)d.append(button(item.label+' · '+item.status,()=>inspectItem(item,task)));
+  }
+  host.append(d);
+ }
+ for(const gap of context.gaps)host.append(el('p',gap,'gap'));
+ if(context.history.length)host.append(button('Context revision history',()=>inspect('Context revision history',context.history)));
+}
 function renderTask(task,root){
  const $=id=>root.querySelector('[data-part="'+id+'"]');
- const w=task.work,items=Object.values(w.items);
+ const w=task.work,items=Object.values(w.items);renderContext(task,root);
  const plan=$('projectPlan');plan.replaceChildren();
  if(task.projectPlan){const p=task.projectPlan;plan.append(el('h2','Project task plan'),el('p','Task '+p.id+' · Revision '+p.revision+' · '+p.origin),el('p',p.goal),el('p','Requires: '+(p.requires.join(', ')||'none')),el('h3','Acceptance conditions'));
  const list=el('ul');for(const condition of p.acceptance)list.append(el('li',condition));plan.append(list,el('p','Acceptance evidence: unknown. Conditions are planned requirements.'),button('Inspect project task plan',()=>inspect('Project task plan',p)));}

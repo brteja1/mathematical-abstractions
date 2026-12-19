@@ -143,6 +143,116 @@ def record(task, kind, revision, reason, origin='agent-declared', causes=None, *
     return row
 
 
+CONTEXT_SECTIONS = ('specification', 'review', 'implemented', 'pending')
+
+
+def context_sections(sections):
+    if not isinstance(sections, dict) or set(sections) != set(CONTEXT_SECTIONS):
+        raise ValueError('Context requires specification, review, implemented and pending lists')
+    ids = set()
+    for section, entries in sections.items():
+        if not isinstance(entries, list):
+            raise ValueError('Context section must be a list')
+        for entry in entries:
+            if not isinstance(entry, dict):
+                raise ValueError('Context entry must be an object')
+            ident = text(entry.get('id'))
+            if ident in ids:
+                raise ValueError('Duplicate context entry ID')
+            ids.add(ident)
+            text(entry.get('title')); text(entry.get('explanation'))
+            if 'source' in entry:
+                text(entry['source'])
+            if section == 'review':
+                if entry.get('status') not in ('pending', 'resolved'):
+                    raise ValueError('Review requires pending or resolved status')
+                if entry['status'] == 'resolved':
+                    text(entry.get('decision'))
+    return sections
+
+
+DOCUMENT_LIMIT = 512 * 1024
+DOCUMENT_NAMES = ('requirements', 'design', 'mapping')
+
+
+def validate_documents(documents):
+    if not isinstance(documents, dict) or set(documents) - set(DOCUMENT_NAMES):
+        raise ValueError('Unknown document name')
+    for document in documents.values():
+        if not isinstance(document, dict):
+            raise ValueError('Document must be an object')
+        text(document.get('path'))
+        content = document.get('text')
+        if not isinstance(content, str) or len(content.encode('utf-8')) > DOCUMENT_LIMIT:
+            raise ValueError('Document must be UTF-8 text within 512 KiB')
+        if document.get('sha256') != hashlib.sha256(content.encode('utf-8')).hexdigest():
+            raise ValueError('Document fingerprint mismatch')
+    return documents
+
+
+def document_snapshot(path):
+    with Path(path).open('rb') as stream:
+        data = stream.read(DOCUMENT_LIMIT + 1)
+    if len(data) > DOCUMENT_LIMIT:
+        raise ValueError('Document exceeds 512 KiB')
+    return {'path': str(Path(path).resolve()), 'text': data.decode('utf-8'),
+            'sha256': hashlib.sha256(data).hexdigest()}
+
+
+def apply_context(state, row):
+    if row.get('schemaVersion') != 1 or row.get('origin') != 'agent-declared':
+        raise ValueError('Unsupported context schema or origin')
+    revision = text(row.get('revision'))
+    for field in ('timestamp', 'reason', 'id'):
+        text(row.get(field))
+    if any(r['revision'] == revision or r['id'] == row['id'] for r in state['history']):
+        raise ValueError('Duplicate context revision or record ID')
+    sections = context_sections(row.get('sections'))
+    documents = validate_documents(row.get('documents', {}))
+    state.update(revision=revision, sections=sections, documents=documents)
+    state['history'].append(row)
+
+
+def load_context(task):
+    state = {'revision': None, 'sections': None, 'history': [], 'gaps': []}
+    try:
+        path = C.directory(task) / 'context.jsonl'
+        if path.is_symlink():
+            raise ValueError('Context file cannot be a symlink')
+        data = path.read_bytes()
+    except FileNotFoundError:
+        return state
+    except (OSError, ValueError) as exc:
+        state['gaps'].append(str(exc)); return state
+    for index, line in enumerate(data.splitlines(keepends=True), 1):
+        try:
+            if not line.endswith(b'\n'):
+                raise ValueError('Incomplete context record')
+            row = json.loads(line)
+            if not isinstance(row, dict):
+                raise ValueError('Context record must be an object')
+            apply_context(state, row)
+        except (ValueError, KeyError, TypeError, UnicodeError) as exc:
+            state['gaps'].append(f'Context line {index}: {exc}')
+            break
+    return state
+
+
+def record_context(task, revision, reason, sections, documents=None):
+    row = {'schemaVersion': 1, 'id': str(uuid.uuid4()), 'revision': revision,
+           'timestamp': O.now(), 'reason': reason, 'origin': 'agent-declared',
+           'sections': sections, 'documents': documents or {}}
+    with C.locked(task) as root:
+        state = load_context(task)
+        if state['gaps']:
+            raise ValueError('Damaged context log; preserve it and use a new task capture')
+        apply_context(state, row)
+        with (root / 'context.jsonl').open('a', encoding='utf-8') as stream:
+            stream.write(json.dumps(row, ensure_ascii=False) + '\n')
+            stream.flush(); os.fsync(stream.fileno())
+    return row
+
+
 def project_items(project, items):
     result = plan_items(items)
     root = project / 'sdd-docs/formal-reasoning'
@@ -244,7 +354,7 @@ def discover(project):
         base = Path(directory)
         dirs[:] = sorted(d for d in dirs if not (base / d).is_symlink() and not d.startswith('.'))
         marker = base / '.assurance/observability/work.jsonl'
-        if base != root and (('README.md' in files and not (base / 'README.md').is_symlink()) or marker.is_file()):
+        if base != root and (('README.md' in files and not (base / 'README.md').is_symlink()) or marker.is_file() or (base / '.assurance/observability/context.jsonl').is_file()):
             found.append(base.resolve())
     return sorted(set(found)), gaps
 
@@ -331,7 +441,7 @@ def snapshot(tasks, project=None, selected=None):
                     break
         except (OSError, UnicodeError):
             pass
-        result.append({'path': str(task), 'name': planned.get(task, {}).get('label', title), 'work': state, 'evidence': evidence,
+        result.append({'path': str(task), 'name': planned.get(task, {}).get('label', title), 'work': state, 'evidence': evidence, 'context': load_context(task),
                        'projectPlan': ({**planned[task], 'revision': plan['revision'], 'origin': 'agent-declared'} if task in planned else None)})
     payload = {'schemaVersion': 1, 'tasks': result}
     if project is not None:
@@ -413,6 +523,13 @@ def main(argv=None):
             sub.add_argument('--status', choices=list(TRANSITIONS), required=True)
         else:
             sub.add_argument('--source', required=True); sub.add_argument('--target', required=True)
+    sub = subs.add_parser('context')
+    sub.add_argument('task', type=Path)
+    sub.add_argument('--revision', required=True)
+    sub.add_argument('--reason', required=True)
+    sub.add_argument('--file', type=Path, required=True, help='JSON object with four context lists')
+    for name in DOCUMENT_NAMES:
+        sub.add_argument('--' + name, type=Path, help='Attach a recorded document snapshot')
     sub = subs.add_parser('project-plan')
     sub.add_argument('--project', type=Path, required=True)
     sub.add_argument('--revision', required=True)
@@ -426,7 +543,9 @@ def main(argv=None):
     sub = subs.add_parser('status'); sub.add_argument('task', type=Path)
     args = parser.parse_args(argv)
     try:
-        if args.command == 'project-plan':
+        if args.command == 'context':
+            print(json.dumps(record_context(args.task, args.revision, args.reason, json.loads(args.file.read_text(encoding='utf-8')), {name: document_snapshot(getattr(args, name)) for name in DOCUMENT_NAMES if getattr(args, name)}), ensure_ascii=False))
+        elif args.command == 'project-plan':
             print(json.dumps(record_project_plan(args.project, args.revision, args.reason, json.loads(args.file.read_text())), ensure_ascii=False))
         elif args.command == 'project-plan-status':
             print(json.dumps(load_project_plan(args.project.resolve(strict=True)), ensure_ascii=False))

@@ -186,3 +186,18 @@ on concepts and explicitly linked operations. Candidate review, bounded retrieva
 and explicit claim selection remain required. No handoff or finite policy rule
 changes. Refresh only the reviewed retrieval guide hash. This review does not
 measure agent efficacy.
+
+## Task browser document snapshot guidance review (2026-12-19)
+
+The SDD orchestrator and relevant specification, design, plan, implementation,
+test, verification, review and maintenance handoffs link to one focused guide.
+When this optional browser is used, it attaches requirements at specification,
+then design and abstraction mapping as available, and refreshes changed snapshots
+with a complete revision. Missing artifacts remain unavailable; no inference,
+automatic capture, approval or freshness claim is added. Scope, existing optional
+observability consent and required SDD evidence remain unchanged. The three
+snapshots are bounded UTF-8 text and display inertly with path, hash and revision.
+Reviewed source hashes cover the added guide and edited entrypoints. The finite
+Boolean contract and handoff graph do not change; this documentary review does
+not enforce future agent compliance or establish snapshot freshness. The focused
+`make -s check-skills` suite passed 10 tests.

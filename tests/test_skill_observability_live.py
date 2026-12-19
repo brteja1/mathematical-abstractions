@@ -18,6 +18,73 @@ class LiveTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.task = Path(self.tmp.name)
 
+    def test_document_snapshots_and_revision_history(self):
+        source = self.task / 'requirements.md'; source.write_bytes(b'# Requirements\n<unsafe>')
+        document = L.document_snapshot(source)
+        sections = {k: [] for k in L.CONTEXT_SECTIONS}
+        L.record_context(self.task, 'd1', 'attach', sections, {'requirements': document})
+        source.write_text('Changed source')
+        self.assertEqual(L.load_context(self.task)['documents']['requirements']['text'], '# Requirements\n<unsafe>')
+        L.record_context(self.task, 'd2', 'refresh', sections, {'requirements': L.document_snapshot(source)})
+        state = L.load_context(self.task)
+        self.assertEqual(state['documents']['requirements']['text'], 'Changed source')
+        self.assertEqual(state['history'][0]['documents']['requirements'], document)
+        with self.assertRaises(ValueError):
+            L.record_context(self.task, 'bad', 'bad hash', sections, {'design': dict(document, sha256='wrong')})
+        self.assertEqual(L.load_context(self.task)['revision'], 'd2')
+        source.write_bytes(b'x' * (L.DOCUMENT_LIMIT + 1))
+        with self.assertRaises(ValueError):
+            L.document_snapshot(source)
+        source.write_bytes(b'\xff')
+        with self.assertRaises(UnicodeError):
+            L.document_snapshot(source)
+
+    def test_context_revisions_and_damage(self):
+        sections = {k: [] for k in L.CONTEXT_SECTIONS}
+        sections['review'] = [{'id': 'r', 'title': '<img src=x>', 'explanation': 'Choose scope', 'status': 'pending'}]
+        self.assertIsNone(L.load_context(self.task)['sections'])
+        L.record_context(self.task, 'c1', 'request', sections)
+        self.assertEqual(L.snapshot([self.task])['tasks'][0]['context']['revision'], 'c1')
+        sections['review'][0].update(status='resolved', decision='User chose read only', source='session:explicit decision')
+        L.record_context(self.task, 'c2', 'report decision', sections)
+        state = L.load_context(self.task)
+        self.assertEqual(state['history'][0]['sections']['review'][0]['status'], 'pending')
+        self.assertEqual(state['sections']['review'][0]['decision'], 'User chose read only')
+        with self.assertRaises(ValueError):
+            L.record_context(self.task, 'c2', 'duplicate', sections)
+        with (L.C.directory(self.task) / 'context.jsonl').open('ab') as stream:
+            stream.write(b'{"schemaVersion":1')
+        state = L.load_context(self.task)
+        self.assertEqual(state['revision'], 'c2'); self.assertTrue(state['gaps'])
+        with self.assertRaises(ValueError):
+            L.record_context(self.task, 'c3', 'refuse damage', sections)
+
+    def test_context_only_discovery_and_symlink_refusal(self):
+        task = self.task / 'sdd-docs/formal-reasoning/context-only'
+        sections = {k: [] for k in L.CONTEXT_SECTIONS}
+        L.record_context(task, 'c1', 'fixture', sections)
+        self.assertIn(task, L.discover(self.task)[0])
+        path = L.C.directory(task) / 'context.jsonl'
+        saved = path.read_bytes()
+        path.unlink()
+        target = self.task / 'external-context.jsonl'; target.write_bytes(saved)
+        path.symlink_to(target)
+        self.assertTrue(L.load_context(task)['gaps'])
+        with self.assertRaises(ValueError):
+            L.record_context(task, 'c2', 'refuse symlink', sections)
+        self.assertEqual(target.read_bytes(), saved)
+
+    def test_context_validation_and_concurrent_writers(self):
+        sections = {k: [] for k in L.CONTEXT_SECTIONS}
+        bad = dict(sections, review=[{'id': 'r', 'title': 'Review', 'explanation': 'Explain', 'status': 'resolved'}])
+        with self.assertRaises(ValueError):
+            L.record_context(self.task, 'invalid', 'missing decision', bad)
+        self.assertIsNone(L.load_context(self.task)['revision'])
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+            list(pool.map(lambda i: L.record_context(self.task, str(i), 'concurrent', sections), range(10)))
+        self.assertEqual(len(L.load_context(self.task)['history']), 10)
+        self.assertFalse(L.load_context(self.task)['gaps'])
+
     def plan(self, revision='v1', **kw):
         return L.record(self.task, 'plan', revision, 'plan', items=[{'id': 'a', 'label': '<img src=x onerror=alert(1)>'}, {'id': 'b', 'label': 'Review', 'requires': ['a']}], **kw)
 

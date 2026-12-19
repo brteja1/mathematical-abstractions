@@ -55,6 +55,8 @@ Deliver the specification/mapping, implementation, ledger, runnable evidence, re
 
 For a reusable task prompt, scenario inputs and the practical ledger command loop, read [invocation guidance](references/invocation.md). Use it when starting or resuming a task; preserve the scope and gates above.
 
+When the task uses the local observability browser, follow [task browser document guidance](references/task-browser-documents.md): attach requirements at specification, then design and abstraction mapping when available, and refresh snapshots after edits. These optional links do not replace required outcomes or approval records.
+
 When LHL could help with this task, explicitly ask whether the user wants an LHL-based approach before using it, unless they have already explicitly opted in for this task and scope. Pending or declined means do not use LHL; continue applicable non-LHL work. Carry the choice across skill handoffs without asking again within the accepted scope. Follow the [LHL opt-in and verification guide](references/lhl-verification.md) before any LHL setup, modeling, execution or proof work. General permission to verify software is not LHL consent.
 
 ## Optional skill observability

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "56dcf0ae29117d05bd73a949aaf1aa709f4da391846e37855de549719482bbe2"
+  },
+  "method": "Direct disjoint-state construction and retained-guarantee comparison",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/context-consistency.md"
+  ],
+  "blockingGaps": []
+}

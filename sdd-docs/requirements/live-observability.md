@@ -328,3 +328,45 @@ recorded edge kinds affect placement; containment stays distinct and confers no
 dependency semantics. Cycle-internal edges need not point right. Sorting paths
 and linear graph passes replace circular placement choices in R29/R32. This
 retains arbitrary finite graph inputs and makes no crossing-minimum promise.
+
+## Revision 15 — read-only task context (2026-12-19)
+Source: user requests specification, user review, implemented and pending/future
+sections and confirms that all updates occur through the agent terminal.
+- R41: Each task has four readable sections: Specification, Needs your review,
+  Implemented, and Pending / future. Show explicit context entries and current
+  work items; show unknown when context is absent. A project plan goal and
+  acceptance conditions remain visible. Do not infer approval or verification.
+- R42: A terminal context command records a complete revision of the four
+  sections, with stable entry IDs, title, explanation and optional source locator.
+  Review entries require pending/resolved status; resolved entries require a
+  decision. Preserve previous revisions and recording origin. Records are agent
+  declarations, including decisions reported by the agent, not user receipts.
+- R43: Poll context changes without restart. Entries open their explanation and
+  source locator in the existing drawer. Retain graph navigation and section
+  open state during polling. Invalid or incomplete suffixes show a gap and keep
+  the last valid revision; terminal writers refuse a damaged stream.
+- R44: HTTP remains read only. No edit, approval or write route is added. Source
+  locators are displayed as text; the server does not read arbitrary documents.
+Agent choices: explicit task-local JSONL context stream, complete replacement
+revisions, unknown for absent sections, work-state summaries separate from
+context declarations. No automatic document parsing or historical backfill.
+R1–R40 remain in force with their prior explicit replacements. No recording is
+started for this development task merely by implementing the command.
+
+## Revision 16 — task document links (2026-12-19)
+Source: user requests requirements and design with abstraction mapping links in
+this browser, rather than links in chat.
+- R45: Show Requirements, Design and Abstraction mapping links in the selected
+  task view when recorded. Open the document text in a read-only drawer, with
+  its original path, content fingerprint and context revision. Show unrecorded
+  documents as unavailable. Keep graph and section navigation state.
+- R46: The terminal context command can attach UTF-8 document snapshots from
+  explicit local file arguments. Preserve snapshots in context revision history.
+  Label displayed text as recorded content; source edits require a new terminal
+  revision. HTTP serves recorded data only and adds no file access or write route.
+This qualifies R44: plain source locators remain text; explicitly attached
+snapshots can be opened. All other R1–R44 guarantees and replacements remain.
+Agent choices: maximum 512 KiB per document, plain-text rendering (no active
+Markdown/HTML), optional requirements/design/mapping arguments. This request
+authorizes attaching the current browser requirements, design and mapping to its
+real task; no work transition or historical execution is inferred.

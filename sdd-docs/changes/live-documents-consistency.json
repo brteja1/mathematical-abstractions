@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "d47f2316f982a5d60d8eb4f86b14547e8beb886cc56cd67d96676a88ae293e80"
+  },
+  "method": "Direct optional finite-map extension; retained-guarantee comparison",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/documents-consistency.md"
+  ],
+  "blockingGaps": []
+}
