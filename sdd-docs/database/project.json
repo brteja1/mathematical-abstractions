@@ -3551,6 +3551,811 @@
       "suppliedRequirements": [
         "Apply the proposed retrieval guide clarification"
       ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/live-observability/consistency.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-specify": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-specify"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "sdd-docs/formal-reasoning/live-observability/consistency.md": "163799bcc4cb48c19a3b7a9af78b7303be8128045e9c05b43527eed12f0e298c",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/formal-reasoning/live-observability/consistency.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-validate-spec": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-validate-spec"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "sdd-docs/architecture/live-observability.md": "dd43d8ce4555461ce94b5b063171bf7d6e86b856f10c2d3b5aa09b6a35961bea",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-design",
+      "inputs": [
+        "sdd-docs/architecture/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/plans/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-design": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-design"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "sdd-docs/plans/live-observability.md": "dd43d8ce4555461ce94b5b063171bf7d6e86b856f10c2d3b5aa09b6a35961bea",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-plan",
+      "inputs": [
+        "sdd-docs/plans/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-plan",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-plan": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-plan"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "sdd-docs/implementation/live-observability.md": "aa19de726eae8863543f1283048d203dfaf7bc4848278b90edd5b760c5a87397",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-implement",
+      "inputs": [
+        "sdd-docs/implementation/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-implement": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-implement"
+      ],
+      "evidenceKind": "test",
+      "fingerprints": {
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/tests/live-observability.md": "e6c273d077b10adc82ef861ca92a6cb932389286acb208a91db2cdedcb2a23ee"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-test",
+      "inputs": [
+        "sdd-docs/tests/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-test": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-test"
+      ],
+      "evidenceKind": "test",
+      "fingerprints": {
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/verification/live-observability.md": "f5ab00dfd3675d724f2180678e93fc4d64f144ef44df64ae067c86389a3449ca"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-verify",
+      "inputs": [
+        "sdd-docs/verification/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX single repository; explicit recording; two second polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-verify": 1
+      },
+      "dependsOn": [
+        "LIVE-sdd-verify"
+      ],
+      "evidenceKind": "review",
+      "fingerprints": {
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/reviews/live-observability.md": "0e194f6003277cf8932f25498a961b2a3997eb47d94eb4d5085b6ec14ae41009"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-review",
+      "inputs": [
+        "sdd-docs/reviews/live-observability.md",
+        "sdd-docs/requirements/live-observability.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 1,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Live browser stage outcome.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-specify",
+      "inputs": [
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-specify",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/formal-reasoning/live-observability/consistency.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-specify": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-specify"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/consistency.md": "163799bcc4cb48c19a3b7a9af78b7303be8128045e9c05b43527eed12f0e298c",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-validate-spec",
+      "inputs": [
+        "sdd-docs/formal-reasoning/live-observability/consistency.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/architecture/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-validate-spec": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-validate-spec"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/architecture/live-observability.md": "dd43d8ce4555461ce94b5b063171bf7d6e86b856f10c2d3b5aa09b6a35961bea",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-design",
+      "inputs": [
+        "sdd-docs/architecture/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-design",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/plans/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-design": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-design"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/plans/live-observability.md": "dd43d8ce4555461ce94b5b063171bf7d6e86b856f10c2d3b5aa09b6a35961bea",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-plan",
+      "inputs": [
+        "sdd-docs/plans/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-plan",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/implementation/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-plan": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-plan"
+      ],
+      "evidenceKind": "documentary",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/implementation/live-observability.md": "aa19de726eae8863543f1283048d203dfaf7bc4848278b90edd5b760c5a87397",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-implement",
+      "inputs": [
+        "sdd-docs/implementation/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-implement",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/tests/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-implement": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-implement"
+      ],
+      "evidenceKind": "test",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/tests/live-observability.md": "e6c273d077b10adc82ef861ca92a6cb932389286acb208a91db2cdedcb2a23ee",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-test",
+      "inputs": [
+        "sdd-docs/tests/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-test",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/verification/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-test": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-test"
+      ],
+      "evidenceKind": "test",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/verification/live-observability.md": "f5ab00dfd3675d724f2180678e93fc4d64f144ef44df64ae067c86389a3449ca",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-verify",
+      "inputs": [
+        "sdd-docs/verification/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-verify",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/reviews/live-observability.md",
+      "assumedRequirements": [
+        "Local POSIX; explicit capture; full polling."
+      ],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "LIVE-sdd-verify": 2
+      },
+      "dependsOn": [
+        "LIVE-sdd-verify"
+      ],
+      "evidenceKind": "review",
+      "fingerprints": {
+        "Makefile": "4728c41aea9f04da2f0a008e3e03c8604686c6bdd281048e13e2371bc0939b72",
+        "scripts/skill_observability.py": "839d99a0f3fa32349cbca8cce4f41b5fddd83cf1e7edef17acec7ddd528a1262",
+        "scripts/skill_observability_capture.py": "58ce2ec8e741ae67ebc230f75ad34ca9ab9f2d33fe8a82511b9c18a37e163948",
+        "scripts/skill_observability_live.html": "2757eb0132d361660fd50c145262750da08d60f1ac89aa47fad1cc3dfbd50e7e",
+        "scripts/skill_observability_live.py": "2c4a0aec5aee21a20835271a51b9704dd4d311e11486bf4489c5ef0fbacad48e",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json": "e0e2a9ce643ff8543612d198e9abc4c32dbe700d5a4077771517c7481c8c403a",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log": "42a3c716b3deb2b8675ab61cc258d751c82122b23643a7867195621de58b0f24",
+        "sdd-docs/formal-reasoning/live-observability/tests.md": "d9bd8d3c84e2501e855e6824eefceccbb00e7de03191f60f8f213ba2cce0912d",
+        "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628",
+        "sdd-docs/reviews/live-observability.md": "0e194f6003277cf8932f25498a961b2a3997eb47d94eb4d5085b6ec14ae41009",
+        "tests/test_skill_observability_live.py": "58def97173990543952a7b562c5ba1a2d64f70f3db7e17d73909df3fda901ca3"
+      },
+      "gaps": [
+        "Interactive reconnect and mobile behavior have review evidence only."
+      ],
+      "id": "LIVE-sdd-review",
+      "inputs": [
+        "sdd-docs/reviews/live-observability.md",
+        "sdd-docs/requirements/live-observability.md",
+        "scripts/skill_observability_live.py",
+        "scripts/skill_observability_live.html",
+        "tests/test_skill_observability_live.py",
+        "scripts/skill_observability.py",
+        "scripts/skill_observability_capture.py",
+        "Makefile",
+        "sdd-docs/formal-reasoning/live-observability/evidence/inputs.json",
+        "sdd-docs/formal-reasoning/live-observability/evidence/test-ai.log",
+        "sdd-docs/formal-reasoning/live-observability/tests.md"
+      ],
+      "kind": "outcome",
+      "next": "delivery",
+      "revision": 2,
+      "stage": "sdd-review",
+      "status": "complete",
+      "summary": "Live browser delivered; test-ai and headless Chrome pass.",
+      "suppliedRequirements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
     }
   ],
   "schemaVersion": 1,

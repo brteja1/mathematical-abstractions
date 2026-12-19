@@ -21,3 +21,6 @@ A complete independent dictionary audit was not performed. No certified complian
 | predicate | Property IRI in an RDF triple | Technical noun; RDFGraph catalog interface |
 | literal | RDF value with lexical text and datatype or language | Technical noun; RDFGraph catalog interface |
 | navigator | Local HTML view of task evidence | Technical noun; docs/SKILL_OBSERVABILITY.md |
+| loopback | Local host network interface | Technical noun; live browser HTTP binding |
+| replay | Apply retained records in order | Technical noun; live work stream |
+| polling | Repeated requests for current state | Technical noun; live browser refresh |

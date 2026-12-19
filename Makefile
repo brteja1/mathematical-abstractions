@@ -57,6 +57,7 @@ test-ai: check-skills
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_assurance.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_skill_evaluations.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_skill_observability.py' -v
+	$(PYTHON) -B -m unittest discover -s tests -p 'test_skill_observability_live.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_sdd_store.py' -v
 	$(PYTHON) -B -m unittest discover -s tests -p 'test_abstract_interpretation.py' -v
 

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/live-observability.md": "b1eb588d148cb836950d04bb5104c415f0ff871edb144244e02603ec45845628"
+  },
+  "method": "Constructive model with induction on arbitrary finite accepted prefixes; documentary semantic review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/live-observability/consistency.md"
+  ],
+  "blockingGaps": []
+}

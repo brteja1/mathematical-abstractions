@@ -92,3 +92,47 @@ Snapshot version 1 has optional additive sections `functions`, `tests`, `concept
 Source status `current` means only that the file hash and locator agree. Catalog status `current` means the selected record matches its pin. Neither attests actual consultation, correctness or test execution. Errors in optional maps do not alter authoritative gate results. No map means authoring coverage unavailable. Inventory is the explicitly listed symbols; the tools make no completeness claim about unlisted code. Capture events, proof witnesses and authoring provenance retain distinct evidence roles.
 
 The navigator shows **Implementation file**, **Test file** and **Concept definition** links beside records in the list and requirement matrix, and in selected-record details. Function/test links use the resolved source location; concept links use the canonical `concepts/<shortForm>.md` definition. Concept `source` metadata records a separate file hash and availability without changing the semantic catalog fingerprint. Missing definitions have no active file link. These are local file links; line ranges appear in the title/details, and opening the file uses the browser/desktop association.
+
+## Live local browser
+
+Use `scripts/skill_observability_live.py` for explicit work plans and a live,
+read-only browser. Recording is optional. These commands do not install a hook.
+Create a task directory and a JSON list such as:
+
+```json
+[{"id":"design","label":"Design","skill":"ai/skills/sdd-design/SKILL.md"},
+ {"id":"review","label":"Review","requires":["design"]}]
+```
+
+Save it as `/tmp/work-plan.json`. Then run:
+
+```sh
+mkdir -p /tmp/skill-task
+python3 scripts/skill_observability_live.py plan /tmp/skill-task --revision v1 --file /tmp/work-plan.json --reason 'Approved plan'
+python3 scripts/skill_observability_live.py transition /tmp/skill-task --revision v1 --item design --status running --reason 'Start design'
+python3 scripts/skill_observability_live.py serve /tmp/skill-task --port 8765
+```
+
+Open `http://127.0.0.1:8765/`. Select a task, filter work status, inspect graph
+nodes, and read full audit records. Supply more task paths to `serve` for multiple
+tasks. The browser polls every two seconds. Pause stops automatic polling;
+Refresh requests a new snapshot. A failed connection retains the last good view.
+
+In another terminal, record completion with `transition ... --status completed`.
+Start `review` only after `design` completes. Use `handoff TASK --revision v1
+--source design --target review --reason TEXT` for a handoff. Each command prints
+an event ID; `--cause ID` records a backward causal reference. Use `--origin
+reconstructed` for recovered declarations. A new `plan` revision retains the old
+history and introduces planned items. Failed or blocked work must return to
+planned before it starts again. Completed and cancelled items are final within
+a revision.
+
+The log is `TASK/.assurance/observability/work.jsonl`. Writers use the existing
+capture lock. Readers display the longest valid prefix and report a damaged
+suffix. Writers refuse damaged logs; preserve the log and use a new task folder.
+Do not edit a log while writers run. The log does not provide tamper protection.
+Work completion does not set assurance checks to passed. An old running record
+does not prove that a process is still active. Late opening cannot recover work
+that was never recorded. Full snapshots can grow with task history; there is no
+latency guarantee. The server exposes only its page and state endpoint on local
+loopback; the page cannot change work state or run checks.
