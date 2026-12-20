@@ -43,7 +43,10 @@ A catalog miss is an acquisition trigger, not a reason to drop an in-scope oblig
 
 ## Establish the review baseline
 
-Read the target project's instructions, specification, mapping, relevant implementation and tests. Record revisions/hashes and relevant uncommitted changes. Check that selected catalog records still match the mapping's recorded baseline; changed semantics require review, not automatic fingerprint refresh.
+Read the target project's instructions, specification and mapping. Before inspecting
+implementation for selected behavioral obligations, follow [contract-derived examples](../sdd-validate-spec/references/contract-examples.md).
+Then read the relevant implementation and tests. Disclose prior implementation
+exposure when applicable. Record revisions/hashes and relevant uncommitted changes. Check that selected catalog records still match the mapping's recorded baseline; changed semantics require review, not automatic fingerprint refresh.
 
 If no mapping exists, construct the minimum explicit interpretation needed using [sdd-design](../sdd-design/SKILL.md) and its [template](../sdd-design/assets/implementation-map.md). Keep provisional assumptions visible. Compare the mapping itself against the normative clauses before using it as an oracle; an incorrect mapping can make incorrect code appear conformant. Do not assume an earlier consistency review occurred or passed.
 

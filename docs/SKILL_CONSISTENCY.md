@@ -1,5 +1,25 @@
 # Consistency of repository skills
 
+## Contract-derived examples review (2026-12-20)
+
+Same-agent review covers the new shared reference and both entrypoint routes.
+Review baseline now reads the contract before code. Prior exposure is disclosed.
+Nondeterministic outcomes and missing guarantees remain explicit. Cases retain
+their actual evidence kind; acquisition, consent, admission and handoffs remain.
+Three reviewed source hashes were updated; finite policy formulas are unchanged
+because they do not encode this ordering. No efficacy claim is made.
+
+## Generated check evidence review (2026-12-20)
+
+Same-agent review covers the shared verification maintenance rule and the
+sdd-verify link. Generated inputs and transformed outputs needed by a result
+stay in task evidence with their command and result links. Missing and
+reconstructed artifacts remain explicit; a later rerun is new evidence.
+Existing receipt formats, evidence kinds, admission rules and handoffs remain.
+This is a documentary retention rule, not a new hook or semantic proof.
+Only the two reviewed skill source hashes are refreshed. The finite policy
+formulas are unchanged; no agent efficacy result is claimed.
+
 The 2026-11-21 review covers all 11 repository skill entrypoints, shared catalog/evidence policies and their handoffs. It combines a prose review with executable checks of selected shared decisions. It was performed by the same agent that implemented the lifecycle skills; it is not an independent review or an empirical skill-efficacy evaluation.
 
 Run the dependency-free check and regression suite:
@@ -201,3 +221,27 @@ Reviewed source hashes cover the added guide and edited entrypoints. The finite
 Boolean contract and handoff graph do not change; this documentary review does
 not enforce future agent compliance or establish snapshot freshness. The focused
 `make -s check-skills` suite passed 10 tests.
+
+SPEC-STRENGTH-001: same-agent review extends contract examples with targeted
+incorrect-outcome/implementation trials. Existing routes, normative authority,
+evidence kinds and admission rules remain. No encoded handoff or formula change;
+two reviewed source hashes refreshed. No independent review is claimed.
+
+TRUSTED-CALLS-001: same-agent review of design/refinement shared call-contract
+routing. Preconditions, errors/effects, trust reasons and dependent guarantees
+reuse mappings. Existing admission, acquisition and evidence kinds remain.
+No encoded handoff/formula changed; three reviewed source hashes refreshed.
+No independent review is claimed.
+
+TRACE-REPLAY-001: same-agent review adds finite implementation-trace guidance.
+Explicit observation/internal-step mapping preserves LTS semantics, counterexample
+handling and evidence/admission limits. No encoded handoff/formula change; two
+reviewed source hashes refreshed. No independent review is claimed.
+
+## Proof diagnosis review — 2026-12-20
+
+Same-agent review of SPEC proof-failure guidance (PROOF-DIAGNOSIS-001): acquisition
+and verification route to one shared reference. Original obligations, catalog gap
+handling, source provenance, retention choice and compiler/axiom-audit gates remain.
+No schema, handoff, proof admission or retry rule changes. Three reviewed source
+hashes (two entrypoints and new reference) refreshed; finite encoding unchanged.

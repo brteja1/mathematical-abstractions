@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/proof-diagnosis.md": "399704f261286b89e436a6ee6b07aea6ecc372e40a7f647c53ec4fc790951e10"
+  },
+  "method": "Direct documentary whole-set PD-0..5 compatibility, retained-guarantee and scenario nonvacuity review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/proof-diagnosis/consistency.md"
+  ],
+  "blockingGaps": []
+}

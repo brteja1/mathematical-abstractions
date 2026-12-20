@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/generated-check-evidence.md": "12c62facd88f7002d356cd800d50b7d7a9854328b09ed0f760a04707d4a80a02"
+  },
+  "method": "Direct documentary derivation over GE-1 through GE-4, retained GE-0, and required artifact-availability cases; no runtime behavior or proof admission changes.",
+  "evidence": [
+    "sdd-docs/formal-reasoning/generated-check-evidence/consistency.md"
+  ],
+  "blockingGaps": []
+}

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/contract-examples.md": "2dcb83970cc648e56f33a7309b62963df0807655ca746ad9b3b154518f9041b1"
+  },
+  "method": "Direct whole-set documentary compatibility, required-scenario and nonvacuity argument for CE-0 through CE-5",
+  "evidence": [
+    "sdd-docs/formal-reasoning/contract-examples/consistency.md"
+  ],
+  "blockingGaps": []
+}

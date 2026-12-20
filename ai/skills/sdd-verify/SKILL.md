@@ -9,6 +9,12 @@ Select only the methods needed for the obligations. Use [composition](../composi
 
 For safety analysis with abstract states, read the language-neutral [abstract interpretation method](references/abstract-interpretation.md). Select a semantic profile and backend for the target; keep model safety and source correspondence separate.
 
+For checks that generate test inputs or transformed outputs, follow the shared
+[file retention guidance](../spec-driven-development/references/verification-maintenance.md#generated-inputs-and-transformed-outputs).
+
+When a required proof fails, use the shared [proof-failure diagnosis](references/proof-diagnosis.md)
+to retain the original obligation and return a resolution or explicit blocker.
+
 ## Project record
 
 Before work, read the [project store contract](../spec-driven-development/references/project-store.md).

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/trace-replay.md": "bb4ec12003393c43b9dc633c6edcfaf746a3d112d8d2d02a4965fe44549e762e"
+  },
+  "method": "Direct documentary TR-0..5 whole-set compatibility, retained guarantees and scenario nonvacuity review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/trace-replay/consistency.md"
+  ],
+  "blockingGaps": []
+}

@@ -8948,6 +8948,484 @@
         "R45",
         "R46"
       ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/generated-check-evidence.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/generated-check-evidence-consistency.json": "11c9d3bf23afce8bc2efbe57158728ed3022d79e355c03e64060ce21ea47c556",
+        "sdd-docs/formal-reasoning/generated-check-evidence/consistency.md": "2df8ea9fd3068cd64fd5b8f4d36da0ef3208362d95dce8bbbed10aecdf7cade3",
+        "sdd-docs/requirements/generated-check-evidence.md": "12c62facd88f7002d356cd800d50b7d7a9854328b09ed0f760a04707d4a80a02"
+      },
+      "gaps": [],
+      "id": "GE-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/generated-check-evidence.md",
+        "sdd-docs/formal-reasoning/generated-check-evidence/consistency.md",
+        "sdd-docs/changes/generated-check-evidence-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "spec-driven-development",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved documentary retention rule; complete-set policy consistency reviewed.",
+      "suppliedRequirements": [
+        "GE-1",
+        "GE-2",
+        "GE-3",
+        "GE-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/generated-check-evidence.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "GE-REQ-001": 1
+      },
+      "dependsOn": [
+        "GE-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "128a496725bae494ae874e494468c1716f56d5c885694fb99aa38c917781f2ec",
+        "ai/skills/sdd-verify/SKILL.md": "5aa6af7534e5ef7cc5e6368ade643e63a1e02e55777bd5afb957d242e008353b",
+        "ai/skills/spec-driven-development/references/verification-maintenance.md": "f89907f320edf45c130aac0f57e1894919201dbfc9e5beeeabd204a097ccdd57",
+        "docs/SKILL_CONSISTENCY.md": "d44246f53b5e650702a7225566dd9dc1a8b0b762417cfb2aa03a3fba193155ab",
+        "sdd-docs/changes/generated-check-evidence.md": "25abb447447899737e60036a7c313ef06ae3592cbe0a8a4018e6cb488ecbaf64",
+        "sdd-docs/formal-reasoning/generated-check-evidence/assurance.json": "73982458678262fb783d89a569c4243d87f09852c63c88939f7d1b70f586f17f",
+        "sdd-docs/formal-reasoning/generated-check-evidence/assurance.log": "bde35318f1933c1d992209de36712c9f9a0bcadebffa3a709fc60335c1c5e331",
+        "sdd-docs/formal-reasoning/generated-check-evidence/checks-host.json": "99b136101899d2ab4b1c24947a6904402db7e4fb13eb18258e1819a2d41807cd",
+        "sdd-docs/formal-reasoning/generated-check-evidence/checks-host.log": "f823d5523b5eed6775e086387bf2843ed8ab7ab3fa11bc71f61ec2529f2cf924",
+        "sdd-docs/requirements/generated-check-evidence.md": "12c62facd88f7002d356cd800d50b7d7a9854328b09ed0f760a04707d4a80a02"
+      },
+      "gaps": [],
+      "id": "GE-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/generated-check-evidence.md",
+        "ai/skills/sdd-verify/SKILL.md",
+        "ai/skills/spec-driven-development/references/verification-maintenance.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/generated-check-evidence/checks-host.json",
+        "sdd-docs/formal-reasoning/generated-check-evidence/checks-host.log",
+        "sdd-docs/formal-reasoning/generated-check-evidence/assurance.json",
+        "sdd-docs/formal-reasoning/generated-check-evidence/assurance.log"
+      ],
+      "kind": "change",
+      "next": "User review of the next separate proposal",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Implemented approved generated-input/output retention rule and verification link; structural, AI and compiler-backed assurance checks pass.",
+      "suppliedRequirements": [
+        "GE-1",
+        "GE-2",
+        "GE-3",
+        "GE-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/contract-examples.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/contract-examples-consistency.json": "18fbb90afbeb076f2a08078dd324fc8ac886186e7640814f3bf34bb443086c19",
+        "sdd-docs/formal-reasoning/contract-examples/consistency.md": "2afa8208460588844f791363a2fbb11092581e611eb179903140efc549b74ea7",
+        "sdd-docs/requirements/contract-examples.md": "2dcb83970cc648e56f33a7309b62963df0807655ca746ad9b3b154518f9041b1"
+      },
+      "gaps": [],
+      "id": "CE-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/contract-examples.md",
+        "sdd-docs/formal-reasoning/contract-examples/consistency.md",
+        "sdd-docs/changes/contract-examples-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "Check changed skill guidance",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved contract-derived examples; complete-set documentary consistency and nonvacuity review passed.",
+      "suppliedRequirements": [
+        "CE-0",
+        "CE-1",
+        "CE-2",
+        "CE-3",
+        "CE-4",
+        "CE-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/contract-examples.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "CE-REQ-001": 1
+      },
+      "dependsOn": [
+        "CE-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "d8bb5e0e4bde40e6cdc0f1fe3e723d1890478172b65dbb523e6dc4a66a5860ad",
+        "ai/skills/sdd-review/SKILL.md": "23b24c9d55d5f25f2d8b232d73d0f99a49691d62ad2a4bf679428acd68cd3f01",
+        "ai/skills/sdd-validate-spec/SKILL.md": "63fd0d6c74df89b52b89f8d3bed134a6e1d5e98d511239c01a22c6dc3eb35a66",
+        "ai/skills/sdd-validate-spec/references/contract-examples.md": "23c412947ccdb6e3ac18dd25de998b9d59ee616500bd321c935dec4e18714c10",
+        "docs/SKILL_CONSISTENCY.md": "ed1900045626d755703c584fd0fa8136762a8afbd4630c090ac7e5c21baf67ea",
+        "sdd-docs/changes/contract-examples.md": "a33b122565c20912727e0edc2c0fa9b4f18ffe5b4535a819404812517bd25192",
+        "sdd-docs/formal-reasoning/contract-examples/checks-host.json": "2b83414e5f5ce82a7e85fe904b3d1a70839b5ffc11986d53314d9b7b0138318c",
+        "sdd-docs/formal-reasoning/contract-examples/checks-host.log": "689e69cc47cf44d203c157572a24c1be951669310aff5e04a87655685fb13387",
+        "sdd-docs/requirements/contract-examples.md": "2dcb83970cc648e56f33a7309b62963df0807655ca746ad9b3b154518f9041b1"
+      },
+      "gaps": [],
+      "id": "CE-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/contract-examples.md",
+        "ai/skills/sdd-validate-spec/SKILL.md",
+        "ai/skills/sdd-review/SKILL.md",
+        "ai/skills/sdd-validate-spec/references/contract-examples.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/contract-examples/checks-host.json",
+        "sdd-docs/formal-reasoning/contract-examples/checks-host.log"
+      ],
+      "kind": "change",
+      "next": "User review; later proposals require separate approval",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved contract-derived allowed and rejected outcomes linked from validation and review; structural/AI checks pass.",
+      "suppliedRequirements": [
+        "CE-0",
+        "CE-1",
+        "CE-2",
+        "CE-3",
+        "CE-4",
+        "CE-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/specification-strength.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/specification-strength-consistency.json": "59fada69021d0bfd699562a3bd2a24d6db57a80563e4bb285e5cea0123446db0",
+        "sdd-docs/formal-reasoning/specification-strength/consistency.md": "fda970a118dcdb9013b0add1073010ad19d18218599fbc309af4f2cb26569874",
+        "sdd-docs/requirements/specification-strength.md": "59f93d2a7e5ca60ce9a7e6368f8daf586183a5da97f66a0812123a3828743b1d"
+      },
+      "gaps": [],
+      "id": "SS-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/specification-strength.md",
+        "sdd-docs/formal-reasoning/specification-strength/consistency.md",
+        "sdd-docs/changes/specification-strength-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "Verify skill guidance",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved targeted contract challenges; whole-set consistency and nonvacuity reviewed.",
+      "suppliedRequirements": [
+        "SS-0",
+        "SS-1",
+        "SS-2",
+        "SS-3",
+        "SS-4",
+        "SS-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/specification-strength.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "SS-REQ-001": 1
+      },
+      "dependsOn": [
+        "SS-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "c4903ce4e841f23a9c015c5cedf374331feb88e7121e5ee70a811ef751166fe3",
+        "ai/skills/sdd-validate-spec/SKILL.md": "5dc5a5d864241e690aba5725e9e92ea6518b72d2886d8bbee32e901af1bfeedc",
+        "ai/skills/sdd-validate-spec/references/contract-examples.md": "56daddf57bc0992a93b6ac35cf4a9a09573d54e7650273becf8e7724ac5e1a38",
+        "docs/SKILL_CONSISTENCY.md": "34aac86a9a8d1c9e248921f79d8937fc829e7fb3fc334e7d7146d9431c0248ea",
+        "sdd-docs/changes/specification-strength.md": "7ec44bc68c0c64bdff0032d0fba87d4db510f6f924943f002939bf4e5b846ba8",
+        "sdd-docs/formal-reasoning/specification-strength/checks-host.json": "334020496d7c66d2892b3af1d8174283ad9f80ea7dfbe8b84901a919a8e1a62b",
+        "sdd-docs/formal-reasoning/specification-strength/checks-host.log": "391fecee6ac9955cba409ab995a7cc35b0dfd2eed05443dfe1bc773de405a83d",
+        "sdd-docs/requirements/specification-strength.md": "59f93d2a7e5ca60ce9a7e6368f8daf586183a5da97f66a0812123a3828743b1d"
+      },
+      "gaps": [],
+      "id": "SS-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/specification-strength.md",
+        "ai/skills/sdd-validate-spec/SKILL.md",
+        "ai/skills/sdd-validate-spec/references/contract-examples.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/specification-strength/checks-host.json",
+        "sdd-docs/formal-reasoning/specification-strength/checks-host.log"
+      ],
+      "kind": "change",
+      "next": "User review; later proposals require separate approval",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved targeted specification challenges delivered; affected skill and AI checks pass.",
+      "suppliedRequirements": [
+        "SS-0",
+        "SS-1",
+        "SS-2",
+        "SS-3",
+        "SS-4",
+        "SS-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/trusted-calls.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/trusted-calls-consistency.json": "21b266cd040d4d249db53afdf1ce68b1533fc4571179e0d573dc3021aba75ae0",
+        "sdd-docs/formal-reasoning/trusted-calls/consistency.md": "296f56f4c8d34d42c7a09fd862270984cdf05f9735e52a2b10feafd6b2e40282",
+        "sdd-docs/requirements/trusted-calls.md": "1a531976e7f680a4e790f809490a81fa75445291c29dac0c3c0bf884911aa01d"
+      },
+      "gaps": [],
+      "id": "TC-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/trusted-calls.md",
+        "sdd-docs/formal-reasoning/trusted-calls/consistency.md",
+        "sdd-docs/changes/trusted-calls-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "Verify shared guidance and routes",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved explicit trusted-call contracts; whole-set consistency/nonvacuity reviewed.",
+      "suppliedRequirements": [
+        "TC-0",
+        "TC-1",
+        "TC-2",
+        "TC-3",
+        "TC-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/trusted-calls.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "TC-REQ-001": 1
+      },
+      "dependsOn": [
+        "TC-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "2d292e8b911804b92e1a7a76401a5121db327409eaac29ace03b526d27e3afc1",
+        "ai/skills/implementation-refinement/SKILL.md": "bd3609d14be4eaa7854e513803e54e3132a0cf9e70f74f73d259bc74eec61752",
+        "ai/skills/sdd-design/SKILL.md": "b3bde70be244d2a0ef8e93c004bd2a63c3762b96350f163a1a6c3ad3c82ee0e2",
+        "ai/skills/sdd-design/references/trusted-calls.md": "94da6003e46739eeaea0f41d3c2c7168f0f4de296529125b94d1a6b7786a49ff",
+        "docs/SKILL_CONSISTENCY.md": "868a575ef902a8938f6b2766b4fd16d19a82a25263c0a8bc6cfd9ae78c72fc6f",
+        "sdd-docs/changes/trusted-calls.md": "ecf74509d8bf049054d92785b63928fa2ca67487e87f927404e499d58ef909ba",
+        "sdd-docs/formal-reasoning/trusted-calls/checks.json": "2456369ea2d91586d2c3c910c0d207bcd2e3cef99a785aa57cf139beec6c8c40",
+        "sdd-docs/formal-reasoning/trusted-calls/checks.log": "caec0d09242c025fccbb55d0e3344639f9f61184b6aae9c8fd1ba457e06b01e6",
+        "sdd-docs/requirements/trusted-calls.md": "1a531976e7f680a4e790f809490a81fa75445291c29dac0c3c0bf884911aa01d"
+      },
+      "gaps": [],
+      "id": "TC-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/trusted-calls.md",
+        "ai/skills/sdd-design/SKILL.md",
+        "ai/skills/implementation-refinement/SKILL.md",
+        "ai/skills/sdd-design/references/trusted-calls.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/trusted-calls/checks.json",
+        "sdd-docs/formal-reasoning/trusted-calls/checks.log"
+      ],
+      "kind": "change",
+      "next": "User review; later proposals require separate approval",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved trusted-call contract guidance delivered; both skill validators and structural/AI checks pass.",
+      "suppliedRequirements": [
+        "TC-0",
+        "TC-1",
+        "TC-2",
+        "TC-3",
+        "TC-4"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/trace-replay.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/trace-replay-consistency.json": "f3aebebd98c69dc0478dbba540f02beff76bc8bf7ee7ee13d383b2787f697945",
+        "sdd-docs/formal-reasoning/trace-replay/consistency.md": "17d1391342a5343c71a9da9626c585ae8f139ce02e5abe6a360215336356a3f6",
+        "sdd-docs/requirements/trace-replay.md": "bb4ec12003393c43b9dc633c6edcfaf746a3d112d8d2d02a4965fe44549e762e"
+      },
+      "gaps": [],
+      "id": "TR-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/trace-replay.md",
+        "sdd-docs/formal-reasoning/trace-replay/consistency.md",
+        "sdd-docs/changes/trace-replay-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "Verify guidance",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved finite implementation-trace replay guidance; whole-set consistency reviewed.",
+      "suppliedRequirements": [
+        "TR-0",
+        "TR-1",
+        "TR-2",
+        "TR-3",
+        "TR-4",
+        "TR-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/trace-replay.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "TR-REQ-001": 1
+      },
+      "dependsOn": [
+        "TR-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "ccc9c0343faa825a4254af44d231b79e9ab0ec25418f72b55b58672c15847b20",
+        "ai/skills/formal-model-checking/SKILL.md": "5b42bff41ab7ef39879cdfbd3b3c32ad4dc1ab81b0411c14f58f50a4548b612f",
+        "ai/skills/formal-model-checking/references/trace-replay.md": "911994a26d3b056f69ea948f833c2d1a374fcc01d10c588453fa4b82dd0f70c1",
+        "docs/SKILL_CONSISTENCY.md": "093f20dea811c05534354ef8226d3bf82b5adc1d3324564e457b99ebc5d169b0",
+        "sdd-docs/changes/trace-replay.md": "04e0226ed1e3e4ecad907170f6b286bf4fd0a120617bd1558884d5be402ace56",
+        "sdd-docs/formal-reasoning/trace-replay/checks.json": "61d74f9c86d3a61a5961502084f6b85715ae2163158d0d1cee37cc883c140467",
+        "sdd-docs/formal-reasoning/trace-replay/checks.log": "e1b89988df989a4ba349b027068848292c638d3ae0d8b8802870951e29f8a036",
+        "sdd-docs/requirements/trace-replay.md": "bb4ec12003393c43b9dc633c6edcfaf746a3d112d8d2d02a4965fe44549e762e"
+      },
+      "gaps": [],
+      "id": "TR-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/trace-replay.md",
+        "ai/skills/formal-model-checking/SKILL.md",
+        "ai/skills/formal-model-checking/references/trace-replay.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/trace-replay/checks.json",
+        "sdd-docs/formal-reasoning/trace-replay/checks.log"
+      ],
+      "kind": "change",
+      "next": "User review; later proposals require separate approval",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved trace-replay guidance delivered; skill and structural/AI checks pass.",
+      "suppliedRequirements": [
+        "TR-0",
+        "TR-1",
+        "TR-2",
+        "TR-3",
+        "TR-4",
+        "TR-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/proof-diagnosis.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "sdd-docs/changes/proof-diagnosis-consistency.json": "e5c3c656f4e3925f5a04168cf1f462ab102ac3b732c16501b183cade82adb6d5",
+        "sdd-docs/formal-reasoning/proof-diagnosis/consistency.md": "5c22c57ad021a717b6b66f2238d4f4af21aaa5ccfbe50b1bd30a71be7139db34",
+        "sdd-docs/requirements/proof-diagnosis.md": "399704f261286b89e436a6ee6b07aea6ecc372e40a7f647c53ec4fc790951e10"
+      },
+      "gaps": [],
+      "id": "PD-REQ-001",
+      "inputs": [
+        "sdd-docs/requirements/proof-diagnosis.md",
+        "sdd-docs/formal-reasoning/proof-diagnosis/consistency.md",
+        "sdd-docs/changes/proof-diagnosis-consistency.json"
+      ],
+      "kind": "requirement",
+      "next": "Validate guidance",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved proof diagnosis guidance with original obligations and gates preserved.",
+      "suppliedRequirements": [
+        "PD-0",
+        "PD-1",
+        "PD-2",
+        "PD-3",
+        "PD-4",
+        "PD-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/proof-diagnosis.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "PD-REQ-001": 1
+      },
+      "dependsOn": [
+        "PD-REQ-001"
+      ],
+      "fingerprints": {
+        "ai/skill-consistency/contract.json": "d9da9c9b6c95a564452ec331befb09aa05c9105a1a6e741f9eb224deb20d88d1",
+        "ai/skills/sdd-acquire-abstractions/SKILL.md": "0ffb35b70f328d5570dd282acfb63d97bd7b97a40bb9bf769b7763c17762708c",
+        "ai/skills/sdd-verify/SKILL.md": "ead600077a45fb7f6ec8b000e67e8a7f618f4dec84fe6e90356fc2bf9133bf0a",
+        "ai/skills/sdd-verify/references/proof-diagnosis.md": "48d2efc0be6fb0eb430dab353ab7fcfb5380787d5faa09b5b95bbcb8e98b534c",
+        "docs/SKILL_CONSISTENCY.md": "f623bfed8de0b03763aa79ebfd8538151e56a9b44c711bf3f85d12405518ada6",
+        "sdd-docs/changes/proof-diagnosis.md": "c70f2bc7f1002c7b2095027cf75a67f8b98ec7f8e3d8699b3f20ba7c9d18ff50",
+        "sdd-docs/formal-reasoning/proof-diagnosis/checks.json": "83c96656b3ac39d90bb6b70dfc3fce64ae5d440ce5d38d340472bbdc1ba6465d",
+        "sdd-docs/formal-reasoning/proof-diagnosis/checks.log": "26e8c45daf0c4cc3b4f3651e7305d9340ad768a897876e71da96360aa88855a9",
+        "sdd-docs/requirements/proof-diagnosis.md": "399704f261286b89e436a6ee6b07aea6ecc372e40a7f647c53ec4fc790951e10"
+      },
+      "gaps": [],
+      "id": "PD-CHANGE-001",
+      "inputs": [
+        "sdd-docs/requirements/proof-diagnosis.md",
+        "ai/skills/sdd-acquire-abstractions/SKILL.md",
+        "ai/skills/sdd-verify/SKILL.md",
+        "ai/skills/sdd-verify/references/proof-diagnosis.md",
+        "ai/skill-consistency/contract.json",
+        "docs/SKILL_CONSISTENCY.md",
+        "sdd-docs/formal-reasoning/proof-diagnosis/checks.json",
+        "sdd-docs/formal-reasoning/proof-diagnosis/checks.log"
+      ],
+      "kind": "change",
+      "next": "User review; later changes require separate approval",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved proof diagnosis guidance with original obligations and gates preserved.",
+      "suppliedRequirements": [
+        "PD-0",
+        "PD-1",
+        "PD-2",
+        "PD-3",
+        "PD-4",
+        "PD-5"
+      ]
     }
   ],
   "schemaVersion": 1,

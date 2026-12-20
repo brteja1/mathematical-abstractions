@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/specification-strength.md": "59f93d2a7e5ca60ce9a7e6368f8daf586183a5da97f66a0812123a3828743b1d"
+  },
+  "method": "Direct documentary whole-set compatibility, retained guarantees and required-scenario nonvacuity review SS-0..5",
+  "evidence": [
+    "sdd-docs/formal-reasoning/specification-strength/consistency.md"
+  ],
+  "blockingGaps": []
+}

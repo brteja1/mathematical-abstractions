@@ -76,6 +76,8 @@ After reporting a required catalog gap under the mandatory policy above, use [sd
 
 ## Define the concrete interpretation
 
+When a guarantee relies on an external call, record its [trusted-call contract](references/trusted-calls.md) in the existing mapping.
+
 For each selected operation, map all of the following that affect its behavior:
 
 - Abstract carriers to language types, admissible values, units and numeric ranges.

@@ -51,6 +51,9 @@ Specify carriers, equality, operations, definedness, selected axiom basis and th
 
 Compile with the pinned environment and audit the actual theorem declarations and transitive axiom dependencies. No `sorry`, fabricated axioms, assumed target results or silent hypothesis strengthening. Reuse the existing catalog witness mechanism for promoted proofs; task-local proofs use the same audit command without claiming catalog registration. See the [worked example](references/watermark-example.md).
 
+When a required proof fails, use the shared [proof-failure diagnosis](../sdd-verify/references/proof-diagnosis.md)
+to retain the original obligation and return a resolution or explicit blocker.
+
 ## Choose retention and return to the problem
 
 Prepare sourced definitions, semantic mappings, proofs, compiler/audit output and proposed catalog changes before presenting the retention choice. After verification, offer **Promote to catalog (default)** or **Keep with this task**. Wait for the selection; the default is a recommendation, not consent. Honor an explicit choice already made in the session without asking again. This choice is required by this workflow; name this skill when asking it.

@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/trusted-calls.md": "1a531976e7f680a4e790f809490a81fa75445291c29dac0c3c0bf884911aa01d"
+  },
+  "method": "Direct documentary whole-set TC-0..4 compatibility, retained-guarantee and required-scenario nonvacuity review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/trusted-calls/consistency.md"
+  ],
+  "blockingGaps": []
+}

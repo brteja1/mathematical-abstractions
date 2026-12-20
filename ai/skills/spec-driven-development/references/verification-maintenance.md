@@ -17,3 +17,14 @@ Inspect renames, new files, dependency updates, altered assumptions, interface d
 Rerun affected checks using the run command, then check admission. Previous pass output cannot override a later failure. Changes during a run invalidate the result. Distinguish missing, failed and stale evidence; explain the invalidation cause and remaining obligations. Do not regenerate or hand-edit receipts to bless old output. Deliver the updated mapping and ledger, impact report, rerun evidence and limitations.
 
 Deliver updated reasoning artifacts and project memory alongside the existing mapping/ledger when applicable. Preserve historical results and link their replacements; persistent agent-context routing must continue to require relevant skill invocation for later changes.
+
+## Generated inputs and transformed outputs
+
+When a reported result depends on generated test inputs or transformed outputs,
+retain those files in the task evidence directory, including for ad hoc checks
+outside the assurance runner. Record the generating command and link the files
+from the result so a reviewer can locate them without a rerun.
+
+Mark reconstructed or missing artifacts explicitly. A later rerun is new evidence,
+not recovery of the original run. File retention does not change the evidence kind
+or establish semantic correctness.

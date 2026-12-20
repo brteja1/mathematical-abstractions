@@ -41,6 +41,10 @@ A catalog miss is an acquisition trigger, not a reason to drop an in-scope oblig
 
 ## Establish the specification and its interpretation
 
+For selected behavioral obligations, follow [contract-derived examples and specification-strength checks](references/contract-examples.md)
+before implementation inspection. Record allowed and rejected outcomes from the
+contract, including ambiguity and any prior implementation exposure.
+
 Read the target project's instructions and the relevant specification versions. Preserve clause IDs or assign local IDs with file/section/line locators and exact excerpts. Distinguish normative requirements, definitions, examples, environment assumptions, required inputs/scenarios, and optional behavior. Do not silently resolve precedence between documents.
 
 Record carriers, equality/observations, operations and before/after states, quantifier scope, preconditions, allowed outcomes, and definedness. Resolve relevant numeric ranges, units, overflow/rounding, empty cases, errors, termination, concurrency, and fairness. Separate user requirements from assumptions introduced by the agent. Ambiguous interpretations get separate conditional analyses; an ambiguity or omitted guarantee is not itself a contradiction.

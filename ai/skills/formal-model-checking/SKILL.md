@@ -118,6 +118,10 @@ Run the model checker with bounded parameters (e.g., 2–3 processes, buffer dep
 - **Liveness / Cycle Violations**: Retain the backend witness, which may be a prefix followed by a repeating cycle; the cycle need not be stuttering. Inspect progress, enabled actions and the declared fairness assumptions.
 - **Deadlock Traces**: Identify why no permitted progress action is enabled; circular waiting is one possible cause, not a required shape.
 
+When recorded implementation traces are used for correspondence evidence, follow
+[implementation-trace replay](references/trace-replay.md). Keep observed trace
+compatibility separate from model counterexamples and universal refinement.
+
 ## Deliver the model-checking report
 
 Deliver a comprehensive report containing:
