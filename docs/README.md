@@ -20,6 +20,9 @@ Start with the [repository overview](../README.md), [installation and validation
 
 | Purpose | Guide |
 | --- | --- |
+| Catalog storage and maintenance | [Maintenance guide](CATALOG_MAINTENANCE.md) |
+| AI skill selection and usage | [AI skills](../ai/README.md) |
+| Viewer navigation and publishing | [Interactive atlas](../visualization/README.md) |
 | Record schema and import conventions | [Imported schema](IMPORTED_SCHEMA.md) |
 | Subject and specialization navigation | [Hierarchy](HIERARCHY.md) |
 | RDF projection and validation | [Ontology](ONTOLOGY.md), [SKOS](SKOS.md) |

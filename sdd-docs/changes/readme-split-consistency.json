@@ -1,0 +1,12 @@
+{
+  "result": "consistent",
+  "scope": "complete-revised-set",
+  "specHashes": {
+    "sdd-docs/requirements/readme-split.md": "d470fc25c2299b76ad175d08c64491a96fe5a71aa810b76bc9201abb96ad768c"
+  },
+  "method": "Direct whole-set documentary compatibility and reader-path/nonvacuity review",
+  "evidence": [
+    "sdd-docs/formal-reasoning/readme-split/consistency.md"
+  ],
+  "blockingGaps": []
+}

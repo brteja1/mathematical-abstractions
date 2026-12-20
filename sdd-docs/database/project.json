@@ -9426,6 +9426,172 @@
         "PD-4",
         "PD-5"
       ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/readme-split.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "README.md": "f1cc7c4e42d6847ceedf019411985f2dc40f20d9d89062cf9c4415be5cadee9b",
+        "ai/README.md": "793b53e9c72832b544018e20995cc9ffc3a0cf38204c3dc428596b05ed758453",
+        "docs/CATALOG_MAINTENANCE.md": "7926508ac27eb4fc2c01c7e1e496f6144f2fe077280048153da43af498e38492",
+        "docs/README.md": "d8352ab2e668c4cc6cd5790de7b328d9c762d6e864d326eb95dc7f650d41dcbf",
+        "sdd-docs/requirements/readme-split.md": "d470fc25c2299b76ad175d08c64491a96fe5a71aa810b76bc9201abb96ad768c",
+        "visualization/README.md": "03f1e50188e1d546d7b950d673c03f02e7a469f780780a6a96c1cdecb3b1a18c"
+      },
+      "gaps": [],
+      "id": "RD-REQ-001",
+      "inputs": [
+        "README.md",
+        "ai/README.md",
+        "docs/CATALOG_MAINTENANCE.md",
+        "visualization/README.md",
+        "docs/README.md",
+        "sdd-docs/requirements/readme-split.md"
+      ],
+      "kind": "requirement",
+      "next": "Review documentation",
+      "revision": 1,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved documentation reorganization with existing workflows preserved; navigation checks pass.",
+      "suppliedRequirements": [
+        "RD-0",
+        "RD-1",
+        "RD-2",
+        "RD-3",
+        "RD-4",
+        "RD-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/readme-split.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "RD-REQ-001": 1
+      },
+      "dependsOn": [
+        "RD-REQ-001"
+      ],
+      "fingerprints": {
+        "README.md": "f1cc7c4e42d6847ceedf019411985f2dc40f20d9d89062cf9c4415be5cadee9b",
+        "ai/README.md": "793b53e9c72832b544018e20995cc9ffc3a0cf38204c3dc428596b05ed758453",
+        "docs/CATALOG_MAINTENANCE.md": "7926508ac27eb4fc2c01c7e1e496f6144f2fe077280048153da43af498e38492",
+        "docs/README.md": "d8352ab2e668c4cc6cd5790de7b328d9c762d6e864d326eb95dc7f650d41dcbf",
+        "sdd-docs/changes/readme-split.md": "c1c8b3e7988f60a0fecf168b5f211054c6c94f7fa61c2f6d6c79080357f76e7a",
+        "sdd-docs/requirements/readme-split.md": "d470fc25c2299b76ad175d08c64491a96fe5a71aa810b76bc9201abb96ad768c",
+        "visualization/README.md": "03f1e50188e1d546d7b950d673c03f02e7a469f780780a6a96c1cdecb3b1a18c"
+      },
+      "gaps": [],
+      "id": "RD-CHANGE-001",
+      "inputs": [
+        "README.md",
+        "ai/README.md",
+        "docs/CATALOG_MAINTENANCE.md",
+        "visualization/README.md",
+        "docs/README.md",
+        "sdd-docs/requirements/readme-split.md"
+      ],
+      "kind": "change",
+      "next": "Review documentation",
+      "revision": 1,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved documentation reorganization with existing workflows preserved; navigation checks pass.",
+      "suppliedRequirements": [
+        "RD-0",
+        "RD-1",
+        "RD-2",
+        "RD-3",
+        "RD-4",
+        "RD-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/requirements/readme-split.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {},
+      "dependsOn": [],
+      "fingerprints": {
+        "README.md": "f1cc7c4e42d6847ceedf019411985f2dc40f20d9d89062cf9c4415be5cadee9b",
+        "ai/README.md": "b725f19fe643fea1caac2898dbbbb6607fb261312a6635b84a756047d461ec10",
+        "docs/CATALOG_MAINTENANCE.md": "f80a8bcce14ed73af1ef02c8b29b5020e89a695b4007ed644029318aefd938fa",
+        "docs/README.md": "d8352ab2e668c4cc6cd5790de7b328d9c762d6e864d326eb95dc7f650d41dcbf",
+        "sdd-docs/requirements/readme-split.md": "d470fc25c2299b76ad175d08c64491a96fe5a71aa810b76bc9201abb96ad768c",
+        "visualization/README.md": "5fd9429e8e1600da8c0608462d9c65fc35e79d225c83a10b712efe943d30d4df"
+      },
+      "gaps": [],
+      "id": "RD-REQ-001",
+      "inputs": [
+        "README.md",
+        "ai/README.md",
+        "docs/CATALOG_MAINTENANCE.md",
+        "visualization/README.md",
+        "docs/README.md",
+        "sdd-docs/requirements/readme-split.md"
+      ],
+      "kind": "requirement",
+      "next": "Review documentation",
+      "revision": 2,
+      "stage": "sdd-validate-spec",
+      "status": "complete",
+      "summary": "Approved documentation reorganization with existing workflows preserved; navigation checks pass.",
+      "suppliedRequirements": [
+        "RD-0",
+        "RD-1",
+        "RD-2",
+        "RD-3",
+        "RD-4",
+        "RD-5"
+      ]
+    },
+    {
+      "artifact": "sdd-docs/changes/readme-split.md",
+      "assumedRequirements": [],
+      "dependencyComplete": false,
+      "dependencyRevisions": {
+        "RD-REQ-001": 2
+      },
+      "dependsOn": [
+        "RD-REQ-001"
+      ],
+      "fingerprints": {
+        "README.md": "f1cc7c4e42d6847ceedf019411985f2dc40f20d9d89062cf9c4415be5cadee9b",
+        "ai/README.md": "b725f19fe643fea1caac2898dbbbb6607fb261312a6635b84a756047d461ec10",
+        "docs/CATALOG_MAINTENANCE.md": "f80a8bcce14ed73af1ef02c8b29b5020e89a695b4007ed644029318aefd938fa",
+        "docs/README.md": "d8352ab2e668c4cc6cd5790de7b328d9c762d6e864d326eb95dc7f650d41dcbf",
+        "sdd-docs/changes/readme-split.md": "c1c8b3e7988f60a0fecf168b5f211054c6c94f7fa61c2f6d6c79080357f76e7a",
+        "sdd-docs/requirements/readme-split.md": "d470fc25c2299b76ad175d08c64491a96fe5a71aa810b76bc9201abb96ad768c",
+        "visualization/README.md": "5fd9429e8e1600da8c0608462d9c65fc35e79d225c83a10b712efe943d30d4df"
+      },
+      "gaps": [],
+      "id": "RD-CHANGE-001",
+      "inputs": [
+        "README.md",
+        "ai/README.md",
+        "docs/CATALOG_MAINTENANCE.md",
+        "visualization/README.md",
+        "docs/README.md",
+        "sdd-docs/requirements/readme-split.md"
+      ],
+      "kind": "change",
+      "next": "Review documentation",
+      "revision": 2,
+      "stage": "spec-driven-development",
+      "status": "complete",
+      "summary": "Approved documentation reorganization with existing workflows preserved; navigation checks pass.",
+      "suppliedRequirements": [
+        "RD-0",
+        "RD-1",
+        "RD-2",
+        "RD-3",
+        "RD-4",
+        "RD-5"
+      ]
     }
   ],
   "schemaVersion": 1,
